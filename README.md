@@ -14,6 +14,19 @@
 обращаться к телеметрии, рекламе и отчётности оригинала. C-Diez Music — неофициальный клиент, не связанный
 с Yandex и не одобренный Yandex.
 
+**Версия 3.2.0 — массовое скачивание для offline.** Новый раздел сайдбара **Downloads**: полные треки хранятся в `%LocalAppData%\CDiezMusic\offline` (отдельно от evictable-кэша), регистрируются как локальный источник плеера и играют без сети. **Download all** в My Tracks, **Download** в Playlist и кнопка загрузки (иконка ↓ в строке) ставят треки в очередь; повторное нажатие на скачанный трек (✓) предлагает удалить offline-копию. Полные треки доступны только при входе в аккаунт с правом на полное воспроизведение; превью не сохраняются как offline (для превью/любой папки остаётся Export). Очередь последовательная, прогресс — тостами; итог `Offline: saved N, already M, failed K of T`. Занятое место и папка показаны на странице Downloads.
+
+**Версия 3.1.0 — экспорт музыки в выбранную папку.** На каждой строке трека появилась кнопка
+экспорта (стрелка вниз); в шапке My Tracks — **Export all**, в шапке плейлиста — **Export**.
+Приложение открывает выбор папки (последняя запоминается в `settings.json` → `ExportDirectory`),
+затем копирует доступное аудио: полный трек, если аккаунт может его играть (вход/Plus), иначе
+30-секундный превью — с честным уведомлением «preview». Файлы называются
+`Artist - Title.ext` (недопустимые символы очищаются, расширение исходного потока сохраняется),
+существующие файлы **не перезаписываются** — при совпадении добавляется ` (2)`, ` (3)`… Байты аудио
+копируются без изменений; обложки/теги не встраиваются. Новых сетевых эндпоинтов нет — используется
+тот же путь `download-info`/signed stream, что и для воспроизведения. Экспорт не добавляет файлы в
+My files. Пакетная выгрузка последовательная, прогресс — тостами; без отмены.
+
 **Версия 3.0.0 — C-Diez Music и проект CDiezMusic.** В название вернулось слово **Music** для
 благозвучия: приложение — **C-Diez Music** / «Си-Диез Music» (слоган *Music in C#*), решение —
 `CDiezMusic.sln`, проекты — `CDiezMusic.Core`, `CDiezMusic.Wpf`, `CDiezMusic.Core.Tests`, сборки —
@@ -26,7 +39,7 @@ title bar, Settings, Account, документация и пакеты обно�
 элементов + 554 файла кэша, окно `LOUD BOYZ (feat. ЛАУД) — C-Diez Music`); title bar — «C-Diez Music»
 + `C#`, Settings — `Version 3.0.0`, `Music in C# · Си-Диез Music`, токен в
 `%LocalAppData%\CDiezMusic\session.dat`. Single-file 3.0.0 прошёл ту же миграцию. Сборка — 0 warnings /
-0 errors; тесты — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live). Подробности — в
+0 errors; тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live). Подробности — в
 [VERIFICATION.md](docs/VERIFICATION.md).
 
 **Версия 2.1.1 — тексты следуют за фактическим режимом синхронизации.** На My Tracks зелёный баннер
@@ -104,7 +117,7 @@ Storage & cache и список «Good to know» в Settings.
 >
 > **v3.0.0:** скриншоты в таблицах сняты до переименования и показывают в title bar прежнее «C-Diez»;
 > новый заголовок «C-Diez Music» — в [my-tracks-migrated.webp](docs/screenshots/my-tracks-migrated.webp)
-> и в собранном приложении.
+> и в собранном приложении. `export-tracks.webp` добавлен в v3.1.0.
 
 | Главная (тёмная тема) | Privacy & network |
 |---|---|
@@ -190,9 +203,9 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 - `DebugType=embedded` в WPF и Core — отдельных PDB рядом нет; в папке публикации остаётся
   **ровно один файл** `CDiezMusic.exe`.
 
-Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 543 587
+Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 635 363
 байт (~63.5 МБ)**, в папке больше ничего нет. Архив
-[CDiezMusic-singlefile-3.0.0-win-x64.zip](dist/CDiezMusic-singlefile-3.0.0-win-x64.zip)
+[CDiezMusic-singlefile-3.2.0-win-x64.zip](dist/CDiezMusic-singlefile-3.2.0-win-x64.zip)
 содержит только этот EXE (~58 МБ). Запуск:
 
 ```powershell
@@ -442,7 +455,7 @@ dashboard, [README](README.md) и [VERIFICATION.md](docs/VERIFICATION.md); из�
 - `state.json` после выбора: `Index=0`, `Title=Parallax`, `Order=[0,1,2,…]`, `Context="My Music — Tracks"`.
 
 Старые записи `error.log` (до исправления) остаются в каталоге данных; новых исключений после v1.5.0
-нет. Тесты: **35 passed, 0 failed, 0 skipped** (26 offline + 9 live); сборка — 0 warnings / 0 errors.
+нет. Тесты: **37 passed, 0 failed, 0 skipped** (28 offline + 9 live); сборка — 0 warnings / 0 errors.
 
 ## Переименование v3.0.0: C-Diez Music / CDiezMusic
 
@@ -461,7 +474,7 @@ dashboard, [README](README.md) и [VERIFICATION.md](docs/VERIFICATION.md); из�
 | данные `%LocalAppData%\CDiez` | `%LocalAppData%\CDiezMusic` |
 | title bar/окно «C-Diez» | «C-Diez Music» |
 | `User-Agent` / OAuth `device_name`: `CDiez/2.0` / `CDiez` | `CDiezMusic/3.0` / `CDiezMusic` |
-| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.0.0-win-x64.zip`, `CDiezMusic-singlefile-3.0.0-win-x64.zip` |
+| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.0-win-x64.zip`, `CDiezMusic-singlefile-3.2.0-win-x64.zip` |
 
 **Данные.** При первом запуске создаётся `%LocalAppData%\CDiezMusic`. Источник — `%LocalAppData%\CDiez`
 (v2.x), а если его нет — `%LocalAppData%\YandexMusicWpf`. Копируются `settings.json`, `library.json`,
@@ -518,8 +531,42 @@ Yandex Music, а не имя приложения. C-Diez Music — незави
 `library.json`, `session.dat`, `state.json` и 544 файла кэша; окно открылось с заголовком
 `Баю-баюшки-баю (2024 Remastered) — C-Diez Music`, сессия и восстановленная очередь сохранились; в title
 bar — новый логотип, **C-Diez Music** и бейдж **C#**; Settings показывает `C-Diez Music`, `Version 2.0.1`,
-`Music in C# · Си-Диез`. Старый каталог не изменялся. Тесты: **35 passed, 0 failed, 0 skipped**
-(26 offline + 9 live); сборка — 0 warnings / 0 errors.
+`Music in C# · Си-Диез`. Старый каталог не изменялся. Тесты: **37 passed, 0 failed, 0 skipped**
+(28 offline + 9 live); сборка — 0 warnings / 0 errors.
+
+## Офлайн-загрузки (v3.2.0)
+
+![Downloads: офлайн-музыка](docs/screenshots/downloads-offline.webp)
+
+- **Скачать:** **Download all** в My Tracks, **Download** в шапке плейлиста, либо иконка загрузки в любой строке трека (все `TrackRow`). Повторное нажатие на ✓ (или кнопку в строке) спрашивает подтверждение и удаляет offline-копию.
+- **Где хранится:** `%LocalAppData%\CDiezMusic\offline` — аудиофайлы `track-{id}.{ext}` и `index.json` с метаданными трека/размером. Это **не** evictable-кэш: файлы не удаляются политикой `CacheLimitMb`; плеер получает их через `RegisterLocalFile` и играет локально, без сетевых запросов.
+- **Что скачивается:** только **полный трек**, если аккаунт вправе его играть (вход/Plus); иначе — ошибка/пропуск с итогом `failed` (превью для offline не считается). Для превью и экспорта в произвольную папку остаётся **Export**.
+- **Страница Downloads:** список, `N tracks · X MB · available offline`, путь хранения, Play all/Shuffle; используется тот же виртуализированный список и строки с ✓/удалением.
+- **Ограничения:** массовая загрузка последовательная, без паузы/отмены и без прогресса по байтам; качество — то, что отдаёт полный поток; нет автоматической синхронизации между устройствами; удаление файла может быть отклонено, пока он проигрывается. Требуется сеть при первичной загрузке; после — воспроизведение и список доступны без сети.
+
+## Экспорт музыки в выбранную папку (v3.1.0)
+
+![Экспорт на My Tracks](docs/screenshots/export-tracks.webp)
+
+- **Один трек:** кнопка со стрелкой вниз в строке (рядом с «+» и сердцем) — на My Tracks, в плейлистах,
+  альбомах, поиске, очереди и т.д. (все списки на `TrackRow`).
+- **Много треков:** **Export all** в шапке My Tracks и **Export** в шапке плейлиста/альбома. Экспорт
+  последовательный; прогресс показывается тостами, итог — «Exported N of M tracks to …».
+- **Куда:** нативный выбор папки Windows (`OpenFolderDialog`); последняя папка запоминается
+  (`settings.json` → `ExportDirectory`). Для автоматизации/тестов папку можно задать
+  `YM_EXPORT_DIR` — тогда диалог не открывается.
+- **Что экспортируется:** то же аудио, которое клиент может воспроизвести: полный трек при
+  подходящем входе/Plus, иначе ~30-секундный превью из потока (в уведомлении явно указано
+  `preview`). Для уже закэшированного аудио сеть не нужна; иначе используется существующий
+  `ResolveStreamAsync`/`DownloadStreamAsync` (никаких новых эндпоинтов и обходов ограничений).
+- **Имена и сохранность:** `Artist - Title.ext` (расширение исходного файла: `.mp3`/`.m4a`/`.flac`…),
+  недопустимые для Windows символы и `..` очищаются, имя ограничено по длине; существующие файлы
+  **не перезаписываются** — второй экспорт получает ` (2)`, затем ` (3)`…; байты аудио копируются
+  без изменений. Обложка/теги не встраиваются, экспортированные файлы не добавляются в My files.
+- **Ограничения:** превью вместо полного трека для анонимного/без Plus; нет выбора качества/формата и
+  папки по правилам; нет отмены пакетной выгрузки; при ошибке отдельного трека пакет продолжает работу
+  и итог показывает число ошибок. Ответственность за соблюдение прав на загружаемое аудио — на
+  пользователе; приложение лишь сохраняет то, что ему разрешено воспроизводить.
 
 ## Автовоспроизведение по клику на композицию (v1.6.0)
 
@@ -555,7 +602,7 @@ bar — новый логотип, **C-Diez Music** и бейдж **C#**; Settin
 | клик по кнопке артиста `SCB` | открыта страница артиста `SCB`, `MR Shady Tape` продолжает играть |
 
 После клика выбранный трек сохраняется в `state.json` (`Index`, `Order`, `Context`, позиция).
-Сборка — 0 warnings / 0 errors; тесты — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live).
+Сборка — 0 warnings / 0 errors; тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
 
 ## Исправление бага с системным прокси
 
@@ -802,8 +849,8 @@ dist/CDiezMusic/        готовый Release-пакет
 ## Проверка
 
 - `dotnet build CDiezMusic.sln -c Release` → **0 warnings, 0 errors**.
-- `dotnet run --project tests\CDiezMusic.Core.Tests -c Release` → **35 passed, 0 failed, 0 skipped**
-  (26 offline + 9 live-проверок через системный прокси). Покрыты allowlist/запреты, proxy-парсинг,
+- `dotnet run --project tests\CDiezMusic.Core.Tests -c Release` → **37 passed, 0 failed, 0 skipped**
+  (28 offline + 9 live-проверок через системный прокси). Покрыты allowlist/запреты, proxy-парсинг,
   fail-closed и отсутствие fallback при недоступном прокси, парсинг моделей, MD5-цепочка потока,
   локальная библиотека/настройки/DPAPI, `state.json` (последняя вкладка, снимок плеера и геометрия окна:
   roundtrip, атомарная запись, повреждённый файл, нормализация некорректных индексов/порядка/времени,

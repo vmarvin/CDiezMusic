@@ -113,6 +113,7 @@ public sealed class MainViewModel : ObservableObject, IShell, IDisposable
         LibraryNavItems.Add(Nav("albums", "Albums", "IconAlbums"));
         LibraryNavItems.Add(Nav("artists", "Artists", "IconArtists"));
         LibraryNavItems.Add(Nav("playlists", "Playlists", "IconPlaylists"));
+        LibraryNavItems.Add(Nav("downloads", "Downloads", "IconDownload"));
         LibraryNavItems.Add(Nav("files", "My files", "IconFiles"));
         FooterNavItems.Add(Nav("settings", "Settings", "IconSettings"));
     }
@@ -203,6 +204,9 @@ public sealed class MainViewModel : ObservableObject, IShell, IDisposable
                     break;
                 case "playlists":
                     NavigateTo(new MyPlaylistsViewModel(this), "playlists", false, pushHistory);
+                    break;
+                case "downloads":
+                    NavigateTo(new DownloadsViewModel(this), "downloads", false, pushHistory);
                     break;
                 case "files":
                     NavigateTo(new MyFilesViewModel(this), "files", false, pushHistory);

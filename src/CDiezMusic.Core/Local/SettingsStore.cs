@@ -15,6 +15,8 @@ public sealed class AppSettings
     public double Volume { get; set; } = 0.8;
     /// <summary>Local cache limit in megabytes.</summary>
     public int CacheLimitMb { get; set; } = 512;
+    /// <summary>Last folder chosen for exporting music to disk (remembered for convenience).</summary>
+    public string? ExportDirectory { get; set; }
 
     // ------------------------------------------------------------------
     // Optional server features. Every switch is OFF by default and is an
@@ -44,6 +46,7 @@ public sealed class AppSettings
         Volume = Math.Clamp(Volume, 0.0, 1.0);
         if (CacheLimitMb <= 0) CacheLimitMb = 512;
         if (CacheLimitMb > 1024 * 1024) CacheLimitMb = 1024 * 1024;
+        ExportDirectory = string.IsNullOrWhiteSpace(ExportDirectory) ? null : ExportDirectory.Trim();
         // Dependencies between opt-ins: listening reports only exist for recommendations;
         // the initial-merge marker only has meaning while server sync is on.
         if (!RecommendationsEnabled) ListeningActivityEnabled = false;

@@ -179,4 +179,6 @@ public static class AppPaths
     public static string StateFile => Path.Combine(ResolvedDataDirectory, "state.json");
     public static string TokenFile => Path.Combine(ResolvedDataDirectory, "session.dat");
     public static string CacheDirectory => Path.Combine(ResolvedDataDirectory, "cache");
+    /// <summary>App-managed offline downloads (audio files + index.json); never evicted with the cache.</summary>
+    public static string OfflineDirectory => Path.Combine(ResolvedDataDirectory, "offline");
 }

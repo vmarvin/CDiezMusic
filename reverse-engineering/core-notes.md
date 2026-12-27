@@ -1,6 +1,6 @@
 # CDiezMusic.Core — implementation notes
 
-**Status:** implemented, builds clean, self-tests pass (35 passed, 0 failed, 0 skipped on 2026-12-27; v2.1.0 adds two-way own-playlist editing under opt-in server sync (create/rename/delete/add/remove tracks, fresh revision + 412 retry, 35 tests); v2.0.0 rebranded the app as C-Diez Music / Си-Диез and added legacy YandexMusicWpf → CDiezMusic migration).
+**Status:** implemented, builds clean, self-tests pass (36 passed, 0 failed, 0 skipped on 2026-12-27; v2.1.0 adds two-way own-playlist editing under opt-in server sync (create/rename/delete/add/remove tracks, fresh revision + 412 retry, 35 tests); v2.0.0 rebranded the app as C-Diez Music / Си-Диез and added legacy YandexMusicWpf → CDiezMusic migration).
 **Owner:** core-dev · **Task:** task-4 · **Namespace:** `CDiezMusic.Core` (single `using CDiezMusic.Core;`)
 **Scope:** `src/CDiezMusic.Core/` (library), `tests/CDiezMusic.Core.Tests/` (console self-test runner), this note.
 The WPF UI (`src/CDiezMusic.Wpf/`) is owned by the lead; this note covers the Core side.
@@ -408,7 +408,7 @@ dotnet run --project tests/CDiezMusic.Core.Tests/CDiezMusic.Core.Tests.csproj   
 dotnet run --project tests/CDiezMusic.Core.Tests/CDiezMusic.Core.Tests.csproj -- --offline
 ```
 
-Latest full run (saved at `tests/CDiezMusic.Core.Tests/last-run.log`): **35 passed, 0 failed, 0 skipped** (26 offline + 9 live).
+Latest full run (saved at `tests/CDiezMusic.Core.Tests/last-run.log`): **36 passed, 0 failed, 0 skipped** (27 offline + 9 live).
 Offline portion: 25 test groups covering policy allow/deny + URL fail-closed, proxy parsing/bypass/SOCKS/fail-closed,
 unreachable-proxy no-fallback probe, tolerant models, samples, demo data, stream MD5/XML, stream chain on fake
 transport + audit redaction, local library roundtrip/change event/atomic/corrupt, settings roundtrip/normalization,

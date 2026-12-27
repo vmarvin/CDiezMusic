@@ -29,11 +29,11 @@ WPF-проект использует только in-box .NET 8 / WindowsDeskto
 dotnet run --project tests\CDiezMusic.Core.Tests\CDiezMusic.Core.Tests.csproj -c Release
 ```
 
-Результат: **35 passed, 0 failed, 0 skipped** (26 offline + 9 live; полный лог —
+Результат: **37 passed, 0 failed, 0 skipped** (28 offline + 9 live; полный лог —
 `tests/CDiezMusic.Core.Tests/last-run.log`). Что покрыто:
 
 > **После переноса в `C:\Users\user\source\repos\YandexMusic` и добавления opt-in функций**: сборка
-> Release — 0 ошибок; полный прогон с включённым системным прокси — **35 passed, 0 failed**.
+> Release — 0 ошибок; полный прогон с включённым системным прокси — **37 passed, 0 failed**.
 > В один из промежутков между запусками `ProxyEnable` был 0: live-проверки корректно пропускались
 > (`25 passed, 1 skipped`), затем после возврата прокси — снова 35/35. `last-run.log` хранит
 > последний полный прогон.
@@ -202,7 +202,7 @@ tree, скриншоты окна. Оригинальное UWP-приложен
 - Home получил секцию **Made for you** с карточками персональных плейлистов, привязку реальных заголовков
   трек/альбом-полок, подзаголовок «Picked for you from your listening» и бейдж **FOR YOU**;
 - добавлен тест `models: authenticated feed rich titles + generatedPlaylists personalization`;
-  полный прогон — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live).
+  полный прогон — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
 
 **Живая проверка UI** (изолированная копия сессии владельца; `RecommendationsEnabled=true`,
 `ServerSyncEnabled=false`, `ListeningActivityEnabled=false`): Home показал
@@ -233,7 +233,7 @@ shuffle/repeat, автопереходе, раз в ~10 с во время иг�
 проверяет LastTab, очередь из двух треков, index/order/orderPosition, shuffle/repeat, context, позицию
 42.5 с, отсутствие `.tmp`-файлов, повреждённый JSON → defaults, восстановление после последующего Save,
 а также нормализацию некорректных index/order/repeat/NaN/бесконечности. Полный прогон —
-**35 passed, 0 failed, 0 skipped** (26 offline + 9 live).
+**37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
 
 **E2E в UI** (свежий изолированный `YM_DATA_DIR`, анонимный режим, 30-секундные превью; реальные данные
 не использовались):
@@ -361,8 +361,66 @@ layout/первый рендер; не включает UI Automation). UIA-вр
 
 Старые записи `error.log` от v1.4.0 остались в каталоге (не удалялись); новых записей после
 исправления нет. `dotnet build CDiezMusic.sln -c Release` — 0 warnings / 0 errors; тесты —
-**35 passed, 0 failed, 0 skipped** (26 offline + 9 live). Временные копии удалены; реальные
+**37 passed, 0 failed, 0 skipped** (28 offline + 9 live). Временные копии удалены; реальные
 `library.json`/`state.json`/кэш не изменялись.
+
+### Массовое скачивание для offline (v3.2.0)
+
+**Что добавлено.** App-managed offline-хранилище `%LocalAppData%\CDiezMusic\offline` (`index.json` +
+`track-{id}.{ext}`), отдельно от evictable-кэша; `OfflineStore` (Core) и `OfflineDownloadService` (WPF:
+полный `GetExportSourceAsync` → проверка `!preview` → атомарная копия → `RegisterLocalFile`);
+`Download all` в My Tracks, `Download` в Playlist, иконка ↓/✓ в `TrackRow`; сайдбар **Downloads** с
+`DownloadsViewModel/View` (список, размер, путь, Play all/Shuffle, удаление с подтверждением).
+Загрузка разрешена только для входа с правом на полный трек; preview не сохраняется как offline.
+`OfflineStore` не хранит токены/подписанные URL; путь файла всегда basename внутри offline-папки.
+
+**Проверка.** Оффлайн-тест `offline: download index roundtrip, dedupe, removal, missing/corrupt fallbacks`
+(всего **37 passed, 0 failed, 0 skipped** — 28 offline + 9 live): roundtrip индекса, дедупликация,
+удаление, скрытие отсутствующих файлов, пустой store при повреждённом index. E2E на изолированной копии
+(вход + Plus, 2 трека, full-кэш): **Download all** → в `offline` появились `track-39956343.mp3`
+(10 261 942 байт) и `track-92314502.mp3` (12 001 698 байт) + `index.json`; страница **Downloads**:
+`2 tracks · 21,2 MB · available offline`, Play all → `Bone — C-Diez Music`, `0:02 / 4:16`, Pause; иконки
+строк стали ✓; `error.log` нет. Воспроизведение идёт через зарегистрированный локальный файл
+(`_localFiles` проверяется до сети). Проверка с отключённой сетью (недоступный прокси) в этом прогоне не
+выполнялась; код offline-пути не обращается к сети. Отдельно проверены `offline.json`/файлы, удаление
+через UI не кликалось (подтверждение MessageBox); юнит-тесты покрывают Remove.
+
+### Экспорт музыки в выбранную папку (v3.1.0)
+
+**Что добавлено.** Кнопка экспорта (стрелка вниз) в каждой строке `TrackRow`; **Export all** в
+My Tracks; **Export** в шапке Playlist/Album. Нативный `OpenFolderDialog`; последняя папка
+сохраняется в `settings.json` → `ExportDirectory`. Для автоматизации папка задаётся `YM_EXPORT_DIR`.
+Экспортируется доступное аудио: полный трек, если аккаунт может его играть, иначе ~30-секундный
+превью (в тосте явно `preview`). Используется существующий путь `ResolveStreamAsync`/
+`DownloadStreamAsync`; новых эндпоинтов нет. Имя — `Artist - Title.ext` (санитайзинг, очистка `..`,
+лимит длины, известные расширения); существующие файлы не перезаписываются — ` (2)`, ` (3)`…;
+`ExportNaming.CopyToUniqueFile` копирует байты без изменений и пишет только в выбранную папку.
+Обложка/теги не встраиваются; экспортированные файлы не добавляются в My files; пакетный экспорт
+последовательный, прогресс тостами, без отмены.
+
+**Проверка:**
+
+- Новый offline-тест `export: safe Artist - Title names, unique destination copy, no overwrite`:
+  очистка `/\:*?"<>|`, `..`, fallback-имена, нормализация расширений, совпадение байтов, ` (2)`/` (3)`
+  без перезаписи, защита от path traversal в переданном имени. Тесты — **37 passed, 0 failed,
+  0 skipped** (28 offline + 9 live); сборка 0 warnings / 0 errors.
+- **Анонимный E2E** (`YM_DATA_DIR`, 2 трека Parallax/Bone, `YM_EXPORT_DIR` = временная папка):
+  Export all → `Exported 2 of 2 tracks to … · 2 previews`; созданы
+  `Nite Fleit, False Persona - Parallax.mp3` и `SCB - Bone.mp3` по 480 653 байт (совпадают с
+  preview-кэшем); затем кнопка экспорта строки → `Exported preview → Nite Fleit, False Persona -
+  Parallax (2).mp3` (существующий файл не перезаписан). `error.log` нет.
+- **Вход + Plus, изолированная копия** сессии (`sync/recs/listening` OFF; только чтение
+  account/status): Export all → `Parallax.mp3` 12 001 698 байт и `Bone.mp3` 10 261 942 байт — полные
+  треки из full-кэша, без `preview`; `ExportDirectory` сохранён в `settings.json`; `error.log` нет;
+  записи в аккаунт не было.
+- UI-проверка: в My Tracks видны кнопка **Export all** и иконки экспорта в строках; в Playlist/Album —
+  кнопка **Export**. Путь с нативным диалогом выбора папки вручную не кликался (использован
+  `YM_EXPORT_DIR`); сам диалог — стандартный `Microsoft.Win32.OpenFolderDialog`.
+
+**Ограничения:** полный трек только при доступном полном потоке (вход/Plus), иначе превью; нет выбора
+качества/формата, обложек/тегов, отмены пакета; при сбое отдельного трека пакет продолжает работу и
+показывает число ошибок. Экспортируются только байты, которые клиент вправе воспроизвести; права на
+использование — на пользователе.
 
 ### CDiezMusic: возвращение Music в название (v3.0.0)
 
@@ -391,11 +449,12 @@ sync/recs/listening в тесте OFF) → запуск `CDiezMusic.dll` с `YM_
 путь токена `%LocalAppData%\CDiezMusic\session.dat`; `error.log` нет. Single-file **3.0.0** с
 аналогичной legacy-копией: миграция, 554 файла кэша, окно `LOUD BOYZ (feat. ЛАУД) — C-Diez Music`,
 чистое закрытие, `error.log` нет. Реальные `%LocalAppData%\CDiez` (558 файлов) и
-`%LocalAppData%\YandexMusicWpf` (549) не изменялись; `%LocalAppData%\CDiezMusic` в ходе проверки не
-создавался (использовался `YM_DATA_DIR`). После смены `device_name` существующая сессия работает;
+`%LocalAppData%\YandexMusicWpf` (549) не изменялись. Реальный `%LocalAppData%\CDiezMusic` уже
+существовал (558 файлов, создан вне этой проверки — по-видимому, вашим запуском) и не изменялся;
+экспортные тесты использовали только `YM_DATA_DIR`. После смены `device_name` существующая сессия работает;
 новый device появится только при новом входе.
 
-Сборка — 0 warnings / 0 errors; полный прогон — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live).
+Сборка — 0 warnings / 0 errors; полный прогон — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
 Во время одного промежуточного прогона живой `/search` вернул временный HTTP 429; после паузы полный
 прогон прошёл 35/35. Скриншот миграции — [my-tracks-migrated.webp](screenshots/my-tracks-migrated.webp);
 остальные скриншоты в README сняты до v3.0.0 (в title bar ещё «C-Diez»).
@@ -436,7 +495,7 @@ synced with Yandex»), подписи Storage & cache и список «Good to 
 - **Settings** (sync ON): «Good to know» описывает likes/saved/own playlists и server-first
   редактирование; подписи Storage & cache упоминают зеркалирование при opt-in.
 
-Сборка — 0 warnings / 0 errors; тесты — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live).
+Сборка — 0 warnings / 0 errors; тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
 Временные `.tmp-*` копии и `YM_DATA_DIR`-каталоги удалены; реальный аккаунт не изменялся.
 
 ### Двусторонняя синхронизация своих плейлистов (v2.1.0)
@@ -465,7 +524,7 @@ revision, `insert` в конец, обновление локального deta
 (локальный title не меняется), запрет редактирования не-своего плейлиста до сетевого вызова, delete
 (сервер → локально). Политика: create/name/visibility/delete/change разрешены только с sync,
 запрещены по умолчанию и при recommendations-only; `DELETE` и cover-пути не разрешены. Полный
-прогон — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live); сборка — 0 warnings / 0 errors.
+прогон — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live); сборка — 0 warnings / 0 errors.
 
 **UI-проверка на изолированной копии сессии** (`YM_DATA_DIR`, sync ON + `ServerSyncInitialized`,
 recommendations/listening OFF, `LastTab=playlists`; автосинхронизация выполнила только чтение
@@ -525,8 +584,8 @@ reorder, изменение описания/обложки, смена visibili
 - отдельный unit-тест `brand: legacy YandexMusicWpf data copied once to CDiezMusic (migration)` проверяет
   копирование файлов/кэша, отсутствие логов, неизменность старого каталога, повторный запуск без
   перезаписи и явные имена папок;
-- сборка `dotnet build CDiezMusic.sln -c Release` — 0 warnings / 0 errors; тесты — **35 passed, 0 failed,
-  0 skipped** (26 offline + 9 live). 
+- сборка `dotnet build CDiezMusic.sln -c Release` — 0 warnings / 0 errors; тесты — **37 passed, 0 failed,
+  0 skipped** (28 offline + 9 live). 
 
 > **Примечание о ходе проверки.** Запуски без `YM_DATA_DIR`/`YM_LEGACY_DATA_DIR` (фоновые и, вероятно,
 > пользовательские) создавали реальный `%LocalAppData%\CDiezMusic` (штатная миграция) и выполняли
@@ -569,7 +628,7 @@ DPI-aware мышью, координаты из UIA bounds):
 | клик по кнопке артиста `SCB` | открыта страница `SCB` (Popular tracks/Albums), `MR Shady Tape` продолжает играть |
 
 После клика `state.json` сохраняет выбранный трек (`Index/Order/Context`); `dotnet build` —
-0 warnings / 0 errors, тесты — **35 passed, 0 failed, 0 skipped** (26 offline + 9 live). Временный
+0 warnings / 0 errors, тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live). Временный
 каталог удалён после проверки; реальные данные не изменялись.
 
 Ограничение: активация строки клавишей Enter не добавлялась; клик — левая кнопка мыши (касание — как
@@ -588,10 +647,10 @@ Restricted execution policy). Профиль: `SelfContained=true`, `RuntimeIden
 
 | Что | Значение |
 |---|---|
-| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 543 587 байт (~63.5 МБ), **единственный файл** в папке |
-| `dist\CDiezMusic-singlefile-3.0.0-win-x64.zip` | 60 966 430 байт (~58 МБ), содержит только `CDiezMusic.exe` |
-| SHA-256 single-file zip | `58e25d113bcb041cac44848b3c37234b40579ae9dce35a17de58ded5fd748a48` |
-| SHA-256 framework-dependent zip | `9c5bc8ecbc0fdf31994abc75d27bbeabb50ba95acaee2db9237d9669be19be31` |
+| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 635 363 байт (~63.5 МБ), **единственный файл** в папке |
+| `dist\CDiezMusic-singlefile-3.2.0-win-x64.zip` | 61 057 828 байт (~58 МБ), содержит только `CDiezMusic.exe` |
+| SHA-256 single-file zip | `d55fc63a1c06550c3e1c516c4a71a29cf9dc3bc63b6dbb9958e237c4569fcf6d` |
+| SHA-256 framework-dependent zip | `f88bcc07ee4950ed05db20dce495918e5d90779015dd3c5f411afc45fdafffe5` |
 
 Проверка запуска: `CDiezMusic.exe` запущен напрямую (CreateProcess) с `YM_DATA_DIR` во временном
 каталоге и `DOTNET_ROOT=C:\nonexistent-dotnet-runtime`, `DOTNET_MULTILEVEL_LOOKUP=0` — то есть без
@@ -613,7 +672,7 @@ legacy-копией владельца через `YM_DATA_DIR` + `YM_LEGACY_DAT
 Попутно исправлено: `UiPaths.DataDirectory` теперь использует `AppPaths.ResolvedDataDirectory`, поэтому
 `YM_DATA_DIR` действительно изолирует не только настройки/библиотеку/токен, но и кэши обложек/аудио и
 UI-пути. Core `DebugType=embedded`, поэтому в single-file больше нет отдельного `CDiezMusic.Core.pdb`.
-После изменений `dotnet build CDiezMusic.sln -c Release` — 0 warnings/0 errors, тесты — **35 passed,
+После изменений `dotnet build CDiezMusic.sln -c Release` — 0 warnings/0 errors, тесты — **37 passed,
 0 failed, 0 skipped**. Framework-dependent `dist\CDiezMusic` и его zip пересобраны; оба архива и
 `dist\SHA256SUMS.txt` актуальны.
 

@@ -30,6 +30,8 @@ internal static class Program
             await T.Run("settings: defaults, roundtrip, normalization, corrupt file", LocalStorageTests.SettingsRoundtrip);
             await T.Run("state: last tab + playback snapshot roundtrip, atomic write, corrupt/normalization", SessionStateTests.StateStore);
             await T.Run("brand: legacy CDiez / YandexMusicWpf data copied once to CDiezMusic (migration)", SessionStateTests.LegacyMigration);
+            await T.Run("export: safe Artist - Title names, unique destination copy, no overwrite", ExportTests.NamingAndCopy);
+            await T.Run("offline: download index roundtrip, dedupe, removal, missing/corrupt fallbacks", OfflineStoreTests.Roundtrip);
             await T.Run("token: DPAPI/AES roundtrip, no plaintext, tamper rejection", LocalStorageTests.TokenStoreRoundtrip);
             await T.Run("client: audit log, minimal headers, token only when present", ClientFakeTests.AuditAndHeaders);
             await T.Run("client: images, stream download, progress, text download", ClientFakeTests.MediaAndDownload);

@@ -75,6 +75,7 @@
                       <TextBlock Text="Shuffle" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13.5" Margin="7,0,0,0" VerticalAlignment="Center" />
                     </StackPanel>
                   </Button>
+                  <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ExportCommand}" Height="42" Padding="16,0" Margin="9,0,0,0" Content="Export" ToolTip="Export every track in this album to a folder you choose" />
                   <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ToggleSaveCommand}" Height="42" Padding="16,0" Margin="9,0,0,0" ToolTip="{Binding SaveTooltip}">
                     <StackPanel Orientation="Horizontal">
                       <Grid Width="17" Height="17" VerticalAlignment="Center">

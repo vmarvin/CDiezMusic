@@ -45,6 +45,11 @@ public sealed class AudioPlayerService : IDisposable
         _localFiles[trackId] = path;
     }
 
+    public void UnregisterLocalFile(string trackId)
+    {
+        if (!string.IsNullOrWhiteSpace(trackId)) _localFiles.Remove(trackId);
+    }
+
     public AudioPlayerService(AppServices app)
     {
         _app = app;
@@ -235,6 +240,28 @@ public sealed class AudioPlayerService : IDisposable
         _expectedDurationMs = null;
         StateChanged?.Invoke();
         TrackChanged?.Invoke();
+    }
+
+    /// <summary>
+    /// Resolve the audio file that may be exported for <paramref name="track"/>: a cached full/preview
+    /// file when present, otherwise the same stream the player would use (full for an eligible
+    /// signed-in account, preview otherwise). Does not change the currently playing track; the
+    /// Preview flag tells the caller which kind of audio was obtained.
+    /// </summary>
+    public async Task<(string Path, bool Preview)> GetExportSourceAsync(Track track, CancellationToken ct = default)
+    {
+        if (_disposed) throw new ObjectDisposedException(nameof(AudioPlayerService));
+        if (track is null) throw new ArgumentNullException(nameof(track));
+        var previousPreview = IsPreview;
+        try
+        {
+            var path = await EnsurePlayableFileAsync(track, ct, allowNetwork: true).ConfigureAwait(true);
+            return (path, IsPreview);
+        }
+        finally
+        {
+            IsPreview = previousPreview;
+        }
     }
 
     private async Task<string> EnsurePlayableFileAsync(Track track, CancellationToken ct, bool allowNetwork = true)

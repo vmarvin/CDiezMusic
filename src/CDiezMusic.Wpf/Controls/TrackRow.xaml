@@ -135,6 +135,32 @@
                      VerticalAlignment="Center" HorizontalAlignment="Center" />
         </Button>
         <Button Style="{StaticResource IconButtonStyle}"
+                Width="32" Height="34"
+                Click="OnExportClick"
+                ToolTip="Export track to folder…"
+                VerticalAlignment="Center">
+          <Path Data="M 12 3 V 15 M 7 10 L 12 15 L 17 10 M 5 19 H 19"
+                Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
+                StrokeThickness="2" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                Stretch="Uniform" Width="17" Height="17" />
+        </Button>
+        <Button Style="{StaticResource IconButtonStyle}"
+                Width="32" Height="34"
+                Click="OnOfflineClick"
+                ToolTip="{Binding OfflineTooltip}"
+                VerticalAlignment="Center">
+          <Grid Width="17" Height="17">
+            <Path Data="{StaticResource IconDownload}"
+                  Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
+                  Stretch="Uniform" Width="17" Height="17"
+                  Visibility="{Binding IsOfflineAvailable, Converter={StaticResource InverseBoolToVis}}" />
+            <Path Data="{StaticResource IconCheck}"
+                  Fill="{DynamicResource AccentBrush}"
+                  Stretch="Uniform" Width="17" Height="17"
+                  Visibility="{Binding IsOfflineAvailable, Converter={StaticResource BoolToVis}}" />
+          </Grid>
+        </Button>
+        <Button Style="{StaticResource IconButtonStyle}"
                 Width="34" Height="34"
                 Command="{Binding ToggleLikeCommand}"
                 ToolTip="{Binding LikeTooltip}"

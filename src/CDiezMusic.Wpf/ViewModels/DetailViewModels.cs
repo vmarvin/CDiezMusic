@@ -3,6 +3,7 @@ using System.Windows;
 using System.Windows.Input;
 using CDiezMusic.Core;
 using CDiezMusic.Wpf.Helpers;
+using CDiezMusic.Wpf.Services;
 
 namespace CDiezMusic.Wpf.ViewModels;
 
@@ -34,6 +35,7 @@ public sealed class AlbumViewModel : LoadablePageViewModel
 
     public ICommand PlayCommand { get; }
     public ICommand ShuffleCommand { get; }
+    public ICommand ExportCommand { get; }
     public ICommand ToggleSaveCommand { get; }
     public ICommand OpenArtistCommand { get; }
 
@@ -42,6 +44,7 @@ public sealed class AlbumViewModel : LoadablePageViewModel
         _albumId = albumId;
         PlayCommand = new RelayCommand(Play, () => Tracks.Count > 0);
         ShuffleCommand = new RelayCommand(Shuffle, () => Tracks.Count > 0);
+        ExportCommand = new AsyncRelayCommand(ExportAsync, () => Tracks.Count > 0);
         ToggleSaveCommand = new AsyncRelayCommand(ToggleSaveAsync, () => _album is not null);
         OpenArtistCommand = new RelayCommand(OpenArtist, () => HasArtist);
     }
@@ -111,6 +114,7 @@ public sealed class AlbumViewModel : LoadablePageViewModel
         OnPropertiesChanged(nameof(HasTracks), nameof(HasArtist), nameof(IsSaved), nameof(SaveTooltip), nameof(SaveButtonText));
         if (PlayCommand is RelayCommand pc) pc.RaiseCanExecuteChanged();
         if (ShuffleCommand is RelayCommand sc) sc.RaiseCanExecuteChanged();
+        if (ExportCommand is AsyncRelayCommand ec) ec.RaiseCanExecuteChanged();
         if (ToggleSaveCommand is AsyncRelayCommand ts) ts.RaiseCanExecuteChanged();
         if (OpenArtistCommand is RelayCommand oa) oa.RaiseCanExecuteChanged();
     }
@@ -125,6 +129,12 @@ public sealed class AlbumViewModel : LoadablePageViewModel
     {
         var tracks = Tracks.Select(t => t.Track).ToList();
         if (tracks.Count > 0) Shell.PlayQueue(tracks, Random.Shared.Next(tracks.Count), Title, shuffle: true);
+    }
+
+    private async Task ExportAsync()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) await ExportBatchRunner.ExportAsync(Shell, tracks).ConfigureAwait(true);
     }
 
     private async Task ToggleSaveAsync()
@@ -334,6 +344,8 @@ public sealed class PlaylistViewModel : LoadablePageViewModel
 
     public ICommand PlayCommand { get; }
     public ICommand ShuffleCommand { get; }
+    public ICommand ExportCommand { get; }
+    public ICommand DownloadCommand { get; }
     public ICommand ToggleSaveCommand { get; }
     public ICommand BeginRenameCommand { get; }
     public ICommand SaveRenameCommand { get; }
@@ -346,6 +358,8 @@ public sealed class PlaylistViewModel : LoadablePageViewModel
         _preview = preview;
         PlayCommand = new RelayCommand(Play, () => Tracks.Count > 0);
         ShuffleCommand = new RelayCommand(Shuffle, () => Tracks.Count > 0);
+        ExportCommand = new AsyncRelayCommand(ExportAsync, () => Tracks.Count > 0);
+        DownloadCommand = new AsyncRelayCommand(DownloadAsync, () => Tracks.Count > 0);
         ToggleSaveCommand = new AsyncRelayCommand(ToggleSaveAsync, () => _playlist is not null);
         BeginRenameCommand = new RelayCommand(BeginRename, () => IsOwnedPlaylist);
         SaveRenameCommand = new AsyncRelayCommand(SaveRenameAsync, () => IsOwnedPlaylist);
@@ -433,6 +447,8 @@ public sealed class PlaylistViewModel : LoadablePageViewModel
             nameof(IsOwnedPlaylist), nameof(ShowOwnedActions));
         if (PlayCommand is RelayCommand pc) pc.RaiseCanExecuteChanged();
         if (ShuffleCommand is RelayCommand sc) sc.RaiseCanExecuteChanged();
+        if (ExportCommand is AsyncRelayCommand ec) ec.RaiseCanExecuteChanged();
+        if (DownloadCommand is AsyncRelayCommand dc) dc.RaiseCanExecuteChanged();
         if (ToggleSaveCommand is AsyncRelayCommand ts) ts.RaiseCanExecuteChanged();
         if (BeginRenameCommand is RelayCommand br) br.RaiseCanExecuteChanged();
         if (SaveRenameCommand is AsyncRelayCommand sr) sr.RaiseCanExecuteChanged();
@@ -449,6 +465,18 @@ public sealed class PlaylistViewModel : LoadablePageViewModel
     {
         var tracks = Tracks.Select(t => t.Track).ToList();
         if (tracks.Count > 0) Shell.PlayQueue(tracks, Random.Shared.Next(tracks.Count), Title, shuffle: true);
+    }
+
+    private async Task ExportAsync()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) await ExportBatchRunner.ExportAsync(Shell, tracks).ConfigureAwait(true);
+    }
+
+    private async Task DownloadAsync()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) await OfflineDownloadRunner.DownloadAsync(Shell, tracks).ConfigureAwait(true);
     }
 
     private async Task ToggleSaveAsync()

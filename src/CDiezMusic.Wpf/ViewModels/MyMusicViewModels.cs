@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.Windows.Input;
 using CDiezMusic.Core;
 using CDiezMusic.Wpf.Helpers;
+using CDiezMusic.Wpf.Services;
 
 namespace CDiezMusic.Wpf.ViewModels;
 
@@ -49,11 +50,15 @@ public sealed class MyTracksViewModel : MyMusicPageViewModel
         : "Your favorites stay on this device. The original app uploaded telemetry about your library; this reconstruction never does.";
     public ICommand PlayAllCommand { get; }
     public ICommand ShuffleCommand { get; }
+    public ICommand ExportAllCommand { get; }
+    public ICommand DownloadAllCommand { get; }
 
     public MyTracksViewModel(IShell shell) : base(shell)
     {
         PlayAllCommand = new RelayCommand(PlayAll, () => Tracks.Count > 0);
         ShuffleCommand = new RelayCommand(Shuffle, () => Tracks.Count > 0);
+        ExportAllCommand = new AsyncRelayCommand(ExportAllAsync, () => Tracks.Count > 0);
+        DownloadAllCommand = new AsyncRelayCommand(DownloadAllAsync, () => Tracks.Count > 0);
         Reload();
     }
 
@@ -68,6 +73,8 @@ public sealed class MyTracksViewModel : MyMusicPageViewModel
             OnPropertiesChanged(nameof(IsEmpty), nameof(HasTracks), nameof(Summary), nameof(FavoritesBannerText), nameof(FavoritesEmptyHint));
             if (PlayAllCommand is RelayCommand p) p.RaiseCanExecuteChanged();
             if (ShuffleCommand is RelayCommand s) s.RaiseCanExecuteChanged();
+            if (ExportAllCommand is AsyncRelayCommand e) e.RaiseCanExecuteChanged();
+            if (DownloadAllCommand is AsyncRelayCommand d) d.RaiseCanExecuteChanged();
         });
     }
 
@@ -81,6 +88,18 @@ public sealed class MyTracksViewModel : MyMusicPageViewModel
     {
         var tracks = Tracks.Select(t => t.Track).ToList();
         if (tracks.Count > 0) Shell.PlayQueue(tracks, Random.Shared.Next(tracks.Count), "My Music — Tracks", shuffle: true);
+    }
+
+    private async Task ExportAllAsync()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) await ExportBatchRunner.ExportAsync(Shell, tracks).ConfigureAwait(true);
+    }
+
+    private async Task DownloadAllAsync()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) await OfflineDownloadRunner.DownloadAsync(Shell, tracks).ConfigureAwait(true);
     }
 }
 
@@ -193,5 +212,62 @@ public sealed class MyPlaylistsViewModel : MyMusicPageViewModel
         foreach (var playlist in Shell.Services.Library.SavedPlaylists)
             Playlists.Add(new PlaylistCardViewModel(playlist, Shell));
         OnPropertiesChanged(nameof(IsEmpty), nameof(HasPlaylists), nameof(HasOwnedPlaylists), nameof(CanEditPlaylists), nameof(Summary));
+    }
+}
+
+/// <summary>Downloads page: app-managed full tracks available offline (no network needed to list or play).</summary>
+public sealed class DownloadsViewModel : MyMusicPageViewModel
+{
+    public ObservableCollection<TrackItemViewModel> Tracks { get; } = new();
+    public bool IsEmpty => Tracks.Count == 0;
+    public bool HasTracks => Tracks.Count > 0;
+    public ICommand PlayAllCommand { get; }
+    public ICommand ShuffleCommand { get; }
+    public string Summary => Tracks.Count == 0
+        ? "No offline downloads yet. Use Download all on My Tracks or the download button on any track."
+        : $"{Tracks.Count} track{(Tracks.Count == 1 ? "" : "s")} · {FormatSize(Shell.Services.Offline.Store.TotalSizeBytes)} · available offline";
+    public string StorageText => $"Stored in {Shell.Services.Offline.Store.DirectoryPath} · works without a network connection";
+    private static string FormatSize(long bytes) => bytes >= 1024 * 1024 ? $"{bytes / 1048576d:0.0} MB" : $"{Math.Max(1, bytes / 1024)} KB";
+
+    public DownloadsViewModel(IShell shell) : base(shell)
+    {
+        PlayAllCommand = new RelayCommand(PlayAll, () => Tracks.Count > 0);
+        ShuffleCommand = new RelayCommand(Shuffle, () => Tracks.Count > 0);
+        Shell.Services.Offline.Changed += OnOfflineChanged;
+        Reload();
+    }
+
+    private void OnOfflineChanged()
+    {
+        if (System.Windows.Application.Current?.Dispatcher is { } d && !d.CheckAccess()) { d.BeginInvoke(Reload); return; }
+        Reload();
+    }
+
+    public override void Reload()
+    {
+        Tracks.Clear();
+        var entries = Shell.Services.Offline.Store.Entries;
+        var tracks = entries.Select(e => e.Track).ToList();
+        for (var i = 0; i < tracks.Count; i++)
+        {
+            var vm = new TrackItemViewModel(tracks[i], tracks, i, Shell, "Offline downloads");
+            vm.IndexText = (i + 1).ToString("00");
+            Tracks.Add(vm);
+        }
+        OnPropertiesChanged(nameof(IsEmpty), nameof(HasTracks), nameof(Summary), nameof(StorageText));
+        if (PlayAllCommand is RelayCommand p) p.RaiseCanExecuteChanged();
+        if (ShuffleCommand is RelayCommand s) s.RaiseCanExecuteChanged();
+    }
+
+    private void PlayAll()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) Shell.PlayQueue(tracks, 0, "Offline downloads");
+    }
+
+    private void Shuffle()
+    {
+        var tracks = Tracks.Select(t => t.Track).ToList();
+        if (tracks.Count > 0) Shell.PlayQueue(tracks, Random.Shared.Next(tracks.Count), "Offline downloads", shuffle: true);
     }
 }

@@ -21,6 +21,7 @@ public sealed class AppServices : IDisposable
     public AuditLog Audit => _audit;
     public ThemeService Theme { get; } = new();
     public AudioPlayerService Audio { get; }
+    public OfflineDownloadService Offline { get; }
     public string? Token { get; private set; }
 
     public string? AccountUid { get; private set; }
@@ -85,6 +86,8 @@ public sealed class AppServices : IDisposable
         _audit.EntryAdded += _ => AuditChanged?.Invoke();
         _audit.Changed += (_, _) => AuditChanged?.Invoke();
         Audio = new AudioPlayerService(this);
+        Offline = new OfflineDownloadService(this);
+        Offline.RegisterAll();
     }
 
     private void OnClientTokenChanged(string? token)
@@ -558,6 +561,61 @@ public sealed class AppServices : IDisposable
     {
         ApplyTheme(theme);
         return Task.CompletedTask;
+    }
+
+    /// <summary>
+    /// Pick the destination folder for "Export all" / single-track export. Remembers the last folder.
+    /// YM_EXPORT_DIR overrides the dialog (automation/tests); otherwise a native folder picker is shown.
+    /// </summary>
+    public string? PickExportFolder()
+    {
+        var forced = Environment.GetEnvironmentVariable("YM_EXPORT_DIR");
+        if (!string.IsNullOrWhiteSpace(forced))
+        {
+            try
+            {
+                var full = Path.GetFullPath(forced.Trim());
+                Directory.CreateDirectory(full);
+                Settings.ExportDirectory = full;
+                SaveSettings();
+                return full;
+            }
+            catch
+            {
+                // fall through to the interactive dialog
+            }
+        }
+        var dialog = new Microsoft.Win32.OpenFolderDialog { Title = "Export music to folder", Multiselect = false };
+        var initial = Settings.ExportDirectory;
+        if (!string.IsNullOrWhiteSpace(initial) && Directory.Exists(initial)) dialog.InitialDirectory = initial;
+        else
+        {
+            var music = Environment.GetFolderPath(Environment.SpecialFolder.MyMusic);
+            if (!string.IsNullOrWhiteSpace(music) && Directory.Exists(music)) dialog.InitialDirectory = music;
+        }
+        if (dialog.ShowDialog(System.Windows.Application.Current?.MainWindow) != true) return null;
+        Settings.ExportDirectory = dialog.FolderName;
+        SaveSettings();
+        return dialog.FolderName;
+    }
+
+    /// <summary>
+    /// Export the audio that this client can already play for <paramref name="track"/>: a cached file
+    /// when present, otherwise the same stream resolution used by playback (full when the account may
+    /// play it, preview otherwise). The source bytes are copied unchanged to a unique, sanitized
+    /// "Artist - Title.ext" file in <paramref name="directory"/>. Never overwrites existing files.
+    /// </summary>
+    public async Task<TrackExportResult> ExportTrackAsync(Track track, string directory, CancellationToken ct = default)
+    {
+        if (track is null) throw new ArgumentNullException(nameof(track));
+        if (string.IsNullOrWhiteSpace(directory)) throw new ArgumentException("Destination folder is required.", nameof(directory));
+        Directory.CreateDirectory(directory);
+        var (source, preview) = await Audio.GetExportSourceAsync(track, ct).ConfigureAwait(true);
+        var extension = Path.GetExtension(source);
+        if (string.IsNullOrWhiteSpace(extension)) extension = ".mp3";
+        var fileName = ExportNaming.BuildFileName(track, extension);
+        var destination = ExportNaming.CopyToUniqueFile(source, directory, fileName);
+        return new TrackExportResult { FilePath = destination, Preview = preview };
     }
 
     public void ClearImageCache()

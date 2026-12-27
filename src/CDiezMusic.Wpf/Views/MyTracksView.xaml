@@ -35,6 +35,8 @@
                   <TextBlock Text="Shuffle" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13" Margin="6,0,0,0" VerticalAlignment="Center" />
                 </StackPanel>
               </Button>
+              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ExportAllCommand}" Height="40" Padding="15,0" Margin="8,0,0,0" Content="Export all" ToolTip="Export every track in My Tracks to a folder you choose (full or preview audio, as available)" />
+              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding DownloadAllCommand}" Height="40" Padding="15,0" Margin="8,0,0,0" Content="Download all" ToolTip="Download every track for offline playback (needs full-track access; stored in the app's offline folder)" />
             </StackPanel>
           </Grid>
 

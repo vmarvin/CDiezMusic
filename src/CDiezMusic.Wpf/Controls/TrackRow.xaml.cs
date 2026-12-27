@@ -72,4 +72,14 @@ public partial class TrackRow : UserControl
         button.ContextMenu = menu;
         menu.IsOpen = true;
     }
+
+    private async void OnExportClick(object sender, RoutedEventArgs e)
+    {
+        if (DataContext is TrackItemViewModel vm) await vm.ExportTrackAsync();
+    }
+
+    private async void OnOfflineClick(object sender, RoutedEventArgs e)
+    {
+        if (DataContext is TrackItemViewModel vm) await vm.ToggleOfflineAsync();
+    }
 }
