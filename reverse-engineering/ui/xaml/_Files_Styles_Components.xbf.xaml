@@ -1,0 +1,2220 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:local="using:Y.Music.Styles"
+    xmlns:model="using:Y.Music.Core.Model"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:behaviors="using:Microsoft.Toolkit.Uwp.UI.Animations.Behaviors"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:muxc="using:Microsoft.UI.Xaml.Controls"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    xmlns:contract7presented="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:converters="using:Y.Music.Logic.Converters"
+    xmlns:viewmodel="using:Y.Music.ViewModels"
+    x:Class="Y.Music.Styles.Components">
+    <ItemsPanelTemplate x:Key="XboxPanelTemplate">
+        <ItemsPanelTemplate.Template>
+            <ItemsWrapGrid ItemWidth="200" Orientation="Horizontal" />
+        </ItemsPanelTemplate.Template>
+    </ItemsPanelTemplate>
+    <DataTemplate x:Key="TitledHeaderDataTemplate">
+        <DataTemplate.Template>
+            <UserControl HorizontalAlignment="Stretch">
+                <UserControl.Content>
+                    <Grid HorizontalAlignment="Stretch">
+                        <Grid.VisualStateGroups>
+                            <VisualStateGroup>
+                                <VisualStateGroup.States>
+                                    <VisualState x:Name="NarrowLayout">
+                                        <VisualState.StateTriggers>
+                                            <AdaptiveTrigger MinWindowWidth="0" />
+                                        </VisualState.StateTriggers>
+                                        <VisualState.Setters>
+                                            <Setter Target="KeyTextBlock.TextAlignment" Value="Center" />
+                                            <Setter Target="KeyTextBlock.HorizontalAlignment" Value="Center" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="WideLayout">
+                                        <VisualState.StateTriggers>
+                                            <AdaptiveTrigger MinWindowWidth="640" />
+                                        </VisualState.StateTriggers>
+                                    </VisualState>
+                                </VisualStateGroup.States>
+                            </VisualStateGroup>
+                        </Grid.VisualStateGroups>
+                        <Grid.Children>
+                            <TextBlock x:Name="KeyTextBlock"
+                                TextWrapping="WrapWholeWords"
+                                TextTrimming="CharacterEllipsis"
+                                MaxLines="2"
+                                FontFamily="Segoe UI"
+                                FontWeight="Bold"
+                                FontSize="20"
+                                LineHeight="24"
+                                HorizontalAlignment="Left"
+                                Margin="0,48,0,24">
+                                <TextBlock.Text>
+                                    <Binding Path="Key" />
+                                </TextBlock.Text>
+                                <TextBlock.Visibility>
+                                    <Binding Path="Key" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                </TextBlock.Visibility>
+                            </TextBlock>
+                        </Grid.Children>
+                    </Grid>
+                </UserControl.Content>
+            </UserControl>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <ControlTemplate x:Key="SelectorPlaylistSquareButtonTemplate" TargetType="Button">
+        <ControlTemplate.Template>
+            <Grid x:Name="RootGrid" Margin="0,0,0,24">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="18" />
+                </Grid.RowDefinitions>
+                <Grid.Children>
+                    <AspectRatioControl HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+                        <AspectRatioControl.Content>
+                            <Grid Background="{ThemeResource CoverPlaceholderBackground}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                <Grid.Height>
+                                    <Binding Path="Width" ElementName="RootGrid" />
+                                </Grid.Height>
+                                <Grid.Children>
+                                    <PathIcon Style="{StaticResource PlaylistPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <Image Stretch="UniformToFill" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                                        <Image.Source>
+                                            <Binding Path="cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                        </Image.Source>
+                                    </Image>
+                                </Grid.Children>
+                            </Grid>
+                        </AspectRatioControl.Content>
+                    </AspectRatioControl>
+                    <TextBlock
+                        Row="1"
+                        TextWrapping="WrapWholeWords"
+                        TextTrimming="CharacterEllipsis"
+                        MaxLines="2"
+                        Margin="0,8,0,0"
+                        VerticalAlignment="Bottom"
+                        Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                        FontWeight="SemiBold"
+                        FontSize="14"
+                        LineHeight="20">
+                        <TextBlock.Text>
+                            <Binding Path="title" />
+                        </TextBlock.Text>
+                        <TextBlock.ToolTip>
+                            <Binding Path="title" />
+                        </TextBlock.ToolTip>
+                    </TextBlock>
+                    <TextBlock
+                        Row="2"
+                        VerticalAlignment="Bottom"
+                        TextTrimming="CharacterEllipsis"
+                        Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                        FontSize="14"
+                        LineHeight="16">
+                        <TextBlock.Text>
+                            <Binding Path="trackCount" Converter="{StaticResource TrackCountConverter}" />
+                        </TextBlock.Text>
+                    </TextBlock>
+                </Grid.Children>
+            </Grid>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <DataTemplate x:Key="SelectorPlaylistDataTemplate">
+        <DataTemplate.Template>
+            <Button HorizontalAlignment="Stretch" Template="{StaticResource SelectorPlaylistSquareButtonTemplate}">
+                <Button.Command>
+                    <Binding Path="Playlists.SelectPlaylistForAddTracksCommand" Source="{StaticResource Locator}" />
+                </Button.Command>
+                <Button.CommandParameter>
+                    <Binding />
+                </Button.CommandParameter>
+            </Button>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="RadioStationSquareDataTemplate">
+        <DataTemplate.Template>
+            <Button HorizontalAlignment="Stretch" Margin="0">
+                <Button.Command>
+                    <Binding Path="Radio.SelectGenreCommand" Source="{StaticResource Locator}" />
+                </Button.Command>
+                <Button.CommandParameter>
+                    <Binding />
+                </Button.CommandParameter>
+                <Button.Template>
+                    <ControlTemplate>
+                        <ControlTemplate.Template>
+                            <Grid x:Name="RootGrid" Background="#00FFFFFF">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <Grid.Behaviors>
+                                    <IsPointerOverBehavior x:Name="TrackGridPointer" ProcessKeyboardFocusAsAPointer="True">
+                                        <IsPointerOverBehavior.PointerInAnimation>
+                                            <Storyboard>
+                                                <Storyboard.Children>
+                                                    <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+                                                    <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                        <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            <DiscreteObjectKeyFrame Value="Visible" KeyTime="0" />
+                                                        </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    </ObjectAnimationUsingKeyFrames>
+                                                    <DoubleAnimation TargetName="HoverColorBackground" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+                                                    <ObjectAnimationUsingKeyFrames TargetName="HoverColorBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                        <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            <DiscreteObjectKeyFrame Value="Visible" KeyTime="0" />
+                                                        </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    </ObjectAnimationUsingKeyFrames>
+                                                </Storyboard.Children>
+                                            </Storyboard>
+                                        </IsPointerOverBehavior.PointerInAnimation>
+                                        <IsPointerOverBehavior.PointerOutAnimation>
+                                            <Storyboard>
+                                                <Storyboard.Children>
+                                                    <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="0" Duration="0:0:0.15" />
+                                                    <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                        <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            <DiscreteObjectKeyFrame Value="Collapsed" KeyTime="0.15" />
+                                                        </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    </ObjectAnimationUsingKeyFrames>
+                                                    <DoubleAnimation TargetName="HoverColorBackground" TargetProperty="Opacity" To="0" Duration="0:0:0.15" />
+                                                    <ObjectAnimationUsingKeyFrames TargetName="HoverColorBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                        <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            <DiscreteObjectKeyFrame Value="Collapsed" KeyTime="0.15" />
+                                                        </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    </ObjectAnimationUsingKeyFrames>
+                                                </Storyboard.Children>
+                                            </Storyboard>
+                                        </IsPointerOverBehavior.PointerOutAnimation>
+                                    </IsPointerOverBehavior>
+                                </Grid.Behaviors>
+                                <Grid.Children>
+                                    <AspectRatioControl VerticalContentAlignment="Stretch" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                        <AspectRatioControl.Content>
+                                            <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                                <Grid.Children>
+                                                    <Viewbox>
+                                                        <Viewbox.Child>
+                                                            <Grid>
+                                                                <Grid.RenderTransform>
+                                                                    <ScaleTransform x:Name="Scale" CenterX="50" CenterY="50" ScaleX="1" ScaleY="1" />
+                                                                </Grid.RenderTransform>
+                                                                <Grid.Triggers>
+                                                                    <EventTrigger RoutedEvent="Grid.Loaded">
+                                                                        <EventTrigger.Actions>
+                                                                            <BeginStoryboard>
+                                                                                <BeginStoryboard.Storyboard>
+                                                                                    <Storyboard>
+                                                                                        <Storyboard.Children>
+                                                                                            <DoubleAnimation
+                                                                                                TargetName="Scale"
+                                                                                                TargetProperty="ScaleX"
+                                                                                                From="1"
+                                                                                                To="0.8"
+                                                                                                Duration="0:0:0.6"
+                                                                                                AutoReverse="True"
+                                                                                                RepeatBehavior="Forever" />
+                                                                                            <DoubleAnimation
+                                                                                                TargetName="Scale"
+                                                                                                TargetProperty="ScaleY"
+                                                                                                From="1"
+                                                                                                To="0.8"
+                                                                                                Duration="0:0:0.6"
+                                                                                                AutoReverse="True"
+                                                                                                RepeatBehavior="Forever" />
+                                                                                        </Storyboard.Children>
+                                                                                    </Storyboard>
+                                                                                </BeginStoryboard.Storyboard>
+                                                                            </BeginStoryboard>
+                                                                        </EventTrigger.Actions>
+                                                                    </EventTrigger>
+                                                                </Grid.Triggers>
+                                                                <Grid.Children>
+                                                                    <Ellipse x:Name="NowPlayingIndicator" Width="100" Height="100">
+                                                                        <Ellipse.Visibility>
+                                                                            <Binding Path="Self" Converter="{StaticResource IsRadioNowPlayingToVisibilityConverter}" FallbackValue="{StaticResource Visibility.Collapsed}" />
+                                                                        </Ellipse.Visibility>
+                                                                        <Ellipse.Fill>
+                                                                            <Binding Path="IconBackgroundColor" />
+                                                                        </Ellipse.Fill>
+                                                                    </Ellipse>
+                                                                    <Grid>
+                                                                        <Grid.Children>
+                                                                            <Ellipse Width="100" Height="100" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                                                <Ellipse.Fill>
+                                                                                    <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                                                                                        <LinearGradientBrush.GradientStops>
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="0" />
+                                                                                            <GradientStop Color="#00FFFFFF" Offset="0.5" />
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="1" />
+                                                                                        </LinearGradientBrush.GradientStops>
+                                                                                    </LinearGradientBrush>
+                                                                                </Ellipse.Fill>
+                                                                                <Ellipse.RenderTransform>
+                                                                                    <ScaleTransform x:Name="WhiteEllipse1Scale" CenterX="50" CenterY="50" ScaleX="1" ScaleY="1" />
+                                                                                </Ellipse.RenderTransform>
+                                                                                <Ellipse.Triggers>
+                                                                                    <EventTrigger RoutedEvent="Ellipse.Loaded">
+                                                                                        <EventTrigger.Actions>
+                                                                                            <BeginStoryboard>
+                                                                                                <BeginStoryboard.Storyboard>
+                                                                                                    <Storyboard>
+                                                                                                        <Storyboard.Children>
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0.75"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse1Scale"
+                                                                                                                TargetProperty="ScaleX"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0.75"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse1Scale"
+                                                                                                                TargetProperty="ScaleY"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                        </Storyboard.Children>
+                                                                                                    </Storyboard>
+                                                                                                </BeginStoryboard.Storyboard>
+                                                                                            </BeginStoryboard>
+                                                                                        </EventTrigger.Actions>
+                                                                                    </EventTrigger>
+                                                                                </Ellipse.Triggers>
+                                                                            </Ellipse>
+                                                                            <Ellipse Width="75" Height="75" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                                                <Ellipse.Fill>
+                                                                                    <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                                                                                        <LinearGradientBrush.GradientStops>
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="0" />
+                                                                                            <GradientStop Color="#00FFFFFF" Offset="0.5" />
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="1" />
+                                                                                        </LinearGradientBrush.GradientStops>
+                                                                                    </LinearGradientBrush>
+                                                                                </Ellipse.Fill>
+                                                                                <Ellipse.RenderTransform>
+                                                                                    <ScaleTransform x:Name="WhiteEllipse2Scale" CenterX="37.5" CenterY="37.5" ScaleX="1" ScaleY="1" />
+                                                                                </Ellipse.RenderTransform>
+                                                                                <Ellipse.Triggers>
+                                                                                    <EventTrigger RoutedEvent="Ellipse.Loaded">
+                                                                                        <EventTrigger.Actions>
+                                                                                            <BeginStoryboard>
+                                                                                                <BeginStoryboard.Storyboard>
+                                                                                                    <Storyboard>
+                                                                                                        <Storyboard.Children>
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0.66666"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse2Scale"
+                                                                                                                TargetProperty="ScaleX"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0.66666"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse2Scale"
+                                                                                                                TargetProperty="ScaleY"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                        </Storyboard.Children>
+                                                                                                    </Storyboard>
+                                                                                                </BeginStoryboard.Storyboard>
+                                                                                            </BeginStoryboard>
+                                                                                        </EventTrigger.Actions>
+                                                                                    </EventTrigger>
+                                                                                </Ellipse.Triggers>
+                                                                            </Ellipse>
+                                                                            <Ellipse Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                                                <Ellipse.Fill>
+                                                                                    <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                                                                                        <LinearGradientBrush.GradientStops>
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="0" />
+                                                                                            <GradientStop Color="#00FFFFFF" Offset="0.5" />
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="1" />
+                                                                                        </LinearGradientBrush.GradientStops>
+                                                                                    </LinearGradientBrush>
+                                                                                </Ellipse.Fill>
+                                                                                <Ellipse.RenderTransform>
+                                                                                    <ScaleTransform x:Name="WhiteEllipse3Scale" CenterX="25" CenterY="25" ScaleX="1" ScaleY="1" />
+                                                                                </Ellipse.RenderTransform>
+                                                                                <Ellipse.Triggers>
+                                                                                    <EventTrigger RoutedEvent="Ellipse.Loaded">
+                                                                                        <EventTrigger.Actions>
+                                                                                            <BeginStoryboard>
+                                                                                                <BeginStoryboard.Storyboard>
+                                                                                                    <Storyboard>
+                                                                                                        <Storyboard.Children>
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0.5"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse3Scale"
+                                                                                                                TargetProperty="ScaleX"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0.5"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse3Scale"
+                                                                                                                TargetProperty="ScaleY"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                        </Storyboard.Children>
+                                                                                                    </Storyboard>
+                                                                                                </BeginStoryboard.Storyboard>
+                                                                                            </BeginStoryboard>
+                                                                                        </EventTrigger.Actions>
+                                                                                    </EventTrigger>
+                                                                                </Ellipse.Triggers>
+                                                                            </Ellipse>
+                                                                            <Ellipse Width="25" Height="25" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                                                <Ellipse.Fill>
+                                                                                    <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                                                                                        <LinearGradientBrush.GradientStops>
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="0" />
+                                                                                            <GradientStop Color="#00FFFFFF" Offset="0.5" />
+                                                                                            <GradientStop Color="#1AFFFFFF" Offset="1" />
+                                                                                        </LinearGradientBrush.GradientStops>
+                                                                                    </LinearGradientBrush>
+                                                                                </Ellipse.Fill>
+                                                                                <Ellipse.RenderTransform>
+                                                                                    <ScaleTransform x:Name="WhiteEllipse4Scale" CenterX="12.5" CenterY="15.5" ScaleX="1" ScaleY="1" />
+                                                                                </Ellipse.RenderTransform>
+                                                                                <Ellipse.Triggers>
+                                                                                    <EventTrigger RoutedEvent="Ellipse.Loaded">
+                                                                                        <EventTrigger.Actions>
+                                                                                            <BeginStoryboard>
+                                                                                                <BeginStoryboard.Storyboard>
+                                                                                                    <Storyboard>
+                                                                                                        <Storyboard.Children>
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse4Scale"
+                                                                                                                TargetProperty="ScaleX"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                            <DoubleAnimation
+                                                                                                                From="0"
+                                                                                                                To="1"
+                                                                                                                TargetName="WhiteEllipse4Scale"
+                                                                                                                TargetProperty="ScaleY"
+                                                                                                                Duration="0:0:0.45"
+                                                                                                                RepeatBehavior="Forever" />
+                                                                                                        </Storyboard.Children>
+                                                                                                    </Storyboard>
+                                                                                                </BeginStoryboard.Storyboard>
+                                                                                            </BeginStoryboard>
+                                                                                        </EventTrigger.Actions>
+                                                                                    </EventTrigger>
+                                                                                </Ellipse.Triggers>
+                                                                            </Ellipse>
+                                                                        </Grid.Children>
+                                                                    </Grid>
+                                                                </Grid.Children>
+                                                            </Grid>
+                                                        </Viewbox.Child>
+                                                    </Viewbox>
+                                                    <Ellipse HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                                        <Ellipse.Fill>
+                                                            <Binding Path="IconBackgroundColor" />
+                                                        </Ellipse.Fill>
+                                                        <Ellipse.Visibility>
+                                                            <Binding Path="Self" Converter="{StaticResource IsRadioNowPlayingToVisibilityConverter}" FallbackValue="{StaticResource Visibility.Visible}" ConverterParameter="rev" />
+                                                        </Ellipse.Visibility>
+                                                        <Ellipse.Behaviors>
+                                                            <NowPlayingRadioTriggerBehavior>
+                                                                <NowPlayingRadioTriggerBehavior.NowPlayingStationId>
+                                                                    <Binding Path="Player.RadioStationId" Source="{StaticResource Locator}" />
+                                                                </NowPlayingRadioTriggerBehavior.NowPlayingStationId>
+                                                            </NowPlayingRadioTriggerBehavior>
+                                                        </Ellipse.Behaviors>
+                                                    </Ellipse>
+                                                    <Ellipse HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                                        <Ellipse.Fill>
+                                                            <Binding Path="IconBackgroundColor" />
+                                                        </Ellipse.Fill>
+                                                        <Ellipse.Visibility>
+                                                            <Binding Path="CommonPlayer.IsPlayButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" Source="{StaticResource Locator}" />
+                                                        </Ellipse.Visibility>
+                                                        <Ellipse.Behaviors>
+                                                            <NowPlayingRadioTriggerBehavior>
+                                                                <NowPlayingRadioTriggerBehavior.NowPlayingStationId>
+                                                                    <Binding Path="Player.RadioStationId" Source="{StaticResource Locator}" />
+                                                                </NowPlayingRadioTriggerBehavior.NowPlayingStationId>
+                                                            </NowPlayingRadioTriggerBehavior>
+                                                        </Ellipse.Behaviors>
+                                                    </Ellipse>
+                                                    <Ellipse x:Name="HoverColorBackground" Opacity="0" Visibility="Collapsed" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                                        <Ellipse.Fill>
+                                                            <Binding Path="IconBackgroundColor" />
+                                                        </Ellipse.Fill>
+                                                        <Ellipse.Behaviors>
+                                                            <NowPlayingRadioTriggerBehavior>
+                                                                <NowPlayingRadioTriggerBehavior.NowPlayingStationId>
+                                                                    <Binding Path="Player.RadioStationId" Source="{StaticResource Locator}" />
+                                                                </NowPlayingRadioTriggerBehavior.NowPlayingStationId>
+                                                            </NowPlayingRadioTriggerBehavior>
+                                                        </Ellipse.Behaviors>
+                                                    </Ellipse>
+                                                    <Image Margin="40" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                        <Image.Source>
+                                                            <Binding Path="IconImageUrl" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="200" />
+                                                        </Image.Source>
+                                                    </Image>
+                                                    <Grid x:Name="HoverBackground" Opacity="0" Visibility="Collapsed">
+                                                        <Grid.Children>
+                                                            <Ellipse HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Fill="#A6000000" />
+                                                            <Button
+                                                                Column="1"
+                                                                HorizontalAlignment="Center"
+                                                                Width="50"
+                                                                Height="50"
+                                                                BorderThickness="0"
+                                                                Style="{StaticResource ComponentsPlayButtonStyle}">
+                                                                <Button.Command>
+                                                                    <Binding Path="Radio.SelectGenreCommand" Source="{StaticResource Locator}" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <Binding />
+                                                                </Button.CommandParameter>
+                                                                <Button.Content>
+                                                                    <PathIcon
+                                                                        Width="24"
+                                                                        Height="24"
+                                                                        HorizontalAlignment="Center"
+                                                                        VerticalAlignment="Center"
+                                                                        Style="{StaticResource PlayIcon}" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                        </Grid.Children>
+                                                    </Grid>
+                                                </Grid.Children>
+                                            </Grid>
+                                        </AspectRatioControl.Content>
+                                    </AspectRatioControl>
+                                    <TextBlock
+                                        Row="1"
+                                        MaxLines="2"
+                                        Margin="0,12,0,24"
+                                        Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                        TextWrapping="WrapWholeWords"
+                                        HorizontalAlignment="Center"
+                                        TextAlignment="Center"
+                                        TextTrimming="CharacterEllipsis"
+                                        FontWeight="SemiBold"
+                                        FontSize="14"
+                                        LineHeight="20">
+                                        <TextBlock.Text>
+                                            <Binding Path="Name" />
+                                        </TextBlock.Text>
+                                        <TextBlock.ToolTip>
+                                            <Binding Path="Name" />
+                                        </TextBlock.ToolTip>
+                                    </TextBlock>
+                                </Grid.Children>
+                            </Grid>
+                        </ControlTemplate.Template>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="RadioStationDataTemplate">
+        <DataTemplate.Template>
+            <Button FocusVisualMargin="-3,0,0,0" HorizontalAlignment="Stretch">
+                <Button.Command>
+                    <Binding Path="Radio.SelectGenreCommand" Source="{StaticResource Locator}" />
+                </Button.Command>
+                <Button.CommandParameter>
+                    <Binding />
+                </Button.CommandParameter>
+                <Button.Template>
+                    <ControlTemplate>
+                        <ControlTemplate.Template>
+                            <Grid x:Name="RootGrid" Background="#00FFFFFF">
+                                <Grid.VisualStateGroups>
+                                    <VisualStateGroup x:Name="LayoutStates">
+                                        <VisualStateGroup.States>
+                                            <VisualState x:Name="NarrowLayout">
+                                                <VisualState.StateTriggers>
+                                                    <AdaptiveTrigger MinWindowWidth="0" />
+                                                </VisualState.StateTriggers>
+                                                <VisualState.Setters>
+                                                    <Setter Target="RootGrid.Margin" Value="-12 0 -16 0" />
+                                                </VisualState.Setters>
+                                            </VisualState>
+                                            <VisualState x:Name="WideLayout">
+                                                <VisualState.StateTriggers>
+                                                    <AdaptiveTrigger MinWindowWidth="640" />
+                                                </VisualState.StateTriggers>
+                                                <VisualState.Setters>
+                                                    <Setter Target="LeftColumn.Width" Value="0" />
+                                                    <Setter Target="RightColumn.Width" Value="0" />
+                                                    <Setter Target="Chevron.Margin" Value="0 0 8 0" />
+                                                </VisualState.Setters>
+                                            </VisualState>
+                                        </VisualStateGroup.States>
+                                    </VisualStateGroup>
+                                    <VisualStateGroup x:Name="CommonStates">
+                                        <VisualStateGroup.States>
+                                            <VisualState x:Name="Normal">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="PointerOver">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="RootGrid">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource TracksHoverBrush}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="Pressed">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <PointerDownThemeAnimation TargetName="RootGrid" />
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                        </VisualStateGroup.States>
+                                    </VisualStateGroup>
+                                </Grid.VisualStateGroups>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="6" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="6" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition x:Name="LeftColumn" Width="12" />
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition x:Name="RightColumn" Width="16" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.Children>
+                                    <Grid
+                                        Row="1"
+                                        Column="1"
+                                        Width="48"
+                                        Height="48"
+                                        HorizontalAlignment="Left">
+                                        <Grid.Children>
+                                            <Ellipse x:Name="NowPlayingIndicator" Width="48" Height="48">
+                                                <Ellipse.Visibility>
+                                                    <Binding Path="Self" Converter="{StaticResource IsRadioNowPlayingToVisibilityConverter}" FallbackValue="{StaticResource Visibility.Collapsed}" />
+                                                </Ellipse.Visibility>
+                                                <Ellipse.Fill>
+                                                    <Binding Path="IconBackgroundColor" />
+                                                </Ellipse.Fill>
+                                                <Ellipse.RenderTransform>
+                                                    <ScaleTransform x:Name="Scale" CenterX="25" CenterY="25" ScaleX="1" ScaleY="1" />
+                                                </Ellipse.RenderTransform>
+                                                <Ellipse.Triggers>
+                                                    <EventTrigger RoutedEvent="Ellipse.Loaded">
+                                                        <EventTrigger.Actions>
+                                                            <BeginStoryboard>
+                                                                <BeginStoryboard.Storyboard>
+                                                                    <Storyboard>
+                                                                        <Storyboard.Children>
+                                                                            <DoubleAnimation
+                                                                                TargetName="Scale"
+                                                                                TargetProperty="ScaleX"
+                                                                                From="1"
+                                                                                To="0.8"
+                                                                                Duration="0:0:0.6"
+                                                                                AutoReverse="True"
+                                                                                RepeatBehavior="Forever" />
+                                                                            <DoubleAnimation
+                                                                                TargetName="Scale"
+                                                                                TargetProperty="ScaleY"
+                                                                                From="1"
+                                                                                To="0.8"
+                                                                                Duration="0:0:0.6"
+                                                                                AutoReverse="True"
+                                                                                RepeatBehavior="Forever" />
+                                                                        </Storyboard.Children>
+                                                                    </Storyboard>
+                                                                </BeginStoryboard.Storyboard>
+                                                            </BeginStoryboard>
+                                                        </EventTrigger.Actions>
+                                                    </EventTrigger>
+                                                </Ellipse.Triggers>
+                                            </Ellipse>
+                                            <Ellipse Width="48" Height="48" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                <Ellipse.Fill>
+                                                    <Binding Path="IconBackgroundColor" />
+                                                </Ellipse.Fill>
+                                                <Ellipse.Visibility>
+                                                    <Binding Path="Self" Converter="{StaticResource IsRadioNowPlayingToVisibilityConverter}" FallbackValue="{StaticResource Visibility.Visible}" ConverterParameter="rev" />
+                                                </Ellipse.Visibility>
+                                            </Ellipse>
+                                            <Ellipse Width="48" Height="48" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                <Ellipse.Fill>
+                                                    <Binding Path="IconBackgroundColor" />
+                                                </Ellipse.Fill>
+                                                <Ellipse.Visibility>
+                                                    <Binding Path="CommonPlayer.IsPlayButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" Source="{StaticResource Locator}" />
+                                                </Ellipse.Visibility>
+                                            </Ellipse>
+                                            <Image Width="26" Height="26" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                <Image.Source>
+                                                    <Binding Path="IconImageUrl" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="100" />
+                                                </Image.Source>
+                                            </Image>
+                                        </Grid.Children>
+                                    </Grid>
+                                    <TextBlock
+                                        Column="2"
+                                        Row="1"
+                                        VerticalAlignment="Center"
+                                        TextWrapping="NoWrap"
+                                        Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                        TextTrimming="CharacterEllipsis"
+                                        FontWeight="SemiBold"
+                                        FontSize="16"
+                                        LineHeight="21"
+                                        HorizontalAlignment="Left"
+                                        Margin="12,0,0,0">
+                                        <TextBlock.Text>
+                                            <Binding Path="Name" />
+                                        </TextBlock.Text>
+                                        <TextBlock.ToolTip>
+                                            <Binding Path="Name" />
+                                        </TextBlock.ToolTip>
+                                    </TextBlock>
+                                    <TextBlock x:Name="Chevron"
+                                        Row="1"
+                                        Text=""
+                                        Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                        FontWeight="Medium"
+                                        HorizontalAlignment="Center"
+                                        VerticalAlignment="Center"
+                                        FontFamily="Segoe MDL2 Assets"
+                                        Column="3"
+                                        Margin="0"
+                                        FontSize="9">
+                                        <TextBlock.Visibility>
+                                            <Binding Path="SubGenresText" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                        </TextBlock.Visibility>
+                                    </TextBlock>
+                                </Grid.Children>
+                            </Grid>
+                        </ControlTemplate.Template>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="PlaylistDataTemplate">
+        <DataTemplate.Template>
+            <ComponentsButton x:Name="PlaylistButton">
+                <ComponentsButton.AspectRatioContentTemplate>
+                    <DataTemplate>
+                        <DataTemplate.Template>
+                            <Grid>
+                                <Grid.Children>
+                                    <PathIcon Style="{StaticResource PlaylistPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <Image x:Name="Cover" Stretch="UniformToFill" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                                        <Image.Behaviors>
+                                            <PauseGifInBackgroundBehavior />
+                                        </Image.Behaviors>
+                                    </Image>
+                                </Grid.Children>
+                            </Grid>
+                        </DataTemplate.Template>
+                    </DataTemplate>
+                </ComponentsButton.AspectRatioContentTemplate>
+                <ComponentsButton.Content>
+                    <StackPanel MinHeight="70">
+                        <StackPanel.Children>
+                            <TextBlock
+                                Row="1"
+                                TextWrapping="WrapWholeWords"
+                                TextTrimming="CharacterEllipsis"
+                                MaxLines="2"
+                                Margin="0,8,0,0"
+                                VerticalAlignment="Bottom"
+                                Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                FontWeight="SemiBold"
+                                FontSize="14"
+                                LineHeight="20" />
+                            <TextBlock
+                                TextWrapping="WrapWholeWords"
+                                MaxLines="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                            <TextBlock
+                                Row="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                        </StackPanel.Children>
+                    </StackPanel>
+                </ComponentsButton.Content>
+            </ComponentsButton>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="OneLetterHeaderDataTemplate">
+        <DataTemplate.Template>
+            <UserControl>
+                <UserControl.Content>
+                    <Grid HorizontalAlignment="Stretch">
+                        <Grid.Children>
+                            <TextBlock x:Name="KeyTextBlock"
+                                TextWrapping="WrapWholeWords"
+                                FontFamily="Segoe UI"
+                                FontWeight="Bold"
+                                FontSize="20"
+                                LineHeight="24"
+                                HorizontalAlignment="Left"
+                                Margin="0,12,0,24">
+                                <TextBlock.Text>
+                                    <Binding Path="Key" />
+                                </TextBlock.Text>
+                                <TextBlock.Visibility>
+                                    <Binding Path="Key" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                </TextBlock.Visibility>
+                            </TextBlock>
+                        </Grid.Children>
+                    </Grid>
+                </UserControl.Content>
+            </UserControl>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="MixLinkDataTemplate">
+        <DataTemplate.Template>
+            <Button HorizontalAlignment="Stretch" Template="{StaticResource MixLinkButtonTemplate}" Margin="0,0,0,20">
+                <Button.Command>
+                    <Binding Path="Arguments.OpenDeeplinkCommand" Source="{StaticResource Locator}" />
+                </Button.Command>
+                <Button.CommandParameter>
+                    <Binding Path="UrlScheme" />
+                </Button.CommandParameter>
+            </Button>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <ControlTemplate x:Key="MixLinkButtonTemplate" TargetType="Button">
+        <ControlTemplate.Template>
+            <Grid x:Name="ItemGrid" Background="#00FFFFFF">
+                <Grid.VisualStateGroups>
+                    <VisualStateGroup x:Name="LayoutStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="NarrowLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="0" />
+                                </VisualState.StateTriggers>
+                            </VisualState>
+                            <VisualState x:Name="WideLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="640" />
+                                </VisualState.StateTriggers>
+                            </VisualState>
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="Normal">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="ItemGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="PointerOver">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="ItemGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerDownThemeAnimation TargetName="ItemGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Focused" />
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </Grid.VisualStateGroups>
+                <Grid.Children>
+                    <AspectRatioControl HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" HorizontalAlignment="Stretch">
+                        <AspectRatioControl.Content>
+                            <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch" CornerRadius="8" Background="{ThemeResource CoverPlaceholderBackground}">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="3*" />
+                                    <RowDefinition Height="*" />
+                                </Grid.RowDefinitions>
+                                <Grid.Children>
+                                    <FillingSpaceElement ColumnSpan="2" RowSpan="2" />
+                                    <Image RowSpan="2" Stretch="UniformToFill">
+                                        <Image.Source>
+                                            <Binding Path="BackgroundImageUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="480" />
+                                        </Image.Source>
+                                    </Image>
+                                    <TextBlock x:Name="TitleTextBlock"
+                                        Row="1"
+                                        TextWrapping="WrapWholeWords"
+                                        FontWeight="SemiBold"
+                                        FontSize="14"
+                                        LineHeight="20"
+                                        TextAlignment="Center"
+                                        Foreground="#FFFFFFFF"
+                                        HorizontalAlignment="Center"
+                                        VerticalAlignment="Top"
+                                        Margin="8,-10,8,0">
+                                        <TextBlock.Text>
+                                            <Binding Path="Title" />
+                                        </TextBlock.Text>
+                                    </TextBlock>
+                                </Grid.Children>
+                            </Grid>
+                        </AspectRatioControl.Content>
+                    </AspectRatioControl>
+                </Grid.Children>
+            </Grid>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <GroupStyle x:Key="ListViewHeaderedAdaptiveGroupStyle" HidesIfEmpty="True" ContainerStyle="{StaticResource ComponentGroupItemStyle}" Panel="{StaticResource AdaptivePanelTemplate}" HeaderTemplate="{StaticResource TitledHeaderDataTemplate}" />
+    <GroupStyle x:Key="ListViewAlphabetAdaptiveGroupStyle" HidesIfEmpty="True" Panel="{StaticResource AdaptivePanelTemplate}" ContainerStyle="{StaticResource ComponentGroupItemStyle}" HeaderTemplate="{StaticResource OneLetterHeaderDataTemplate}" />
+    <ControlTemplate x:Key="GeneratedPlaylistSquareButtonTemplate" TargetType="ComponentsButton">
+        <ControlTemplate.Template>
+            <Grid x:Name="RootGrid" Margin="2,0,2,24">
+                <Grid.VisualStateGroups>
+                    <VisualStateGroup>
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="NarrowLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="0" />
+                                </VisualState.StateTriggers>
+                                <VisualState.Setters>
+                                    <Setter Target="DummyDescription.Padding" Value="8" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="WideLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="640" MinWindowHeight="721" />
+                                </VisualState.StateTriggers>
+                            </VisualState>
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="Normal">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="PointerOver">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerDownThemeAnimation TargetName="RootGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Focused" />
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </Grid.VisualStateGroups>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.Behaviors>
+                    <IsPointerOverBehavior x:Name="TrackGridPointer" ProcessKeyboardFocusAsAPointer="True">
+                        <IsPointerOverBehavior.PointerInAnimation>
+                            <Storyboard>
+                                <Storyboard.Children>
+                                    <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+                                    <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                        <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            <DiscreteObjectKeyFrame Value="Visible" KeyTime="0" />
+                                        </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                    </ObjectAnimationUsingKeyFrames>
+                                </Storyboard.Children>
+                            </Storyboard>
+                        </IsPointerOverBehavior.PointerInAnimation>
+                        <IsPointerOverBehavior.PointerOutAnimation>
+                            <Storyboard>
+                                <Storyboard.Children>
+                                    <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="0" Duration="0:0:0.15" />
+                                    <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                        <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            <DiscreteObjectKeyFrame Value="Collapsed" KeyTime="0.15" />
+                                        </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                    </ObjectAnimationUsingKeyFrames>
+                                </Storyboard.Children>
+                            </Storyboard>
+                        </IsPointerOverBehavior.PointerOutAnimation>
+                    </IsPointerOverBehavior>
+                </Grid.Behaviors>
+                <Grid.Children>
+                    <AspectRatioControl ColumnSpan="2" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+                        <AspectRatioControl.Content>
+                            <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch" CornerRadius="8">
+                                <Grid.Height>
+                                    <Binding Path="Width" ElementName="RootGrid" />
+                                </Grid.Height>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="4*" />
+                                    <RowDefinition Height="*" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="4*" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.Children>
+                                    <FillingSpaceElement ColumnSpan="2" RowSpan="2" />
+                                    <Image
+                                        RowSpan="2"
+                                        ColumnSpan="2"
+                                        Stretch="UniformToFill"
+                                        VerticalAlignment="Stretch"
+                                        HorizontalAlignment="Stretch">
+                                        <Image.Source>
+                                            <Binding Path="Playlist.cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                        </Image.Source>
+                                        <Image.Visibility>
+                                            <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                        </Image.Visibility>
+                                    </Image>
+                                    <Image
+                                        RowSpan="2"
+                                        ColumnSpan="2"
+                                        Stretch="UniformToFill"
+                                        VerticalAlignment="Stretch"
+                                        HorizontalAlignment="Stretch">
+                                        <Image.Source>
+                                            <Binding Path="Playlist.animatedCoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                        </Image.Source>
+                                        <Image.Visibility>
+                                            <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                        </Image.Visibility>
+                                        <Image.Behaviors>
+                                            <PauseGifInBackgroundBehavior />
+                                        </Image.Behaviors>
+                                    </Image>
+                                    <Image
+                                        RowSpan="2"
+                                        ColumnSpan="2"
+                                        Stretch="UniformToFill"
+                                        VerticalAlignment="Stretch"
+                                        HorizontalAlignment="Stretch">
+                                        <Image.Source>
+                                            <Binding Path="Playlist.dummyCover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                        </Image.Source>
+                                        <Image.Visibility>
+                                            <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                        </Image.Visibility>
+                                    </Image>
+                                    <Grid x:Name="HoverBackground"
+                                        Background="#A6000000"
+                                        RowSpan="2"
+                                        ColumnSpan="2"
+                                        Opacity="0"
+                                        Visibility="Collapsed">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Grid.Children>
+                                            <Viewbox MaxWidth="168" HorizontalAlignment="Center">
+                                                <Viewbox.Visibility>
+                                                    <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                                </Viewbox.Visibility>
+                                                <Viewbox.Child>
+                                                    <Grid Width="160" Margin="4,0" HorizontalAlignment="Center">
+                                                        <Grid.ColumnDefinitions>
+                                                            <ColumnDefinition Width="40" />
+                                                            <ColumnDefinition Width="80" />
+                                                            <ColumnDefinition Width="40" />
+                                                        </Grid.ColumnDefinitions>
+                                                        <Grid.Children>
+                                                            <Button x:Name="CompactDesktopLikeButton"
+                                                                Column="0"
+                                                                Height="40"
+                                                                Width="40"
+                                                                Margin="0"
+                                                                Padding="0"
+                                                                Style="{StaticResource ComponentsActionsButtonStyle}">
+                                                                <Button.Command>
+                                                                    <Binding Path="Fonoteca.Likes.LikePlaylistCommand" Source="{StaticResource Locator}" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <Binding Path="Playlist" />
+                                                                </Button.CommandParameter>
+                                                                <Button.IsEnabled>
+                                                                    <Binding Path="IsOwnPlaylist" Converter="{StaticResource InvertBoolConverter}" ConverterParameter="invert" />
+                                                                </Button.IsEnabled>
+                                                                <Button.Content>
+                                                                    <Grid>
+                                                                        <Grid.Children>
+                                                                            <PathIcon
+                                                                                Width="24"
+                                                                                Height="24"
+                                                                                Margin="0"
+                                                                                HorizontalAlignment="Center"
+                                                                                VerticalAlignment="Center">
+                                                                                <PathIcon.Style>
+                                                                                    <Binding Path="Playlist.id" Converter="{StaticResource LikeIconConverter}" ConverterParameter="playlist" />
+                                                                                </PathIcon.Style>
+                                                                            </PathIcon>
+                                                                        </Grid.Children>
+                                                                    </Grid>
+                                                                </Button.Content>
+                                                            </Button>
+                                                            <Button x:Name="PlayIcon"
+                                                                Column="1"
+                                                                HorizontalAlignment="Center"
+                                                                Width="50"
+                                                                Height="50"
+                                                                BorderThickness="0"
+                                                                Style="{StaticResource ComponentsPlayButtonStyle}">
+                                                                <Button.IsEnabled>
+                                                                    <Binding Path="UserAuth.IsNonShufflePlayAllowed" Source="{StaticResource Locator}" />
+                                                                </Button.IsEnabled>
+                                                                <Button.Command>
+                                                                    <TemplateBinding Property="PlayButtonCommand" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <TemplateBinding Property="PlayButtonCommandParameter" />
+                                                                </Button.CommandParameter>
+                                                                <Button.Content>
+                                                                    <PathIcon
+                                                                        Width="24"
+                                                                        Height="24"
+                                                                        HorizontalAlignment="Center"
+                                                                        VerticalAlignment="Center"
+                                                                        Style="{StaticResource PlayIcon}" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                            <Button
+                                                                Height="40"
+                                                                Width="40"
+                                                                Column="2"
+                                                                Style="{StaticResource ComponentsActionsButtonStyle}"
+                                                                Padding="0">
+                                                                <Button.Behaviors>
+                                                                    <ComponentsMenuBehavior>
+                                                                        <ComponentsMenuBehavior.TemplatedParent>
+                                                                            <Binding>
+                                                                                <Binding.RelativeSource>
+                                                                                    <RelativeSource Mode="TemplatedParent" />
+                                                                                </Binding.RelativeSource>
+                                                                            </Binding>
+                                                                        </ComponentsMenuBehavior.TemplatedParent>
+                                                                    </ComponentsMenuBehavior>
+                                                                </Button.Behaviors>
+                                                                <Button.Content>
+                                                                    <SymbolIcon Symbol="More" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                        </Grid.Children>
+                                                    </Grid>
+                                                </Viewbox.Child>
+                                            </Viewbox>
+                                            <Image Stretch="UniformToFill" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                                                <Image.Source>
+                                                    <Binding Path="Playlist.dummyRolloverCover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                                </Image.Source>
+                                                <Image.Visibility>
+                                                    <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                                </Image.Visibility>
+                                            </Image>
+                                            <TextBlock x:Name="DummyDescription"
+                                                MaxLines="6"
+                                                Row="2"
+                                                TextWrapping="WrapWholeWords"
+                                                TextTrimming="CharacterEllipsis"
+                                                VerticalAlignment="Stretch"
+                                                Padding="14"
+                                                Foreground="#FFFFFFFF"
+                                                FontSize="14"
+                                                LineHeight="16">
+                                                <TextBlock.Text>
+                                                    <Binding Path="Playlist.dummyDescription" />
+                                                </TextBlock.Text>
+                                                <TextBlock.ToolTip>
+                                                    <Binding Path="Playlist.dummyDescription" />
+                                                </TextBlock.ToolTip>
+                                                <TextBlock.Visibility>
+                                                    <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                                </TextBlock.Visibility>
+                                            </TextBlock>
+                                        </Grid.Children>
+                                    </Grid>
+                                </Grid.Children>
+                            </Grid>
+                        </AspectRatioControl.Content>
+                    </AspectRatioControl>
+                    <TextBlock
+                        Row="1"
+                        TextWrapping="WrapWholeWords"
+                        TextTrimming="CharacterEllipsis"
+                        MaxLines="2"
+                        Margin="0,8,0,0"
+                        VerticalAlignment="Bottom"
+                        Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                        FontWeight="SemiBold"
+                        FontSize="14"
+                        LineHeight="20">
+                        <TextBlock.ToolTip>
+                            <Binding Path="Playlist.title" />
+                        </TextBlock.ToolTip>
+                        <TextBlock.Inlines>
+                            <Run>
+                                <Run.Text>
+                                    <Binding Path="Playlist.title" />
+                                </Run.Text>
+                            </Run>
+                            <Verbatim Value=" " />
+                            <Run Foreground="{ThemeResource NotifyDotBrush}" FontSize="15">
+                                <Run.Text>
+                                    <Binding Path="Notify" Converter="{StaticResource BoolToNotifyDotConverter}" />
+                                </Run.Text>
+                            </Run>
+                        </TextBlock.Inlines>
+                    </TextBlock>
+                    <TextBlock
+                        Row="2"
+                        TextWrapping="WrapWholeWords"
+                        TextTrimming="CharacterEllipsis"
+                        Margin="0"
+                        VerticalAlignment="Bottom"
+                        Foreground="{ThemeResource TracksGrayBrush}"
+                        FontSize="14"
+                        LineHeight="16">
+                        <TextBlock.Text>
+                            <Binding Path="Playlist.descriptionFormatted" />
+                        </TextBlock.Text>
+                        <TextBlock.ToolTip>
+                            <Binding Path="Playlist.descriptionFormatted" />
+                        </TextBlock.ToolTip>
+                    </TextBlock>
+                    <TextBlock
+                        Row="3"
+                        Margin="0,8,0,0"
+                        VerticalAlignment="Bottom"
+                        TextTrimming="CharacterEllipsis"
+                        Foreground="{ThemeResource TracksGrayBrush}"
+                        FontSize="14"
+                        LineHeight="18">
+                        <TextBlock.Text>
+                            <Binding Path="Playlist.trackCount" Converter="{StaticResource TrackCountConverter}" />
+                        </TextBlock.Text>
+                        <TextBlock.Visibility>
+                            <Binding Path="ready" Converter="{StaticResource BoolToVisibilityConverter}" />
+                        </TextBlock.Visibility>
+                    </TextBlock>
+                </Grid.Children>
+            </Grid>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <DataTemplate x:Key="GeneratedPlaylistDataTemplate">
+        <DataTemplate.Template>
+            <ComponentsButton Template="{StaticResource GeneratedPlaylistSquareButtonTemplate}" />
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="EditorialCategoryDataTemplate">
+        <DataTemplate.Template>
+            <Button HorizontalAlignment="Stretch" Template="{StaticResource EditorialCategoryButtonTemplate}" Margin="0,0,0,20">
+                <Button.Command>
+                    <Binding Path="Arguments.OpenEditorialCategoryCommand" Source="{StaticResource Locator}" />
+                </Button.Command>
+                <Button.CommandParameter>
+                    <Binding />
+                </Button.CommandParameter>
+            </Button>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <ControlTemplate x:Key="EditorialCategoryButtonTemplate" TargetType="Button">
+        <ControlTemplate.Template>
+            <Grid x:Name="ItemGrid" Background="#00FFFFFF">
+                <Grid.VisualStateGroups>
+                    <VisualStateGroup x:Name="LayoutStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="NarrowLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="0" />
+                                </VisualState.StateTriggers>
+                            </VisualState>
+                            <VisualState x:Name="WideLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="640" />
+                                </VisualState.StateTriggers>
+                            </VisualState>
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="Normal">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="ItemGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="PointerOver">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="ItemGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerDownThemeAnimation TargetName="ItemGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Focused" />
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </Grid.VisualStateGroups>
+                <Grid.Children>
+                    <AspectRatioControl HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" HorizontalAlignment="Stretch">
+                        <AspectRatioControl.Content>
+                            <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                <Grid.Children>
+                                    <Image Stretch="UniformToFill">
+                                        <Image.Source>
+                                            <Binding Path="mobileImageUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="mobile-regular" />
+                                        </Image.Source>
+                                    </Image>
+                                    <Grid Background="#FF000000" Opacity="0.5" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+                                    <TextBlock x:Name="TitleTextBlock"
+                                        TextWrapping="WrapWholeWords"
+                                        FontWeight="SemiBold"
+                                        FontSize="14"
+                                        LineHeight="20"
+                                        Foreground="#FFFFFFFF"
+                                        HorizontalAlignment="Stretch"
+                                        VerticalAlignment="Bottom"
+                                        Margin="8,0,0,8">
+                                        <TextBlock.Text>
+                                            <Binding Path="title" />
+                                        </TextBlock.Text>
+                                    </TextBlock>
+                                </Grid.Children>
+                            </Grid>
+                        </AspectRatioControl.Content>
+                    </AspectRatioControl>
+                </Grid.Children>
+            </Grid>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <Style x:Key="ComponentsPlayButtonStyle" TargetType="Button">
+        <Setter Property="Foreground" Value="#FF222222" />
+        <Setter Property="Width" Value="50" />
+        <Setter Property="Height" Value="50" />
+        <Setter Property="BorderBrush" Value="#00FFFFFF" />
+        <Setter Property="Background" Value="{ThemeResource YandexAccentButtonBrush}" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Padding" Value="14,0" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="RootGrid"
+                            Background="{TemplateBinding Background}"
+                            Opacity="1"
+                            CornerRadius="25"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}">
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <PointerUpThemeAnimation TargetName="RootGrid" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="RootGrid">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource YandexAccentButtonHoverBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <PointerUpThemeAnimation TargetName="RootGrid" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="RootGrid">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource YandexAccentButtonPressedBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <PointerDownThemeAnimation TargetName="RootGrid" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Opacity" TargetName="RootGrid">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="0.6" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.Children>
+                                <ContentPresenter x:Name="ContentPresenter"
+                                    AccessibilityView="Raw"
+                                    ContentTemplate="{TemplateBinding ContentTemplate}"
+                                    ContentTransitions="{TemplateBinding ContentTransitions}"
+                                    Content="{TemplateBinding Content}"
+                                    HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                    Padding="{TemplateBinding Padding}"
+                                    VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <ControlTemplate x:Key="ComponentsButtonRoundHoverTemplate" TargetType="ComponentsButton">
+        <ControlTemplate.Template>
+            <StackPanel x:Name="RootGrid" Background="#01000000" Padding="0,0,0,24">
+                <StackPanel.VisualStateGroups>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="Normal">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                            <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="0" Duration="0:0:0.15" />
+                                            <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    <DiscreteObjectKeyFrame Value="Collapsed" KeyTime="0.15" />
+                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="PointerOver">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                            <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+                                            <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    <DiscreteObjectKeyFrame Value="Visible" KeyTime="0" />
+                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerDownThemeAnimation TargetName="RootGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Focused" />
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </StackPanel.VisualStateGroups>
+                <StackPanel.Children>
+                    <AspectRatioControl HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+                        <AspectRatioControl.Content>
+                            <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                <Grid.Height>
+                                    <Binding Path="Width" ElementName="RootGrid" />
+                                </Grid.Height>
+                                <Grid.Children>
+                                    <ContentPresenter x:Name="AspectRatioContent">
+                                        <ContentPresenter.Content>
+                                            <TemplateBinding Property="Component" />
+                                        </ContentPresenter.Content>
+                                        <ContentPresenter.ContentTemplate>
+                                            <TemplateBinding Property="AspectRatioContentTemplate" />
+                                        </ContentPresenter.ContentTemplate>
+                                    </ContentPresenter>
+                                    <Grid x:Name="HoverBackground" Opacity="0" Visibility="Collapsed">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Grid.Children>
+                                            <Ellipse HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Fill="#A6000000" />
+                                            <Viewbox MaxWidth="190" HorizontalAlignment="Center">
+                                                <Viewbox.Child>
+                                                    <Grid Width="160" Margin="15,0" HorizontalAlignment="Center">
+                                                        <Grid.ColumnDefinitions>
+                                                            <ColumnDefinition Width="40" />
+                                                            <ColumnDefinition Width="80" />
+                                                            <ColumnDefinition Width="40" />
+                                                        </Grid.ColumnDefinitions>
+                                                        <Grid.Children>
+                                                            <Button x:Name="CompactDesktopLikeButton"
+                                                                Column="0"
+                                                                Height="40"
+                                                                Width="40"
+                                                                Margin="0"
+                                                                Padding="0"
+                                                                Style="{StaticResource ComponentsActionsButtonStyle}">
+                                                                <Button.Command>
+                                                                    <TemplateBinding Property="LikeButtonCommand" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <TemplateBinding Property="LikeButtonCommandParameter" />
+                                                                </Button.CommandParameter>
+                                                                <Button.Content>
+                                                                    <PathIcon
+                                                                        Width="24"
+                                                                        Height="24"
+                                                                        Margin="0"
+                                                                        HorizontalAlignment="Center"
+                                                                        VerticalAlignment="Center">
+                                                                        <PathIcon.Style>
+                                                                            <TemplateBinding Property="LikeIconStyle" />
+                                                                        </PathIcon.Style>
+                                                                    </PathIcon>
+                                                                </Button.Content>
+                                                            </Button>
+                                                            <Button x:Name="PlayIcon"
+                                                                Column="1"
+                                                                HorizontalAlignment="Center"
+                                                                Width="50"
+                                                                Height="50"
+                                                                BorderThickness="0"
+                                                                Style="{StaticResource ComponentsPlayButtonStyle}">
+                                                                <Button.IsEnabled>
+                                                                    <Binding Path="UserAuth.IsNonShufflePlayAllowed" Source="{StaticResource Locator}" />
+                                                                </Button.IsEnabled>
+                                                                <Button.Command>
+                                                                    <TemplateBinding Property="PlayButtonCommand" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <TemplateBinding Property="PlayButtonCommandParameter" />
+                                                                </Button.CommandParameter>
+                                                                <Button.Content>
+                                                                    <PathIcon
+                                                                        Width="24"
+                                                                        Height="24"
+                                                                        HorizontalAlignment="Center"
+                                                                        VerticalAlignment="Center"
+                                                                        Style="{StaticResource PlayIcon}" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                            <Button
+                                                                Height="40"
+                                                                Width="40"
+                                                                Column="2"
+                                                                Style="{StaticResource ComponentsActionsButtonStyle}"
+                                                                Padding="0">
+                                                                <Button.Behaviors>
+                                                                    <ComponentsMenuBehavior>
+                                                                        <ComponentsMenuBehavior.TemplatedParent>
+                                                                            <Binding>
+                                                                                <Binding.RelativeSource>
+                                                                                    <RelativeSource Mode="TemplatedParent" />
+                                                                                </Binding.RelativeSource>
+                                                                            </Binding>
+                                                                        </ComponentsMenuBehavior.TemplatedParent>
+                                                                    </ComponentsMenuBehavior>
+                                                                </Button.Behaviors>
+                                                                <Button.Content>
+                                                                    <SymbolIcon Symbol="More" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                        </Grid.Children>
+                                                    </Grid>
+                                                </Viewbox.Child>
+                                            </Viewbox>
+                                        </Grid.Children>
+                                    </Grid>
+                                </Grid.Children>
+                            </Grid>
+                        </AspectRatioControl.Content>
+                    </AspectRatioControl>
+                    <ContentPresenter x:Name="MainContentPresenter" Content="{TemplateBinding Content}" />
+                </StackPanel.Children>
+            </StackPanel>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <ControlTemplate x:Key="ComponentsButtonDefaultTemplate" TargetType="ComponentsButton">
+        <ControlTemplate.Template>
+            <StackPanel x:Name="RootGrid" Background="#01000000" Padding="0,0,0,24">
+                <StackPanel.VisualStateGroups>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="Normal">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                            <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="0" Duration="0:0:0.15" />
+                                            <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    <DiscreteObjectKeyFrame Value="Collapsed" KeyTime="0.15" />
+                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="PointerOver">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerUpThemeAnimation TargetName="RootGrid" />
+                                            <DoubleAnimation TargetName="HoverBackground" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+                                            <ObjectAnimationUsingKeyFrames TargetName="HoverBackground" TargetProperty="Visibility" Duration="0:0:0.15">
+                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    <DiscreteObjectKeyFrame Value="Visible" KeyTime="0" />
+                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <PointerDownThemeAnimation TargetName="RootGrid" />
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Focused" />
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </StackPanel.VisualStateGroups>
+                <StackPanel.Children>
+                    <AspectRatioControl HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+                        <AspectRatioControl.Content>
+                            <Grid Background="{ThemeResource CoverPlaceholderBackground}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" CornerRadius="8">
+                                <Grid.Height>
+                                    <Binding Path="Width" ElementName="RootGrid" />
+                                </Grid.Height>
+                                <Grid.Children>
+                                    <ContentPresenter x:Name="AspectRatioContent">
+                                        <ContentPresenter.Content>
+                                            <TemplateBinding Property="Component" />
+                                        </ContentPresenter.Content>
+                                        <ContentPresenter.ContentTemplate>
+                                            <TemplateBinding Property="AspectRatioContentTemplate" />
+                                        </ContentPresenter.ContentTemplate>
+                                    </ContentPresenter>
+                                    <Grid x:Name="HoverBackground" Background="#A6000000" Opacity="0" Visibility="Collapsed">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Grid.Children>
+                                            <Viewbox MaxWidth="190" HorizontalAlignment="Center">
+                                                <Viewbox.Child>
+                                                    <Grid Width="160" Margin="15,0" HorizontalAlignment="Center">
+                                                        <Grid.ColumnDefinitions>
+                                                            <ColumnDefinition Width="40" />
+                                                            <ColumnDefinition Width="80" />
+                                                            <ColumnDefinition Width="40" />
+                                                        </Grid.ColumnDefinitions>
+                                                        <Grid.Children>
+                                                            <Button x:Name="CompactDesktopLikeButton"
+                                                                Column="0"
+                                                                Height="40"
+                                                                Width="40"
+                                                                Margin="0"
+                                                                Padding="0"
+                                                                Style="{StaticResource ComponentsActionsButtonStyle}">
+                                                                <Button.Command>
+                                                                    <TemplateBinding Property="LikeButtonCommand" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <TemplateBinding Property="LikeButtonCommandParameter" />
+                                                                </Button.CommandParameter>
+                                                                <Button.Content>
+                                                                    <PathIcon
+                                                                        Width="24"
+                                                                        Height="24"
+                                                                        Margin="0"
+                                                                        HorizontalAlignment="Center"
+                                                                        VerticalAlignment="Center">
+                                                                        <PathIcon.Style>
+                                                                            <TemplateBinding Property="LikeIconStyle" />
+                                                                        </PathIcon.Style>
+                                                                    </PathIcon>
+                                                                </Button.Content>
+                                                            </Button>
+                                                            <Button x:Name="PlayIcon"
+                                                                Column="1"
+                                                                HorizontalAlignment="Center"
+                                                                Width="50"
+                                                                Height="50"
+                                                                BorderThickness="0"
+                                                                Style="{StaticResource ComponentsPlayButtonStyle}">
+                                                                <Button.IsEnabled>
+                                                                    <Binding Path="UserAuth.IsNonShufflePlayAllowed" Source="{StaticResource Locator}" />
+                                                                </Button.IsEnabled>
+                                                                <Button.Command>
+                                                                    <TemplateBinding Property="PlayButtonCommand" />
+                                                                </Button.Command>
+                                                                <Button.CommandParameter>
+                                                                    <TemplateBinding Property="PlayButtonCommandParameter" />
+                                                                </Button.CommandParameter>
+                                                                <Button.Content>
+                                                                    <PathIcon
+                                                                        Width="24"
+                                                                        Height="24"
+                                                                        HorizontalAlignment="Center"
+                                                                        VerticalAlignment="Center"
+                                                                        Style="{StaticResource PlayIcon}" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                            <Button
+                                                                Height="40"
+                                                                Width="40"
+                                                                Column="2"
+                                                                Style="{StaticResource ComponentsActionsButtonStyle}"
+                                                                Padding="0">
+                                                                <Button.Behaviors>
+                                                                    <ComponentsMenuBehavior>
+                                                                        <ComponentsMenuBehavior.TemplatedParent>
+                                                                            <Binding>
+                                                                                <Binding.RelativeSource>
+                                                                                    <RelativeSource Mode="TemplatedParent" />
+                                                                                </Binding.RelativeSource>
+                                                                            </Binding>
+                                                                        </ComponentsMenuBehavior.TemplatedParent>
+                                                                    </ComponentsMenuBehavior>
+                                                                </Button.Behaviors>
+                                                                <Button.Content>
+                                                                    <SymbolIcon Symbol="More" />
+                                                                </Button.Content>
+                                                            </Button>
+                                                        </Grid.Children>
+                                                    </Grid>
+                                                </Viewbox.Child>
+                                            </Viewbox>
+                                        </Grid.Children>
+                                    </Grid>
+                                </Grid.Children>
+                            </Grid>
+                        </AspectRatioControl.Content>
+                    </AspectRatioControl>
+                    <ContentPresenter x:Name="MainContentPresenter" Content="{TemplateBinding Content}" />
+                </StackPanel.Children>
+            </StackPanel>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <Style x:Key="ComponentsActionsButtonStyle" TargetType="Button">
+        <Setter Property="Foreground" Value="#FFFFFFFF" />
+        <Setter Property="BorderBrush" Value="#00FFFFFF" />
+        <Setter Property="Background" Value="#CC000000" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="Padding" Value="12,0,16,0" />
+        <Setter Property="CacheMode" Value="BitmapCache" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="RootGrid"
+                            Background="{TemplateBinding Background}"
+                            Opacity="1"
+                            CornerRadius="20"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}">
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <PointerUpThemeAnimation TargetName="RootGrid" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="RootGrid">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="#000000" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <PointerUpThemeAnimation TargetName="RootGrid" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="RootGrid">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="#26FFFFFF" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Foreground" TargetName="ContentPresenter">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="White" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <PointerDownThemeAnimation TargetName="RootGrid" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Opacity" TargetName="RootGrid">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="0.6" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Foreground" TargetName="ContentPresenter">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="#66FFFFFF" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.Children>
+                                <ContentPresenter x:Name="ContentPresenter"
+                                    AccessibilityView="Raw"
+                                    ContentTemplate="{TemplateBinding ContentTemplate}"
+                                    ContentTransitions="{TemplateBinding ContentTransitions}"
+                                    Content="{TemplateBinding Content}"
+                                    HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                    Padding="{TemplateBinding Padding}"
+                                    VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="ComponentGroupItemStyle" TargetType="GroupItem">
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="GroupItem">
+                    <ControlTemplate.Template>
+                        <Grid Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <ContentControl x:Name="HeaderContent"
+                                    Content="{TemplateBinding Content}"
+                                    HorizontalContentAlignment="Stretch"
+                                    ContentTransitions="{TemplateBinding ContentTransitions}"
+                                    ContentTemplate="{TemplateBinding ContentTemplate}"
+                                    ContentTemplateSelector="{TemplateBinding ContentTemplateSelector}"
+                                    Margin="{TemplateBinding Padding}"
+                                    TabIndex="0"
+                                    IsTabStop="False" />
+                                <ItemsControl x:Name="ItemsControl"
+                                    Row="1"
+                                    IsTabStop="False"
+                                    TabNavigation="Once"
+                                    TabIndex="1"
+                                    Template="{StaticResource AdaptiveWrapPanelItemsControlTemplate}">
+                                    <ItemsControl.ItemsSource>
+                                        <Binding Path="GroupItems" />
+                                    </ItemsControl.ItemsSource>
+                                    <ItemsControl.ItemContainerTransitions>
+                                        <TransitionCollection>
+                                            <AddDeleteThemeTransition />
+                                            <ContentThemeTransition />
+                                            <ReorderThemeTransition />
+                                            <EntranceThemeTransition IsStaggeringEnabled="False" />
+                                        </TransitionCollection>
+                                    </ItemsControl.ItemContainerTransitions>
+                                </ItemsControl>
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <BoolToValuesConverter x:Key="BoolToNotifyDotConverter" TrueValue="●" FalseValue="" />
+    <DataTemplate x:Key="ArtistDataTemplate">
+        <DataTemplate.Template>
+            <ComponentsButton Template="{StaticResource ComponentsButtonRoundHoverTemplate}">
+                <ComponentsButton.AspectRatioContentTemplate>
+                    <DataTemplate>
+                        <DataTemplate.Template>
+                            <Grid>
+                                <Grid.Children>
+                                    <Ellipse HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Fill="{ThemeResource CoverPlaceholderBackground}" Margin="1" />
+                                    <PathIcon Style="{StaticResource ArtistPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <Ellipse HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                        <Ellipse.Fill>
+                                            <ImageBrush Stretch="UniformToFill" />
+                                        </Ellipse.Fill>
+                                    </Ellipse>
+                                </Grid.Children>
+                            </Grid>
+                        </DataTemplate.Template>
+                    </DataTemplate>
+                </ComponentsButton.AspectRatioContentTemplate>
+                <ComponentsButton.Content>
+                    <StackPanel MinHeight="70">
+                        <StackPanel.Children>
+                            <TextBlock
+                                Row="1"
+                                Margin="0,8,0,0"
+                                TextWrapping="WrapWholeWords"
+                                MaxLines="2"
+                                VerticalAlignment="Bottom"
+                                TextAlignment="Center"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                FontWeight="SemiBold"
+                                FontSize="14"
+                                LineHeight="20" />
+                            <TextBlock
+                                Row="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                TextAlignment="Center"
+                                Margin="0,2,0,0"
+                                Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                FontSize="14"
+                                LineHeight="16" />
+                            <TextBlock
+                                Row="3"
+                                TextTrimming="CharacterEllipsis"
+                                VerticalAlignment="Bottom"
+                                TextAlignment="Center"
+                                Margin="0,2,0,0"
+                                Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                FontSize="12"
+                                LineHeight="16" />
+                        </StackPanel.Children>
+                    </StackPanel>
+                </ComponentsButton.Content>
+            </ComponentsButton>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="AlbumDataTemplate">
+        <DataTemplate.Template>
+            <ComponentsButton x:Name="AlbumButton">
+                <ComponentsButton.AspectRatioContentTemplate>
+                    <DataTemplate>
+                        <DataTemplate.Template>
+                            <Grid>
+                                <Grid.Children>
+                                    <PathIcon x:Name="AlbumIcon" Style="{StaticResource AlbumPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <PathIcon x:Name="PodcastIcon" Style="{StaticResource PodcastPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <Image Stretch="UniformToFill" VerticalAlignment="Top" />
+                                </Grid.Children>
+                            </Grid>
+                        </DataTemplate.Template>
+                    </DataTemplate>
+                </ComponentsButton.AspectRatioContentTemplate>
+                <ComponentsButton.Content>
+                    <StackPanel MinHeight="70">
+                        <StackPanel.Children>
+                            <TextBlock
+                                Row="1"
+                                TextWrapping="WrapWholeWords"
+                                Margin="0,8,0,0"
+                                MaxLines="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                FontWeight="SemiBold"
+                                FontSize="14"
+                                LineHeight="20" />
+                            <TextBlock
+                                TextWrapping="WrapWholeWords"
+                                MaxLines="3"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                            <TextBlock
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                            <TextBlock
+                                TextTrimming="CharacterEllipsis"
+                                VerticalAlignment="Bottom"
+                                Margin="0,2,0,0"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                FontSize="12"
+                                LineHeight="16" />
+                            <TextBlock
+                                Row="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                        </StackPanel.Children>
+                    </StackPanel>
+                </ComponentsButton.Content>
+            </ComponentsButton>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <DataTemplate x:Key="AlbumChartItemDataTemplate">
+        <DataTemplate.Template>
+            <ComponentsButton x:Name="AlbumButton">
+                <ComponentsButton.AspectRatioContentTemplate>
+                    <DataTemplate>
+                        <DataTemplate.Template>
+                            <Grid>
+                                <Grid.Children>
+                                    <PathIcon x:Name="AlbumIcon" Style="{StaticResource AlbumPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <PathIcon x:Name="PodcastIcon" Style="{StaticResource PodcastPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                    <Image Stretch="UniformToFill" VerticalAlignment="Top" />
+                                </Grid.Children>
+                            </Grid>
+                        </DataTemplate.Template>
+                    </DataTemplate>
+                </ComponentsButton.AspectRatioContentTemplate>
+                <ComponentsButton.Content>
+                    <StackPanel MinHeight="70">
+                        <StackPanel.Children>
+                            <TextBlock
+                                Row="1"
+                                TextWrapping="WrapWholeWords"
+                                Margin="0,8,0,0"
+                                MaxLines="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                FontWeight="SemiBold"
+                                FontSize="14"
+                                LineHeight="20">
+                                <TextBlock.Inlines>
+                                    <Run />
+                                    <Verbatim Value=" " />
+                                    <Run />
+                                </TextBlock.Inlines>
+                            </TextBlock>
+                            <TextBlock
+                                TextWrapping="WrapWholeWords"
+                                MaxLines="3"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                            <TextBlock
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                            <TextBlock
+                                TextTrimming="CharacterEllipsis"
+                                VerticalAlignment="Bottom"
+                                Margin="0,2,0,0"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                FontSize="12"
+                                LineHeight="16" />
+                            <TextBlock
+                                Row="2"
+                                VerticalAlignment="Bottom"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="{ThemeResource TracksGrayBrush}"
+                                Margin="0,2,0,0"
+                                FontSize="14"
+                                LineHeight="16" />
+                        </StackPanel.Children>
+                    </StackPanel>
+                </ComponentsButton.Content>
+            </ComponentsButton>
+        </DataTemplate.Template>
+    </DataTemplate>
+    <ControlTemplate x:Key="AdaptiveWrapPanelItemsControlTemplate" TargetType="ItemsControl">
+        <ControlTemplate.Template>
+            <Grid x:Name="RootGrid">
+                <Grid.VisualStateGroups>
+                    <VisualStateGroup>
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="NarrowLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="0" MinWindowHeight="0" />
+                                </VisualState.StateTriggers>
+                            </VisualState>
+                            <VisualState x:Name="WideLayout">
+                                <VisualState.StateTriggers>
+                                    <AdaptiveTrigger MinWindowWidth="400" MinWindowHeight="721" />
+                                </VisualState.StateTriggers>
+                                <VisualState.Setters>
+                                    <Setter Target="ItemsPresenter.(containers:AdaptiveWrapPanel.ItemsHorizontalSpacing)" Value="20" />
+                                    <Setter Target="ItemsPresenter.(containers:AdaptiveWrapPanel.ItemsMinWidth)" Value="162" />
+                                    <Setter Target="ItemsPresenter.(containers:AdaptiveWrapPanel.ItemsMaxWidth)" Value="254" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </Grid.VisualStateGroups>
+                <Grid.Children>
+                    <ItemsPresenter x:Name="ItemsPresenter"
+                        MaxWidth="1280"
+                        XYFocusKeyboardNavigation="Enabled"
+                        ItemsHorizontalSpacing="20"
+                        ItemsMinWidth="126"
+                        ItemsMaxWidth="192" />
+                </Grid.Children>
+            </Grid>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <Style x:Key="AdaptiveWrapPanelItemsControlStyle" TargetType="ItemsControl">
+        <Setter Property="Background" Value="#01000000" />
+        <Setter Property="Template" Value="{StaticResource AdaptiveWrapPanelItemsControlTemplate}" />
+        <Setter Property="ItemsPanel" Value="{StaticResource AdaptivePanelTemplate}" />
+        <Setter Property="IsTabStop" Value="False" />
+    </Style>
+    <ItemsPanelTemplate x:Key="AdaptivePanelTemplate">
+        <ItemsPanelTemplate.Template>
+            <AdaptiveWrapPanel x:Name="AdaptivePanel" XYFocusKeyboardNavigation="Enabled" Margin="0,0,0,1">
+                <AdaptiveWrapPanel.MinItemWidth>
+                    <Binding Path="(containers:AdaptiveWrapPanel.ItemsMinWidth)">
+                        <Binding.RelativeSource>
+                            <RelativeSource Mode="TemplatedParent" />
+                        </Binding.RelativeSource>
+                    </Binding>
+                </AdaptiveWrapPanel.MinItemWidth>
+                <AdaptiveWrapPanel.MaxItemWidth>
+                    <Binding Path="(containers:AdaptiveWrapPanel.ItemsMaxWidth)">
+                        <Binding.RelativeSource>
+                            <RelativeSource Mode="TemplatedParent" />
+                        </Binding.RelativeSource>
+                    </Binding>
+                </AdaptiveWrapPanel.MaxItemWidth>
+                <AdaptiveWrapPanel.HorizontalSpacing>
+                    <Binding Path="(containers:AdaptiveWrapPanel.ItemsHorizontalSpacing)">
+                        <Binding.RelativeSource>
+                            <RelativeSource Mode="TemplatedParent" />
+                        </Binding.RelativeSource>
+                    </Binding>
+                </AdaptiveWrapPanel.HorizontalSpacing>
+                <AdaptiveWrapPanel.EvenRowShift>
+                    <Binding Path="(containers:AdaptiveWrapPanel.ItemsEvenRowShift)">
+                        <Binding.RelativeSource>
+                            <RelativeSource Mode="TemplatedParent" />
+                        </Binding.RelativeSource>
+                    </Binding>
+                </AdaptiveWrapPanel.EvenRowShift>
+            </AdaptiveWrapPanel>
+        </ItemsPanelTemplate.Template>
+    </ItemsPanelTemplate>
+    <Style TargetType="ComponentsButton">
+        <Setter Property="FocusVisualMargin" Value="0,0,0,18" />
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+        <Setter Property="VerticalAlignment" Value="Stretch" />
+        <Setter Property="Template" Value="{StaticResource ComponentsButtonDefaultTemplate}" />
+    </Style>
+    <Style TargetType="AspectRatioControl">
+        <Setter Property="IsTabStop" Value="False" />
+    </Style>
+</ResourceDictionary>

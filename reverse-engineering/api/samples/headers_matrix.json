@@ -1,0 +1,262 @@
+{
+  "generated_at": "2026-12-27T07:53:51Z",
+  "endpoint": "/account/status",
+  "cases": [
+    {
+      "name": "no_headers",
+      "sent_headers": [],
+      "status": 200,
+      "ms": 175,
+      "bytes": 406,
+      "top_result_keys": [
+        "account",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": false
+    },
+    {
+      "name": "user_agent_only",
+      "sent_headers": [
+        "User-Agent"
+      ],
+      "status": 200,
+      "ms": 164,
+      "bytes": 407,
+      "top_result_keys": [
+        "account",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": false
+    },
+    {
+      "name": "x_music_client_only",
+      "sent_headers": [
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 192,
+      "bytes": 527,
+      "top_result_keys": [
+        "account",
+        "advertisement",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": true
+    },
+    {
+      "name": "ua_and_android_client",
+      "sent_headers": [
+        "User-Agent",
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 203,
+      "bytes": 528,
+      "top_result_keys": [
+        "account",
+        "advertisement",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": true
+    },
+    {
+      "name": "desktop_client_header",
+      "sent_headers": [
+        "User-Agent",
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 185,
+      "bytes": 407,
+      "top_result_keys": [
+        "account",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": false
+    },
+    {
+      "name": "browser_user_agent",
+      "sent_headers": [
+        "User-Agent"
+      ],
+      "status": 200,
+      "ms": 158,
+      "bytes": 405,
+      "top_result_keys": [
+        "account",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": false
+    },
+    {
+      "name": "android_client_and_ru",
+      "sent_headers": [
+        "Accept-Language",
+        "User-Agent",
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 183,
+      "bytes": 528,
+      "top_result_keys": [
+        "account",
+        "advertisement",
+        "permissions"
+      ],
+      "account_keys": [
+        "now",
+        "region",
+        "regionCode",
+        "serviceAvailable"
+      ],
+      "uid_present": false,
+      "regionCode": "ru",
+      "serviceAvailable": true,
+      "advertisement_present": true
+    }
+  ],
+  "search_cases": [
+    {
+      "name": "no_headers",
+      "sent_headers": [],
+      "status": 200,
+      "ms": 486,
+      "bytes": 69064
+    },
+    {
+      "name": "x_music_client_only",
+      "sent_headers": [
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 427,
+      "bytes": 69703
+    },
+    {
+      "name": "ua_and_android_client",
+      "sent_headers": [
+        "User-Agent",
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 386,
+      "bytes": 69705
+    }
+  ],
+  "download_info_cases": [
+    {
+      "name": "no_headers",
+      "sent_headers": [],
+      "status": 200,
+      "ms": 200,
+      "item": {
+        "codec": "mp3",
+        "bitrateInKbps": 128,
+        "preview": true,
+        "gain": false,
+        "direct": false
+      }
+    },
+    {
+      "name": "user_agent_only",
+      "sent_headers": [
+        "User-Agent"
+      ],
+      "status": 200,
+      "ms": 214,
+      "item": {
+        "codec": "mp3",
+        "bitrateInKbps": 128,
+        "preview": true,
+        "gain": false,
+        "direct": false
+      }
+    },
+    {
+      "name": "x_music_client_only",
+      "sent_headers": [
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 188,
+      "item": {
+        "codec": "mp3",
+        "bitrateInKbps": 128,
+        "preview": true,
+        "gain": false,
+        "direct": false
+      }
+    },
+    {
+      "name": "ua_and_android_client",
+      "sent_headers": [
+        "User-Agent",
+        "X-Yandex-Music-Client"
+      ],
+      "status": 200,
+      "ms": 173,
+      "item": {
+        "codec": "mp3",
+        "bitrateInKbps": 128,
+        "preview": true,
+        "gain": false,
+        "direct": false
+      }
+    }
+  ],
+  "conclusion": "No custom headers are required for the tested API endpoints. An Android X-Yandex-Music-Client value (YandexMusicAndroid/...) adds the `advertisement` field to /account/status; a desktop client value (YandexMusicDesktopAppWindows/...) or no header does not; download-info is identical with or without headers. The desktop header value is required only for GET /get-file-info because its HMAC signature is bound to it."
+}

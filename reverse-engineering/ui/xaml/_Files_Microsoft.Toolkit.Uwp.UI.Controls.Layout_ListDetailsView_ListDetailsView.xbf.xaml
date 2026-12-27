@@ -1,0 +1,272 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="using:Microsoft.Toolkit.Uwp.UI.Controls" xmlns:muxc="using:Microsoft.UI.Xaml.Controls">
+    <Style TargetType="ListDetailsView">
+        <Setter Property="Background" Value="{ThemeResource ApplicationPageBackgroundThemeBrush}" />
+        <Setter Property="BorderBrush" Value="{ThemeResource ApplicationForegroundThemeBrush}" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ListDetailsView">
+                    <ControlTemplate.Template>
+                        <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}">
+                            <Border.VisualStateGroups>
+                                <VisualStateGroup x:Name="SelectionStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="NoSelectionWide">
+                                            <VisualState.Setters>
+                                                <Setter Target="SelectionDetailsPanel.Visibility" Value="Collapsed" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                        <VisualState x:Name="HasSelectionWide">
+                                            <VisualState.Setters>
+                                                <Setter Target="NoSelectionPresenter.Visibility" Value="Collapsed" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                        <VisualState x:Name="NoSelectionNarrow">
+                                            <VisualState.Setters>
+                                                <Setter Target="SelectionDetailsPanel.Visibility" Value="Collapsed" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                        <VisualState x:Name="HasSelectionNarrow">
+                                            <VisualState.Setters>
+                                                <Setter Target="NoSelectionPresenter.Visibility" Value="Collapsed" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                    <VisualStateGroup.Transitions>
+                                        <VisualTransition From="NoSelectionWide" To="HasSelectionWide">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DrillInThemeAnimation EntranceTargetName="SelectionDetailsPanel" ExitTargetName="NoSelectionPresenter" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition From="NoSelectionNarrow" To="HasSelectionNarrow">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation
+                                                            BeginTime="0:0:0"
+                                                            TargetName="DetailsPresenterTransform"
+                                                            TargetProperty="X"
+                                                            From="200"
+                                                            To="0"
+                                                            Duration="0:0:0.17">
+                                                            <DoubleAnimation.EasingFunction>
+                                                                <QuarticEase EasingMode="EaseOut" />
+                                                            </DoubleAnimation.EasingFunction>
+                                                        </DoubleAnimation>
+                                                        <DoubleAnimation
+                                                            BeginTime="0:0:0"
+                                                            TargetName="SelectionDetailsPanel"
+                                                            TargetProperty="Opacity"
+                                                            From="0"
+                                                            To="1"
+                                                            Duration="0:0:0.17">
+                                                            <DoubleAnimation.EasingFunction>
+                                                                <QuarticEase EasingMode="EaseOut" />
+                                                            </DoubleAnimation.EasingFunction>
+                                                        </DoubleAnimation>
+                                                        <DoubleAnimation
+                                                            BeginTime="0:0:0"
+                                                            TargetName="NoSelectionPresenter"
+                                                            TargetProperty="Opacity"
+                                                            From="1"
+                                                            To="0"
+                                                            Duration="0:0:0">
+                                                            <DoubleAnimation.EasingFunction>
+                                                                <QuarticEase EasingMode="EaseOut" />
+                                                            </DoubleAnimation.EasingFunction>
+                                                        </DoubleAnimation>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition From="HasSelectionWide" To="NoSelectionWide">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DrillOutThemeAnimation EntranceTargetName="NoSelectionPresenter" ExitTargetName="SelectionDetailsPanel" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition From="HasSelectionNarrow" To="NoSelectionNarrow">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation
+                                                            BeginTime="0:0:0"
+                                                            TargetName="ListPresenterTransform"
+                                                            TargetProperty="X"
+                                                            From="-200"
+                                                            To="0"
+                                                            Duration="0:0:0.17">
+                                                            <DoubleAnimation.EasingFunction>
+                                                                <QuarticEase EasingMode="EaseOut" />
+                                                            </DoubleAnimation.EasingFunction>
+                                                        </DoubleAnimation>
+                                                        <DoubleAnimation
+                                                            BeginTime="0:0:0"
+                                                            TargetName="ListPanel"
+                                                            TargetProperty="Opacity"
+                                                            From="0"
+                                                            To="1"
+                                                            Duration="0:0:0.17">
+                                                            <DoubleAnimation.EasingFunction>
+                                                                <QuarticEase EasingMode="EaseOut" />
+                                                            </DoubleAnimation.EasingFunction>
+                                                        </DoubleAnimation>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                    </VisualStateGroup.Transitions>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="HasItemsStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="HasItemsState">
+                                            <VisualState.Setters>
+                                                <Setter Target="MainList.Visibility" Value="Visible" />
+                                                <Setter Target="MainListEmptyItemsPresenter.Visibility" Value="Collapsed" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                        <VisualState x:Name="HasNoItemsState">
+                                            <VisualState.Setters>
+                                                <Setter Target="MainList.Visibility" Value="Collapsed" />
+                                                <Setter Target="MainListEmptyItemsPresenter.Visibility" Value="Visible" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Border.VisualStateGroups>
+                            <Border.Child>
+                                <TwoPaneView x:Name="RootPanel" PanePriority="Pane1" TallModeConfiguration="SinglePane" WideModeConfiguration="LeftRight">
+                                    <TwoPaneView.MinWideModeWidth>
+                                        <TemplateBinding Property="CompactModeThresholdWidth" />
+                                    </TwoPaneView.MinWideModeWidth>
+                                    <TwoPaneView.Pane1>
+                                        <Grid x:Name="ListPanel">
+                                            <Grid.Background>
+                                                <TemplateBinding Property="ListPaneBackground" />
+                                            </Grid.Background>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="*" />
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+                                            <Grid.Children>
+                                                <DeferredElement>
+                                                    <ContentPresenter x:Name="HeaderContentPresenter" Margin="12,0" Visibility="Collapsed">
+                                                        <ContentPresenter.Content>
+                                                            <TemplateBinding Property="ListHeader" />
+                                                        </ContentPresenter.Content>
+                                                        <ContentPresenter.ContentTemplate>
+                                                            <TemplateBinding Property="ListHeaderTemplate" />
+                                                        </ContentPresenter.ContentTemplate>
+                                                    </ContentPresenter>
+                                                </DeferredElement>
+                                                <ContentPresenter x:Name="MainListEmptyItemsPresenter" Row="1">
+                                                    <ContentPresenter.Content>
+                                                        <TemplateBinding Property="ListPaneEmptyContent" />
+                                                    </ContentPresenter.Content>
+                                                    <ContentPresenter.ContentTemplate>
+                                                        <TemplateBinding Property="ListPaneEmptyContentTemplate" />
+                                                    </ContentPresenter.ContentTemplate>
+                                                </ContentPresenter>
+                                                <ListView x:Name="MainList"
+                                                    Row="1"
+                                                    IsTabStop="False"
+                                                    ItemContainerStyle="{TemplateBinding ItemContainerStyle}"
+                                                    ItemContainerStyleSelector="{TemplateBinding ItemContainerStyleSelector}"
+                                                    ItemTemplate="{TemplateBinding ItemTemplate}"
+                                                    ItemsSource="{TemplateBinding ItemsSource}"
+                                                    Visibility="Collapsed">
+                                                    <ListView.ItemTemplateSelector>
+                                                        <TemplateBinding Property="ListPaneItemTemplateSelector" />
+                                                    </ListView.ItemTemplateSelector>
+                                                    <ListView.SelectedItem>
+                                                        <Binding Path="SelectedItem" Mode="TwoWay">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </ListView.SelectedItem>
+                                                </ListView>
+                                                <Grid x:Name="ListCommandBar" Row="2" />
+                                            </Grid.Children>
+                                            <Grid.RenderTransform>
+                                                <TranslateTransform x:Name="ListPresenterTransform" />
+                                            </Grid.RenderTransform>
+                                        </Grid>
+                                    </TwoPaneView.Pane1>
+                                    <TwoPaneView.Pane2>
+                                        <Grid x:Name="DetailsPanel">
+                                            <Grid.Background>
+                                                <TemplateBinding Property="DetailsPaneBackground" />
+                                            </Grid.Background>
+                                            <Grid.Children>
+                                                <ContentPresenter x:Name="NoSelectionPresenter">
+                                                    <ContentPresenter.Content>
+                                                        <TemplateBinding Property="NoSelectionContent" />
+                                                    </ContentPresenter.Content>
+                                                    <ContentPresenter.ContentTemplate>
+                                                        <TemplateBinding Property="NoSelectionContentTemplate" />
+                                                    </ContentPresenter.ContentTemplate>
+                                                </ContentPresenter>
+                                                <Grid x:Name="SelectionDetailsPanel">
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="Auto" />
+                                                        <RowDefinition Height="*" />
+                                                        <RowDefinition Height="Auto" />
+                                                    </Grid.RowDefinitions>
+                                                    <Grid.Children>
+                                                        <Grid>
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="Auto" />
+                                                                <ColumnDefinition Width="*" />
+                                                            </Grid.ColumnDefinitions>
+                                                            <Grid.Children>
+                                                                <Button x:Name="ListDetailsBackButton" Width="48" Height="44" Background="#00FFFFFF" Visibility="Collapsed">
+                                                                    <Button.Content>
+                                                                        <SymbolIcon Symbol="Back" />
+                                                                    </Button.Content>
+                                                                </Button>
+                                                                <ContentPresenter x:Name="DetailsHeaderPresenter" Column="1">
+                                                                    <ContentPresenter.Content>
+                                                                        <TemplateBinding Property="DetailsHeader" />
+                                                                    </ContentPresenter.Content>
+                                                                    <ContentPresenter.ContentTemplate>
+                                                                        <TemplateBinding Property="DetailsHeaderTemplate" />
+                                                                    </ContentPresenter.ContentTemplate>
+                                                                </ContentPresenter>
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                        <ContentPresenter x:Name="DetailsPresenter" Row="1">
+                                                            <ContentPresenter.ContentTemplate>
+                                                                <TemplateBinding Property="DetailsTemplate" />
+                                                            </ContentPresenter.ContentTemplate>
+                                                            <ContentPresenter.ContentTemplateSelector>
+                                                                <TemplateBinding Property="DetailsContentTemplateSelector" />
+                                                            </ContentPresenter.ContentTemplateSelector>
+                                                        </ContentPresenter>
+                                                        <Grid x:Name="DetailsCommandBar" Row="2" />
+                                                    </Grid.Children>
+                                                    <Grid.RenderTransform>
+                                                        <TranslateTransform x:Name="DetailsPresenterTransform" />
+                                                    </Grid.RenderTransform>
+                                                </Grid>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </TwoPaneView.Pane2>
+                                </TwoPaneView>
+                            </Border.Child>
+                        </Border>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

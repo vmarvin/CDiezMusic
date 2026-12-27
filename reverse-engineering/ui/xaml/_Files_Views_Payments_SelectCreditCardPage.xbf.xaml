@@ -1,0 +1,210 @@
+﻿<SelectCreditCardPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:payments="using:Y.Music.Views.Payments"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.Payments.SelectCreditCardPage"
+    HideApplicationFrame="True">
+    <SelectCreditCardPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                                <Setter Target="TitleTextBlock.Margin" Value="32 42 32 64" />
+                                <Setter Target="Add.Margin" Value="8 0 8 78" />
+                                <Setter Target="CreditCardsListView.Padding" Value="16 0" />
+                                <Setter Target="NarrowFooterGrid.Visibility" Value="Collapsed" />
+                                <Setter Target="WideFooterGrid.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="48" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <TextBlock x:Name="TitleTextBlock" Row="1" Style="{StaticResource ModernPageTitleStyle}" Margin="14,32,16,32" />
+                        <Button x:Name="Add"
+                            Row="1"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Bottom"
+                            Padding="10"
+                            Margin="8,0,8,30"
+                            Style="{StaticResource TrackActionsButtonStyle}">
+                            <Button.Content>
+                                <Viewbox>
+                                    <Viewbox.Child>
+                                        <SymbolIcon Symbol="Add" />
+                                    </Viewbox.Child>
+                                </Viewbox>
+                            </Button.Content>
+                        </Button>
+                        <LoadingItemsControl Row="2" />
+                        <ListView x:Name="CreditCardsListView"
+                            Row="2"
+                            ItemTemplate="{StaticResource CreditCardDataTemplate}"
+                            ItemContainerStyle="{StaticResource ListViewItemStyle}"
+                            SelectionMode="None"
+                            IsItemClickEnabled="True"
+                            IsSwipeEnabled="False"
+                            HorizontalContentAlignment="Stretch"
+                            VerticalAlignment="Top"
+                            Background="#00FFFFFF"
+                            Padding="0">
+                            <ListView.ItemContainerTransitions>
+                                <TransitionCollection>
+                                    <AddDeleteThemeTransition />
+                                    <ContentThemeTransition />
+                                    <ReorderThemeTransition />
+                                </TransitionCollection>
+                            </ListView.ItemContainerTransitions>
+                            <ListView.Footer>
+                                <Grid>
+                                    <Grid.Children>
+                                        <Grid x:Name="NarrowFooterGrid" Background="#00FFFFFF" Height="200" Margin="16,32,16,16">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+                                            <Grid.Children>
+                                                <Image
+                                                    Row="0"
+                                                    Source="/Assets/Payment/lock.png"
+                                                    Width="64"
+                                                    Height="64"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Top" />
+                                                <TextBlock
+                                                    Row="1"
+                                                    TextWrapping="Wrap"
+                                                    TextAlignment="Center"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="11"
+                                                    Foreground="#FF9E9E9E"
+                                                    LineHeight="13"
+                                                    LineStackingStrategy="BlockLineHeight"
+                                                    Width="200"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Top"
+                                                    Margin="0,6,0,0" />
+                                                <TextBlock
+                                                    Row="2"
+                                                    TextWrapping="Wrap"
+                                                    TextAlignment="Center"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="11"
+                                                    Foreground="#FF9E9E9E"
+                                                    LineHeight="13"
+                                                    LineStackingStrategy="BlockLineHeight"
+                                                    Width="200"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Top"
+                                                    Margin="0,14,0,0" />
+                                                <Button Row="3" Style="{StaticResource SimpleButtonStyle}" HorizontalAlignment="Center" Margin="0,-1,0,0">
+                                                    <Button.Content>
+                                                        <Grid Background="#00FFFFFF">
+                                                            <Grid.Children>
+                                                                <TextBlock
+                                                                    TextAlignment="Center"
+                                                                    FontFamily="Segoe UI"
+                                                                    FontWeight="Normal"
+                                                                    FontSize="11"
+                                                                    Foreground="{StaticResource YandexBlueBrush}" />
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Grid.Children>
+                                        </Grid>
+                                        <Grid x:Name="WideFooterGrid" Background="#00FFFFFF" Height="200" Visibility="Collapsed" Margin="16,32,16,16">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="79" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Image
+                                                    Column="0"
+                                                    Source="/Assets/Payment/lock.png"
+                                                    Width="64"
+                                                    Height="64"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Top" />
+                                                <Grid Column="1">
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="Auto" />
+                                                        <RowDefinition Height="Auto" />
+                                                        <RowDefinition Height="Auto" />
+                                                    </Grid.RowDefinitions>
+                                                    <Grid.Children>
+                                                        <TextBlock
+                                                            Row="0"
+                                                            TextWrapping="Wrap"
+                                                            FontFamily="Segoe UI"
+                                                            FontWeight="Normal"
+                                                            FontSize="11"
+                                                            Foreground="#FF9E9E9E"
+                                                            LineHeight="13"
+                                                            LineStackingStrategy="BlockLineHeight"
+                                                            Width="200"
+                                                            HorizontalAlignment="Left"
+                                                            VerticalAlignment="Top"
+                                                            Margin="0,2,0,0" />
+                                                        <TextBlock
+                                                            Row="1"
+                                                            TextWrapping="Wrap"
+                                                            FontFamily="Segoe UI"
+                                                            FontWeight="Normal"
+                                                            FontSize="11"
+                                                            Foreground="#FF9E9E9E"
+                                                            LineHeight="13"
+                                                            LineStackingStrategy="BlockLineHeight"
+                                                            Width="200"
+                                                            HorizontalAlignment="Left"
+                                                            VerticalAlignment="Top"
+                                                            Margin="0,14,0,0" />
+                                                        <Button Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,-1,0,0">
+                                                            <Button.Content>
+                                                                <Grid Background="#00FFFFFF">
+                                                                    <Grid.Children>
+                                                                        <TextBlock FontFamily="Segoe UI" FontWeight="Normal" FontSize="11" Foreground="{StaticResource YandexBlueBrush}" />
+                                                                    </Grid.Children>
+                                                                </Grid>
+                                                            </Button.Content>
+                                                        </Button>
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Grid.Children>
+                                </Grid>
+                            </ListView.Footer>
+                        </ListView>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </SelectCreditCardPageBase.Content>
+</SelectCreditCardPageBase>

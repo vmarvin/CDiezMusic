@@ -1,0 +1,5597 @@
+{
+ "invocationInfo": {
+  "req-id": "1798364151948760-5541063376808719656",
+  "hostname": "hostname",
+  "exec-duration-millis": 27
+ },
+ "result": {
+  "chartType": "albums",
+  "typeForFrom": "chart",
+  "title": "Топ-100 альбомов года",
+  "description": "Альбомы, популярные на Яндекс.Музыке в 2020 году",
+  "chartPositions": [
+   {
+    "album": {
+     "id": 9823163,
+     "title": "7 (Part 2)",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-02-07T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2390047/c8af4302.a.9823163-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2390047/c8af4302.a.9823163-1/%%",
+     "genre": "ruspop",
+     "trackCount": 7,
+     "likesCount": 46175,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 666984,
+       "name": "ARTIK & ASTI",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20189877/91c817e2.p.666984/%%",
+        "prefix": "91c817e2.p.666984/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 11660,
+       "name": "Self Made"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      62352387,
+      62352384
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 1,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 7737767,
+     "title": "Список твоих мыслей",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-06-21T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16616584/9fe2e9fd.a.7737767-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16616584/9fe2e9fd.a.7737767-2/%%",
+     "genre": "ruspop",
+     "trackCount": 9,
+     "likesCount": 40789,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 257461,
+       "name": "JONY",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16496077/e4a7c9d6.p.257461/%%",
+        "prefix": "e4a7c9d6.p.257461/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20031403/ef2fa742.c.166125/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      51298376,
+      45348713
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 2,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 8797258,
+     "title": "Vinyl #1. Deluxe Version",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-09-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/175191/c0166caf.a.8797258-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/175191/c0166caf.a.8797258-1/%%",
+     "genre": "ruspop",
+     "trackCount": 18,
+     "likesCount": 55449,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5007577,
+       "name": "Zivert",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/9837405/427d593a.p.5007577/%%",
+        "prefix": "427d593a.p.5007577/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/21618906/75c76b4c.c.1079617/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 490803,
+       "name": "Первое музыкальное"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      45499814,
+      56920241,
+      56920237
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 3,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 9647864,
+     "title": "ЛЕГЕНДАРНАЯ ПЫЛЬ",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-01-17T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/15406468/0c897710.a.9647864-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/15406468/0c897710.a.9647864-2/%%",
+     "genre": "rusrap",
+     "trackCount": 10,
+     "likesCount": 104595,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5781113,
+       "name": "MORGENSHTERN",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20900757/76737762.p.5781113/%%",
+        "prefix": "76737762.p.5781113/"
+       },
+       "genres": [],
+       "disclaimers": [
+        "foreignAgent:6475b9c41ee7dd46847bed88",
+        "foreignAgent"
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61693501,
+      61693507
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "foreignAgent:6475b9c41ee7dd46847bed88",
+      "foreignAgent",
+      "descriptionText:67370e3fa2594774ebf92682",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 4,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 7102943,
+     "title": "Кредо",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-03-15T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/193823/d56c850b.a.7102943-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/193823/d56c850b.a.7102943-1/%%",
+     "genre": "ruspop",
+     "trackCount": 16,
+     "likesCount": 29707,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6229247,
+       "name": "GAYAZOV$ BROTHER$",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20712233/5177fffb.p.6229247/%%",
+        "prefix": "5177fffb.p.6229247/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17674835/cb914db4.c.959688/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      43618733,
+      49566979,
+      51098277
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 5,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 7190880,
+     "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-03-29T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/99892/0a911a32.a.7190880-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/99892/0a911a32.a.7190880-1/%%",
+     "genre": "indie",
+     "trackCount": 14,
+     "likesCount": 104748,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4353492,
+       "name": "Billie Eilish",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/13529784/000021dc.p.4353492/%%",
+        "prefix": "000021dc.p.4353492/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16334817/1e4dde99.c.112861/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 191259,
+       "name": "Darkroom"
+      },
+      {
+       "id": 2004,
+       "name": "Interscope"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      44043798,
+      51516485,
+      51516492
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 6,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 12705508,
+     "title": "Юность",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-11-05T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/3226792/891346c2.a.12705508-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/3226792/891346c2.a.12705508-1/%%",
+     "genre": "ruspop",
+     "trackCount": 7,
+     "likesCount": 17782,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1554548,
+       "name": "Dabro",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17730916/cee2079a.p.1554548/%%",
+        "prefix": "cee2079a.p.1554548/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20031403/5395fa9d.c.158860/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 851607,
+       "name": "Make It Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      73286223,
+      73286220
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 7,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 11322908,
+     "title": "YAMAKASI",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-07-17T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2358262/410e8a7a.a.11322908-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2358262/410e8a7a.a.11322908-1/%%",
+     "genre": "rusrap",
+     "trackCount": 9,
+     "likesCount": 133111,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6774682,
+       "name": "Miyagi & Andy Panda",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16469857/70903ad0.p.6774682/%%",
+        "prefix": "70903ad0.p.6774682/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17655650/a554a80b.c.965385/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1001411,
+       "name": "Hajime"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      68348390,
+      68348389
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 8,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 7524923,
+     "title": "Rammstein",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-05-17T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/98892/6c5e3a65.a.7524923-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/98892/6c5e3a65.a.7524923-1/%%",
+     "genre": "industrial",
+     "trackCount": 11,
+     "likesCount": 147057,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 13002,
+       "name": "Rammstein",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/192707/179c880a.p.13002/%%",
+        "prefix": "179c880a.p.13002/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 449334,
+       "name": "RAMMSTEIN GBR"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      52295995,
+      51422266,
+      52974547
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 9,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 9945076,
+     "title": "Всем привет!",
+     "metaType": "music",
+     "version": "Deluxe Version",
+     "year": 2020,
+     "releaseDate": "2020-02-21T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2114230/5bfe200a.a.9945076-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2114230/5bfe200a.a.9945076-1/%%",
+     "genre": "ruspop",
+     "trackCount": 16,
+     "likesCount": 22954,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6625670,
+       "name": "Мэвл",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20622967/24efa2fe.p.6625670/%%",
+        "prefix": "24efa2fe.p.6625670/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 2149626,
+       "name": "Legacy Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59930542,
+      62836816,
+      60725745
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 10,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 10327453,
+     "title": "After Hours",
+     "metaType": "music",
+     "version": "Deluxe",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-04-03T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2810397/2392f211.a.10327453-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2810397/2392f211.a.10327453-1/%%",
+     "genre": "rnb",
+     "trackCount": 17,
+     "likesCount": 34664,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 611169,
+       "name": "The Weeknd",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16616584/b39a83e7.p.611169/%%",
+        "prefix": "b39a83e7.p.611169/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17722696/f9af9c98.c.961774/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 449770,
+       "name": "The Weeknd XO"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63883257,
+      62885781,
+      60292250
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 11,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 8412299,
+     "title": "Buster Keaton",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-06-21T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/13449652/29e21008.a.8412299-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/13449652/29e21008.a.8412299-2/%%",
+     "genre": "rusrap",
+     "trackCount": 11,
+     "likesCount": 44595,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4465783,
+       "name": "Miyagi",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/21498071/dbcb02e9.p.4465783/%%",
+        "prefix": "dbcb02e9.p.4465783/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1001411,
+       "name": "Hajime"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      53729475,
+      53729474,
+      53729473
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 12,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 8501194,
+     "title": "The Kids Are Coming",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-08-29T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/192707/68c10d66.a.8501194-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/192707/68c10d66.a.8501194-1/%%",
+     "genre": "pop",
+     "trackCount": 6,
+     "likesCount": 9549,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 7847834,
+       "name": "Tones And I",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/2399641/8e5d1958.p.7847834/%%",
+        "prefix": "8e5d1958.p.7847834/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/747ce7c9.c.159842/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1791433,
+       "name": "Bad Batch"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      56204557,
+      56204194
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 13,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 10377767,
+     "title": "58",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-04-10T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/15682289/a64d3094.a.10377767-5/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/15682289/a64d3094.a.10377767-5/%%",
+     "genre": "ruspop",
+     "trackCount": 7,
+     "likesCount": 37392,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 796797,
+       "name": "ЕГОР КРИД",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17674835/8b5ef24b.p.796797/%%",
+        "prefix": "8b5ef24b.p.796797/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/63d3fe7f.c.967721/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 5556217,
+       "name": "@58 Records"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      64554587,
+      64554586
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 14,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 12546555,
+     "title": "АРТЁМ",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-10-23T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16469857/a6ac20a2.a.12546555-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16469857/a6ac20a2.a.12546555-2/%%",
+     "genre": "rusrap",
+     "trackCount": 5,
+     "likesCount": 43663,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6456325,
+       "name": "SLAVA MARLOW",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/15499524/203d2fd3.p.6456325/%%",
+        "prefix": "203d2fd3.p.6456325/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17655650/b0b49e30.c.957162/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      72055319
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 15,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 9944504,
+     "title": "ЛЮБОЛЬ, Pt. 1",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-02-21T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2114230/27b829e7.a.9944504-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2114230/27b829e7.a.9944504-1/%%",
+     "genre": "ruspop",
+     "trackCount": 12,
+     "likesCount": 15673,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6424360,
+       "name": "ФОГЕЛЬ",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14439424/a545ae5a.p.6424360/%%",
+        "prefix": "a545ae5a.p.6424360/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17696724/97cc8c7f.c.98284/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4749,
+       "name": "ACE Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61163027,
+      61821141,
+      53437042
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 16,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 9716672,
+     "title": "Моя кассета — твой первый диск",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-01-31T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/15018579/7116c873.a.9716672-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/15018579/7116c873.a.9716672-2/%%",
+     "genre": "ruspop",
+     "trackCount": 14,
+     "likesCount": 22634,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6125147,
+       "name": "Тима Белорусских",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14350511/adfa82db.p.6125147/%%",
+        "prefix": "adfa82db.p.6125147/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/b7eae904.c.971460/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1504581,
+       "name": "Kaufman Label"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61926605,
+      61926606,
+      61926607
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 17,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 9425747,
+     "title": "Renovatio",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-12-10T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16154377/6489ace6.a.9425747-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16154377/6489ace6.a.9425747-2/%%",
+     "genre": "electronics",
+     "trackCount": 12,
+     "likesCount": 9963,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4110067,
+       "name": "Intelligency",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/2411511/bbddb692.p.4110067/%%",
+        "prefix": "bbddb692.p.4110067/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60781321,
+      60781304,
+      55561798
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 18,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 9378276,
+     "title": "Кривой эфир",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-12-13T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16616584/c3f59bcb.a.9378276-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16616584/c3f59bcb.a.9378276-3/%%",
+     "genre": "rusrap",
+     "trackCount": 15,
+     "likesCount": 70052,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3426942,
+       "name": "ATL",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/5485872/c9d1a8c1.p.3426942/%%",
+        "prefix": "c9d1a8c1.p.3426942/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20031403/c6f2f263.c.958886/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 525134,
+       "name": "ACIDHOUZE"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60618606,
+      57655736,
+      60618615
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 19,
+     "progress": "same",
+     "shift": 0
+    }
+   },
+   {
+    "album": {
+     "id": 7876884,
+     "title": "Алиби",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-06-28T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/175191/1047aac0.a.7876884-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/175191/1047aac0.a.7876884-1/%%",
+     "genre": "ruspop",
+     "trackCount": 9,
+     "likesCount": 15525,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3304163,
+       "name": "Лёша Свик",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17784780/a5a9e137.p.3304163/%%",
+        "prefix": "a5a9e137.p.3304163/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17730916/dae0bb51.c.112453/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      54559809,
+      54559796
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 20,
+     "progress": "up",
+     "shift": 1
+    }
+   },
+   {
+    "album": {
+     "id": 10121008,
+     "title": "Дисней",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-03-13T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2399641/5b380efc.a.10121008-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2399641/5b380efc.a.10121008-1/%%",
+     "genre": "ruspop",
+     "trackCount": 10,
+     "likesCount": 14566,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4944386,
+       "name": "Mary Gu",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/10139807/76903ea3.p.4944386/%%",
+        "prefix": "76903ea3.p.4944386/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61822350,
+      63544740
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 21,
+     "progress": "up",
+     "shift": 1
+    }
+   },
+   {
+    "album": {
+     "id": 9684249,
+     "title": "2004",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-01-28T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/19999910/fa6a6018.a.9684249-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/19999910/fa6a6018.a.9684249-2/%%",
+     "genre": "rusrap",
+     "trackCount": 24,
+     "likesCount": 90925,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3246342,
+       "name": "Скриптонит",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/12799091/657f8c79.p.3246342/%%",
+        "prefix": "657f8c79.p.3246342/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1532485,
+       "name": "Musica36"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61843244,
+      61843242,
+      61843268
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 22,
+     "progress": "up",
+     "shift": 1
+    }
+   },
+   {
+    "album": {
+     "id": 9200444,
+     "title": "Refresh",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-10-11T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2114230/12982aaf.a.9200444-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2114230/12982aaf.a.9200444-1/%%",
+     "genre": "ruspop",
+     "trackCount": 10,
+     "likesCount": 4738,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 452219,
+       "name": "Мохито",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17730916/c3da4b7d.p.452219/%%",
+        "prefix": "c3da4b7d.p.452219/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17730916/4867338f.c.1056614/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4872025,
+       "name": "Lotus Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59854081,
+      59854085
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 23,
+     "progress": "up",
+     "shift": 1
+    }
+   },
+   {
+    "album": {
+     "id": 8913694,
+     "title": "Я дома",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-10-11T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/15142616/7e3470fd.a.8913694-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/15142616/7e3470fd.a.8913694-2/%%",
+     "genre": "rusrap",
+     "trackCount": 8,
+     "likesCount": 10305,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5885296,
+       "name": "The Limba",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17659805/8095758c.p.5885296/%%",
+        "prefix": "8095758c.p.5885296/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 4872025,
+       "name": "Lotus Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58609142,
+      58609140
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 24,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 11384606,
+     "title": "Музыка для души",
+     "metaType": "music",
+     "version": "Deluxe Version",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-07-13T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2441215/0eb4d445.a.11384606-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2441215/0eb4d445.a.11384606-1/%%",
+     "genre": "ruspop",
+     "trackCount": 15,
+     "likesCount": 9497,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1556385,
+       "name": "HENSY",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20013662/05a7d030.p.1556385/%%",
+        "prefix": "05a7d030.p.1556385/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20372582/f1f0e2e3.c.1077727/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 79026,
+       "name": "Golden Sound"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      66322065,
+      68532016,
+      68532018
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 25,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 9886256,
+     "title": "Всё о любви",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-02-14T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2110367/4cb29cbe.a.9886256-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2110367/4cb29cbe.a.9886256-1/%%",
+     "genre": "ruspop",
+     "trackCount": 11,
+     "likesCount": 16223,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 218107,
+       "name": "Артур Пирожков",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/4384958/c23f5cd7.p.218107/%%",
+        "prefix": "c23f5cd7.p.218107/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/36d7d01c.c.145109/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59115027,
+      62598531,
+      62598530
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 26,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 9194255,
+     "title": "GO BANANAS",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-11-14T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2390047/c3a80b23.a.9194255-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2390047/c3a80b23.a.9194255-1/%%",
+     "genre": "edmgenre",
+     "trackCount": 5,
+     "likesCount": 20728,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1280361,
+       "name": "Little Big",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/13529784/7743a18f.p.1280361/%%",
+        "prefix": "7743a18f.p.1280361/"
+       },
+       "genres": [],
+       "disclaimers": [
+        "foreignAgent:66e2eeb154927a679cf54d6b",
+        "foreignAgent"
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "id": 1908298,
+       "name": "Little Big Family"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59831454
+     ],
+     "disclaimers": [
+      "foreignAgent:66e2eeb154927a679cf54d6b",
+      "foreignAgent",
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:6762966dcc03773377e2b98f",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 27,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 9664464,
+     "title": "Music To Be Murdered By",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-01-17T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2399641/fbd4a563.a.9664464-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2399641/fbd4a563.a.9664464-1/%%",
+     "genre": "foreignrap",
+     "trackCount": 20,
+     "likesCount": 46326,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1053,
+       "name": "Eminem",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14082060/0fbc9e6e.p.1053/%%",
+        "prefix": "0fbc9e6e.p.1053/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16450533/d4dc1950.c.1014928/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 418819,
+       "name": "Shady Records"
+      },
+      {
+       "id": 1080590,
+       "name": "Interscope Records Release;"
+      },
+      {
+       "id": 54899,
+       "name": "Aftermath"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61770750,
+      61770745,
+      61770753
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 28,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 8941672,
+     "title": "UNIVERSE OF THE PAST",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-09-23T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/20164422/46ff516d.a.8941672-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/20164422/46ff516d.a.8941672-2/%%",
+     "genre": "phonkgenre",
+     "trackCount": 10,
+     "likesCount": 22082,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 7465929,
+       "name": "LXST CXNTURY",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/5966316/0ca179c5.p.7465929/%%",
+        "prefix": "0ca179c5.p.7465929/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/19752797/69077f2f.c.1000507/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2071467,
+       "name": "WHY Z MUSIC"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58723120,
+      58723124
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 29,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 8651615,
+     "title": "Пацаны с улиц выбиваются в люди",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-09-18T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/118603/b5dfc1c0.a.8651615-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/118603/b5dfc1c0.a.8651615-1/%%",
+     "genre": "rusrap",
+     "trackCount": 10,
+     "likesCount": 28674,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6103852,
+       "name": "Нурминский",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/8123381/c2896dbb.p.6103852/%%",
+        "prefix": "c2896dbb.p.6103852/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16450533/059683d2.c.138468/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 585753,
+       "name": "Media Land"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      57502029,
+      57502030
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 30,
+     "progress": "up",
+     "shift": 2
+    }
+   },
+   {
+    "album": {
+     "id": 12614048,
+     "title": "Future Nostalgia",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-03-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/10103188/2949eabf.a.12614048-6/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/10103188/2949eabf.a.12614048-6/%%",
+     "genre": "pop",
+     "trackCount": 13,
+     "likesCount": 5180,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3889375,
+       "name": "Dua Lipa",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/10918712/0dfe4834.p.3889375/%%",
+        "prefix": "0dfe4834.p.3889375/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16464214/454d8fca.c.145817/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 717083,
+       "name": "Dua Lipa"
+      },
+      {
+       "id": 1705302,
+       "name": "Warner Records UK"
+      },
+      {
+       "id": 393562,
+       "name": "Warner Music UK"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      64015249,
+      63975737,
+      64015242
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 31,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 11755887,
+     "title": "Небесные розы",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-08-21T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16154377/1d5f555e.a.11755887-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16154377/1d5f555e.a.11755887-2/%%",
+     "genre": "ruspop",
+     "trackCount": 5,
+     "likesCount": 27079,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 257461,
+       "name": "JONY",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16496077/e4a7c9d6.p.257461/%%",
+        "prefix": "e4a7c9d6.p.257461/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20031403/ef2fa742.c.166125/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      69898877
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 32,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9077584,
+     "title": "ВЫХОД В СВЕТ",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-10-29T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2114230/51aa42cc.a.9077584-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2114230/51aa42cc.a.9077584-1/%%",
+     "genre": "rusrap",
+     "trackCount": 13,
+     "likesCount": 19637,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3719594,
+       "name": "Jah Khalib",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/10641165/709f9236.p.3719594/%%",
+        "prefix": "709f9236.p.3719594/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20900757/154f7ae3.c.1085004/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59306074,
+      59094577,
+      59306071
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 33,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 7996133,
+     "title": "Комета",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-07-12T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/99892/418aa55b.a.7996133-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/99892/418aa55b.a.7996133-1/%%",
+     "genre": "dance",
+     "trackCount": 12,
+     "likesCount": 17205,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4027035,
+       "name": "CREAM SODA",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16508792/51a2bb72.p.4027035/%%",
+        "prefix": "51a2bb72.p.4027035/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/19850866/e6011022.c.1001247/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      55042615,
+      54559574,
+      55042607
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 34,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9312233,
+     "title": "Pride",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-06-12T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2266607/0aad40ce.a.9312233-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2266607/0aad40ce.a.9312233-2/%%",
+     "genre": "ruspop",
+     "trackCount": 7,
+     "likesCount": 12322,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5733065,
+       "name": "RASA",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/10918712/8fbe4868.p.5733065/%%",
+        "prefix": "8fbe4868.p.5733065/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20622967/1dd3d1fa.c.1068282/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 123653,
+       "name": "RASA MUSIC"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60339402,
+      60339403
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 35,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 10630019,
+     "title": "Дом, который построил Алик",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-05-04T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/1880735/3c25441e.a.10630019-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/1880735/3c25441e.a.10630019-1/%%",
+     "genre": "rusrap",
+     "trackCount": 7,
+     "likesCount": 43071,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 158454,
+       "name": "GUF",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16485602/766e71ca.p.158454/%%",
+        "prefix": "766e71ca.p.158454/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18172800/625f2d71.c.268414/%%"
+       }
+      },
+      {
+       "id": 2614088,
+       "name": "Murovei",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17649213/53b00116.p.2614088/%%",
+        "prefix": "53b00116.p.2614088/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17681324/7c691efd.c.999570/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      65612651,
+      65612653
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 36,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 8649063,
+     "title": "Hollywood's Bleeding",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-09-06T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/108289/7d2e0616.a.8649063-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/108289/7d2e0616.a.8649063-1/%%",
+     "genre": "rap",
+     "trackCount": 17,
+     "likesCount": 27900,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3454418,
+       "name": "Post Malone",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14183125/bd346471.p.3454418/%%",
+        "prefix": "bd346471.p.3454418/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17740720/ef4a8570.c.1036025/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 448618,
+       "name": "universal music publishing"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      57208248,
+      57491183,
+      44103080
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 37,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 10166367,
+     "title": "Seppuku, Vol. 8",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-03-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2383988/9ec0cdf1.a.10166367-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2383988/9ec0cdf1.a.10166367-1/%%",
+     "genre": "rap",
+     "trackCount": 20,
+     "likesCount": 10101,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5704222,
+       "name": "FREE FLOW FLAVA",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16406615/d85ebf10.p.5704222/%%",
+        "prefix": "d85ebf10.p.5704222/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 4741205,
+       "name": "Hoboshrine"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63734634,
+      63734619,
+      63734629
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 38,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9071314,
+     "title": "Всем нашим",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-11-01T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16508792/e7cbfdcc.a.9071314-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16508792/e7cbfdcc.a.9071314-2/%%",
+     "genre": "ruspop",
+     "trackCount": 8,
+     "likesCount": 11501,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3976197,
+       "name": "#2Маши",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/163479/1bf8198b.p.3976197/%%",
+        "prefix": "1bf8198b.p.3976197/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/4cd970ea.c.993498/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 490803,
+       "name": "Первое музыкальное"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59278287,
+      59278291
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 39,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 10882562,
+     "title": "OLD BLOOD",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-05-29T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2397565/a81cdd12.a.10882562-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2397565/a81cdd12.a.10882562-1/%%",
+     "genre": "rusrap",
+     "trackCount": 12,
+     "likesCount": 86647,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4480055,
+       "name": "Boulevard Depo",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/18172800/a50711f1.p.4480055/%%",
+        "prefix": "a50711f1.p.4480055/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17699177/42b99346.c.1045305/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      66242790,
+      66649153,
+      66649155
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 40,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 11184650,
+     "title": "Калейдоскоп",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-07-10T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16450533/a7c8a0e5.a.11184650-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16450533/a7c8a0e5.a.11184650-2/%%",
+     "genre": "ruspop",
+     "trackCount": 10,
+     "likesCount": 5090,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6207325,
+       "name": "Gafur",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/15499524/430b52f5.p.6207325/%%",
+        "prefix": "430b52f5.p.6207325/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17784780/51517a75.c.971757/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 3364491,
+       "name": "Atlantic Records Russia (Distribution)"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      67854203,
+      61913390
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 41,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 10871209,
+     "title": "LUX",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-06-26T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2359742/47c2d994.a.10871209-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2359742/47c2d994.a.10871209-1/%%",
+     "genre": "dance",
+     "trackCount": 8,
+     "likesCount": 6064,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 7092474,
+       "name": "FILV",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14082060/287e2d64.p.7092474/%%",
+        "prefix": "287e2d64.p.7092474/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16485602/85137c19.c.105497/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 21205,
+       "name": "Effective Records"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      53694971,
+      57104680
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 42,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 7751733,
+     "title": "ФЕЛЛА",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-06-14T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/95061/028cd3a8.a.7751733-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/95061/028cd3a8.a.7751733-1/%%",
+     "genre": "local-indie",
+     "trackCount": 8,
+     "likesCount": 12962,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3706671,
+       "name": "RSAC",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/12799091/fcc4d5d6.p.3706671/%%",
+        "prefix": "fcc4d5d6.p.3706671/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17681324/3074fecd.c.990046/%%"
+       }
+      },
+      {
+       "id": 7532997,
+       "name": "ELLA",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/2808981/fded8bbd.p.7532997/%%",
+        "prefix": "fded8bbd.p.7532997/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/ec39a33c.c.131672/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2977109,
+       "name": "We are communa"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      53996800,
+      53996716
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 43,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9317835,
+     "title": "Об изъяне понятно",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-12-04T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/14651289/3df3f5b1.a.9317835-4/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/14651289/3df3f5b1.a.9317835-4/%%",
+     "genre": "rusrap",
+     "trackCount": 13,
+     "likesCount": 30281,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 41126,
+       "name": "Каста",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/2114230/b45489db.p.41126/%%",
+        "prefix": "b45489db.p.41126/"
+       },
+       "genres": [],
+       "disclaimers": [
+        "foreignAgent:66e2eeb154927a679cf54d6b",
+        "foreignAgent"
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "id": 2800756,
+       "name": "KASTA"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60364505,
+      60364445,
+      60364483
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "foreignAgent:66e2eeb154927a679cf54d6b",
+      "foreignAgent",
+      "descriptionText:6762966dcc03773377e2b98f",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 44,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9348322,
+     "title": "Мои дети не будут скучать",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-12-05T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16406615/7c98ae99.a.9348322-4/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16406615/7c98ae99.a.9348322-4/%%",
+     "genre": "rusrap",
+     "trackCount": 8,
+     "likesCount": 40642,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 762002,
+       "name": "Anacondaz",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/15042045/02206d80.p.762002/%%",
+        "prefix": "02206d80.p.762002/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/21498071/96bebc33.c.1063839/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1974135,
+       "name": "Anacondaz"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60484265,
+      60484269
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 45,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9936310,
+     "title": "Кино без сигарет",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-02-20T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/10874616/c67be14b.a.9936310-5/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/10874616/c67be14b.a.9936310-5/%%",
+     "genre": "rusrap",
+     "trackCount": 20,
+     "likesCount": 41678,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5489695,
+       "name": "104",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/10210263/0ecbf8f2.p.5489695/%%",
+        "prefix": "0ecbf8f2.p.5489695/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16496077/9bdf48d7.c.996136/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4736392,
+       "name": "Topspot"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      62804782,
+      62804776,
+      62804790
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 46,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9216607,
+     "title": "F & M",
+     "metaType": "music",
+     "version": "Deluxe",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-11-22T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2390047/89571451.a.9216607-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2390047/89571451.a.9216607-1/%%",
+     "genre": "industrial",
+     "trackCount": 13,
+     "likesCount": 25621,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3762356,
+       "name": "Lindemann",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/4468850/a6ef21be.p.3762356/%%",
+        "prefix": "a6ef21be.p.3762356/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20013662/ca1509bc.c.967763/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1426097,
+       "name": "Lindemann"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      57686181,
+      59918328,
+      59918335
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 47,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 9454617,
+     "title": "SOLD OUT",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-12-14T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/21694580/00ced480.a.9454617-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/21694580/00ced480.a.9454617-1/%%",
+     "genre": "ruspop",
+     "trackCount": 9,
+     "likesCount": 15097,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 404281,
+       "name": "LOBODA",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14350511/6555bde9.p.404281/%%",
+        "prefix": "6555bde9.p.404281/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/d6dbb617.c.968573/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4681441,
+       "name": "Koala Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60907941,
+      60450775
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 48,
+     "progress": "up",
+     "shift": 3
+    }
+   },
+   {
+    "album": {
+     "id": 8647733,
+     "title": "Без меня. Трибьют Егора Летова",
+     "type": "compilation",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-09-10T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/97284/5360a3e0.a.8647733-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/97284/5360a3e0.a.8647733-1/%%",
+     "genre": "rusrock",
+     "trackCount": 27,
+     "likesCount": 51468,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 171,
+       "name": "сборник",
+       "various": true,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/5457712/7bb2a265.a.18731878-1/%%",
+        "prefix": "7bb2a265.a.18731878-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 2977109,
+       "name": "We are communa"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      57482829,
+      57482805,
+      57482823
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 49,
+     "progress": "up",
+     "shift": 4
+    }
+   },
+   {
+    "album": {
+     "id": 8402914,
+     "title": "Karmageddon",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-08-15T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/20712233/ed9c6b78.a.8402914-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/20712233/ed9c6b78.a.8402914-1/%%",
+     "genre": "rusrap",
+     "trackCount": 6,
+     "likesCount": 66946,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3879764,
+       "name": "kizaru",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17722696/bf0f2bf4.p.3879764/%%",
+        "prefix": "bf0f2bf4.p.3879764/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/59321f8e.c.970775/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 714665,
+       "name": "Haunted Family"
+      },
+      {
+       "id": 4681441,
+       "name": "Koala Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      56633041,
+      56633034
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 50,
+     "progress": "up",
+     "shift": 4
+    }
+   },
+   {
+    "album": {
+     "id": 10723107,
+     "title": "До мурашек",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-05-15T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2811629/bec9f3ac.a.10723107-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2811629/bec9f3ac.a.10723107-1/%%",
+     "genre": "rusrap",
+     "trackCount": 11,
+     "likesCount": 8924,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 7483807,
+       "name": "Tanir & Tyomcha",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/4076749/935ab757.p.7483807/%%",
+        "prefix": "935ab757.p.7483807/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17696724/97210db7.c.104576/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 794447,
+       "name": "Da Gudda"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      65190037,
+      65967287,
+      56671420
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 51,
+     "progress": "up",
+     "shift": 4
+    }
+   },
+   {
+    "album": {
+     "id": 9928325,
+     "title": "PAYCHECK",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-02-18T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16464214/2559f7c2.a.9928325-4/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16464214/2559f7c2.a.9928325-4/%%",
+     "genre": "punk",
+     "trackCount": 6,
+     "likesCount": 76156,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4952161,
+       "name": "Пошлая Молли",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14299670/141fe9ac.p.4952161/%%",
+        "prefix": "141fe9ac.p.4952161/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16450533/45ab2e13.c.1026389/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2954761,
+       "name": "DROPBLED"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61028147,
+      62774311
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 52,
+     "progress": "up",
+     "shift": 4
+    }
+   },
+   {
+    "album": {
+     "id": 8570211,
+     "title": "Магазин игрушек для взрослых",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-09-13T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/20608190/7977aab7.a.8570211-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/20608190/7977aab7.a.8570211-2/%%",
+     "genre": "punk",
+     "trackCount": 5,
+     "likesCount": 29154,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6502292,
+       "name": "кис-кис",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14854709/b888821a.p.6502292/%%",
+        "prefix": "b888821a.p.6502292/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17655650/e989ea19.c.994831/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4878516,
+       "name": "Booking RM"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      57185714
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 53,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 10094230,
+     "title": "Лабиринты",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-03-10T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16154377/48a5a2d8.a.10094230-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16154377/48a5a2d8.a.10094230-2/%%",
+     "genre": "rusrap",
+     "trackCount": 6,
+     "likesCount": 4169,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4764396,
+       "name": "ЗОМБ",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14304155/8bbd3186.p.4764396/%%",
+        "prefix": "8bbd3186.p.4764396/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20031403/fe71dc5c.c.970548/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63437538,
+      57140334
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 54,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 8958861,
+     "title": "В сердце",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-10-18T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/97284/61040537.a.8958861-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/97284/61040537.a.8958861-1/%%",
+     "genre": "ruspop",
+     "trackCount": 12,
+     "likesCount": 13706,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6467364,
+       "name": "NЮ",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20031403/bac09339.p.6467364/%%",
+        "prefix": "bac09339.p.6467364/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/e1ee686e.c.993828/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 35880,
+       "name": "Союз Мьюзик"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      55049473,
+      58801033,
+      58801035
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 55,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 9071751,
+     "title": "King Kong",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-11-14T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/1880735/794f0932.a.9071751-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/1880735/794f0932.a.9071751-1/%%",
+     "genre": "rusrap",
+     "trackCount": 8,
+     "likesCount": 23507,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 241945,
+       "name": "Andy Panda",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16616584/63d0958c.p.241945/%%",
+        "prefix": "63d0958c.p.241945/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17655650/e0a4222a.c.157890/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1001411,
+       "name": "Hajime"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59279952,
+      59279955
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 56,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 8470316,
+     "title": "Я не боюсь",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-08-23T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/95061/fbfa8b30.a.8470316-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/95061/fbfa8b30.a.8470316-1/%%",
+     "genre": "ruspop",
+     "trackCount": 8,
+     "likesCount": 16558,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 117334,
+       "name": "Сергей Лазарев",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17730916/209720f2.p.117334/%%",
+        "prefix": "209720f2.p.117334/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/8b504f1b.c.958901/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4681441,
+       "name": "Koala Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      56895602,
+      54873482
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 57,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 9140760,
+     "title": "313",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-11-19T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16154377/7b21b06d.a.9140760-4/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16154377/7b21b06d.a.9140760-4/%%",
+     "genre": "ruspop",
+     "trackCount": 8,
+     "likesCount": 5405,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5570457,
+       "name": "Бабек Мамедрзаев",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17659805/963eed00.p.5570457/%%",
+        "prefix": "963eed00.p.5570457/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18172800/0a297bc5.c.1036398/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4929388,
+       "name": "Lotus Musiс"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59580271,
+      52326283
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 58,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 10010830,
+     "title": "X",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-02-28T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2399641/9758b95e.a.10010830-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2399641/9758b95e.a.10010830-1/%%",
+     "genre": "ruspop",
+     "trackCount": 11,
+     "likesCount": 1165,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 552871,
+       "name": "TamerlanAlena",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/2427101/83246061.p.552871/%%",
+        "prefix": "83246061.p.552871/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 3382043,
+       "name": "TamerlanAlena"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      53028249,
+      63110058,
+      41112828
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 59,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 12161688,
+     "title": "Heaven & Hell",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-09-18T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/3226792/65c496ca.a.12161688-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/3226792/65c496ca.a.12161688-1/%%",
+     "genre": "pop",
+     "trackCount": 15,
+     "likesCount": 3178,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5821649,
+       "name": "Ava Max",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/5412783/46b6c6da.p.5821649/%%",
+        "prefix": "46b6c6da.p.5821649/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16406615/2fc250f9.c.962119/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 31588,
+       "name": "Atlantic Recording Corporation"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      42668664,
+      60718283,
+      63503569
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 60,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 8989931,
+     "title": "Samskara",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-11-01T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2441215/6c1a272a.a.8989931-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2441215/6c1a272a.a.8989931-3/%%",
+     "genre": "ruspop",
+     "trackCount": 28,
+     "likesCount": 5256,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3447668,
+       "name": "Burito",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17740720/d700bd73.p.3447668/%%",
+        "prefix": "d700bd73.p.3447668/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/a16baf3f.c.964051/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 15269,
+       "name": "Velvet Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58918823,
+      58918830,
+      58918845
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 61,
+     "progress": "up",
+     "shift": 5
+    }
+   },
+   {
+    "album": {
+     "id": 10120996,
+     "title": "Thrill Seeker",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-03-13T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2110367/e7a41a53.a.10120996-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2110367/e7a41a53.a.10120996-1/%%",
+     "genre": "alternative",
+     "trackCount": 7,
+     "likesCount": 6724,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 2525773,
+       "name": "Sub Urban",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/2399641/ad6a3e12.p.2525773/%%",
+        "prefix": "ad6a3e12.p.2525773/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 159,
+       "name": "Warner Music Records"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63544664,
+      63544667
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 62,
+     "progress": "up",
+     "shift": 6
+    }
+   },
+   {
+    "album": {
+     "id": 10167749,
+     "title": "Правило",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-03-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/14270105/fb64bea9.a.10167749-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/14270105/fb64bea9.a.10167749-3/%%",
+     "genre": "rusrap",
+     "trackCount": 13,
+     "likesCount": 68577,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4443004,
+       "name": "PHARAOH",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20855185/76e52321.p.4443004/%%",
+        "prefix": "76e52321.p.4443004/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/21694580/4df16d12.c.1087986/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 836936,
+       "name": "Dead Dynasty"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63740136,
+      63740184,
+      63740151
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 63,
+     "progress": "up",
+     "shift": 6
+    }
+   },
+   {
+    "album": {
+     "id": 8888296,
+     "title": "Безлимитная любовь",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-10-11T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16450533/251e4a34.a.8888296-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16450533/251e4a34.a.8888296-3/%%",
+     "genre": "ruspop",
+     "trackCount": 9,
+     "likesCount": 6103,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4664209,
+       "name": "Люся Чеботина",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14369544/1e63fa1a.p.4664209/%%",
+        "prefix": "1e63fa1a.p.4664209/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/73276bd5.c.139642/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58515246,
+      57221365
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 64,
+     "progress": "up",
+     "shift": 6
+    }
+   },
+   {
+    "album": {
+     "id": 8987902,
+     "title": "I'MPULS",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-10-22T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/5457712/7a1374d2.a.8987902-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/5457712/7a1374d2.a.8987902-2/%%",
+     "genre": "rusrock",
+     "trackCount": 11,
+     "likesCount": 12268,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 907548,
+       "name": "МАЧЕТЕ",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/32236/41f132a0.p.907548/%%",
+        "prefix": "41f132a0.p.907548/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1526705,
+       "name": "Ярослав Малый"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58910406,
+      58910404,
+      58910396
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 65,
+     "progress": "up",
+     "shift": 7
+    }
+   },
+   {
+    "album": {
+     "id": 10502584,
+     "title": "Круг Ветров",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-04-24T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2399641/46254d60.a.10502584-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2399641/46254d60.a.10502584-1/%%",
+     "genre": "rusrap",
+     "trackCount": 12,
+     "likesCount": 42772,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4463891,
+       "name": "Mnogoznaal",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14715139/d0d10563.p.4463891/%%",
+        "prefix": "d0d10563.p.4463891/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1042212,
+       "name": "Mnogoznaal"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      65057125,
+      65057129,
+      65057131
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 66,
+     "progress": "up",
+     "shift": 7
+    }
+   },
+   {
+    "album": {
+     "id": 10385090,
+     "title": "До свидания",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-04-24T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/3318009/397a0864.a.10385090-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/3318009/397a0864.a.10385090-1/%%",
+     "genre": "local-indie",
+     "trackCount": 12,
+     "likesCount": 29214,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3753800,
+       "name": "IC3PEAK",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16464214/4ac997da.p.3753800/%%",
+        "prefix": "4ac997da.p.3753800/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      64582553,
+      64582561,
+      64546356
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 67,
+     "progress": "up",
+     "shift": 7
+    }
+   },
+   {
+    "album": {
+     "id": 9978045,
+     "title": "MAP OF THE SOUL : 7",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-02-21T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2114230/46974397.a.9978045-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2114230/46974397.a.9978045-1/%%",
+     "genre": "kpop",
+     "trackCount": 20,
+     "likesCount": 45180,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3942411,
+       "name": "BTS",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/19752797/84213040.p.3942411/%%",
+        "prefix": "84213040.p.3942411/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 3027810,
+       "name": "BIGHIT"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      52051273,
+      61773975,
+      62973371
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 68,
+     "progress": "up",
+     "shift": 7
+    }
+   },
+   {
+    "album": {
+     "id": 7284080,
+     "title": "The Great War",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-07-19T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/99892/d255c320.a.7284080-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/99892/d255c320.a.7284080-1/%%",
+     "genre": "epicmetal",
+     "trackCount": 11,
+     "likesCount": 21535,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 344742,
+       "name": "Sabaton",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/4387391/c24ab66f.p.344742/%%",
+        "prefix": "c24ab66f.p.344742/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 446921,
+       "name": "Nuclear Blast"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      51968505,
+      51968508,
+      51968510
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 69,
+     "progress": "up",
+     "shift": 8
+    }
+   },
+   {
+    "album": {
+     "id": 8927205,
+     "title": "За мечтой",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-10-10T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2266607/e88fc1fa.a.8927205-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2266607/e88fc1fa.a.8927205-1/%%",
+     "genre": "ruspop",
+     "trackCount": 10,
+     "likesCount": 5434,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 64248,
+       "name": "Ани Лорак",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16496077/d409230f.p.64248/%%",
+        "prefix": "d409230f.p.64248/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17699177/bdb82f09.c.987851/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1034713,
+       "name": "Warner Music Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58268954,
+      44034503
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 70,
+     "progress": "up",
+     "shift": 8
+    }
+   },
+   {
+    "album": {
+     "id": 10193367,
+     "title": "Три",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-03-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/5853241/9b993f52.a.10193367-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/5853241/9b993f52.a.10193367-2/%%",
+     "genre": "rusrap",
+     "trackCount": 15,
+     "likesCount": 19031,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 5608856,
+       "name": "MATRANG",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20837190/84ff2aa8.p.5608856/%%",
+        "prefix": "84ff2aa8.p.5608856/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 1719345,
+       "name": "MATRANG"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63851546,
+      63851542,
+      63851541
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 71,
+     "progress": "up",
+     "shift": 9
+    }
+   },
+   {
+    "album": {
+     "id": 11262838,
+     "title": "O2. Deluxe",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-07-08T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2442093/96663c76.a.11262838-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2442093/96663c76.a.11262838-1/%%",
+     "genre": "rusrock",
+     "trackCount": 27,
+     "likesCount": 15988,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 218071,
+       "name": "Ночные Снайперы",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14439424/d60a7613.p.218071/%%",
+        "prefix": "d60a7613.p.218071/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/19999910/197323b9.c.961883/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1201638,
+       "name": "Диана Арбенина"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      68119545,
+      59735856,
+      68119552
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 72,
+     "progress": "up",
+     "shift": 9
+    }
+   },
+   {
+    "album": {
+     "id": 9005323,
+     "title": "Get To Know",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-09-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/97284/a8a65c10.a.9005323-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/97284/a8a65c10.a.9005323-1/%%",
+     "genre": "pop",
+     "trackCount": 11,
+     "likesCount": 625,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1586891,
+       "name": "Becky Hill",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/13911897/f8d35f01.p.1586891/%%",
+        "prefix": "f8d35f01.p.1586891/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/15682289/0c2b37ef.c.971701/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1261733,
+       "name": "Eko Records Release;"
+      },
+      {
+       "id": 1076010,
+       "name": "A Polydor"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      41507002,
+      14653019,
+      17995468
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 73,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 10318315,
+     "title": "Больше не полетаем",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-04-07T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2806365/33c15c1c.a.10318315-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2806365/33c15c1c.a.10318315-1/%%",
+     "genre": "ruspop",
+     "trackCount": 5,
+     "likesCount": 11688,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6467364,
+       "name": "NЮ",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20031403/bac09339.p.6467364/%%",
+        "prefix": "bac09339.p.6467364/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/e1ee686e.c.993828/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 35880,
+       "name": "Союз Мьюзик"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      64323872
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 74,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 9285263,
+     "title": "Девочка моя",
+     "metaType": "music",
+     "year": 2019,
+     "releaseDate": "2019-12-11T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16450533/6e0ff6f0.a.9285263-4/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16450533/6e0ff6f0.a.9285263-4/%%",
+     "genre": "rusestrada",
+     "trackCount": 13,
+     "likesCount": 6424,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 691572,
+       "name": "EMIN",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/21049049/927cba40.p.691572/%%",
+        "prefix": "927cba40.p.691572/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/19752797/d21f9aaa.c.959989/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 4872025,
+       "name": "Lotus Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      58905411,
+      53265165,
+      60221401
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 75,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 10385055,
+     "title": "Rare",
+     "metaType": "music",
+     "version": "Deluxe",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-04-09T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/3318009/e4f5729b.a.10385055-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/3318009/e4f5729b.a.10385055-1/%%",
+     "genre": "pop",
+     "trackCount": 17,
+     "likesCount": 12977,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 110143,
+       "name": "Selena Gomez",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/13449652/b88186d5.p.110143/%%",
+        "prefix": "b88186d5.p.110143/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16406615/0c571357.c.969443/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2004,
+       "name": "Interscope"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      59203504,
+      64582416,
+      61536208
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 76,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 12298441,
+     "title": "Декоративно-прикладное искусство",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-10-02T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2808981/a8ebc303.a.12298441-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2808981/a8ebc303.a.12298441-1/%%",
+     "genre": "local-indie",
+     "trackCount": 11,
+     "likesCount": 54772,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4623000,
+       "name": "Монеточка",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17696724/e602fc42.p.4623000/%%",
+        "prefix": "e602fc42.p.4623000/"
+       },
+       "genres": [],
+       "disclaimers": [
+        "foreignAgent:6475b9c41ee7dd46847bed88",
+        "foreignAgent"
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "id": 585749,
+       "name": "М2"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      71882286,
+      71882287,
+      71882294
+     ],
+     "disclaimers": [
+      "foreignAgent:6475b9c41ee7dd46847bed88",
+      "foreignAgent",
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370e3fa2594774ebf92682",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 77,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 9724792,
+     "title": "Окна",
+     "metaType": "music",
+     "year": 2020,
+     "releaseDate": "2020-02-28T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2358262/d14ce749.a.9724792-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2358262/d14ce749.a.9724792-1/%%",
+     "genre": "ruspop",
+     "trackCount": 12,
+     "likesCount": 5294,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6179198,
+       "name": "Иван Рейс",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20164422/d7b3fad9.p.6179198/%%",
+        "prefix": "d7b3fad9.p.6179198/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/1edf198a.c.107814/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1660037,
+       "name": "Иван Рейс"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61983993,
+      61983992,
+      61983995
+     ],
+     "disclaimers": [],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 78,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 12044614,
+     "title": "One More City",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-09-18T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16334817/3060183d.a.12044614-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16334817/3060183d.a.12044614-2/%%",
+     "genre": "rusrap",
+     "trackCount": 15,
+     "likesCount": 74794,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3313381,
+       "name": "ЛСП",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/5375761/ab269aae.p.3313381/%%",
+        "prefix": "ab269aae.p.3313381/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17740720/92c6400f.c.960456/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2988970,
+       "name": "Atlantic Records Russia"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      70975550,
+      70975548,
+      60968632
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 79,
+     "progress": "up",
+     "shift": 10
+    }
+   },
+   {
+    "album": {
+     "id": 10229207,
+     "title": "ПРОСТЫМ",
+     "metaType": "music",
+     "version": "Deluxe Version",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-03-26T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2811629/1ec13756.a.10229207-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2811629/1ec13756.a.10229207-1/%%",
+     "genre": "ruspop",
+     "trackCount": 12,
+     "likesCount": 9888,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4944372,
+       "name": "NILETTO",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20164422/cb25beff.p.4944372/%%",
+        "prefix": "cb25beff.p.4944372/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17696724/1df08036.c.149165/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2327567,
+       "name": "Zion Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63987874,
+      63987878,
+      63987884
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 80,
+     "progress": "up",
+     "shift": 11
+    }
+   },
+   {
+    "album": {
+     "id": 9992257,
+     "title": "Sayonara Boy Oраl",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-02-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/14854709/b2dc7de6.a.9992257-5/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/14854709/b2dc7de6.a.9992257-5/%%",
+     "genre": "rusrap",
+     "trackCount": 13,
+     "likesCount": 16971,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3185166,
+       "name": "Элджей",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14728505/a8258ec2.p.3185166/%%",
+        "prefix": "a8258ec2.p.3185166/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17699177/393cb328.c.1029354/%%"
+       }
+      }
+     ],
+     "labels": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63027206,
+      62749456,
+      62485892
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 81,
+     "progress": "up",
+     "shift": 11
+    }
+   },
+   {
+    "album": {
+     "id": 9289510,
+     "title": "На кухне",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-01-24T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/17784780/9fbcf25f.a.9289510-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/17784780/9fbcf25f.a.9289510-3/%%",
+     "genre": "ruspop",
+     "trackCount": 9,
+     "likesCount": 7588,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 622784,
+       "name": "Elvira T",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17681324/d9afd768.p.622784/%%",
+        "prefix": "d9afd768.p.622784/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/19752797/57c0aef7.c.974384/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1761131,
+       "name": "Elvira T"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60237623,
+      60237620
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 82,
+     "progress": "up",
+     "shift": 11
+    }
+   },
+   {
+    "album": {
+     "id": 9532211,
+     "title": "SAY NO MO",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-12-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/19999910/92f56d04.a.9532211-5/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/19999910/92f56d04.a.9532211-5/%%",
+     "genre": "rusrap",
+     "trackCount": 3,
+     "likesCount": 33995,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3879764,
+       "name": "kizaru",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17722696/bf0f2bf4.p.3879764/%%",
+        "prefix": "bf0f2bf4.p.3879764/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/18132539/59321f8e.c.970775/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 714665,
+       "name": "Haunted Family"
+      },
+      {
+       "id": 4681441,
+       "name": "Koala Music"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      61221107
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 83,
+     "progress": "up",
+     "shift": 11
+    }
+   },
+   {
+    "album": {
+     "id": 9245216,
+     "title": "Одиночная психическая атака",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-11-22T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16469857/d54c3e51.a.9245216-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16469857/d54c3e51.a.9245216-3/%%",
+     "genre": "rusrap",
+     "trackCount": 8,
+     "likesCount": 48630,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 4865954,
+       "name": "GONE.Fludd",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/20189877/3d69c575.p.4865954/%%",
+        "prefix": "3d69c575.p.4865954/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17674835/36c6e04d.c.974230/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 1413103,
+       "name": "GLAM GO GANG!"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      60051509,
+      59633283
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 84,
+     "progress": "up",
+     "shift": 11
+    }
+   },
+   {
+    "album": {
+     "id": 7725196,
+     "title": "Happiness Begins",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2019,
+     "releaseDate": "2019-06-07T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/95061/9de4e33f.a.7725196-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/95061/9de4e33f.a.7725196-1/%%",
+     "genre": "pop",
+     "trackCount": 14,
+     "likesCount": 4063,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1755,
+       "name": "Jonas Brothers",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/15317937/80caed9d.p.1755/%%",
+        "prefix": "80caed9d.p.1755/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 449739,
+       "name": "Jonas Brothers"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      50684592,
+      53854381,
+      53854380
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 85,
+     "progress": "up",
+     "shift": 11
+    }
+   },
+   {
+    "album": {
+     "id": 10884493,
+     "title": "Chromatica",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-05-29T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2789402/2c50cb6c.a.10884493-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2789402/2c50cb6c.a.10884493-1/%%",
+     "genre": "pop",
+     "trackCount": 14,
+     "likesCount": 18381,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 1438,
+       "name": "Lady Gaga",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16508792/851dff5f.p.1438/%%",
+        "prefix": "851dff5f.p.1438/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17674835/c1edc6e3.c.957531/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 2004,
+       "name": "Interscope"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      66654990,
+      66399065,
+      66656519
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 86,
+     "progress": "up",
+     "shift": 13
+    }
+   },
+   {
+    "album": {
+     "id": 12209942,
+     "title": "Хошхоног",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-09-25T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/16469857/e4a51230.a.12209942-4/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/16469857/e4a51230.a.12209942-4/%%",
+     "genre": "rusrap",
+     "trackCount": 16,
+     "likesCount": 54489,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 3095130,
+       "name": "Хаски",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/15134515/864e642f.p.3095130/%%",
+        "prefix": "864e642f.p.3095130/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20189877/b2b70d6f.c.995096/%%"
+       }
+      }
+     ],
+     "labels": [
+      {
+       "id": 958817,
+       "name": "Хаски"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      71575469,
+      71575470,
+      71575466
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 87,
+     "progress": "up",
+     "shift": 13
+    }
+   },
+   {
+    "album": {
+     "id": 10469783,
+     "title": "Старше",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2020,
+     "releaseDate": "2020-05-15T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/3334966/223627e8.a.10469783-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/3334966/223627e8.a.10469783-1/%%",
+     "genre": "rusrap",
+     "trackCount": 8,
+     "likesCount": 6934,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 6914440,
+       "name": "ANIKV",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/16334817/4b573153.p.6914440/%%",
+        "prefix": "4b573153.p.6914440/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "labels": [
+      {
+       "id": 447228,
+       "name": "Gazgolder"
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      64931644,
+      64931643
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false
+    },
+    "chartPosition": {
+     "position": 88,
+     "progress": "new"
+    }
+   }
+  ],
+  "backgroundImageUrl": "avatars.yandex.net/get-music-user-playlist/27701/chart-background-preview-040424/%%",
+  "backgroundVideoUrl": "https://runtime.strm.yandex.ru/videos/vplvcy7wbza25cne77y7/outputs/92da3ac6cf152e1eedc0a381baa32c.mp4",
+  "backgroundVideoId": "vplvcy7wbza25cne77y7"
+ }
+}

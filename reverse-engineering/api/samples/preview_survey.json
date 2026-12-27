@@ -1,0 +1,202 @@
+{
+  "generated_at": "2026-12-27T07:55:16Z",
+  "method": "GET /feed -> take day[0].tracksToPlay[:N] -> GET /tracks/{id}/download-info anonymously",
+  "sampled": 12,
+  "all_items_preview_true": 12,
+  "any_non_preview": false,
+  "rows": [
+    {
+      "trackId": "159811486",
+      "title": "Нас укроет ночь",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "155379339",
+      "title": "Земляк",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "159811487",
+      "title": "Из-за тебя",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "160173138",
+      "title": "Кость— 1",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "160173139",
+      "title": "Большое 2",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "160173140",
+      "title": "и 3",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "159629078",
+      "title": "Что же, что же",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "159629080",
+      "title": "Тополя",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "159629081",
+      "title": "Глупая девчонка",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "159211366",
+      "title": "Респект (Интро)",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "134231851",
+      "title": "Гарик",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    },
+    {
+      "trackId": "134231853",
+      "title": "В Ее Взгляде",
+      "available": true,
+      "availableForPremiumUsers": true,
+      "itemsCount": 1,
+      "preview": [
+        true
+      ],
+      "codec": [
+        "mp3"
+      ],
+      "bitrateInKbps": [
+        128
+      ]
+    }
+  ],
+  "conclusion": "Every anonymous download-info in this sample was a single mp3 128 kbps preview:true item. Anonymous users get ~30 s previews, not full tracks."
+}

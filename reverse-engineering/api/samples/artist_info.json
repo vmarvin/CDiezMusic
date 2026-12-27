@@ -1,0 +1,40 @@
+{
+  "_note": "Bare object (no result envelope).",
+  "data": {
+    "artist": {
+      "id": 640570,
+      "name": "TEST",
+      "cover": {
+        "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+        "color": "#1e1e1e",
+        "derivedColors": {
+          "average": "#1e1e1e",
+          "waveText": "#e0e0e0",
+          "miniPlayer": "#b7b7b7",
+          "accent": "#999999"
+        }
+      }
+    },
+    "likesCount": 45,
+    "stats": {
+      "lastMonthListeners": 39,
+      "lastMonthListenersDelta": 11
+    },
+    "trailer": {
+      "available": true
+    },
+    "covers": [
+      {
+        "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+        "color": "#1e1e1e",
+        "derivedColors": {
+          "average": "#1e1e1e",
+          "waveText": "#e0e0e0",
+          "miniPlayer": "#b7b7b7",
+          "accent": "#999999"
+        }
+      }
+    ],
+    "artistType": "artist"
+  }
+}

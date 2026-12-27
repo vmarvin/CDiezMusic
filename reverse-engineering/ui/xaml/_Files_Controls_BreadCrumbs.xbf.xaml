@@ -1,0 +1,112 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Controls.BreadCrumbs">
+    <UserControl.Content>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.Children>
+                <Button x:Name="HomeCrumbButton"
+                    Style="{StaticResource MyFilesHeadersButtonStyle}"
+                    FontSize="15"
+                    Foreground="{ThemeResource TracksGrayBrush}"
+                    Padding="0"
+                    Margin="0,0,-2,0">
+                    <Button.Command>
+                        <Binding Path="MyFiles.BreadCrumbsClickCommand" Source="{StaticResource Locator}" />
+                    </Button.Command>
+                    <Button.Content>
+                        <TextBlock>
+                            <TextBlock.Inlines>
+                                <Run />
+                                <Verbatim Value=" " />
+                                <Run
+                                    Text=" "
+                                    Foreground="{ThemeResource TracksGrayBrush}"
+                                    FontWeight="Medium"
+                                    FontFamily="Segoe MDL2 Assets"
+                                    FontSize="9" />
+                            </TextBlock.Inlines>
+                        </TextBlock>
+                    </Button.Content>
+                </Button>
+                <ListView VerticalScrollMode="Disabled" HorizontalAlignment="Left" Column="1" VerticalAlignment="Top">
+                    <ListView.Template>
+                        <ControlTemplate TargetType="ListView">
+                            <ControlTemplate.Template>
+                                <Grid x:Name="RootGrid">
+                                    <Grid.Children>
+                                        <ItemsPresenter Padding="10,0,0,0" HorizontalAlignment="Right" />
+                                    </Grid.Children>
+                                </Grid>
+                            </ControlTemplate.Template>
+                        </ControlTemplate>
+                    </ListView.Template>
+                    <ListView.ItemContainerStyle>
+                        <Style TargetType="ListViewItem" BasedOn="{StaticResource ListViewItemStyle}">
+                            <Setter Property="MinWidth" Value="0" />
+                        </Style>
+                    </ListView.ItemContainerStyle>
+                    <ListView.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <ItemsPanelTemplate.Template>
+                                <ItemsStackPanel Orientation="Horizontal" HorizontalAlignment="Right" />
+                            </ItemsPanelTemplate.Template>
+                        </ItemsPanelTemplate>
+                    </ListView.ItemsPanel>
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <DataTemplate.Template>
+                                <Button Style="{StaticResource MyFilesHeadersButtonStyle}" FontSize="15" Foreground="{ThemeResource TracksGrayBrush}">
+                                    <Button.ToolTip>
+                                        <Binding />
+                                    </Button.ToolTip>
+                                    <Button.Command>
+                                        <Binding Path="MyFiles.BreadCrumbsClickCommand" Source="{StaticResource Locator}" />
+                                    </Button.Command>
+                                    <Button.CommandParameter>
+                                        <Binding />
+                                    </Button.CommandParameter>
+                                    <Button.Content>
+                                        <TextBlock>
+                                            <TextBlock.Inlines>
+                                                <Run>
+                                                    <Run.Text>
+                                                        <Binding />
+                                                    </Run.Text>
+                                                </Run>
+                                                <Verbatim Value=" " />
+                                                <Run
+                                                    Text="   "
+                                                    Foreground="{ThemeResource TracksGrayBrush}"
+                                                    FontWeight="Medium"
+                                                    FontFamily="Segoe MDL2 Assets"
+                                                    FontSize="9" />
+                                            </TextBlock.Inlines>
+                                        </TextBlock>
+                                    </Button.Content>
+                                </Button>
+                            </DataTemplate.Template>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <Border Width="12" VerticalAlignment="Stretch" Column="1" HorizontalAlignment="Left">
+                    <Border.Background>
+                        <LinearGradientBrush EndPoint="1,0">
+                            <LinearGradientBrush.GradientStops>
+                                <GradientStop Color="{ThemeResource ApplicationPageBackgroundThemeColor}" />
+                                <GradientStop Offset="1" Color="{ThemeResource ApplicationPageTransparentBackgroundThemeColor}" />
+                            </LinearGradientBrush.GradientStops>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                </Border>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

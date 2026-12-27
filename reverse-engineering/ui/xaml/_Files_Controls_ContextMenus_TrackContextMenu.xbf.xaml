@@ -1,0 +1,517 @@
+﻿<MenuFlyout x:Name="Menu"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Controls.ContextMenus"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:community="using:Microsoft.Toolkit.Uwp.UI.Controls"
+    xmlns:contract8presented="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    x:Class="Y.Music.Controls.ContextMenus.TrackContextMenu"
+    Placement="Bottom">
+    <MenuFlyout.MenuFlyoutPresenterStyle>
+        <Style TargetType="MenuFlyoutPresenter">
+            <Setter Property="Margin" Value="0,0,0,8" />
+            <Setter Property="MinWidth" Value="160" />
+        </Style>
+    </MenuFlyout.MenuFlyoutPresenterStyle>
+    <MenuFlyout.Items>
+        <MenuFlyoutItem x:Name="NarrowTrackHeaderItem" IsTabStop="False">
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="ShowReachItems" Converter="{StaticResource BoolToVisibilityConverter}" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Template>
+                <ControlTemplate TargetType="MenuFlyoutItem">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="LayoutRoot" Height="98" Width="320" Padding="12">
+                            <Grid.DataContext>
+                                <Binding Path="Track" />
+                            </Grid.DataContext>
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="PaddingSizeStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="DefaultPadding" />
+                                        <VisualState x:Name="NarrowPadding">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Padding" TargetName="LayoutRoot">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource MenuFlyoutItemThemePaddingNarrow}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="74" />
+                                <ColumnDefinition Width="14" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <DropShadowPanel
+                                    Height="74"
+                                    RowSpan="3"
+                                    Color="#FF000000"
+                                    ShadowOpacity="0.17"
+                                    BlurRadius="10"
+                                    OffsetY="5">
+                                    <DropShadowPanel.Content>
+                                        <Grid Background="{ThemeResource CoverPlaceholderBackground}">
+                                            <Grid.Children>
+                                                <Viewbox Width="48" Height="48">
+                                                    <Viewbox.Child>
+                                                        <PathIcon
+                                                            Width="24"
+                                                            Height="24"
+                                                            Style="{StaticResource TracksIcon}"
+                                                            Foreground="{StaticResource CoverPlaceholderForeground}"
+                                                            VerticalAlignment="Center"
+                                                            HorizontalAlignment="Center" />
+                                                    </Viewbox.Child>
+                                                </Viewbox>
+                                                <Image Width="74" Height="74">
+                                                    <Image.Source>
+                                                        <Binding Path="CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="100" />
+                                                    </Image.Source>
+                                                </Image>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </DropShadowPanel.Content>
+                                </DropShadowPanel>
+                                <TextBlock
+                                    Column="2"
+                                    Foreground="{ThemeResource MiniPlayerOverflowTrackLabelBrush}"
+                                    FontSize="12"
+                                    LineHeight="20"
+                                    Margin="0,9,0,0"
+                                    CharacterSpacing="1">
+                                    <TextBlock.Text>
+                                        <Binding Path="CommonPlayer.MobileOverflowTrackHeader" Source="{StaticResource Locator}" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock
+                                    Column="2"
+                                    Row="1"
+                                    Margin="0,-6,0,0"
+                                    Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                                    FontSize="16"
+                                    LineHeight="21"
+                                    FontWeight="SemiBold"
+                                    TextWrapping="Wrap"
+                                    MaxLines="2"
+                                    TextTrimming="CharacterEllipsis"
+                                    VerticalAlignment="Bottom">
+                                    <TextBlock.Text>
+                                        <Binding Path="Title" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock
+                                    Column="2"
+                                    Row="2"
+                                    Foreground="#FF777777"
+                                    FontSize="14"
+                                    LineHeight="21"
+                                    Margin="0,0,0,5"
+                                    TextTrimming="CharacterEllipsis">
+                                    <TextBlock.Text>
+                                        <Binding Path="ArtistsString" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </MenuFlyoutItem.Template>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem x:Name="NarrowTrackActionsItem">
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="ShowReachItems" Converter="{StaticResource BoolToVisibilityConverter}" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Template>
+                <ControlTemplate TargetType="MenuFlyoutItem">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="RootGrid" XYFocusKeyboardNavigation="Enabled">
+                            <Grid.DataContext>
+                                <Binding Path="Track" />
+                            </Grid.DataContext>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <Button x:Name="NarrowLikeButton"
+                                    Height="36"
+                                    Margin="12,0,4,8"
+                                    HorizontalAlignment="Stretch"
+                                    Background="{ThemeResource MobileTrackFlyoutButtonBackgroundBrush}"
+                                    Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                    Template="{StaticResource FlyoutActionsButtonTemplate}">
+                                    <Button.Command>
+                                        <Binding Path="Fonoteca.LikeUnlikeTrackCommand" Source="{StaticResource Locator}" />
+                                    </Button.Command>
+                                    <Button.CommandParameter>
+                                        <Binding />
+                                    </Button.CommandParameter>
+                                    <Button.Content>
+                                        <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="24" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    Margin="-6,0,0,0"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center">
+                                                    <PathIcon.Style>
+                                                        <Binding Path="Record" Converter="{StaticResource TrackStatusToLikeIconConverter}" />
+                                                    </PathIcon.Style>
+                                                </PathIcon>
+                                                <TextBlock
+                                                    FontSize="12"
+                                                    Column="1"
+                                                    Margin="0"
+                                                    LineHeight="12"
+                                                    VerticalAlignment="Center"
+                                                    CharacterSpacing="40">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="Arguments.LikeButtonText" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                    </TextBlock.Text>
+                                                </TextBlock>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                                <Button
+                                    Height="36"
+                                    Margin="4,0,12,8"
+                                    HorizontalAlignment="Stretch"
+                                    Column="1"
+                                    Background="{ThemeResource MobileTrackFlyoutButtonBackgroundBrush}"
+                                    Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                    Template="{StaticResource FlyoutActionsButtonTemplate}">
+                                    <Button.Command>
+                                        <Binding Path="Fonoteca.DownloadTrackCommand" Source="{StaticResource Locator}" />
+                                    </Button.Command>
+                                    <Button.CommandParameter>
+                                        <Binding />
+                                    </Button.CommandParameter>
+                                    <Button.Visibility>
+                                        <Binding Path="IsOffline" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                    </Button.Visibility>
+                                    <Button.Content>
+                                        <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="24" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    Margin="-6,0,0,0"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    Style="{StaticResource DownloadIcon}" />
+                                                <TextBlock
+                                                    FontSize="12"
+                                                    Column="1"
+                                                    Margin="0"
+                                                    LineHeight="12"
+                                                    VerticalAlignment="Center"
+                                                    CharacterSpacing="40">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="Arguments.DownloadButtonText" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                    </TextBlock.Text>
+                                                </TextBlock>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                                <GradientProgress
+                                    Height="36"
+                                    Style="{StaticResource FlyoutActionProgressBar}"
+                                    Column="1"
+                                    HorizontalAlignment="Stretch"
+                                    Margin="4,0,12,8">
+                                    <GradientProgress.Visibility>
+                                        <Binding Path="IsDownloading" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </GradientProgress.Visibility>
+                                    <GradientProgress.Value>
+                                        <Binding Path="DownloadProgress" />
+                                    </GradientProgress.Value>
+                                </GradientProgress>
+                                <Button
+                                    Height="36"
+                                    Margin="4,0,12,8"
+                                    HorizontalAlignment="Stretch"
+                                    Column="1"
+                                    Background="{ThemeResource MobileTrackFlyoutButtonBackgroundBrush}"
+                                    IsEnabled="False"
+                                    Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                    Template="{StaticResource FlyoutActionsButtonTemplate}">
+                                    <Button.Visibility>
+                                        <Binding Path="IsOffline" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </Button.Visibility>
+                                    <Button.Content>
+                                        <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="24" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <PathIcon Margin="0" HorizontalAlignment="Center" VerticalAlignment="Center" Style="{StaticResource CheckmarkIcon}" />
+                                                <TextBlock
+                                                    FontSize="12"
+                                                    Column="1"
+                                                    Margin="0"
+                                                    LineHeight="12"
+                                                    VerticalAlignment="Center"
+                                                    CharacterSpacing="40">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="Arguments.DownloadedButtonText" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                    </TextBlock.Text>
+                                                </TextBlock>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </MenuFlyoutItem.Template>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="LikeTrackContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="LikeTrack" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="LikeTrackVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Margin="0,-4,0,0">
+                    <PathIcon.Style>
+                        <Binding Path="Track.Record" Converter="{StaticResource TrackStatusToLikeIconConverter}" />
+                    </PathIcon.Style>
+                </PathIcon>
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem x:Name="DownloadButton" Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="DownloadTrackContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="DownloadTrack" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="IsDownloadButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource DownloadIcon}" Margin="0,-3,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="RemoveTrackFromCacheContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="RemoveTrackFromCache" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="Track.IsOffline" Converter="{StaticResource BoolToVisibilityConverter}" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource RemoveFromCacheIcon}" Margin="0,-3,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem x:Name="TrackRadio">
+            <MenuFlyoutItem.Text>
+                <Binding Path="TrackRadioContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="TrackRadio" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="TrackRadioVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Margin="0,-4,0,0" Style="{StaticResource RadioIcon}" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="AddTrackToPlaylistContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="AddTrackToPlaylist" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource PlusIcon}" Margin="0,-3,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="OpenAlbumContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="OpenAlbum" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="OpenAlbumVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource AlbumsIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="OpenPodcastContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="OpenAlbum" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="OpenPodcastVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource PodcastsIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="OpenArtistContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="SingleArtistVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Command>
+                <Binding Path="OpenArtist" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource ArtistsIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutSubItem x:Name="GoToArtistsMenuItem" Height="44">
+            <MenuFlyoutSubItem.Text>
+                <Binding Path="OpenArtistsContextMenuText" />
+            </MenuFlyoutSubItem.Text>
+            <MenuFlyoutSubItem.Visibility>
+                <Binding Path="ManyArtistMenuVisibility" />
+            </MenuFlyoutSubItem.Visibility>
+            <MenuFlyoutSubItem.Icon>
+                <PathIcon Style="{StaticResource ArtistsIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutSubItem.Icon>
+        </MenuFlyoutSubItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="ShowTrackLyricsContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="ShowTrackLyrics" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="ShowTrackLyricsVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource LyricsIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutSubItem x:Name="ShareMenuItem" Height="44">
+            <MenuFlyoutSubItem.Text>
+                <Binding Path="ShareTrackContextMenuText" />
+            </MenuFlyoutSubItem.Text>
+            <MenuFlyoutSubItem.Visibility>
+                <Binding Path="ShareTrackVisibility" />
+            </MenuFlyoutSubItem.Visibility>
+            <MenuFlyoutSubItem.Icon>
+                <SymbolIcon Symbol="Share" Margin="8,2,-2,0" />
+            </MenuFlyoutSubItem.Icon>
+            <MenuFlyoutSubItem.Items>
+                <MenuFlyoutItem Height="44">
+                    <MenuFlyoutItem.Text>
+                        <Binding Path="CopyLinkContextMenuText" />
+                    </MenuFlyoutItem.Text>
+                    <MenuFlyoutItem.Command>
+                        <Binding Path="CopyLink" />
+                    </MenuFlyoutItem.Command>
+                    <MenuFlyoutItem.Icon>
+                        <SymbolIcon Symbol="Link" Margin="8,0,-2,0" />
+                    </MenuFlyoutItem.Icon>
+                </MenuFlyoutItem>
+                <MenuFlyoutItem Height="44">
+                    <MenuFlyoutItem.Text>
+                        <Binding Path="MoreContextMenuText" />
+                    </MenuFlyoutItem.Text>
+                    <MenuFlyoutItem.Command>
+                        <Binding Path="ShareTrack" />
+                    </MenuFlyoutItem.Command>
+                    <MenuFlyoutItem.Icon>
+                        <SymbolIcon Symbol="Share" Margin="8,2,-2,0" />
+                    </MenuFlyoutItem.Icon>
+                </MenuFlyoutItem>
+            </MenuFlyoutSubItem.Items>
+        </MenuFlyoutSubItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="DislikeTrackContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="DislikeTrack" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="DislikeTrackVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Margin="0,-4,0,0">
+                    <PathIcon.Style>
+                        <Binding Path="Track.Record" Converter="{StaticResource TrackStatusToDislikeIconConverter}" />
+                    </PathIcon.Style>
+                </PathIcon>
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="RemoveTrackFromFonotecaContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="RemoveTrackFromFonoteca" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="RemoveTrackFromFonotecaVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource DeleteIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="DeleteTrackFromPlaylistContextMenuText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="RemoveTrackFromPlaylist" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Visibility>
+                <Binding Path="RemoveTrackFromPlaylistVisibility" />
+            </MenuFlyoutItem.Visibility>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource DeleteIcon}" Margin="0,-2,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+    </MenuFlyout.Items>
+</MenuFlyout>

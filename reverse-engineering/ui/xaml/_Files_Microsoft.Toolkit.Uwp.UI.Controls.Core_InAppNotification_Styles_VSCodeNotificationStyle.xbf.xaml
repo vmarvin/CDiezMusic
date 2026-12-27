@@ -1,0 +1,214 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="using:Microsoft.Toolkit.Uwp.UI.Controls">
+    <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Default">
+            <SolidColorBrush x:Key="SystemControlVSNotificationPointerOverChromeBrush" Color="#FF1177BB" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationGridBackgroundBrush" Color="#FF007ACC" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationForegroundBrush" Color="#FFFFFFFF" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationButtonTextBrush" Color="#FFFFFFFF" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationButtonBorderBrush" Color="#FF0E639C" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationButtonBackgroundBrush" Color="#FF0E639C" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationBackgroundBrush" Color="#FF333333" />
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="HighContrast">
+            <SolidColorBrush x:Key="SystemControlVSNotificationPointerOverChromeBrush" Color="{ThemeResource SystemColorHighlightColor}" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationGridBackgroundBrush" Color="{ThemeResource SystemColorWindowColor}" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationForegroundBrush" Color="{ThemeResource SystemColorWindowTextColor}" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationButtonTextBrush" Color="{ThemeResource SystemColorButtonTextColor}" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationButtonBorderBrush" Color="{ThemeResource SystemColorButtonTextColor}" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationButtonBackgroundBrush" Color="{ThemeResource SystemColorWindowColor}" />
+            <SolidColorBrush x:Key="SystemControlVSNotificationBackgroundBrush" Color="{ThemeResource SystemColorWindowColor}" />
+        </ResourceDictionary>
+    </ResourceDictionary.ThemeDictionaries>
+    <Style x:Key="VisualStudioCodeNotificationButtonStyle" TargetType="ButtonBase">
+        <Setter Property="Background" Value="{ThemeResource SystemControlVSNotificationButtonBackgroundBrush}" />
+        <Setter Property="Foreground" Value="{ThemeResource SystemControlVSNotificationButtonTextBrush}" />
+        <Setter Property="VerticalAlignment" Value="Stretch" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="Padding" Value="10,0" />
+        <Setter Property="Height" Value="35" />
+        <Setter Property="BorderThickness" Value="2" />
+        <Setter Property="BorderBrush" Value="{ThemeResource SystemControlVSNotificationButtonBorderBrush}" />
+        <Setter Property="HighContrastAdjustment" Value="None" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ButtonBase">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="RootGrid"
+                            Margin="{TemplateBinding Margin}"
+                            Padding="{TemplateBinding Padding}"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}">
+                            <Grid.Children>
+                                <ContentPresenter x:Name="ContentHolder" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" Content="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}" />
+                            </Grid.Children>
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal" />
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="Background">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlVSNotificationPointerOverChromeBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="ContentHolder" TargetProperty="Foreground">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemColorHighlightTextColor}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="Background">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlVSNotificationPointerOverChromeBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="ContentHolder" TargetProperty="Foreground">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemColorHighlightTextColor}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled" />
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <ControlTemplate x:Key="VSCodeNotificationTemplate" TargetType="InAppNotification">
+        <ControlTemplate.Template>
+            <Grid>
+                <Grid.Children>
+                    <Grid x:Name="RootGrid"
+                        MaxWidth="{TemplateBinding MaxWidth}"
+                        Margin="{TemplateBinding Margin}"
+                        Padding="{TemplateBinding Padding}"
+                        Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        RenderTransformOrigin="{TemplateBinding RenderTransformOrigin}"
+                        Visibility="{TemplateBinding Visibility}">
+                        <Grid.RenderTransform>
+                            <CompositeTransform />
+                        </Grid.RenderTransform>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition />
+                        </Grid.ColumnDefinitions>
+                        <Grid.Children>
+                            <Grid Height="20" Margin="10,5" Background="{ThemeResource SystemControlVSNotificationGridBackgroundBrush}">
+                                <Grid.Children>
+                                    <TextBlock
+                                        Padding="5,0"
+                                        VerticalAlignment="Center"
+                                        FontWeight="Bold"
+                                        Foreground="#FFFFFFFF"
+                                        Text="info" />
+                                </Grid.Children>
+                            </Grid>
+                            <ContentPresenter x:Name="PART_Presenter"
+                                Column="1"
+                                HorizontalAlignment="{TemplateBinding HorizontalAlignment}"
+                                VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                HorizontalContentAlignment="Stretch"
+                                VerticalContentAlignment="Center"
+                                TextWrapping="NoWrap" />
+                        </Grid.Children>
+                    </Grid>
+                </Grid.Children>
+                <Grid.VisualStateGroups>
+                    <VisualStateGroup x:Name="State">
+                        <VisualStateGroup.States>
+                            <VisualState x:Name="Collapsed">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <DoubleAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0" Value="0" />
+                                                    <EasingDoubleKeyFrame KeyTime="0.1" Value="0" />
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                            <DoubleAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0" Value="0" />
+                                                    <EasingDoubleKeyFrame KeyTime="0.1" Value="-100" />
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                            <ObjectAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="(UIElement.Visibility)">
+                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                    <DiscreteObjectKeyFrame KeyTime="0">
+                                                        <DiscreteObjectKeyFrame.Value>
+                                                            <Visibility Value="Visible" />
+                                                        </DiscreteObjectKeyFrame.Value>
+                                                    </DiscreteObjectKeyFrame>
+                                                    <DiscreteObjectKeyFrame KeyTime="0.1">
+                                                        <DiscreteObjectKeyFrame.Value>
+                                                            <Visibility Value="Collapsed" />
+                                                        </DiscreteObjectKeyFrame.Value>
+                                                    </DiscreteObjectKeyFrame>
+                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                            <VisualState x:Name="Visible">
+                                <VisualState.Storyboard>
+                                    <Storyboard>
+                                        <Storyboard.Children>
+                                            <DoubleAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0" Value="0" />
+                                                    <EasingDoubleKeyFrame KeyTime="0.1" Value="0" />
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                            <DoubleAnimationUsingKeyFrames TargetName="RootGrid" TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0" Value="-100" />
+                                                    <EasingDoubleKeyFrame KeyTime="0.1" Value="0" />
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </VisualState.Storyboard>
+                            </VisualState>
+                        </VisualStateGroup.States>
+                    </VisualStateGroup>
+                </Grid.VisualStateGroups>
+            </Grid>
+        </ControlTemplate.Template>
+    </ControlTemplate>
+    <Style x:Key="VSCodeNotificationStyle" TargetType="InAppNotification">
+        <Setter Property="Background" Value="{ThemeResource SystemControlVSNotificationBackgroundBrush}" />
+        <Setter Property="Foreground" Value="{ThemeResource SystemControlVSNotificationForegroundBrush}" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="ShowDismissButton" Value="False" />
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+        <Setter Property="VerticalAlignment" Value="Top" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="MinHeight" Value="35" />
+        <Setter Property="RenderTransformOrigin" Value="0.5,0" />
+        <Setter Property="Margin" Value="20,0" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="VerticalOffset" Value="-100" />
+        <Setter Property="Template" Value="{StaticResource VSCodeNotificationTemplate}" />
+    </Style>
+</ResourceDictionary>

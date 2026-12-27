@@ -1,0 +1,31 @@
+﻿<Grid
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.SplashScreenPage"
+    HideApplicationFrame="True"
+    Background="#FF404040">
+    <Grid.Children>
+        <RelativePanel>
+            <RelativePanel.Children>
+                <Image x:Name="SplashImage"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    AlignHorizontalCenterWithPanel="True"
+                    AlignVerticalCenterWithPanel="True"
+                    Source="/Assets/SplashScreen.png" />
+                <ProgressRing x:Name="SplashProgressRing"
+                    Below="SplashImage"
+                    AlignHorizontalCenterWithPanel="True"
+                    Margin="0,16,0,0"
+                    Foreground="{StaticResource YandexAccentBrush}"
+                    IsActive="True"
+                    Width="30"
+                    Height="30"
+                    HorizontalAlignment="Center" />
+            </RelativePanel.Children>
+        </RelativePanel>
+    </Grid.Children>
+</Grid>

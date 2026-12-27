@@ -1,0 +1,289 @@
+﻿<AccountSuggestionsPageBase
+    xmlns:page="using:Y.Music.Views.Auth"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:viewmodel="using:Y.Music.ViewModels"
+    xmlns:auth="using:Y.Music.ViewModels.Auth"
+    x:Class="Y.Music.Views.Auth.AccountSuggestionsPage"
+    HideApplicationFrame="True"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <AccountSuggestionsPageBase.Resources>
+        <Style x:Key="SuggestionButton" TargetType="Button">
+            <Setter Property="Background" Value="#00FFFFFF" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="FontWeight" Value="Normal" />
+            <Setter Property="FocusVisualMargin" Value="-3" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <ControlTemplate.Template>
+                            <ContentPresenter x:Name="ContentPresenter"
+                                AccessibilityView="Raw"
+                                Background="{TemplateBinding Background}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                ContentTemplate="{TemplateBinding ContentTemplate}"
+                                Content="{TemplateBinding Content}"
+                                ContentTransitions="{TemplateBinding ContentTransitions}"
+                                HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                Padding="{TemplateBinding Padding}"
+                                VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}">
+                                <ContentPresenter.VisualStateGroups>
+                                    <VisualStateGroup x:Name="CommonStates">
+                                        <VisualStateGroup.States>
+                                            <VisualState x:Name="Normal">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <PointerUpThemeAnimation TargetName="ContentPresenter" />
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="PointerOver">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <ObjectAnimationUsingKeyFrames TargetName="ContentPresenter" TargetProperty="Background">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource ButtonBackgroundPointerOver}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetName="ContentPresenter" TargetProperty="BorderBrush">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource ButtonBorderBrushPointerOver}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetName="ContentPresenter" TargetProperty="Foreground">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource ButtonForegroundPointerOver}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <PointerUpThemeAnimation TargetName="ContentPresenter" />
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="Pressed">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <ObjectAnimationUsingKeyFrames TargetName="ContentPresenter" TargetProperty="Background">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource ButtonBackgroundPressed}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetName="ContentPresenter" TargetProperty="BorderBrush">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource ButtonBorderBrushPressed}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetName="ContentPresenter" TargetProperty="Foreground">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource ButtonForegroundPressed}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <PointerDownThemeAnimation TargetName="ContentPresenter" />
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="Disabled">
+                                                <VisualState.Setters>
+                                                    <Setter Target="ContentPresenter.Opacity" Value="0.5" />
+                                                </VisualState.Setters>
+                                            </VisualState>
+                                        </VisualStateGroup.States>
+                                    </VisualStateGroup>
+                                </ContentPresenter.VisualStateGroups>
+                            </ContentPresenter>
+                        </ControlTemplate.Template>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </AccountSuggestionsPageBase.Resources>
+    <AccountSuggestionsPageBase.Transitions>
+        <TransitionCollection>
+            <PaneThemeTransition Edge="Bottom" />
+        </TransitionCollection>
+    </AccountSuggestionsPageBase.Transitions>
+    <AccountSuggestionsPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="LogoImage.Margin" Value="0,64,0,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="0" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="36" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="16" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <Image x:Name="LogoImage"
+                    Row="1"
+                    Source="{ThemeResource LogoImage}"
+                    Height="32"
+                    Stretch="Uniform"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    Margin="0,82,0,0" />
+                <TextBlock Row="3" HorizontalAlignment="Center" FontSize="15" />
+                <ListView
+                    Row="5"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    MinWidth="300"
+                    MaxWidth="400"
+                    SelectionMode="None"
+                    ItemContainerStyle="{StaticResource ListViewItemStyle}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <DataTemplate.Template>
+                                <Button
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"
+                                    Background="#00FFFFFF"
+                                    HorizontalContentAlignment="Stretch"
+                                    Style="{StaticResource SuggestionButton}">
+                                    <Button.Content>
+                                        <Grid Background="#00FFFFFF" Padding="6,10" HorizontalAlignment="Left">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Grid
+                                                    Column="0"
+                                                    Height="48"
+                                                    Width="48"
+                                                    VerticalAlignment="Center"
+                                                    HorizontalAlignment="Center"
+                                                    Margin="0,0,12,0">
+                                                    <Grid.Children>
+                                                        <Ellipse Visibility="Collapsed">
+                                                            <Ellipse.Fill>
+                                                                <ImageBrush ImageSource="/Assets/Menu/no_avatar.png" Stretch="UniformToFill" />
+                                                            </Ellipse.Fill>
+                                                        </Ellipse>
+                                                        <Ellipse>
+                                                            <Ellipse.Fill>
+                                                                <ImageBrush Stretch="UniformToFill" />
+                                                            </Ellipse.Fill>
+                                                        </Ellipse>
+                                                        <Path Data="M 23.884162,0.49166995 A 23.699048,23.699308 0 0 0 0.1849689,24.190588 a 23.699048,23.699308 0 0 0 23.6991931,23.69946 23.699048,23.699308 0 0 0 12.770203,-3.73726 4.845464,4.8455173 0 0 1 -0.840766,-2.71921 4.845464,4.8455173 0 0 1 4.84567,-4.84574 4.845464,4.8455173 0 0 1 2.826683,0.91573 23.699048,23.699308 0 0 0 4.0974,-13.31298 23.699048,23.699308 0 0 0 -23.69919,-23.69891805 z">
+                                                            <Path.Fill>
+                                                                <ImageBrush Stretch="UniformToFill" />
+                                                            </Path.Fill>
+                                                        </Path>
+                                                        <Ellipse
+                                                            Width="6"
+                                                            Height="6"
+                                                            Margin="0,0,4,3"
+                                                            Fill="#FF51CF66"
+                                                            HorizontalAlignment="Right"
+                                                            VerticalAlignment="Bottom" />
+                                                    </Grid.Children>
+                                                </Grid>
+                                                <StackPanel Column="1" VerticalAlignment="Center">
+                                                    <StackPanel.Children>
+                                                        <TextBlock FontSize="15" Height="20" TextTrimming="CharacterEllipsis" />
+                                                        <TextBlock FontSize="12" Foreground="{ThemeResource TracksGrayBrush}" Height="16" />
+                                                    </StackPanel.Children>
+                                                </StackPanel>
+                                                <Image
+                                                    Height="16"
+                                                    Margin="8,8,0,0"
+                                                    Column="2"
+                                                    Row="0"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Top"
+                                                    Stretch="Uniform"
+                                                    Source="ms-appx:///Assets/VectorIcons/yandex_plus.svg" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                            </DataTemplate.Template>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                    <ListView.Footer>
+                        <Button
+                            HorizontalAlignment="Stretch"
+                            VerticalAlignment="Stretch"
+                            Background="#00FFFFFF"
+                            Style="{StaticResource SuggestionButton}"
+                            HorizontalContentAlignment="Stretch"
+                            CommandParameter="AccountSuggest_New"
+                            Margin="0">
+                            <Button.Content>
+                                <Grid Background="#00FFFFFF" Padding="6,10" HorizontalAlignment="Left">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <Border
+                                            Column="0"
+                                            Height="48"
+                                            Width="48"
+                                            CornerRadius="24"
+                                            BorderThickness="1"
+                                            BorderBrush="{ThemeResource TrackHeaderForegroundColor}"
+                                            VerticalAlignment="Center"
+                                            HorizontalAlignment="Center"
+                                            Margin="0,0,12,0">
+                                            <Border.Child>
+                                                <FontIcon Glyph="" FontSize="13" />
+                                            </Border.Child>
+                                        </Border>
+                                        <TextBlock Column="1" VerticalAlignment="Center" FontSize="15" Height="20" />
+                                    </Grid.Children>
+                                </Grid>
+                            </Button.Content>
+                        </Button>
+                    </ListView.Footer>
+                </ListView>
+            </Grid.Children>
+        </Grid>
+    </AccountSuggestionsPageBase.Content>
+</AccountSuggestionsPageBase>

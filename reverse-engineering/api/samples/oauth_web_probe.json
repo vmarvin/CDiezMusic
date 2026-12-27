@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-27T07:53:22Z",
+  "implicit_url_template": "https://oauth.yandex.ru/authorize?response_type=token&client_id=<public_client_id>[&redirect_uri=<uri>][&force_confirm=true][&language=ru]",
+  "app_string_template": "{0}authorize?response_type=token&client_id={1}&redirect_uri={2}&force_confirm={3}&language={4}",
+  "note": "WebView flow: intercept navigation; on successful login the access token is in the URL fragment (#access_token=...). Requires login and a registered redirect URI; NOT verified end-to-end. Device Flow is preferred.",
+  "probe": {
+    "status": 200,
+    "ms": 540,
+    "final_host": "passport.yandex.ru",
+    "final_path": "/auth",
+    "final_url_retpath_has_authorize": true,
+    "content_type": "text/html; charset=utf-8",
+    "html_bytes": 228764,
+    "title": "Log in",
+    "contains_login_form_indicators": true,
+    "contains_invalid_client": false,
+    "note": "Redirects to passport.yandex.ru login page. Token redirect behaviour after login was NOT tested (would require completing login)."
+  }
+}

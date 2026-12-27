@@ -1,0 +1,345 @@
+﻿<MyFilesPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:view="using:Y.Music.Views"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:local="using:Y.Music"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    x:Class="Y.Music.Views.MyFilesPage"
+    SelectedMenuItem="files">
+    <MyFilesPageBase.Content>
+        <Grid x:Name="ContentGrid">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="Refresh.Visibility" Value="Collapsed" />
+                                <Setter Target="AddFolder.Visibility" Value="Collapsed" />
+                                <Setter Target="LocalTracksListView.VerticalAlignment" Value="Stretch" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleGrid.Padding" Value="0 0 0 32" />
+                                <Setter Target="TitleGrid.Margin" Value="0 -8 0 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="LocalTracksListView.Padding" Value="0" />
+                                <Setter Target="TitleGrid.Padding" Value="14 32 16 16" />
+                                <Setter Target="TracksHeaderTitlesGrid.Visibility" Value="Collapsed" />
+                                <Setter Target="SubfolderTitleTextBlock.Margin" Value="0" />
+                                <Setter Target="SubfolderTitleTextBlock.Height" Value="48" />
+                                <Setter Target="TitleScale.EndValue" Value="1" />
+                                <Setter Target="Commands.Margin" Value="0 0 0 -2" />
+                                <Setter Target="Commands.VerticalAlignment" Value="Center" />
+                                <Setter Target="CommandsAnimation.EndValue" Value="0" />
+                                <Setter Target="AddMusicButton.Margin" Value="14 24" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="TabletLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                                <Setter Target="AlbumColumn.Width" Value="0" />
+                                <Setter Target="AlbumTitleButton.Visibility" Value="Collapsed" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="1024" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="48" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <StickyHeaderListView x:Name="LocalTracksListView"
+                    Row="1"
+                    SlideValue="90"
+                    IsPullToRefreshEnabled="True"
+                    VerticalAlignment="Top"
+                    Padding="32,0">
+                    <StickyHeaderListView.ItemTemplateSelector>
+                        <LocalItemsTemplateSelector TrackTemplate="{StaticResource LocalTrackDataTemplate}" FolderTemplate="{StaticResource LocalFolderDataTemplate}" PlaylistTemplate="{StaticResource LocalPlaylistDataTemplate}" />
+                    </StickyHeaderListView.ItemTemplateSelector>
+                    <StickyHeaderListView.StickyHeader>
+                        <Grid MaxWidth="1280" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Grid x:Name="TitleGrid" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}" Padding="0,42,0,0">
+                                    <Grid.Behaviors>
+                                        <OnScrollTransitionAnimationBehavior
+                                            Property="OffsetY"
+                                            ClampSize="90"
+                                            Velocity="1"
+                                            StartValue="0"
+                                            EndValue="56" />
+                                    </Grid.Behaviors>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition />
+                                        <RowDefinition />
+                                        <RowDefinition />
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <BreadCrumbs Height="30" ColumnSpan="2" />
+                                        <TextBlock x:Name="TitleTextBlock" Row="1" VerticalAlignment="Bottom" Style="{StaticResource ModernPageTitleStyle}">
+                                            <TextBlock.Behaviors>
+                                                <OnScrollTransitionAnimationBehavior x:Name="TitleScale"
+                                                    Property="Scale"
+                                                    ClampSize="90"
+                                                    Velocity="1"
+                                                    StartValue="1"
+                                                    EndValue="0.8" />
+                                            </TextBlock.Behaviors>
+                                        </TextBlock>
+                                        <AdaptiveTextBlock x:Name="SubfolderTitleTextBlock"
+                                            Row="1"
+                                            Height="58"
+                                            Margin="0,-8,0,0"
+                                            FontSize="34"
+                                            ShrinkFontSize="28"
+                                            FontWeight="Bold"
+                                            TextTrimming="CharacterEllipsis"
+                                            VerticalAlignment="Bottom" />
+                                        <Grid HorizontalAlignment="Right" VerticalAlignment="Bottom" Row="1" Column="1">
+                                            <Grid.Children>
+                                                <StackPanel x:Name="Commands"
+                                                    HorizontalAlignment="Right"
+                                                    VerticalAlignment="Bottom"
+                                                    Row="1"
+                                                    Column="1"
+                                                    Orientation="Horizontal"
+                                                    Margin="0,0,0,8">
+                                                    <StackPanel.Behaviors>
+                                                        <OnScrollTransitionAnimationBehavior x:Name="CommandsAnimation"
+                                                            Property="OffsetY"
+                                                            ClampSize="90"
+                                                            Velocity="1"
+                                                            StartValue="0"
+                                                            EndValue="-12" />
+                                                    </StackPanel.Behaviors>
+                                                    <StackPanel.Children>
+                                                        <Button x:Name="AddFolder" Style="{StaticResource TrackActionsButtonStyle}">
+                                                            <Button.Content>
+                                                                <PathIcon Width="24" Height="24" Style="{StaticResource AddFolderIcon}" HorizontalAlignment="Center" />
+                                                            </Button.Content>
+                                                        </Button>
+                                                        <Button x:Name="Sort" Margin="8,0,0,0" Style="{StaticResource TrackActionsButtonStyle}">
+                                                            <Button.Flyout>
+                                                                <MenuFlyout>
+                                                                    <MenuFlyout.Items>
+                                                                        <MenuFlyoutItem CommandParameter="Default" />
+                                                                        <MenuFlyoutItem CommandParameter="ByTitle" />
+                                                                        <MenuFlyoutItem CommandParameter="ByArtist" />
+                                                                        <MenuFlyoutItem CommandParameter="ByAlbum" />
+                                                                        <MenuFlyoutSeparator />
+                                                                        <MenuFlyoutItem CommandParameter="Ascending" />
+                                                                        <MenuFlyoutItem CommandParameter="Descending" />
+                                                                    </MenuFlyout.Items>
+                                                                </MenuFlyout>
+                                                            </Button.Flyout>
+                                                            <Button.Content>
+                                                                <PathIcon Width="24" Height="24" Style="{StaticResource SortIcon}" HorizontalAlignment="Center" />
+                                                            </Button.Content>
+                                                        </Button>
+                                                        <Button x:Name="Refresh" Padding="10" Margin="8,0,0,0" Style="{StaticResource TrackActionsButtonStyle}">
+                                                            <Button.Content>
+                                                                <Viewbox>
+                                                                    <Viewbox.Child>
+                                                                        <SymbolIcon Symbol="Refresh" Margin="0,1,0,0" />
+                                                                    </Viewbox.Child>
+                                                                </Viewbox>
+                                                            </Button.Content>
+                                                        </Button>
+                                                    </StackPanel.Children>
+                                                </StackPanel>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Grid.Children>
+                                </Grid>
+                                <StackPanel Row="1" ColumnSpan="2" Margin="0,24,0,0">
+                                    <StackPanel.Children>
+                                        <TextBlock TextWrapping="Wrap" FontSize="20" Margin="0,24,0,0" HorizontalAlignment="Left" />
+                                        <TextBlock
+                                            Row="2"
+                                            Foreground="{ThemeResource TracksGrayBrush}"
+                                            HorizontalAlignment="Left"
+                                            MaxWidth="289"
+                                            TextWrapping="Wrap"
+                                            FontSize="15"
+                                            Margin="0,12,0,0" />
+                                    </StackPanel.Children>
+                                </StackPanel>
+                                <Grid x:Name="TracksHeaderTitlesGrid" Row="1" ColumnSpan="2" Padding="0,64,0,20">
+                                    <Grid.Children>
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="30" />
+                                                <ColumnDefinition Width="2*" />
+                                                <ColumnDefinition x:Name="ArtistColumn" Width="*" />
+                                                <ColumnDefinition x:Name="AlbumColumn" Width="*" />
+                                                <ColumnDefinition Width="40" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Button Column="1" HorizontalAlignment="Left" Style="{StaticResource MyFilesHeadersButtonStyle}">
+                                                    <Button.Content>
+                                                        <Grid>
+                                                            <Grid.Children>
+                                                                <TextBlock TextTrimming="CharacterEllipsis" Margin="8,0,18,0" />
+                                                                <FontIcon
+                                                                    Row="0"
+                                                                    Glyph=""
+                                                                    FontFamily="Segoe MDL2 Assets"
+                                                                    FontSize="12"
+                                                                    HorizontalAlignment="Right" />
+                                                                <FontIcon
+                                                                    Row="0"
+                                                                    Glyph=""
+                                                                    FontFamily="Segoe MDL2 Assets"
+                                                                    FontSize="12"
+                                                                    HorizontalAlignment="Right" />
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Button.Content>
+                                                </Button>
+                                                <Button Column="2" HorizontalAlignment="Left" Style="{StaticResource MyFilesHeadersButtonStyle}">
+                                                    <Button.Content>
+                                                        <Grid>
+                                                            <Grid.Children>
+                                                                <TextBlock TextTrimming="CharacterEllipsis" Margin="18,0" />
+                                                                <FontIcon
+                                                                    Row="0"
+                                                                    Glyph=""
+                                                                    FontFamily="Segoe MDL2 Assets"
+                                                                    FontSize="12"
+                                                                    Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                                    HorizontalAlignment="Right" />
+                                                                <FontIcon
+                                                                    Row="0"
+                                                                    Glyph=""
+                                                                    FontFamily="Segoe MDL2 Assets"
+                                                                    FontSize="12"
+                                                                    Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                                    HorizontalAlignment="Right" />
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Button.Content>
+                                                </Button>
+                                                <Button x:Name="AlbumTitleButton" Column="3" HorizontalAlignment="Left" Style="{StaticResource MyFilesHeadersButtonStyle}">
+                                                    <Button.Content>
+                                                        <Grid>
+                                                            <Grid.Children>
+                                                                <TextBlock TextTrimming="CharacterEllipsis" Margin="18,0" />
+                                                                <FontIcon
+                                                                    Row="0"
+                                                                    Glyph=""
+                                                                    FontFamily="Segoe MDL2 Assets"
+                                                                    FontSize="12"
+                                                                    Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                                    HorizontalAlignment="Right" />
+                                                                <FontIcon
+                                                                    Row="0"
+                                                                    Glyph=""
+                                                                    FontFamily="Segoe MDL2 Assets"
+                                                                    FontSize="12"
+                                                                    Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                                    HorizontalAlignment="Right" />
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Button.Content>
+                                                </Button>
+                                                <PathIcon
+                                                    Column="4"
+                                                    Width="13"
+                                                    Height="13"
+                                                    Data="M 6.0605469 0.4062 C 2.7205022 0.4062 -1.1842379e-015 3.1189 0 6.459 C 0 9.799 2.7205022 12.5195 6.0605469 12.5195 C 9.4005917 12.5195 12.113281 9.799 12.113281 6.459 C 12.113281 3.1189 9.4005917 0.4062 6.0605469 0.4062 z M 6.0605469 1.4023 C 8.8593006 1.4023 11.117187 3.6602 11.117188 6.459 C 11.117188 9.2578 8.8593006 11.5156 6.0605469 11.5156 C 3.2617933 11.5156 1.0039062 9.2578 1.0039062 6.459 C 1.0039062 3.6602 3.2617933 1.4023 6.0605469 1.4023 z M 5.9726562 3.3652 L 5.9726562 6.3477 L 3.9707031 6.3477 L 3.9707031 7.3516 L 6.96875 7.3516 L 6.96875 3.3652 L 5.9726562 3.3652 z"
+                                                    HorizontalAlignment="Right"
+                                                    Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                    Margin="0" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </StickyHeaderListView.StickyHeader>
+                    <StickyHeaderListView.Footer>
+                        <Grid>
+                            <Grid.Children>
+                                <CornerRadiusButton x:Name="AddMusicButton"
+                                    Style="{StaticResource BasicOutlineButtonStyle}"
+                                    Margin="0,24"
+                                    HorizontalAlignment="Left"
+                                    Height="48"
+                                    CornerRadius="24">
+                                    <CornerRadiusButton.Content>
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="32" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <PathIcon Width="24" Height="24" Style="{StaticResource AddFolderIcon}" HorizontalAlignment="Center" />
+                                                <TextBlock Column="1" FontSize="15" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </CornerRadiusButton.Content>
+                                </CornerRadiusButton>
+                            </Grid.Children>
+                        </Grid>
+                    </StickyHeaderListView.Footer>
+                </StickyHeaderListView>
+                <LinearRefreshIndicarorControl x:Name="PullIndicator" Row="0" VerticalAlignment="Top" Margin="0">
+                    <LinearRefreshIndicarorControl.PullProgress>
+                        <Binding Path="PullProgress" ElementName="LocalTracksListView" />
+                    </LinearRefreshIndicarorControl.PullProgress>
+                </LinearRefreshIndicarorControl>
+                <LoadingItemsControl Column="0" Row="0" RowSpan="2" />
+                <SearchUserControl Row="0" />
+            </Grid.Children>
+        </Grid>
+    </MyFilesPageBase.Content>
+</MyFilesPageBase>

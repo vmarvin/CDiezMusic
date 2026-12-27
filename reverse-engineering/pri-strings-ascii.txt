@@ -1,0 +1,3396 @@
+00000000 mrm_pri2
+00000020 [mrm_decn_info]
+00000040 [mrm_pridescex]
+00000060 [mrm_hschemaex] 
+00000080 [mrm_res_map2_]
+000000a0 [mrm_dataitem] 
+000000c0 [mrm_dataitem] 
+000000e0 [mrm_dataitem] 
+00000100 [mrm_dataitem] 
+00000120 [mrm_dataitem] 
+00000140 [mrm_dataitem] 
+00000160 [mrm_dataitem] 
+00000180 [mrm_dataitem] 
+000001a0 [mrm_dataitem] 
+000001c0 [mrm_dataitem] 
+000001e0 [mrm_dataitem] 
+00000200 [mrm_dataitem] 
+00000220 [mrm_dataitem] 
+00000240 [mrm_dataitem] 
+00000260 [mrm_dataitem] 
+00000280 [mrm_dataitem] 
+000002a0 [mrm_dataitem] 
+000002c0 [mrm_dataitem] 
+000002e0 [mrm_dataitem] 
+00000300 [mrm_dataitem] 
+00000320 [mrm_dataitem] 
+00000340 [mrm_dataitem] 
+00000360 [mrm_dataitem] 
+00000380 [mrm_dataitem] 
+000003a0 [mrm_dataitem] 
+000003c0 [mrm_dataitem] 
+000003e0 [mrm_dataitem] 
+00000400 [mrm_dataitem] 
+00000420 [mrm_dataitem] 
+00000440 [mrm_dataitem] 
+00000460 [mrm_dataitem] 
+00000480 [mrm_dataitem] 
+000004a0 [mrm_dataitem] 
+000004c0 [mrm_dataitem] 
+000004e0 [mrm_dataitem] 
+00000500 [mrm_dataitem] 
+00000520 [mrm_dataitem] 
+00000540 [mrm_dataitem] 
+00000560 [mrm_dataitem] 
+00000580 [mrm_dataitem] 
+000005a0 [mrm_dataitem] 
+000005c0 [mrm_dataitem] 
+000005e0 [mrm_dataitem] 
+00000600 [mrm_dataitem] 
+00000620 [mrm_dataitem] 
+00000640 [mrm_dataitem] 
+00000660 [mrm_dataitem] 
+00000680 [mrm_dataitem] 
+000006a0 [mrm_dataitem] 
+000006c0 [mrm_dataitem] 
+000006e0 [mrm_dataitem] 
+00000700 [mrm_decn_info]
+00000e30 [mrm_pridescex]
+00000ed8 [mrm_hschemaex] 
+00000f00 [def_hnamesx]  
+000023af  - W
+00002403  "!b
+0000240f  1!c
+0000241b  E!d
+00002427  \!e
+00002433  m!f
+000025bf  C X
+000025cb  _ Y
+000025d7  u Z
+00002643  :"o
+0000264e ! M"p
+00002673  ""n
+0000267f  o"q
+000026f7  "#z
+00002703  <#{
+0000270f  X#|
+0000271b  r#}
+00002786   r$
+000027f2 + D%
+000027fe * p%
+00002846 & '&
+00002852 ( N&
+0000285e # w&
+0000289a # .'
+000028a6 : R'
+00002912 1 v(
+00002942 4 /)
+00002a02 # a*
+00002ada * (,
+00002ae6 ( S,
+00002af2 - |,
+00002b22 $ (-
+00002b2e + M-
+00002e9a   _4
+00002f13  R5 
+00002f1f  j5!
+00002f2b  }5"
+00002f8a   -6*
+00002f97  N6+
+00002fa3  f6,
+00002faf  y6-
+00003003  /74
+0000300f  M75
+0000301b  h76
+0000307b  .8>
+00003087  L8?
+00003093  h8@
+000030ff  (9I
+0000310b  <9J
+00003117  M9K
+00003123  `9L
+0000312f  p9M
+0000319b  5:V
+000031a7  U:W
+000031b3  l:X
+0000321f  &;a
+0000322b  4;b
+00003237  @;c
+00003243  L;d
+0000324f  [;e
+0000325b  k;f
+000032c7  C<o
+000032d3  Z<p
+000032df  i<q
+000032eb  x<r
+0000337b  !=~
+000033fe ( ?>
+0000345e , 4?
+0000346a " a?
+000034a6 8 '@
+000034b2 = `@
+0000369e % BD
+000036aa ) hD
+000036e6 . GE
+000036f2 & vE
+000037b2 ( EG
+000037be & nG
+0000388a & 9I
+00003896 % `I
+0000393e   ]J
+0000394a " ~J
+0000399e ( >K
+000039aa # gK
+000039fe $ FL
+00003a0a ( kL
+00003a5e / OM
+00003aa6 ( 5N
+00003ab2 % ^N
+00003b13  $O 
+00003b1f  DO!
+00003b2b  bO"
+00003b37  |O#
+00003b66 1 &P'
+00003b72 8 XP(
+00003baf  -Q-
+00003bbb  >Q.
+00003bc7  UQ/
+00003bd3  dQ0
+00003bdf  yQ1
+00003c4a ' FR:
+00003c56 - nR;
+00003caa ) 8SB
+00003cb6 ) bSC
+00003cff  'TI
+00003d0b  3TJ
+00003d17  ?TK
+00003d23  JTL
+00003d2f  VTM
+00003d3b  _TN
+00003d9a ! *UV
+00003da6 $ LUW
+00003db3  qUX
+00003e2b  4Vb
+00003e37  MVc
+00003e43  fVd
+00003ea3  1Wl
+00003eaf  KWm
+00003ebb  cWn
+00003f1b  <Xv
+00003f26 * WXw
+00003f7b  (Y~
+000040e2 $ ^[
+0000412a * 4\
+00004136 1 _\
+00004382 # K`
+000043d6 " -a
+000043e2 ! Pa
+00004436 & (b
+000044a2 $ (c
+000044ae ) Mc
+000044ba * wc
+0000456e % Je
+0000469a   zg
+000046d6 * *h
+00004737  4i#
+00004742   Oi$
+0000474f  pi%
+000047a3  &j,
+000047af  <j-
+000047bb  Zj.
+000047c7  wj/
+0000545b Callisto
+00005464 Resources
+0000546e Files
+00005474 Assets
+0000547b Benefits
+00005484 Common
+0000548b Cover
+00005491 Files
+00005497 Menu
+0000549c Payment
+000054a4 Placeholders
+000054b1 Player
+000054b8 Radio
+000054be Settings
+000054c7 Social
+000054ce Tutorial
+000054d7 VectorIcons
+000054e3 Callisto
+000054ec themes
+000054f3 Controls
+000054fc ContextMenus
+00005509 Dialogs
+00005511 CvnHelp
+00005519 Controls
+00005522 LikeTutorial
+0000552f Controls
+00005538 PlayerTutorial
+00005547 Controls
+00005550 Review
+00005557 Controls
+00005560 Subscription
+0000556d Controls
+00005576 SubscriptionExpirationAlert
+00005592 Controls
+0000559b WhatsNew
+000055a4 Controls
+000055ad MiniPlayer
+000055b8 Microsoft.Toolkit.Uwp.UI.Controls.Core
+000055df CameraPreview
+000055ed DropShadowPanel
+000055fd ImageEx
+00005605 InAppNotification
+00005617 Styles
+0000561e Loading
+00005626 Menu
+0000562b MetadataControl
+0000563b RadialProgressBar
+0000564d RotatorTile
+00005659 TabbedCommandBar
+0000566a TextToolbar
+00005676 Symbols
+0000567e ToolbarItems
+0000568b Themes
+00005692 TileControl
+0000569e Microsoft.Toolkit.Uwp.UI.Controls.DataGrid
+000056c9 DataGrid
+000056d2 Themes
+000056d9 Microsoft.Toolkit.Uwp.UI.Controls.Input
+00005701 ColorPicker
+0000570d RadialGauge
+00005719 RangeSelector
+00005727 RemoteDevicePicker
+0000573a RichSuggestBox
+00005749 Themes
+00005750 TokenizingTextBox
+00005762 Microsoft.Toolkit.Uwp.UI.Controls.Layout
+0000578b BladeView
+00005795 Carousel
+0000579e Expander
+000057a7 GridSplitter
+000057b4 HeaderedContentControl
+000057cb HeaderedItemsControl
+000057e0 LayoutTransformControl
+000057f7 ListDetailsView
+00005807 OrbitView
+00005811 Themes
+00005818 Microsoft.Toolkit.Uwp.UI.Controls.Markdown
+00005843 MarkdownTextBlock
+00005855 Themes
+0000585c Microsoft.Toolkit.Uwp.UI.Controls.Media
+00005884 Eyedropper
+0000588f ImageCropper
+0000589c InfiniteCanvas
+000058ab Themes
+000058b2 Microsoft.UI.Xaml
+000058c4 DensityStyles
+000058d2 Properties
+000058dd Styles
+000058e4 Themes
+000058eb Views
+000058f1 ArtistPages
+000058fd Auth
+00005902 Fonoteca
+0000590b MainSubPages
+00005918 Metatags
+00005921 NonMusic
+0000592a Payments
+00005933 VK.WindowsPhone.SDK-XAML
+0000594c Pages
+00005952 WinMetadata
+0000595e winsdkfb
+00005967 Controls
+00005970 Images
+00005977 Themes
+0000597e Y.Music.Core
+0000598b YXAccountManager
+0000599c View
+000059a1 Microsoft.Toolkit.Uwp.UI.Controls.Core
+000059c8 Resources
+000059d2 WCT_InAppNotification_LandmarkProperty
+000059f9 Microsoft.Toolkit.Uwp.UI.Controls.Input
+00005a21 Resources
+00005a2b Microsoft.Toolkit.Uwp.UI.Controls.Layout
+00005a54 Resources
+00005a5e Microsoft.Toolkit.Uwp.UI.Controls.Resources
+00005a8a Microsoft.Xaml.Interactions
+00005aa6 Strings
+00005aae Microsoft.Xaml.Interactivity
+00005acb Strings
+00005ad3 Resources
+00005add VK.WindowsPhone.SDK-XAML
+00005af6 Resources
+00005b00 Y.Music.Localization
+00005b15 Resources
+00005b1f AboutAMinuteAgo
+00005b2f AboutAMonthAgo
+00005b3e AboutAnHourAgo
+00005b4d AboutAWeekAgo
+00005b5b AlarmRepeatsOn
+00005b6a DatePickerTitle
+00005b7a DateTimePickerCancelText
+00005b93 DateTimePickerDoneText
+00005baa Friday
+00005bb1 InvalidNumberOfMonths
+00005bc7 InvalidNumberOfTimeUnits
+00005be0 LastDayOfWeek
+00005bee Monday
+00005bf5 OnDayOfWeek_Other
+00005c07 OnDayOfWeek_Tuesday
+00005c1b OverAYearAgo
+00005c28 RepeatsEveryDay
+00005c38 RepeatsOnlyOnce
+00005c48 RepeatsOnWeekdays
+00005c5a RepeatsOnWeekends
+00005c6c Saturday
+00005c75 Sunday
+00005c7c Thursday
+00005c85 TimePickerTitle
+00005c95 Tuesday
+00005c9d WatermarkTextBoxDefault
+00005cb5 Wednesday
+00005cbf XHoursAgo_2To4
+00005cce XHoursAgo_EndsIn1Not11
+00005ce5 XHoursAgo_EndsIn2To4Not12To14
+00005d03 XHoursAgo_Other
+00005d13 XMinutesAgo_2To4
+00005d24 XMinutesAgo_EndsIn1Not11
+00005d3d XMinutesAgo_EndsIn2To4Not12To14
+00005d5d XMinutesAgo_Other
+00005d6f XMonthsAgo_2To4
+00005d7f XMonthsAgo_5To12
+00005d90 XSecondsAgo_2To4
+00005da1 XSecondsAgo_EndsIn1Not11
+00005dba XSecondsAgo_EndsIn2To4Not12To14
+00005dda XSecondsAgo_Other
+00005dec XWeeksAgo_2To4
+00005dfb App.xbf
+00005e03 customalertback.png
+00005e17 devices.png
+00005e23 album100.png
+00005e30 artist100.png
+00005e3e artistPlay.png
+00005e4d catalogArtist.png
+00005e5f cloud-download-light.png
+00005e78 cloud-download.png
+00005e8b cross.png
+00005e95 dislikes.png
+00005ea2 download-light.png
+00005eb5 download.png
+00005ec2 emptyArtist-feed.png
+00005ed7 fonoteca-add-light.png
+00005eee fonoteca-add.png
+00005eff fonoteca.empty.jpg
+00005f12 fonoteca.likes.jpg
+00005f25 hq.png
+00005f2c imloving.jpg
+00005f39 imloving.png
+00005f46 like-light.png
+00005f55 like.png
+00005f5e lost.png
+00005f67 new.png
+00005f6f peek.png
+00005f78 player.png
+00005f83 playlist100.png
+00005f93 Radio.png
+00005f9d star.png
+00005fa6 track100.png
+00005fb3 unlike.png
+00005fbe wizard-like.png
+00005fce cover_mask.png
+00005fdd cover_tint.png
+00005fec FileExtension.png
+00005ffe Logo.png
+00006007 no_avatar.png
+00006015 NoiseAsset_256x256_PNG.png
+00006030 credit_card.png
+00006040 cvn.png
+00006048 left.png
+00006051 lock.png
+0000605a ok.png
+00006061 phone.png
+0000606b right.png
+00006075 star.png
+0000607e store.png
+00006088 ym.png
+0000608f track_placeholder.svg
+000060a5 emptytrack.png
+000060b4 fastfw.png
+000060bf fastfw_disabled.png
+000060d3 fastfw_disabled_white.png
+000060ed fastfw_white.png
+000060fe list.png
+00006107 list_pressed.png
+00006118 list_white.png
+00006127 pause.png
+00006131 pause_disabled.png
+00006144 pause_disabled_white.png
+0000615d pause_white.png
+0000616d play.png
+00006176 playerDislike.png
+00006188 playerDislike_disabled.png
+000061a3 playerDislike_pressed.png
+000061bd playerDislike_white.png
+000061d5 playerDownload.png
+000061e8 playerDownload_disabled.png
+00006204 playerDownload_pressed.png
+0000621f playerDownload_white.png
+00006238 playerHeart.png
+00006248 playerHeart_pressed.png
+00006260 playerHeart_white.png
+00006276 playerHQ.png
+00006283 playerHQ_disabled.png
+00006299 playerHQ_pressed.png
+000062ae playerHQ_white.png
+000062c1 play_disabled.png
+000062d3 play_disabled_white.png
+000062eb play_white.png
+000062fa radioDislike.png
+0000630b radioDislike_disabled.png
+00006325 radioDislike_pressed.png
+0000633e radioDislike_white.png
+00006355 radioLike.png
+00006363 radioLike_disabled.png
+0000637a radioLike_pressed.png
+00006390 radioLike_white.png
+000063a4 repeat.png
+000063af repeat_all.png
+000063be repeat_one.png
+000063cd repeat_white.png
+000063de rewind.png
+000063e9 rewind_disabled.png
+000063fd rewind_disabled_white.png
+00006417 rewind_white.png
+00006428 shuffle.png
+00006434 shuffle_invert.png
+00006447 shuffle_white.png
+00006459 soundFull.png
+00006467 soundFull_disabled.png
+0000647e soundFull_pressed.png
+00006494 soundFull_white.png
+000064a8 soundMedium.png
+000064b8 soundMedium_disabled.png
+000064d1 soundMedium_pressed.png
+000064e9 soundMedium_white.png
+000064ff soundOff.png
+0000650c soundOff_disabled.png
+00006522 soundOff_pressed.png
+00006537 soundOff_white.png
+0000654a soundZero.png
+00006558 soundZero_disabled.png
+0000656f soundZero_pressed.png
+00006585 soundZero_white.png
+00006599 volumeFull.png
+000065a8 volumeMedium.png
+000065b9 volumeOff.png
+000065c7 volumeZero.png
+000065d6 Add.png
+000065de Artist.png
+000065e9 Genre.png
+000065f3 NoArtistImage.png
+00006605 NoGenreImage.png
+00006616 NoHistoryImage.png
+00006629 radioPlaceholder.png
+0000663e airplane-false.png
+00006651 airplane-true.png
+00006663 cell-false.png
+00006672 cell-true.png
+00006680 device.png
+0000668b logo_about.png
+0000669a wifi-false.png
+000066a9 wifi-true.png
+000066b7 facebook.png
+000066c4 instagram.png
+000066d2 twitter.png
+000066de vk.png
+000066e5 web.png
+000066ed youtube.png
+000066f9 SplashScreen.png
+0000670a Square150x150Logo.png
+00006720 Square310x310Logo.png
+00006736 Square44x44Logo.png
+0000674a Square71x71Logo.png
+0000675e StoreLogo.png
+0000676c LikeTutorialArrow.png
+00006782 PlayerTutorialArrow.png
+0000679a downloaded_icon.svg
+000067ae logo.svg
+000067b7 pause_icon.svg
+000067c6 play_icon.svg
+000067d4 text_logo.svg
+000067e2 text_logo_dark.svg
+000067f5 yandex_plus.svg
+00006805 Wide310x150Logo.png
+00006819 ya_ru_devices_qr.png
+0000682e Generic.xbf
+0000683a BreadCrumbs.xbf
+0000684a BusyIndicatorControl.xbf
+00006863 CarouselBlock.xbf
+00006875 CircularProgressBar.xbf
+0000688d LocalItemContextMenu.xbf
+000068a6 TrackContextMenu.xbf
+000068bb DevelopSettingsControl.xbf
+000068d6 CvnHelpDialogControl.xbf
+000068ef LikeTutorialDialogControl.xbf
+0000690d PlayerTutorialDialogControl.xbf
+0000692d ReviewDialogControl.xbf
+00006945 CustomAlertDialogControl.xbf
+00006962 SubscriptionDialogControl.xbf
+00006980 SubscriptionExpirationAlertDialogControl.xbf
+000069ad WhatsNewDialogControl.xbf
+000069c7 LinearRefreshIndicarorControl.xbf
+000069e9 LoadingIndicatorControl.xbf
+00006a05 LoadingItemsControl.xbf
+00006a1d EqualizerFlyout.xbf
+00006a31 MiniPlayerAudioSettingsFlyout.xbf
+00006a53 MiniPlayerControl.xbf
+00006a69 MiniPlayerMobileRadioSettingsControl.xbf
+00006a92 MiniPlayerProgressSlider.xbf
+00006aaf MiniPlayerRadioSettingsControl.xbf
+00006ad2 MiniPlayerVolumeControl.xbf
+00006aee RefreshIndicatorControl.xbf
+00006b0a SearchResultsUserControl.xbf
+00006b27 SearchUserControl.xbf
+00006b3d VolumeControl.xbf
+00006b4f VolumeIcon.xbf
+00006b5e CameraPreview.xbf
+00006b70 DropShadowPanel.xbf
+00006b84 ImageEx.xbf
+00006b90 InAppNotification.xbf
+00006ba6 MSEdgeNotificationStyle.xbf
+00006bc2 VSCodeNotificationStyle.xbf
+00006bde Loading.xbf
+00006bea Menu.xbf
+00006bf3 MenuItem.xbf
+00006c00 MetadataControl.xbf
+00006c14 Microsoft.Toolkit.Uwp.UI.Controls.Core.xr.xml
+00006c42 RadialProgressBar.xbf
+00006c58 RotatorTile.xbf
+00006c68 TabbedCommandBar.xbf
+00006c7d TabbedCommandBarItem.xbf
+00006c96 Symbols.xbf
+00006ca2 TextToolbar.xbf
+00006cb2 ToolbarButton.xbf
+00006cc4 ToolbarSeparator.xbf
+00006cd9 Generic.xbf
+00006ce5 TileControl.xbf
+00006cf5 DataGrid.xbf
+00006d02 Microsoft.Toolkit.Uwp.UI.Controls.DataGrid.xr.xml
+00006d34 Generic.xbf
+00006d40 ColorPicker.xbf
+00006d50 ColorPickerButton.xbf
+00006d66 ColorPickerSlider.xbf
+00006d7c Microsoft.Toolkit.Uwp.UI.Controls.Input.xr.xml
+00006dab RadialGauge.xbf
+00006dbb RangeSelector.xbf
+00006dcd RemoteDevicePicker.xbf
+00006de4 RichSuggestBox.xbf
+00006df7 Generic.xbf
+00006e03 TokenizingTextBox.xbf
+00006e19 TokenizingTextBoxItem.AutoSuggestBox.xbf
+00006e42 TokenizingTextBoxItem.Token.xbf
+00006e62 BladeView.xbf
+00006e70 Carousel.xbf
+00006e7d Expander.xbf
+00006e8a GridSplitter.xbf
+00006e9b HeaderedContentControl.xbf
+00006eb6 HeaderedItemsControl.xbf
+00006ecf LayoutTransformControl.xbf
+00006eea ListDetailsView.xbf
+00006efe Microsoft.Toolkit.Uwp.UI.Controls.Layout.xr.xml
+00006f2e OrbitView.xbf
+00006f3c Generic.xbf
+00006f48 MarkdownTextBlock.xbf
+00006f5e Microsoft.Toolkit.Uwp.UI.Controls.Markdown.xr.xml
+00006f90 Generic.xbf
+00006f9c Eyedropper.xbf
+00006fab EyedropperToolButton.xbf
+00006fc4 ImageCropper.xbf
+00006fd5 ImageCropperThumb.xbf
+00006feb InfiniteCanvas.xbf
+00006ffe Microsoft.Toolkit.Uwp.UI.Controls.Media.xr.xml
+0000702d Generic.xbf
+00007039 Compact.xbf
+00007045 Default.rd.xml
+00007054 AdaptiveTextBlockTemplate.xbf
+00007072 BasicStyles.xbf
+00007082 Colors.Dark.xbf
+00007092 Colors.Light.xbf
+000070a3 Components.xbf
+000070b2 HeadersStyles.xbf
+000070c4 Icons.xbf
+000070ce LandingsStyles.xbf
+000070e1 MiniPlayerStyles.xbf
+000070f6 MusicApplicationFrameTemplate.xbf
+00007118 Styles.xbf
+00007123 Tracks.xbf
+0000712e Generic.xbf
+0000713a AccountPage.xbf
+0000714a AllSearchResultsPage.xbf
+00007163 ArtistAlbumsPage.xbf
+00007178 ArtistTracksPage.xbf
+0000718d AccountSuggestionsPage.xbf
+000071a8 OtherAuthPage.xbf
+000071ba PhoneConfirmationPage.xbf
+000071d4 PhoneRegistrationPage.xbf
+000071ee RegistrationPage.xbf
+00007203 SocialAuthPage.xbf
+00007216 UserAuthPage.xbf
+00007227 WebViewAuthPage.xbf
+0000723b XBoxAuthPage.xbf
+0000724c EditorialCategoriesPage.xbf
+00007268 EditorialCategoryPage.xbf
+00007282 FeedPromoPage.xbf
+00007294 FirstLoadPage.xbf
+000072a6 AlbumDetailsPage.xbf
+000072bb AlbumOfflinePage.xbf
+000072d0 ArtistCatalogPage.xbf
+000072e6 FonotecaAlbumsPage.xbf
+000072fd FonotecaArtistsPage.xbf
+00007315 FonotecaPlaylistsPage.xbf
+0000732f FonotecaTracksPage.xbf
+00007346 PlaylistDetailsPage.xbf
+0000735e PlaylistOfflinePage.xbf
+00007376 GiftPage.xbf
+00007383 HotKeysPage.xbf
+00007393 MainPage.xbf
+000073a0 ChartPage.xbf
+000073ae MainSubPage.xbf
+000073be TagPlaylistsView.xbf
+000073d3 MetatagPage.xbf
+000073e3 MetatagsTreePage.xbf
+000073f8 MetatagSubpage.xbf
+0000740b MyFilesPage.xbf
+0000741b NetworkDiagnosticsDialog.xbf
+00007438 NonMusicCatalogPage.xbf
+00007450 NonMusicCategoryItemsPage.xbf
+0000746e NonMusicCategoryPage.xbf
+00007487 OverlayPlayerPage.xbf
+0000749d ManageSubscriptionsPage.xbf
+000074b9 NewCreditCardPage.xbf
+000074cf SelectCreditCardPage.xbf
+000074e8 SelectPaymentMethodPage.xbf
+00007504 SuccessfulPaymentPage.xbf
+0000751e PlayerPage.xbf
+0000752d PlayerTracksPage.xbf
+00007542 PlaylistSelectorDialog.xbf
+0000755d RadioPage.xbf
+0000756b RadioSubPage.xbf
+0000757c SearchPage.xbf
+0000758b SendErrorDialog.xbf
+0000759f SendFeedbackDialog.xbf
+000075b6 SettingsPage.xbf
+000075c7 SplashScreenPage.xbf
+000075dc TrackLyricsDialog.xbf
+000075f2 WizardPage.xbf
+00007601 WrongLyricsDialog.xbf
+00007617 VKCaptchaRequestUserControl.xbf
+00007637 VKLoginUserControl.xbf
+0000764e VK.WindowsPhone.SDK-XAML.xr.xml
+0000766e Windows.winmd
+0000767c FacebookLoginButton.xbf
+00007694 FacebookDialog.xbf
+000076a7 FacebookProfilePictureControl.xbf
+000076c9 fb_blank_profile_portrait.png
+000076e7 Generic.xbf
+000076f3 Styles.xbf
+000076fe e_sqlite3.dll
+0000770c Y.Music.xr.xml
+0000771b WebAuthPage.xbf
+0000772b YXAccountManager.xr.xml
+00007743 WCT_InAppNotification_DismissButton_AutomationName
+00007776 Value
+0000777c WCT_TextToolbar_BoldLabel
+00007796 WCT_TextToolbar_CancelLabel
+000077b2 WCT_TextToolbar_CodeLabel
+000077cc WCT_TextToolbar_CreateLinkLabel
+000077ec WCT_TextToolbar_EmptyTextLabel
+0000780b WCT_TextToolbar_HeaderLabel
+00007827 WCT_TextToolbar_ItalicsLabel
+00007844 WCT_TextToolbar_LabelLabel
+0000785f WCT_TextToolbar_LinkInvalidLabel
+00007880 WCT_TextToolbar_LinkLabel
+0000789a WCT_TextToolbar_ListLabel
+000078b4 WCT_TextToolbar_OkLabel
+000078cc WCT_TextToolbar_OrderedListLabel
+000078ed WCT_TextToolbar_QuoteLabel
+00007908 WCT_TextToolbar_RelativeLabel
+00007926 WCT_TextToolbar_StrikethroughLabel
+00007949 WCT_TextToolbar_UnderlineLabel
+00007968 WCT_TextToolbar_UrlLabel
+00007981 WCT_TextToolbar_WarningLabel
+0000799e WCT_TokenizingTextBoxItem_MenuFlyout_Remove
+000079ca WCT_TokenizingTextBox_MenuFlyout_SelectAll
+000079f5 WCT_BladeView_ExpandButton_Collapsed
+00007a1a WCT_BladeView_ExpandButton_Expanded
+00007a3e WCT_GridSplitter_AutomationName
+00007a5e DataGridRowAutomationPeer_ItemType
+00007a81 DataGridRowGroupHeader_ItemCountPlural
+00007aa8 DataGridRowGroupHeader_ItemCountSingular
+00007ad1 DataGridRowGroupHeader_PropertyName
+00007af5 DefaultRowGroupHeaderPropertyNameAlternative
+00007b22 CallMethodActionValidMethodNotFoundExceptionMessage
+00007b56 CannotAttachBehaviorMultipleTimesExceptionMessage
+00007b88 CannotFindEventNameExceptionMessage
+00007bac ChangePropertyActionCannotFindPropertyNameExceptionMessage
+00007be7 ChangePropertyActionCannotSetValueExceptionMessage
+00007c1a ChangePropertyActionPropertyIsReadOnlyExceptionMessage
+00007c51 EventNotSupportedExceptionMessage
+00007c73 GoToStateActionTargetHasNoStateGroups
+00007c99 InvalidLeftOperand
+00007cac InvalidOperands
+00007cbc InvalidRightOperand
+00007cd0 CannotAttachBehaviorMultipleTimesExceptionMessage
+00007d02 DuplicateBehaviorInCollectionExceptionMessage
+00007d30 InvalidAssociatedObjectExceptionMessage
+00007d58 NonActionAddedToActionCollectionExceptionMessage
+00007d89 NonBehaviorAddedToBehaviorCollectionExceptionMessage
+00007dbe Description
+00007dca DisplayName
+00007dd6 PackageDisplayName
+00007de9 Captcha_Cancel
+00007df8 Captcha_RequiredText
+00007e0d Captcha_Send
+00007e1a Error
+00007e20 AboutOption_Button
+00007e33 AccountPage_TrialHelpText
+00007e4d AccountSuggestionViewModel_AddNew
+00007e6f AccountSuggestionViewModel_Title
+00007e90 AddLocalMusic
+00007e9e AlbumDetailsViewModel_Artist
+00007ebb AlbumNotAvailableMessageBox_Content
+00007edf AlbumNotAvailableMessageBox_Title
+00007f01 AlbumVolume_Format
+00007f14 AppName
+00007f1c AppNameLower
+00007f29 App_LicenseAgreement
+00007f3e App_MailSubject
+00007f4e App_SupportMail
+00007f5e Arguments_DislikeButtonText
+00007f7a Arguments_DownloadButtonText
+00007f97 Arguments_DownloadedButtonText
+00007fb6 Arguments_LikeButtonText
+00007fcf ArtistDetails_NoTracks
+00007fe6 ArtistDetails_OfficialSites
+00008002 ArtistDetails_PopularAlbums
+0000801e ArtistDetails_PopularTracks
+0000803a ArtistNotAvailableMessageBox_Content
+0000805f ArtistNotAvailableMessageBox_Title
+00008082 Authentication_VoidLoginMessageBox_Content
+000080ad Authentication_VoidLoginMessageBox_Title
+000080d6 Authentication_VoidPasswordMessageBox_Content
+00008104 Authentication_VoidPasswordMessageBox_Title
+00008130 Authorization_AuthenticationFailed
+00008153 Authorization_AuthenticationMessageBox_Content
+00008182 Authorization_CaptchaRequiredMessage
+000081a7 Authorization_PasswordChangeRequiredMessage
+000081d3 Authorization_PDD
+000081e5 Authorization_Social
+000081fa Authorization_WrongPasswordMessage
+0000821d Authorization_WrongRegion
+00008237 Authorize
+00008241 Authorize_Subscriber
+00008256 BookmateOptionIsNeededMessageBox_Content
+0000827f CaptchaAnswerWatermark
+00008296 CollectionType_Albums
+000082ac CollectionType_Artists
+000082c3 CollectionType_Composers
+000082dc CollectionType_InPlaylists
+000082f7 CollectionType_Likes
+0000830c CollectionType_My
+0000831e CollectionType_Playlists
+00008337 CollectionType_PodcastEpisodes
+00008356 CollectionType_Podcasts
+0000836e CollectionType_Tracks
+00008384 ContextMenu_AddToPlaylist
+0000839e ContextMenu_AddTrackToPlaylist
+000083bd ContextMenu_AlbumRadio
+000083d4 ContextMenu_ArtistPlaylist
+000083ef ContextMenu_ArtistRadio
+00008407 ContextMenu_CopyLink
+0000841c ContextMenu_DeleteTrack
+00008434 ContextMenu_DeleteTrackFromFonoteca
+00008458 ContextMenu_DeleteTrackFromPlaylist
+0000847c ContextMenu_More
+0000848d ContextMenu_OpenAlbum
+000084a3 ContextMenu_OpenArtist
+000084ba ContextMenu_OpenArtists
+000084d2 ContextMenu_OpenPodcast
+000084ea ContextMenu_PinToStart
+00008501 ContextMenu_PinToStartDesktop
+0000851f ContextMenu_PlayAlbum
+00008535 ContextMenu_PlayArtist
+0000854c ContextMenu_PlaylistRadio
+00008566 ContextMenu_PlayPlaylist
+0000857f ContextMenu_RemoveFromCache
+0000859b ContextMenu_SaveTrack
+000085b1 ContextMenu_ShareAlbum
+000085c8 ContextMenu_SharePlaylist
+000085e2 ContextMenu_ShareTrack
+000085f9 ContextMenu_ShowInFolder
+00008612 ContextMenu_ShowLyrics
+00008629 ContextMenu_Shuffle
+0000863d ContextMenu_TrackRadio
+00008654 Converter_NotDefined
+00008669 CreditCardPayment_Title
+00008681 CreditCardPayment_Title_Cvn
+0000869d CvnDialog_CloseButtonText
+000086b7 CvnDialog_Content_Line1
+000086cf CvnDialog_Content_Line2
+000086e7 CvnDialog_Title
+000086f7 DesktopFirstDownloadNotificationMessage
+0000871f DownloadNotification_Album
+0000873a DownloadNotification_Playlist
+00008758 Duration_Hours_Format
+0000876e Duration_Minutes_Format
+00008786 Editorial_Title
+00008796 EmptyContent_Albums
+000087aa EmptyContent_Loading
+000087bf Equalizer_OffText
+000087d1 Equalizer_OnText
+000087e2 Equalizer_Preset Classical
+000087fd Equalizer_Preset Club
+00008813 Equalizer_Preset Custom
+0000882b Equalizer_Preset Dance
+00008842 Equalizer_Preset Default
+0000885b Equalizer_Preset Full Bass
+00008876 Equalizer_Preset Full Bass and Treble
+0000889c Equalizer_Preset Full Treble
+000088b9 Equalizer_Preset Laptop Speakers
+000088da Equalizer_Preset Large Hall
+000088f6 Equalizer_Preset Live
+0000890c Equalizer_Preset Party
+00008923 Equalizer_Preset Pop
+00008938 Equalizer_Preset Reggae
+00008950 Equalizer_Preset Rock
+00008966 Equalizer_Preset Ska
+0000897b Equalizer_Preset Soft
+00008991 Equalizer_Preset Soft Rock
+000089ac Equalizer_Preset Techno
+000089c4 Equalizer_Settings
+000089d7 Equalizer_Title
+000089e7 Error
+000089ed Errors_DeepLink_Content
+00008a05 Errors_DeepLink_Title
+00008a1b Errors_GenericError_Content
+00008a37 Errors_GenericError_Title
+00008a51 Errors_HResult_0xC00D36FA
+00008a6b Errors_NoInternetConnection
+00008a87 Errors_NoInternetConnectionTitle
+00008aa8 Errors_RestrictedAccess
+00008ac0 Errors_WrongRegion
+00008ad3 Errors_WrongRegionTitle
+00008aeb Feedback_CancelButton
+00008b01 Feedback_DialogTitle
+00008b16 Feedback_ErrorDialogTitle
+00008b30 Feedback_ErrorMessageHint
+00008b4a Feedback_ErrorOnSend_CancelButton
+00008b6c Feedback_ErrorOnSend_Content
+00008b89 Feedback_ErrorOnSend_OkButton
+00008ba7 Feedback_ErrorOnSend_Title
+00008bc2 Feedback_MessageInputHint
+00008bdc Feedback_ReturnEmailTitle
+00008bf6 Feedback_SendButton
+00008c0a Feedback_TopicTitle
+00008c1e Feedback_Topic_Another
+00008c35 Feedback_Topic_AppProblem
+00008c4f Feedback_Topic_ContentProblem
+00008c6d Feedback_Topic_Enhancement
+00008c88 Feedback_Topic_NoArtistTracks
+00008ca6 Feedback_Topic_Subscription
+00008cc2 Feed_AutoplaylistsHeader
+00008cdb Feed_GroupHeader_Today
+00008cf2 Feed_GroupHeader_Yesterday
+00008d0d Feed_ListenDay
+00008d1c Feed_MusicAwaits
+00008d2d Feed_MusicAwaits_Music
+00008d44 Feed_MusicAwaits_Today
+00008d5b Feed_MusicAwaits_TodayHelp
+00008d76 Feed_NoNews
+00008d82 Feed_Promo_ReadMore
+00008d96 Feed_Promo_Title
+00008da7 Feed_ShowAllTracks
+00008dba FirstLoadPage_1
+00008dca FirstLoadPage_2
+00008dda FonotecaAlbums_Empty1
+00008df0 FonotecaAlbums_Empty2
+00008e06 FonotecaAlbums_Empty3
+00008e1c FonotecaAlbums_Empty4
+00008e32 FonotecaArtists_Empty1
+00008e49 FonotecaArtists_Empty2
+00008e60 FonotecaArtists_Empty3
+00008e77 GiftPage_ActivateButton
+00008e8f GiftPage_AlreadyConsumedMessage
+00008eaf GiftPage_BannedMessage
+00008ec6 GiftPage_CodeExpiredMessage
+00008ee2 GiftPage_Description
+00008ef7 GiftPage_ErrorMessage
+00008f0d GiftPage_Header
+00008f1d GiftPage_NotExistMessage
+00008f36 GiftPage_SuccessMessage
+00008f4e GiftPage_UnknownMessage
+00008f66 Header_About
+00008f73 Header_Album
+00008f80 Header_Artist
+00008f8e Header_Feed
+00008f9a Header_Main
+00008fa6 Header_MyFiles
+00008fb5 Header_Playlist
+00008fc5 Header_PlaylistSelector
+00008fdd Header_PlaylistSelector_Album
+00008ffb Header_Podcast
+0000900a Header_Podcasts
+0000901a Header_PodcastsAndBooks
+00009032 Header_settings
+00009042 HiqhQualityAlert_CancelButton
+00009060 HiqhQualityAlert_Content
+00009079 HiqhQualityAlert_SubscriptionButton
+0000909d HiqhQualityAlert_Title
+000090b4 HotKeys_Ctrl_B
+000090c3 HotKeys_Ctrl_F
+000090d2 HotKeys_Ctrl_H
+000090e1 HotKeys_Ctrl_L
+000090f0 HotKeys_Ctrl_P
+000090ff HotKeys_Ctrl_S
+0000910e HotKeys_Ctrl_T
+0000911d HotKeys_F1
+00009128 Links_facebook
+00009137 Links_instagram
+00009147 Links_official
+00009156 Links_twitter
+00009164 Links_vk
+0000916d Links_youtube
+0000917b ListPullToRefresh
+0000918d ListPullToRefreshLoading
+000091a6 ListPullToRefreshTime
+000091bc ListReleaseToRefresh
+000091d1 LocalFolderHasNoTracks
+000091e8 LocalPlaybackErrorMessage_Content
+0000920a LocalPlaybackErrorMessage_Title
+0000922a LocalPlaybackFileNotFoundErrorMessage_Content
+00009258 LocalPlaybackUnauthorizedAccessErrorMessage_Content
+0000928c Login
+00009292 Logout
+00009299 Logout_InAppInProgressMessageBox_Content
+000092c2 Lyrics_Absent
+000092d0 Lyrics_WrongLyricsAction
+000092e9 Lyrics_WrongLyricsMessageFormat
+00009309 Lyrics_WrongLyricsQuestion
+00009324 ManageSubscriptionsPage_AppStore
+00009345 ManageSubscriptionsPage_AppStore_Help
+0000936b ManageSubscriptionsPage_CreditCard
+0000938e ManageSubscriptionsPage_ErrorMessage_Content
+000093bb ManageSubscriptionsPage_Expiration
+000093de ManageSubscriptionsPage_GooglePlay
+00009401 ManageSubscriptionsPage_GooglePlay_Help
+00009429 ManageSubscriptionsPage_HelpLink
+0000944a ManageSubscriptionsPage_NoSubscriptionsMessage_Content
+00009481 ManageSubscriptionsPage_StopNativeSubscriptionButtonText
+000094ba ManageSubscriptionsPage_StopNativeSubscriptionMessage_Content
+000094f8 ManageSubscriptionsPage_SuccessStopMessage_Content
+0000952b MBAddText
+00009535 MBCancelText
+00009542 MBFriendlyOKText
+00009553 MBOkText
+0000955c MBRemoveTracksText
+0000956f MBSkipText
+0000957a Menu
+0000957f Menu_Albums
+0000958b Menu_Editorial
+0000959a Menu_Files
+000095a5 Menu_Main
+000095af Menu_NonMusicCatalog
+000095c4 Menu_Offline
+000095d1 Menu_Playlists
+000095e0 Menu_Radio
+000095eb Menu_Search
+000095f7 Menu_Settings
+00009605 Menu_Singers
+00009612 Menu_Tracks
+0000961e MissingMultimediaError_Button
+0000963c MissingMultimediaError_Content
+0000965b MissingMultimediaError_Title
+00009678 MusicLibraryIsEmptyComment
+00009693 MusicLibraryIsEmptyTitle
+000096ac MyFilesPlayFolder_EmptyMessage
+000096cb MyFilesTableHeader_Album
+000096e4 MyFilesTableHeader_Artists
+000096ff MyFilesTableHeader_Title
+00009718 NetworkDiagnosticsDialog_CancelButtonText
+00009742 NetworkDiagnosticsDialog_RunDiagnosticsButtonText
+00009774 NetworkDiagnosticsDialog_SendToClipboardButtonText
+000097a7 NetworkDiagnosticsDialog_Title
+000097c6 NetworkMode_Any
+000097d6 NetworkMode_Any_Desktop
+000097ee NetworkMode_Offline
+00009802 NetworkMode_WifiOnly
+00009817 NewCreditCardPage_BindCardErrorMessage_Content
+00009846 NewCreditCardPage_BindCardErrorMessage_Title
+00009873 NewCreditCardPage_BindCardLoadingMessage
+0000989c NewCreditCardPage_CardNumberWatermark
+000098c2 NewCreditCardPage_ExpirationDateWatermark
+000098ec NewCreditCardPage_PayAfterBindLoadingMessage
+00009919 NewCreditCardPage_PayLoadingMessage
+0000993d NewCreditCardPage_PaymentMessage_Content_Line1
+0000996c NewCreditCardPage_PaymentMessage_Content_Line1_Trial
+000099a1 NewCreditCardPage_PaymentMessage_Content_Line2
+000099d0 NewCreditCardPage_PaymentMessage_Title
+000099f7 NewCreditCardPage_SubmitCvnErrorMessage_Content
+00009a27 NewCreditCardPage_SubmitCvnErrorMessage_Title
+00009a55 NewUserPage_FBButton
+00009a6a NewUserPage_OtherButton
+00009a82 NewUserPage_PhoneNumberButton
+00009aa0 NewUserPage_Title
+00009ab2 NewUserPage_VKButton
+00009ac7 NewUserPage_YandexButton
+00009ae0 NoSkipsLeftMessage_Content
+00009afb NoSkipsLeftMessage_Title
+00009b14 OfflineMode_LikeAlbumsEmpty
+00009b30 OfflineMode_LikeArtistsEmpty
+00009b4d OfflineMode_LikePlaylistsEmpty
+00009b6c OfflineMode_MyPlaylistsEmpty
+00009b89 OfflineMode_SwitchOff
+00009b9f Offline_NoCachedTracksMessageBox_Content
+00009bc8 Offline_NoCachedTracksMessageBox_Title
+00009bef Offline_SwitchOff
+00009c01 Offline_SwitchOn
+00009c12 Offline_Warning2_Content
+00009c2b Offline_Warning2_Title
+00009c42 Offline_Warning_Content
+00009c5a Offline_Warning_Title
+00009c70 OnboardingWizard_Content1
+00009c8a OnboardingWizard_Content2
+00009ca4 OnboardingWizard_Content3
+00009cbe OnboardingWizard_Content4
+00009cd8 OnboardingWizard_Content5
+00009cf2 OnboardingWizard_LoginButton1
+00009d10 OnboardingWizard_LoginButton2
+00009d2e OnboardingWizard_NewUserButton
+00009d4d OpenPlaylistAccessErrorMessage_Content
+00009d74 OpenPlaylistErrorMessage_Title
+00009d93 OpenPlaylistMobileErrorMessage_Content
+00009dba OpenPlaylistOtherErrorMessage_Content
+00009de0 Operations_CreateNew
+00009df5 Operations_Delete
+00009e07 Operations_NewCard
+00009e1a Operations_Sort
+00009e2a Order_ByAscending
+00009e3c Order_ByDescending
+00009e4f Order_ByNewness
+00009e5f Order_ByPopularity
+00009e72 Order_ByRaiting
+00009e82 Order_ByYear
+00009e8f OtherChartsTitle
+00009ea0 Password
+00009ea9 PayButtonText
+00009eb7 Payment_CardError_AlreadyPending
+00009ed8 Payment_CardError_AlreadyPurchased
+00009efb Payment_CardError_ExpiredCard
+00009f19 Payment_CardError_LimitExceeded
+00009f39 Payment_CardError_NotEnoughFunds
+00009f5a Payment_Error_Title
+00009f6e Payment_TimeoutError
+00009f83 Payment_UnknownError
+00009f98 PhoneConfirmation_ConfirmationLimitError
+00009fc1 PhoneConfirmation_ErrorMessageTitle
+00009fe5 PhoneConfirmation_HelpMessage
+0000a003 PhoneConfirmation_InvalidCodeError
+0000a026 PhoneConfirmation_ResendButtonText
+0000a049 PhoneConfirmation_SendButtonText
+0000a06a PhoneConfirmation_Title
+0000a082 PhoneRegistration_HelpMessage
+0000a0a0 PhoneRegistration_InvalidNumberError
+0000a0c5 PhoneRegistration_LicenseAgreement_Line1
+0000a0ee PhoneRegistration_LicenseAgreement_Line2
+0000a117 PhoneRegistration_NextButtonText
+0000a138 PhoneRegistration_OtherError
+0000a155 PhoneRegistration_SmsLimitError
+0000a175 PhoneRegistration_Title
+0000a18d PhoneRegistration_Watermark
+0000a1a9 PlayerViewModel_AuthorizationMessageBox_Content
+0000a1d9 PlayerViewModel_AuthorizationMessageBox_Title
+0000a207 PlayerViewModel_NowPlayingRadiostationTitle
+0000a233 PlayerViewModel_RadioSettings
+0000a251 Player_CompactOverlayButtonTitle
+0000a272 Player_FullPlayerButtonTitle
+0000a28f Player_MultistreamingRestrictionSubtitle
+0000a2b8 Player_MultistreamingRestrictionTitle
+0000a2de Player_NoRepeat
+0000a2ee Player_NoShuffle
+0000a2ff Player_RepeatAll
+0000a310 Player_RepeatOneTrack
+0000a326 Player_Shuffle
+0000a335 PlaylistDetailsViewModel_Author
+0000a355 PlaylistDetailsViewModel_PlaylistDeleted
+0000a37e PlaylistLimitMessageBox_Content
+0000a39e PlaylistLimitMessageBox_Title
+0000a3bc PlaylistPlayError_Content
+0000a3d6 PlaylistPlayError_Title
+0000a3ee PlaylistsViewModel_CreatePlaylistPrompt_Content
+0000a41e PlaylistsViewModel_CreatePlaylistPrompt_Title
+0000a44c PlaylistsViewModel_DeletePlaylistMessageBox_Content
+0000a480 PlaylistsViewModel_DeletePlaylistMessageBox_Title
+0000a4b2 PlaylistsViewModel_PlaylistCreateRenamePrompt_EmptyError
+0000a4eb PlaylistsViewModel_RenamePlaylistPrompt_Content
+0000a51b PlaylistsViewModel_RenamePlaylistPrompt_Title
+0000a549 Playlists_CreateOrFilterPlaylistsPlaceholder
+0000a576 Playlists_Empty1
+0000a587 Playlists_Empty2
+0000a598 Playlists_YouAlsoLiked
+0000a5af Playlist_Empty
+0000a5be Playlist_Empty_Title
+0000a5d3 Playlist_Favorites
+0000a5e6 Playlist_Likes_Empty
+0000a5fb Plurals_Days
+0000a608 Plurals_Hour
+0000a615 Plurals_Minutes
+0000a625 Plurals_Month
+0000a633 PodcastSeason_Format
+0000a648 PreinstallOnBoardingViewModel_Description
+0000a672 PreinstallOnBoardingViewModel_LaterButtontext
+0000a6a0 PreinstallOnBoardingViewModel_PageTitle
+0000a6c8 PreinstallOnBoardingViewModel_StartButtonText
+0000a6f6 ProfilePage_GiftCouponButton
+0000a713 ProfilePage_Header
+0000a726 ProfilePage_Logout
+0000a739 ProfilePage_ManageFamily
+0000a752 ProfilePage_PlusSetup
+0000a768 ProfilePage_SubscriptionBenefits_Feature1
+0000a792 ProfilePage_SubscriptionBenefits_Feature2
+0000a7bc ProfilePage_SubscriptionBenefits_Feature3
+0000a7e6 ProfilePage_SubscriptionBenefits_Feature4
+0000a810 ProfilePage_SubscriptionBenefits_Title
+0000a837 ProfilePage_SubscriptionManagement
+0000a85a ProfilePage_TrialButton
+0000a872 Radio_activity
+0000a881 Radio_epoch
+0000a88d Radio_genre
+0000a899 Radio_mood
+0000a8a4 Radio_Title
+0000a8b0 Register
+0000a8b9 RemoveCreditCardMessage_Content
+0000a8d9 RemoveCreditCardMessage_Title
+0000a8f7 Rename
+0000a8fe Restore
+0000a906 ReviewPopup_Content
+0000a91a ReviewPopup_FeedbackMailBody
+0000a937 ReviewPopup_FeedbackMessageBox_Cancel
+0000a95d ReviewPopup_FeedbackMessageBox_Content
+0000a984 ReviewPopup_FeedbackMessageBox_OK
+0000a9a6 ReviewPopup_FeedbackMessageBox_Title
+0000a9cb ReviewPopup_NotNowButton
+0000a9e4 ReviewPopup_ReviewButton
+0000a9fd ReviewPopup_Title
+0000aa0f SearchType_local
+0000aa20 SearchType_web
+0000aa2f SearchWatermark
+0000aa3f SearchWatermarkOffline
+0000aa56 Search_Error
+0000aa63 Search_ExamplesHeader
+0000aa79 Search_HistoryHeader
+0000aa8e Search_NoConnectionLine1
+0000aaa7 Search_NoConnectionLine2
+0000aac0 Search_NoLocalResultsLine2
+0000aadb Search_NoResultsLine1
+0000aaf1 Search_NoResultsLine2
+0000ab07 Search_Rerty
+0000ab14 SeeMoreButtonText
+0000ab26 SelectCreditCardPage_HelpText1
+0000ab45 SelectCreditCardPage_HelpText2
+0000ab64 SelectCreditCardPage_SupportButtonText
+0000ab8b SelectPaymentMethod_Title
+0000aba5 SendMessageToDevelopers
+0000abbd Settings_ApplicationLanguage
+0000abda Settings_AppShouldBeReseted_Part1
+0000abfc Settings_AppShouldBeReseted_Part2
+0000ac1e Settings_AppTheme
+0000ac30 Settings_AppTheme_Dark
+0000ac47 Settings_AppTheme_Light
+0000ac5f Settings_AppTheme_System
+0000ac78 Settings_ConnectionToInternet
+0000ac96 Settings_DeleteStoredMusic
+0000acb1 Settings_DeleteUserMusicMessageBox_Content
+0000acdc Settings_DeleteUserMusicMessageBox_Title
+0000ad05 Settings_DoNotSleep
+0000ad19 Settings_HighQuality
+0000ad2e Settings_RemoveSingleTrackHint
+0000ad4d Settings_Storage
+0000ad5e Settings_SyncQueueToggleDescription
+0000ad82 Settings_SyncQueueToggleTitle
+0000ada0 Settings_TracksWillBeOnline
+0000adbc SF_Episode
+0000adc7 SF_Episode2_4
+0000add5 SF_Episodes
+0000ade1 SF_Track
+0000adea SF_Track2_4
+0000adf6 SF_TrackEmpty
+0000ae04 SF_Tracks
+0000ae0e ShareAlbumText
+0000ae1d SharePlaylistText
+0000ae2f SimilarPlayistTitle
+0000ae43 Single
+0000ae4a SocialName_FB
+0000ae58 SocialName_Twitter
+0000ae6b SocialName_VK
+0000ae79 SortLocalTracks_ByAlbum
+0000ae91 SortLocalTracks_ByArtist
+0000aeaa SortLocalTracks_ByTitle
+0000aec2 SortLocalTracks_Default
+0000aeda Sort_ByArtist
+0000aee8 Sort_ByDate
+0000aef4 Sort_ByName
+0000af00 Sort_ByNew
+0000af0b Sort_ByPopularity
+0000af1d StartupTask_EndlessMusicToggleDescription
+0000af47 StartupTask_EndlessMusicToggleTitle
+0000af6b StartupTask_ManualEnableInstructions
+0000af90 StartupTask_SettingsToggleTitle
+0000afb0 Station
+0000afb8 Storage_LowSpaceWarning2_Description
+0000afdd Storage_LowSpaceWarning_Description
+0000b001 Storage_LowSpaceWarning_Title
+0000b01f Storage_NoSpaceDownload_Description
+0000b043 Storage_NoSpaceDownload_Title
+0000b061 StorePayment_FailedPaymentMessageBox_Content
+0000b08e StorePayment_FailedPaymentMessageBox_Title
+0000b0b9 StorePayment_SuccessfullPaymentMessageBox_Content
+0000b0eb StorePayment_SuccessfullPaymentMessageBox_Title
+0000b11b String_Albums
+0000b129 String_AllAlbums
+0000b13a String_AllArtists
+0000b14c String_AllCompilations
+0000b163 String_AllEpisodes
+0000b176 String_AllPlaylists
+0000b18a String_AllPodcasts
+0000b19d String_AllTracks
+0000b1ae String_BuildStringFormat
+0000b1c7 String_Compilations
+0000b1db String_Components
+0000b1ed String_Copyright
+0000b1fe String_Editorial
+0000b20f String_FonotecaAllTracks
+0000b228 String_FonotecaOfflineTracks
+0000b245 String_GB
+0000b24f String_Help
+0000b25b String_HotKeys
+0000b26a String_LicenseAgreement
+0000b282 String_Listen
+0000b290 String_LoadingMusicLibrary
+0000b2ab String_MB
+0000b2b5 String_Month
+0000b2c2 String_Music
+0000b2cf String_MyMusic
+0000b2de String_NoEpisodes
+0000b2f0 String_NoTracks
+0000b300 String_OtherApps
+0000b311 String_PageTitle
+0000b322 String_Play
+0000b32e String_Player
+0000b33c String_Queue
+0000b349 String_RateApplication
+0000b360 String_Retry
+0000b36d String_SendFeedbackToDevelopers
+0000b38d String_ShowAllAlbumTracks
+0000b3a7 String_ShowMyAlbumTracks
+0000b3c0 String_Shuffle
+0000b3cf String_SimilarArtists
+0000b3e5 String_SwitchOff
+0000b3f6 String_SystemDefaultLanguge
+0000b412 String_Tracks
+0000b420 String_VersionDateStringFormat
+0000b43f String_VersionShortStringFormat
+0000b45f String_VersionStringFormat
+0000b47a String_Year
+0000b486 SubscriptionAlertPopup_Content
+0000b4a5 SubscriptionAlertPopup_Title_Format
+0000b4c9 SubscriptionBenefits_Feature1
+0000b4e7 SubscriptionBenefits_Feature2
+0000b505 SubscriptionBenefits_Feature3
+0000b523 SubscriptionBenefits_Feature4
+0000b541 SubscriptionCacheMessageBox_Content
+0000b565 SubscriptionCacheMessageBox_Title
+0000b587 SubscriptionDialog_MonthButtonText
+0000b5aa SubscriptionDialog_YearButtonText
+0000b5cc SubscriptionMessageBox_Content
+0000b5eb SubscriptionMessageBox_Title
+0000b608 Subscription_Active
+0000b61c Subscription_Autorenewable_NextDeduction
+0000b645 Subscription_CreditCardPaymentMethod
+0000b66a Subscription_ExpireDays
+0000b682 Subscription_ExpireNotificationMessage
+0000b6a9 Subscription_ExpiresToday
+0000b6c3 Subscription_ExtraPaid
+0000b6da Subscription_Finished
+0000b6f0 Subscription_Framed
+0000b704 Subscription_FreeMonth
+0000b71b Subscription_LaterButton
+0000b734 Subscription_MonthButtonTitle
+0000b752 Subscription_NewYear2016SaleNotificationMessage
+0000b782 Subscription_Nonautorenewable_Expire
+0000b7a7 Subscription_Nonautorenewable_ExpireToday
+0000b7d1 Subscription_NoSubscription_FirstLineTitle
+0000b7fc Subscription_NoSubscription_SecondLineTitle
+0000b828 Subscription_NoSubscription_Text
+0000b849 Subscription_NoSubscription_Title
+0000b86b Subscription_NotFramed
+0000b882 Subscription_PayAfterFreeMonth
+0000b8a1 Subscription_PhonePaymentMethod
+0000b8c1 Subscription_Plus_Active
+0000b8da Subscription_Plus_Framed
+0000b8f3 Subscription_Saving
+0000b907 Subscription_StorePaymentMethod
+0000b927 Subscription_Trial
+0000b93a Subscription_TrialDurationFormat
+0000b95b Subscription_TrialExpireNotificationMessage
+0000b987 Subscription_YearButtonTitle
+0000b9a4 SuccessfulPaymentPage_CloseButtonText
+0000b9ca SuccessfulPaymentPage_Subtitle
+0000b9e9 SuccessfulPaymentPage_Title
+0000ba05 Sync
+0000ba0a Track
+0000ba10 TrackNotAvailableMessageBox_Content
+0000ba34 TrackNotAvailableMessageBox_Title
+0000ba56 TrackNotAvailableToPlay
+0000ba6e TracksPage_Empty1
+0000ba80 TracksPage_Empty2
+0000ba92 TracksPage_Empty3
+0000baa4 TracksPage_Empty4
+0000bab6 TracksPage_Empty5
+0000bac8 TracksTableHeader_Album
+0000bae0 TracksTableHeader_Artist
+0000baf9 TracksTableHeader_Track
+0000bb11 Tutorial_LikeTutorialText
+0000bb2b Tutorial_PlayerTutorialText
+0000bb47 UnknownAlbum
+0000bb54 UnknownArtist
+0000bb62 UnknownTrack
+0000bb6f UnlikeAlbumMessageBoxText
+0000bb89 UnlikePlaylistMessageBoxText
+0000bba6 UploadLogsError_Content
+0000bbbe UploadLogsError_Title
+0000bbd4 UploadLogsSuccess_CopyLinkButton
+0000bbf5 UploadLogsSuccess_Title
+0000bc0d UploadLogs_ButtonTitle
+0000bc24 UserAuthViewModel_ForcedLogoutMessageBox_Content
+0000bc55 UserAuthViewModel_ForcedLogoutMessageBox_Title
+0000bc84 UserAuthViewModel_LogoutMessageBox_Content
+0000bcaf UserAuthViewModel_TrialFail
+0000bccb Username
+0000bcd4 Warning
+0000bcdc WebPayment_FailedPaymentMessageBox_Content
+0000bd07 WebPayment_FailedPaymentMessageBox_Title
+0000bd30 WebPayment_SuccessfullPaymentMessageBox_Content
+0000bd60 WebPayment_SuccessfullPaymentMessageBox_Title
+0000bd8e WhatsNewPopup_CancelButton
+0000bda9 WhatsNewPopup_Paragraph1_Content
+0000bdca WhatsNewPopup_Paragraph1_Title
+0000bde9 WhatsNewPopup_RateButton
+0000be02 WhatsNewPopup_Title
+0000be16 Wizard_CancelButtonText
+0000be2e Wizard_FinishButtonText
+0000be46 Wizard_LoadingMessage_Content
+0000be64 Wizard_LoadingMessage_Title
+0000be80 Wizard_NextButtonText
+0000be96 Wizard_SelectArtistsPageTitle
+0000beb4 Wizard_SelectGenresPageTitle
+0000bed1 Wizard_SelectGenresSubtitle
+0000beed Wizard_SkipMessageContent
+0000bf07 XBoxAuthViewModel_AuthorizationCode
+0000bf2b XBoxAuthViewModel_MessagePart1
+0000bf4a XBoxAuthViewModel_UsePassword
+0000bf68 YandexDiskRemovedTrack
+0000bf90 [mrm_res_map2_]
+00012938 [mrm_dataitem] 
+00013244 Track changed/deleted from Yandex.Disk
+0001326c Sign in using your password
+00013288 Open the link on your computer or smartphone
+000132b8 Enter code
+000132c4 Skipping this step will make it harder for the app to narrow down its recommendations for you
+00013324 Help Yandex Music get to know you better: tap the circles with your favorite genres to get better recommendations.
+00013398 Select your favorite genres
+000133b4 Select your favorite artists
+000133d4 Continue
+000133e0 You have great taste
+000133f8 Yandex Music is trying to figure out what you might like. Just a second...
+00013444 Done
+0001344c Later
+00013454 New on Yandex Music
+00013468 Rate the update
+00013478 Autopayment
+00013484 If you don't want to renew your subscription every month, you can link a bank card to your profile, and the subscription fee will be charged automatically.
+00013520 Got it
+00013528 Thank you!
+00013534 Your subscription will activate in a few minutes.
+00013568 Payment denied
+00013578 Perhaps, you made a mistake when entering the data.
+000135ac Warning
+000135b4 Yandex login
+000135c4 The trial period has already been used.
+000135ec Are you sure you want to log out? 
+0001360f If you log in to a different account, all tracks saved for offline listening will be deleted from your device.
+00013680 Please log in
+00013690 You have logged out of Yandex or changed your password. Please log in again.
+000136e0 Upload error logs
+000136f4 Log uploaded
+00013704 Copy link
+00013710 An error occurred
+00013724 An error occurred when sending logs. Please try again.
+0001375c Remove the  playlist "{0}" from My music?
+00013788 Remove the album "{0}" from My music?
+000137b0 Track unavailable
+000137c4 Unknown artist
+000137d4 Unknown album
+000137e4 Your tracks will appear here
+00013804 Your favorite tracks will appear here
+0001382c Track
+00013834 Artist
+0001383c Album
+00013844 recommendations
+00013854 catalog
+0001385c How do I get started
+00013874 Add your favorite tracks here
+00013894 Nothing here yet
+000138a8 Unable to play this track.
+000138c4 The copyright holder has removed it from the Yandex Music catalog.
+00013908 update
+00013910 Congratulations
+00013920 You have subscribed. Your subscription will activate in a few minutes
+00013968 Thank you
+00013974 Yearly subscription
+00013988 Trial period ends in 2 days
+000139a4 First {0} {1} free
+000139b8 Trial period
+000139c8 Windows Store
+000139d8 Save up to {0}
+000139e8 You are now a Yandex.Plus subscriber
+00013a10 Yandex.Plus subscription active
+00013a30 Phone payment
+00013a40 And then {0} a month
+00013a58 Not subscribed
+00013a68 Yandex Music
+00013a75 subscription
+00013a84 Listen to tracks from your music library and the full catalog, even offline.
+00013ad4 Yandex
+00013adc Subscribe to
+00013aec Full access to your music library ends today
+00013b1c Full access to your music library ends in
+00013b48 Get a discount on a subscription in the Windows Store
+00013b80 Monthly subscription
+00013b98 First month free
+00013bac You are subscribed
+00013bc0 Subscription renewal disabled
+00013be0 Additional {0} {1} paid
+00013bf8 Expires today
+00013c08 Subscription expires in 2 days
+00013c28 Expires in {0}
+00013c38 Bank card
+00013c44 Next payment {0}
+00013c58 Active
+00013c60 Get a subscription
+00013c74 Tracks from the catalog are available only to subscribers. Without a subscription, you can access only the radio and the recommendations feed. Would you like to learn more about the subscription?
+00013d38 Only subscribers can save tracks for offline mode. Would you like to learn more about the subscription?
+00013da0 No ads
+00013da8 High quality sound
+00013dbc Offline mode
+00013dcc Listen to any track
+00013de0 Subscription ends in {0} days
+00013e00 To access all of the app's features, buy a subscription.
+00013e3c year
+00013e44 Version {0}.{1:D} {2:d MMMM yyyy}.
+00013e68 Version {0}.{1:D}
+00013e7c {0:d MMMM yyyy}.
+00013e90 tracks
+00013e98 From OS settings
+00013eac disable
+00013eb4 similar
+00013ebc Shuffle
+00013ec4 Show tracks in My music
+00013edc All tracks from this album
+00013ef8 Contact developers
+00013f0c Repeat
+00013f14 rate the app
+00013f24 Playback queue
+00013f34 player
+00013f3c Play
+00013f44 MUSIC
+00013f4c other Yandex apps
+00013f60 No tracks
+00013f6c No episodes
+00013f78 my music
+00013f84 music
+00013f8c month
+00013f98 Please wait. Compiling a list of local tracks...
+00013fcc license agreement
+00013fe0 hot keys
+00013fec help
+00013ff8 Downloaded tracks only
+00014010 All tracks
+0001401c selection
+0001402a  2014
+00014032 {0} Yandex LLC
+00014044 third-party components
+0001405c compilations
+0001406c Build {0}.{1}
+0001407c all tracks
+00014088 all podcasts
+00014098 all playlists
+000140a8 all episodes
+000140b8 all compilations
+000140cc all artists
+000140d8 all albums
+000140e4 albums
+000140ec Your subscription has been renewed.
+00014110 Couldn't subscribe
+00014124 An error occurred.
+00014138 Not enough space to save track
+00014158 Your device is low on storage space.
+00014180 Insufficient storage
+00014198 Errors may occur in the application. Please free up some space on your device.
+000141e8 Errors may occur in the application. Please free up some space on your device. For example, delete all tracks saved by the app.
+00014268 station
+00014270 Launch app at system startup
+00014290 You have disabled this app's ability to run as soon as you sign in, but if you change your mind, you can enable this in the Startup tab in Task Manager.
+0001432c An infinite stream of music
+00014348 When your playlist ends, we'll turn on a station with similar songs
+0001438c By popularity
+0001439c By new
+000143a4 By name
+000143ac By date added
+000143bc By artist
+000143c8 By folder and file name
+000143e0 By title
+000143ec By album
+000143fc Twitter
+00014404 Facebook
+00014410 single
+00014418 Similar playlists
+0001442c Playlist "{0}" from the user {1}
+00014450  {0} 
+00014458  album "{1}"
+00014468 {0} tracks
+00014474 Nothing here yet. Feel free to add a few tracks.
+000144a8 {0} track
+000144b4 {0} episodes
+000144c4 {0} episode
+000144d0 All tracks will remain in your Yandex Music collection and will be available online.
+00014528 Sync across devices
+0001453c Pick up where you left off on a different device
+00014570 saved tracks
+00014580 To remove a single track, tap and hold it. Then select "Remove from device".
+000145d0 HQ sound
+000145dc Don't go to sleep during download
+00014600 Delete all tracks?
+00014614 Music will stop playing while the tracks are being deleted.
+00014650 Delete tracks from device
+0001466c internet connection
+00014680 From system settings
+00014698 Light
+000146a0 Dark
+000146a8 App theme
+000146b4 restart the app
+000146c4 Changes will come into effect when you
+000146ec App language
+000146fc Payment methods
+0001470c our support team
+00014720 Learn more from
+00014730 Yandex does not store your account data and uses an encrypted channel to send it over to the payment system.
+000147a0 Show all
+000147ac Search again
+000147bc Search for something else:
+000147d8 Nothing found
+000147e8 Try re-phrasing your search request 
+0001480d or search the catalog.
+00014824 Check your internet connection.
+00014844 Connection problems
+00014858 Earlier searches
+0001486c Search examples
+0001487c search offline tracks
+00014894 search
+0001489c Rate Yandex Music
+000148b0 Rate
+000148b8 Not now
+000148c0 Thanks for your feedback!
+000148dc report
+000148e4 If you are having problems with Yandex Music, please tell us about them.
+00014930 next time
+0001493c Please describe your problem
+0001495c Thank you for using Yandex Music.
+0001497e Please rate the app.
+00014993 Help us improve!
+000149a4 restore password
+000149b8 Rename
+000149c0 Delete card
+000149cc Are you sure you want to delete the card from your account?
+00014a08 sign up
+00014a10 stations
+00014a1c Mood
+00014a24 Genres
+00014a30 Activity
+00014a3c Start free month
+00014a50 Manage subscriptions
+00014a68 Why subscribe?
+00014a78 Free access to all tracks
+00014a94 Manage your Yandex.Plus subscription
+00014abc Manage family access
+00014ad4 Log out
+00014adc Profile
+00014ae4 Enter gift code
+00014af4 Start listening
+00014b04 Better listening
+00014b18 Listen to your tracks on your phone or discover new ones in Yandex Music. Connect and explore smart personal playlists, mixes for any situation, and new albums.
+00014bbc Season {0}
+00014bc8 month;months;months
+00014bdc minute;minutes;minutes
+00014bf4 hour;hours;hours
+00014c08 day;days;days
+00014c18 Tap the heart to add tracks to this playlist.
+00014c48 Like
+00014c50 The playlist is empty
+00014c68 To save a track here, tap and hold it and choose "Add to playlist".
+00014cac You also liked these playlists
+00014ccc Tap the heart to add playlists here
+00014cf0 Create or search for playlist
+00014d10 Renaming
+00014d1c Rename the playlist {0}
+00014d34 Please name your playlist
+00014d50 Deleting playlist
+00014d64 Are you sure you want to delete the playlist {0}?
+00014d98 New playlist
+00014da8 Name your playlist
+00014dbc There's nothing to play
+00014dd4 No tracks to play.
+00014de8 The playlist is full
+00014e00 It can contain no more than 10,000 tracks
+00014e2c The playlist was deleted on another device.
+00014e58 Compiled by 
+00014e68 Shuffle play on
+00014e78 Repeat track
+00014e88 Repeat playlist
+00014e98 Shuffle play off
+00014eac Repeat off
+00014eb8 You can't listen to music on two devices at once.
+00014eec To keep listening here, play any track.
+00014f14 Expand
+00014f1c Open on top
+00014f28 Station settings
+00014f3c Now playing
+00014f48 Authorize
+00014f54 Log in to listen to Yandex Music.
+00014f78 your phone
+00014f84 enter phone number
+00014f98 Not enough time has passed since the last SMS
+00014fc8 Make sure you entered everything correctly and try again.
+00015004 the User Agreement
+00015018 By registering, you accept
+00015034 Wrong phone number
+00015048 An SMS with a verification code
+00015068 will be sent to this number
+00015084 verification
+00015094 Send
+0001509c Send code again
+000150ac Incorrect code
+000150bc Verification code sent
+000150d3 to number
+000150e0 Error sending verification code
+00015100 The maximum number of attempts has been exceeded
+00015134 Couldn't process payment, please contact support.
+00015168 Payment processing has been delayed for some reason. If your subscription isn't activated in a couple of minutes, please contact support. There's a special button for it in the app's settings.
+0001522c Insufficient funds.
+00015240 This card's transaction limit has been exceeded. Contact your bank.
+00015284 The card has expired. Contact your bank.
+000152b0 You have already paid for your subscription.
+000152e0 The payment is still in progress.
+00015308 Password
+00015314 Playlists with other charts
+00015330 By year
+00015338 By rating
+00015344 By newness
+00015350 Descending order
+00015364 Ascending order
+00015374 Sort tracks
+00015380 New card
+0001538c Remove
+00015394 Create
+0001539c The file format is not supported, or the file name has an invalid extension, or the file is corrupted.
+00015404 Unfortunately, you can't play playlists in Windows mobile.
+00015440 Couldn't open playlist
+00015458 First you need to add all the tracks from the playlist to the Windows music library.
+000154b0 I'm a new user
+000154c0 Log in
+000154c8 I already have an account.
+000154e7 sound
+000154f0 Offline
+000154f8 New music
+00015502 every day
+0001550c Playlists for any
+0001551e situation and mood
+00015534 Millions of tracks
+00015548 Offline mode enabled
+00015560 Internet connection required
+00015580 This feature doesn't work in offline mode
+000155ac Switching to offline mode...
+000155cc Disabling offline mode...
+000155e8 No saved music
+000155f8 Save something first.
+00015610 Disable offline mode
+00015628 You have no playlists with saved tracks
+00015650 You have no favorite playlists with saved tracks
+00015684 You have no favorite artists with saved tracks
+000156b4 You have no favorite albums with saved tracks
+000156e4 You can't skip any more tracks
+00015704 Without a subscription, you can skip only {0} tracks per hour. Would you like to learn more about the subscription?
+00015778 Create an account and listen to your favorite music on any device
+000157bc Phone number
+000157cc Other
+000157d4 Couldn't send code
+000157e8 Error sending the code. Please make sure the information you entered is correct, or contact support.
+00015850 Activating your subscription
+00015870 You can cancel your subscription at any time.
+000158a0 Your card will be charged a subscription fee of {0} once a {1}, starting {2}.
+000158f0 Your card will be charged a subscription fee of {0} once a {1}.
+00015930 Please wait a few moments while your payment is being processed.
+00015974 Card linked. Please wait a few moments while your payment is being processed.
+000159c4 MM/YY
+000159cc Card number
+000159d8 We need to check your card.
+000159f4 We'll deduct a small sum, and it will return to your account shortly.
+00015a3c Couldn't link card
+00015a50 Error linking the card. Please make sure the information you entered is correct, or contact support.
+00015ab8 Wi-Fi only
+00015ac4 Any network
+00015ad0 Wi-Fi and mobile network
+00015aec Connection speed
+00015b00 Copy to clipboard
+00015b14 Check
+00015b1c Cancel
+00015b24 Title
+00015b2c Artists
+00015b34 No files to play in the folder.
+00015b54 Add music from your device to keep it readily available.
+00015b90 Multimedia components are missing
+00015bb4 Your system doesn't have the multimedia components that the app requires. Please download them from the official Microsoft website.
+00015c38 Go to the Microsoft website
+00015c54 artists
+00015c5c settings
+00015c68 playlists
+00015c74 offline mode
+00015c84 Podcasts and books
+00015c98 main
+00015ca0 my files
+00015cac selections
+00015cb8 menu
+00015cc0 skip
+00015cc8 remove tracks
+00015cdc cancel
+00015ce8 Subscription renewal canceled.
+00015d08 Are you sure you want to cancel your subscription?
+00015d3c Don't renew subscription
+00015d58 You have no active subscriptions.
+00015d7c Manage auto-renewing subscriptions.
+00015da0 To learn more on how to cancel the automatic renewal of a subscription purchased through Google Play, go to the Google Play page:
+00015e24 You are buying a subscription with an account that's connected to Google Play.
+00015e74 Subscription to Yandex Music paid through {0}
+00015ea4 An error occurred. Please try again later.
+00015ed0 You are using a bank card to pay for your subscription.
+00015f08 To learn more on how to cancel the automatic renewal of a subscription purchased through the App Store, go to the iTunes Store page:
+00015f90 You are buying a subscription with an account that's connected to the App Store.
+00015fe4 Is there a mistake in the lyrics?
+00016008 Mistake in song lyrics for {0}
+00016028 Your song lyrics are: ...,
+00016043 but they should be: ...
+0001605c Let us know
+00016068 Lyrics for this song aren't available yet
+00016094 You must remain logged in while the payment is being processed. Please wait.
+000160e4 log in
+000160ec No access to file.
+00016100 File not found.
+00016110 Couldn't play file
+00016124 The file can't be played. The file format is not supported, or its name has an invalid extension, or the file is corrupted.
+000161a0 There are no tracks in the folder
+000161c4 now release
+000161d0 updated at {0:H:mm}
+000161e4 Loading
+000161f0 pull to update
+00016200 youtube
+00016208 vkontakte
+00016214 twitter
+0001621c site
+00016224 instagram
+00016230 facebook
+0001623c Help
+00016244 Repeat on/off
+00016254 Stop
+0001625c Play/pause
+00016268 Add track to My music
+00016280 Shuffle on/off
+00016290 Play next track
+000162a0 Play previous track
+000162b4 Subscribe
+000162c0 Subscribe to play and save high bitrate music
+000162f0 Back
+000162f8 podcasts
+00016304 podcast
+0001630c add album
+00016318 add to playlist
+00016328 playlist
+00016334 home
+0001633c artist
+00016344 album
+0001634c about the program
+00016360 Congratulations! Gift subscription activated.
+00016390 Invalid code.
+000163a0 Gift code
+000163ac The code has expired.
+000163c4 Too many attempts to enter the code. Try again tomorrow.
+00016400 The code has already been used.
+00016420 Here you'll find artists whose tracks you added to your playlists
+00016464 Tap the heart to add artists
+00016484 Here you'll find albums with tracks that you added to your playlists
+000164cc Tap the heart to add albums
+000164e8 The app is gathering your favorite tracks. This won't take too long.
+00016530 Music will start playing soon
+00016550 Promo
+00016558 Read more
+00016564 There are no recommendations for you at the moment.
+00016598 Listen to more music, and your feed will fill up with great tracks and artists.
+000165e8 listen to today's recommended tracks
+00016610 {0} of new music are waiting for you.
+00016638 This day brought you
+0001664d {0} of new music
+00016660 Play today's selection
+00016678 Yesterday
+00016684 Today
+0001668c Playlists compiled for you
+000166a8 Question about subscription
+000166c4 There are no tracks by the artist
+000166e8 Feedback
+000166f4 Error in the music catalog
+00016710 Problem with the app
+00016728 Subject:
+00016734 Send response to:
+00016748 Write your question or feedback here:
+00016770 Couldn't send message :(
+00016790 Try again?
+0001679c Describe the problem:
+000167b4 Something went wrong
+000167cc Music paused
+000167dc Unfortunately, Yandex Music is not available in your country.
+0001681a We are doing our best to change this.
+00016841 At the moment, the service is available only to subscribers.
+00016880 Access restricted
+00016894 Check your internet connection
+000168b4 Audio device error. Probably driver problem. Try system audio troubleshooter. (HResult 0xC00D36FA)
+00016918 Try again later.
+0001692c Page not found
+0001693c You probably used an incorrect link.
+00016964 Error
+0001696c Equalizer
+00016978 Settings
+00016984 Techno
+0001698c Soft Rock
+00016998 Soft
+000169a4 Rock
+000169ac Reggae
+000169b8 Party
+000169c0 Concert
+000169c8 Large Hall
+000169d4 Laptop speakers
+000169e4 Amplify treble
+000169f4 Full bass and treble
+00016a0c Amplify bass
+00016a1c Default
+00016a24 Dance
+00016a2c Custom settings
+00016a3c Club music
+00016a48 Classical music
+00016a60 Loading
+00016a68 no albums found / track doesn't belong to any album
+00016a9c  {0} min
+00016aa8  {0} hr
+00016ab0 {0} downloaded
+00016ac0 Don't minimize the app. If you do, the tracks will stop downloading.
+00016b08 CVV/CVC2 code
+00016b18 Yandex will not store this code.
+00016b3c Look for the three-digit code on the back of your card.
+00016b74 Enter CVV/CVC2
+00016b84 Pay by card
+00016b90 Unknown
+00016b98 Station by track
+00016bac Show lyrics
+00016bb8 Show in folder
+00016bc8 Share
+00016bd0 Download
+00016bdc Remove from device
+00016bf0 Station by playlist
+00016c04 Add to Start menu
+00016c18 Pin to desktop
+00016c28 Go to podcast
+00016c38 Go to artists
+00016c48 Go to artist
+00016c58 Go to album
+00016c64 More...
+00016c6c Remove from playlist
+00016c84 Remove from music library
+00016ca0 Station by artist
+00016cb4 Station by album
+00016cc8 Add to playlist
+00016cd8 Podcast episodes
+00016cf0 favorites
+00016cfc from playlists
+00016d0c composers
+00016d18 Enter the characters from the image
+00016d3c Listen to audiobooks with the Bookmate option
+00016d6c Sign in as a subscriber
+00016d84 Incorrect login or password. Please try again.
+00016db4 You can log in via:
+00016dc8 The app doesn't support Yandex.Mail for domain logins. Please enter your usual Yandex login, or register.
+00016e34 Your account may have been hacked. Change your password immediately.
+00016e7c Check your internet connection and make sure you entered the correct login and password.
+00016ed8 Couldn't log in
+00016ee8 Please enter your password
+00016f04 Please enter your login
+00016f1c This artist isn't available
+00016f38 We are doing everything we can to fix it.
+00016f64 Popular tracks
+00016f74 Popular albums
+00016f84 Official pages
+00016f94 This artist has no tracks
+00016fb0 Downloaded
+00016fbc Dislike
+00016fc4 app-music@support.yandex.ru
+00016fe0 Yandex Music for Windows 10
+00016ffc http://m.legal.yandex.ru/music_mobile_agreement/?mode=raw-html&lang=en
+00017044 Yandex Music
+00017054 YANDEX MUSIC
+00017064 Disc {0}
+00017070 This album isn't available
+0001708c Artist: 
+00017098 Add music
+000170a4 Select an account to log in
+000170c0 Add user
+000170cc All Yandex Music features on 
+000170ec About option
+000170fc Yandex.Music
+0001710c Assets\VectorIcons\yandex_plus.language-en.svg
+0001713c Assets\VectorIcons\text_logo_dark.language-en.svg
+00017170 Assets\VectorIcons\text_logo.language-en.svg
+000171a8 [mrm_dataitem] 
+00018764  {0} {1} 
+000187b1  {0}
+00018842  {0} 
+00018a05  Windows Store
+00018adb  {0} {1}
+00018b5b  {0}
+00018bb8  {0}
+00018e14  {0} 
+00018ecc  {0}.{1:D} 
+00018edb  {2:d MMMM yyyy} 
+00018efc  {0}.{1:D}
+00018f0c  {0:d MMMM yyyy} 
+0001927a  2014
+00019282 {0} 
+000192e8  {0}.{1}
+00019a59  {1}
+00019a60 {0} 
+00019a80 {0} 
+00019adc {0} 
+00019aec {0} 
+00019afc {0} 
+00019b14 {0} 
+00019b28 {0} 
+0001a866  {0}
+0001ab60  {0}
+0001abee  {0}?
+0001acda  10000 
+0001b912  Windows.
+0001b9c4  Windows.
+0001beac  {0} 
+0001c13e  {0} 
+0001c187  {1}, 
+0001c19e  {2}.
+0001c1c2  {0} 
+0001c20b  {1}.
+0001c4f0  Wi-Fi
+0001c51c Wi-Fi 
+0001c809  Microsoft.
+0001c834  Microsoft
+0001cb44  Google Play, 
+0001cb83  Google Play:
+0001cbed  Google Play.
+0001cc3b  {0}
+0001cd70  App Store, 
+0001cdad  iTunes Store:
+0001ce15  App Store.
+0001ce77  {0}
+0001ce97 : ...,
+0001ceb6 : ...
+0001d195  {0:H:mm}
+0001da53  {0} 
+0001daa6 {0} 
+0001e000 (HResult 0xC00D36FA)
+0001e334  {0} 
+0001e344  {0} 
+0001e360  {0} 
+0001e384  {0} 
+0001e414 CVV/CVC2-
+0001e4fe  CVV/CVC2
+0001edb8  Windows 10
+0001edc4 http://m.legal.yandex.ru/music_mobile_agreement/?mode=raw-html&lang=ru
+0001ee4c  {0}
+0001ef58 Assets\VectorIcons\yandex_plus.language-ru.svg
+0001ef88 Assets\VectorIcons\text_logo_dark.language-ru.svg
+0001efbc Assets\VectorIcons\text_logo.language-ru.svg
+0001eff8 [mrm_dataitem] 
+0001f0a4 send
+0001f0ac Enter the code from the picture
+0001f0cc {0} weeks ago
+0001f0dc {0} seconds ago
+0001f0ec {0} months ago 
+0001f0fc {0} minutes ago 
+0001f110 {0} hours ago 
+0001f120 Wednesday
+0001f12c Enter some text...
+0001f140 Tuesday
+0001f148 CHOOSE TIME
+0001f154 Thursday
+0001f160 Sunday
+0001f168 Saturday
+0001f174 weekends
+0001f180 weekdays
+0001f18c only once
+0001f198 every day
+0001f1a4 over a year ago
+0001f1b4 on {0}
+0001f1bc Monday
+0001f1c4 last {0}
+0001f1d0 Invalid argument. The number of time units should be greater than 1.
+0001f218 Invalid argument. The number of months should be greater than 1 and less than 12.
+0001f26c Friday
+0001f274 done
+0001f27c CHOOSE DATE
+0001f288 ALARM REPEATS ON
+0001f29c about a week ago
+0001f2b0 about an hour ago
+0001f2c4 about a month ago
+0001f2d8 about a minute ago
+0001f2f8 [mrm_dataitem] 
+0001f3f8 {0} 
+0001f414 {0} 
+0001f430 {0} 
+0001f450 {0} 
+0001f470 {0} 
+0001f490 {0} 
+0001f4ac {0} 
+0001f4c8 {0} 
+0001f4e4 {0} 
+0001f500 {0} 
+0001f51c {0} 
+0001f534 {0} 
+0001f648  {0}
+0001f652  {0}
+0001f67d . {0}
+0001f760 [mrm_dataitem] 
+0001f7a9  Beta
+0001f7b8 [mrm_dataitem] 
+0001f810 [mrm_dataitem] 
+0001f8e4 Nur IBehavior-Typen werden in einer BehaviorCollection unterst
+0001f924 tzt.
+0001f92c Nur IAction-Typen werden in einer ActionCollection unterst
+0001f968 tzt.
+0001f970 Eine Instanz eines Verhaltens kann einer BehaviorCollection h
+0001f9af chstens einmal hinzugef
+0001f9c8 gt werden.
+0001f9d4 Eine Instanz eines Verhaltens kann nicht mehreren Objekten gleichzeitig angef
+0001fa23 gt werden.
+0001fa30 Die Werteigenschaft vom Typ {0} kann nicht mit dem Operator {1} verwendet werden.
+0001fa84 Die Bindungseigenschaft vom Typ {0} und die Werteigenschaft vom Typ {1} k
+0001facf nnen nicht mit dem Operator {2} verwendet werden.
+0001fb04 Die Bindungseigenschaft vom Typ {0} kann nicht mit dem Operator {1} verwendet werden.
+0001fb5c Das Ziel {0} definiert keine VisualStateGroups.
+0001fb8c Ereignis {0} ist nicht unterst
+0001fbac tzt. Erw
+0001fbb6 gen Sie die Implementierung eines benutzerdefinierten IBehavior, um auf dieses Ereignis zu reagieren.
+0001fc1c Die vom Typ {1} definierte Eigenschaft {0} gibt keine Methode zum Festlegen an und kann daher nicht ge
+0001fc84 ndert werden.
+0001fc94 Kann keinen Wert vom Typ {0} zu einer Eigenschaft {1} vom Typ {2} zuweisen. Die Eigenschaft {1} kann nur Werten vom Typ {2} zugewiesen werden.
+0001fd24 Keine Eigenschaft mit der Bezeichnung {0} auf Typ {1} gefunden.
+0001fd64 Kein Ereignis mit der Bezeichnung {0} auf Typ {1} gefunden.
+0001fda0 Keine Methode mit der Bezeichnung {0} im Objekt vom Typ {1} gefunden, die mit der erwarteten Signatur 
+0001fe08 bereinstimmt.
+0001fe18 Vor {0} Wochen
+0001fe28 vor {0} Sekunden
+0001fe3c Vor {0} Monaten
+0001fe4c vor {0} Minuten
+0001fe5c vor {0} Stunden
+0001fe6c Mittwoch
+0001fe78 Dienstag
+0001fe84 Uhrzeit w
+0001fe8f hlen
+0001fe94 Donnerstag
+0001fea0 Sonntag
+0001fea8 Samstag
+0001feb0 An Wochenenden
+0001fec0 Mo-Fr
+0001fec8 Nur einmal
+0001fed7 glich
+0001fee0 vor 
+0001fee6 ber einem Jahr
+0001fef8 am {0}
+0001ff00 Montag
+0001ff08 letzten {0}
+0001ff14 Freitag
+0001ff1c Fertig
+0001ff24 Abbrechen
+0001ff30 Datum w
+0001ff39 hlen
+0001ff40 WECKWIEDERHOLUNG
+0001ff54 vor etwa einer Woche
+0001ff6c vor etwa einer Stunde
+0001ff84 vor etwa einem Monat
+0001ff9c vor etwa einer Minute
+0001ffc0 [mrm_dataitem] 
+00020098 Only IBehavior types are supported in a BehaviorCollection.
+000200d4 Only IAction types are supported in an ActionCollection.
+00020110 AssociatedObject is of type {0} but should be of type {1}.
+0002014c Cannot add an instance of a behavior to a BehaviorCollection more than once.
+0002019c An instance of a behavior cannot be attached to more than one object at a time.
+000201ec Value property of type {0} cannot be used with operator {1}.
+0002022c Binding property of type {0} and Value property of type {1} cannot be used with operator {2}.
+0002028c Binding property of type {0} cannot be used with operator {1}.
+000202cc Target {0} does not define any VisualStateGroups.
+00020300 Event {0} is not supported. Consider implementing a custom IBehavior to respond to this event.
+00020360 Property {0} defined by type {1} does not expose a set method and therefore cannot be modified.
+000203c0 Cannot assign value of type {0} to property {1} of type {2}. The {1} property can be assigned only values of type {2}.
+00020438 Cannot find a property named {0} on type {1}.
+00020468 Cannot find an event named {0} on type {1}.
+00020494 Cannot find method named {0} on object of type {1} that matches the expected signature.
+000204ec Group
+000204f4 {0}:
+000204fc ({0} item)
+00020508 ({0} items)
+00020518 GridSplitter
+00020528 Expand Blade
+00020538 Collapse Blade
+00020548 Select All
+00020558 Underline
+00020564 Strikethrough
+00020574 Relative
+00020580 Quote
+00020588 Ordered List
+0002059c List
+000205a4 Link
+000205ac Link Invalid
+000205bc Label
+000205c4 Italics
+000205cc Header
+000205d4 Empty Text
+000205e0 Create Link
+000205ec Code
+000205f4 Bold
+000205fc Notification
+0002060c Dismiss
+00020620 [mrm_dataitem] 
+000206f4 Solo se admiten tipos IBehavior en BehaviorCollection.
+0002072c Solo se admiten tipos IAction en ActionCollection.
+00020760 No se puede agregar una instancia de Behavior a un BehaviorCollection m
+000207a9 s de una vez.
+000207b8 No se puede adjuntar una instancia de Behavior a m
+000207ec s de un objeto simult
+00020803 neamente.
+00020810 La propiedad Value del tipo {0} no se puede usar con el operador {1}.
+00020858 La propiedad Binding del tipo {0} y la propiedad Value del tipo {1} no se pueden usar con el operador {2}.
+000208c4 La propiedad Binding del tipo {0} no se puede usar con el operador {1}.
+0002090c El destino {0} no define ning
+0002092b n objeto VisualStateGroup.
+00020948 No se admite el evento {0}. Considere implementar un IBehavior personalizado para responder a este evento.
+000209b4 La propiedad {0} definida por el tipo {1} no expone un m
+000209ee todo establecido y, por lo tanto, no se puede modificar.
+00020a28 No se puede asignar un valor del tipo {0} a la propiedad {1} del tipo {2}. A la propiedad {1} solo se le pueden asignar valores del tipo {2}.
+00020ab8 No se puede encontrar una propiedad con el nombre {0} en el tipo {1}.
+00020b00 No se puede encontrar un evento con el nombre {0} en el tipo {1}.
+00020b44 No se puede encontrar el m
+00020b60 todo denominado {0} en el objeto de tipo {1} que coincida con la signatura esperada.
+00020bb8 hace {0} semanas
+00020bcc hace {0} segundos
+00020be0 hace {0} meses
+00020bf0 hace {0} minutos
+00020c04 hace {0} horas
+00020c18 rcoles
+00020c20 martes
+00020c28 ELIGE UNA HORA
+00020c38 jueves
+00020c40 domingo
+00020c4b bado
+00020c50 fines de semana
+00020c63 as laborables
+00020c74 solo una vez
+00020c84 todos los d
+00020c94 hace m
+00020c9c s de un a
+00020cac el {0}
+00020cb4 lunes
+00020cbc el {0} pasado
+00020ccc viernes
+00020cd4 listo
+00020cdc cancelar
+00020ce8 ELIGE UNA FECHA
+00020cf8 REPETIR ALARMA CADA
+00020d0c hace una semana aproximadamente
+00020d2c hace una hora aproximadamente
+00020d4c hace un mes aproximadamente
+00020d68 hace un minuto aproximadamente
+00020d90 [mrm_dataitem] 
+00020e60 Seuls les types IBehavior sont pris en charge dans une BehaviorCollection.
+00020eac Seuls les types IAction sont pris en charge dans une ActionCollection.
+00020ef4 Impossible d'ajouter 
+00020f0b  plusieurs reprises une instance de Behavior 
+00020f3a  une BehaviorCollection.
+00020f54 Une instance de Behavior ne peut pas 
+00020f7b tre attach
+00020f8b  plus d'un objet 
+00020f9e  la fois.
+00020fa8 La propri
+00020fb6  de valeur de type {0} ne peut pas 
+00020fdb tre utilis
+00020fe7 e avec l'op
+00020ff4 rateur {1}.
+00021000 La propri
+0002100e  de liaison de {0} la propri
+0002102f  de valeur de type {1} ne peuvent pas 
+00021057 tre utilis
+00021063 es avec l'op
+00021071 rateur {2}.
+00021080 La propri
+0002108e  de liaison de type {0} ne peut pas 
+000210b4 tre utilis
+000210c0 e avec l'op
+000210cd rateur {1}.
+000210dc La cible {0} ne d
+000210ef finit pas de VisualStateGroups.
+00021117 nement {0} n'est pas pris en charge. Si possible, impl
+0002114f mentez un type iBehavior personnalis
+00021175  pour r
+0002117e pondre 
+00021187  cet 
+00021191 nement.
+0002119c La propri
+000211aa  {0} d
+000211b2 finie par le type {1} n'expose pas une m
+000211dc thode set et ne peut, par cons
+000211fc quent, pas 
+00021209 tre modifi
+00021218 Impossible d'attribuer une valeur de type {0} 
+00021248  la propri
+00021257  {1} de type {2}. Seules des valeurs de type {2} peuvent 
+00021292 tre attribu
+000212a4  la propri
+000212b3  {1}.
+000212bc Impossible de trouver une propri
+000212e1  nomm
+000212e8 e {0} sur le type {1}.
+00021300 Impossible de trouver un 
+0002131e nement nomm
+0002132b  {0} sur le type {1}.
+00021344 Impossible de trouver la m
+00021360 thode nomm
+0002136c e {0} sur l'objet de type {1} qui correspond 
+0002139b  la signature attendue.
+000213b4 il y a {0} semaines
+000213c8 il y a {0} secondes
+000213dc il y a {0} mois
+000213ec il y a {0} minutes
+00021400 il y a {0} heures
+00021414 mercredi
+00021420 mardi
+00021428 CHOISIR L'HEURE
+00021438 jeudi
+00021440 dimanche
+0002144c samedi
+00021454 week-ends
+00021460 jours ouvrables
+00021470 une seule fois
+00021480 tous les jours
+00021490 il y a plus d'un an
+000214a4 lundi
+000214ac {0} dernier
+000214b8 vendredi
+000214c4 termin
+000214d0 annuler
+000214d8 CHOISIR LA DATE
+000214e8 ALARME R
+000214f8 E LE
+00021500 il y a environ une semaine
+0002151c il y a environ une heure
+00021538 il y a environ un mois
+00021550 il y a environ une minute
+00021578 [mrm_dataitem] 
+00021648 Solo i tipi IBehavior sono supportati in BehaviorCollection.
+00021688 Solo i tipi IAction sono supportati in ActionCollection.
+000216c4 Impossibile aggiungere l'istanza di un comportamento a BehaviorCollection pi
+00021712  di una volta.
+00021724 Impossibile associare l'istanza di un comportamento a pi
+0002175e  di un oggetto alla volta.
+0002177c Impossibile utilizzare la propriet
+000217a0  Value di tipo {0} con l'operatore {1}.
+000217c8 Impossibile utilizzare la propriet
+000217ec  Binding di tipo {0} e la propriet
+00021810  Value di tipo {1} con l'operatore {2}.
+00021838 Impossibile utilizzare la propriet
+0002185c  Binding di tipo {0} con l'operatore {1}.
+00021888 La destinazione {0} non definisce VisualStateGroups.
+000218c0 L'evento {0} non 
+000218d3  supportato. Implementare un elemento IBehavior personalizzato per rispondere a questo evento.
+00021934 La propriet
+00021941  {0} definita dal tipo {1} non espone un metodo set. Impossibile modificarla.
+00021990 Impossibile assegnare un valore di tipo {0} alla propriet
+000219cb  {1} di tipo {2}. Alla propriet
+000219ec  {1} possono essere assegnati solo valori di tipo {2}.
+00021a24 Impossibile trovare una propriet
+00021a46  denominata {0} nel tipo {1}.
+00021a64 Impossibile trovare un evento denominato {0} nel tipo {1}.
+00021aa0 Impossibile trovare il metodo denominato {0} in un oggetto di tipo {1} corrispondente alla firma prevista.
+00021b0c {0} settimane fa
+00021b20 {0} secondi fa
+00021b30 {0} mesi fa
+00021b3c {0} minuti fa
+00021b4c {0} ore fa
+00021b58 mercoled
+00021b64 marted
+00021b70 SCEGLI L'ORA
+00021b80 gioved
+00021b8c domenica
+00021b98 sabato
+00021ba0 fine settimana
+00021bb0 giorni feriali
+00021bc0 una volta
+00021bcc ogni giorno
+00021bdc  di un anno fa
+00021bec luned
+00021bf4 {0} scorso
+00021c00 venerd
+00021c0c fatto
+00021c14 annulla
+00021c1c SCEGLI LA DATA
+00021c2c RIPETI LA SVEGLIA
+00021c40 circa una settimana fa
+00021c58 circa un'ora fa
+00021c68 circa un mese fa
+00021c7c circa un minuto fa
+00021c98 [mrm_dataitem] 
+00021cfc BehaviorCollection 
+00021d15  IBehavior 
+00021d48 ActionCollection 
+00021d5f  IAction 
+00021de3 0S0h0o0g0M0~0[0
+00021e20 pen0
+00021e39 0S0h0o0g0M0~0[0
+00021e7d {P[ 
+00021e8a h0qQk0
+00021e91 O(ug0M0~0[0
+00021ea7  {0} 
+00021eaf  Binding 
+00021ecd  {1} 
+00021ed5  Value 
+00021efa  {2} 
+00021f55 {P[ 
+00021f62 h0qQk0
+00021f69 O(ug0M0~0[0
+00021f8b  {0} 
+00021f96 VisualStateGroups 
+00021fef 0f0D0~0[0
+00022020 W0f0
+00022025 0S0n0
+00022035 _T{Y0
+0002203b 0S0h0
+00022046 W0f0O0`0U0D0
+0002209b c:yW0f0D0j0D0_0
+000220af Ockg0M0~0[0
+000220cc n0$P
+000220f6 k0rR
+000220fb 0S_f0
+00022101 0S0h0L0g0M0~0[0
+00022136 n0$Pk0n0
+00022143 0S_f0
+00022149 0S0h0L0g0M0~0Y0
+0002215d TMRL0 
+0002218c d0K0
+00022191 0~0[0
+0002219d TMRL0 
+000221ca d0K0
+000221cf 0~0[0
+00022223 0k0B0
+00022229 0~0[0
+00022240 [mrm_dataitem] 
+000222a4 BehaviorCollection
+000222bc  IBehavior 
+000222e4 ActionCollection
+000222fa  IAction 
+00022340  BehaviorCollection
+000223d4 {0} 
+000223e1  Value 
+000223f1  {1} 
+00022428 {0} 
+00022435  Binding 
+00022447  {1} 
+00022455  Value 
+00022465  {2} 
+0002249c {0} 
+000224a9  Binding 
+000224bb  {1} 
+000224f6  {0}
+00022501 ) VisualStateGroups
+000227a0 [mrm_dataitem] 
+0002286c Somente tipos de IBehavior s
+0002288a o suportados em um BehaviorCollection.
+000228b4 Somente tipos de IAction s
+000228d0 o suportados em um ActionCollection.
+000228ff  poss
+00022906 vel adicionar uma inst
+0002291e ncia de um behavior 
+00022934  um BehaviorCollection mais de uma vez.
+0002295c Uma inst
+00022966 ncia de um behavior n
+0002297d o pode ser anexada a mais de um objeto simultaneamente.
+000229b8 A propriedade de valor do tipo {0} n
+000229de o pode ser usada com o operador {1}.
+00022a04 A propriedade Binding do tipo {0} e a propriedade Value do tipo {1} n
+00022a4b o podem ser usadas com o operador {2}.
+00022a74 A propriedade Binding do tipo {0} n
+00022a99 o pode ser usada com o operador {2}.
+00022ac0 O destino {0} n
+00022ad1 o define qualquer VisualStateGroups.
+00022af8 Evento {0} n
+00022b0a  suportado. Considere a implementa
+00022b30 o de um IBehavior personalizado para responder a este evento.
+00022b70 A propriedade {0} definido pelo tipo {1} n
+00022b9c o exp
+00022ba3 e um m
+00022bab todo set e, portanto, n
+00022bc4 o pode ser modificado.
+00022bdc Nao 
+00022be2  poss
+00022be9 vel atribuir um valor do tipo {0} 
+00022c0d  propriedade {1} de tipo {2}. A propriedade {1} pode receber somente valores do tipo {2}.
+00022c6f  poss
+00022c76 vel encontrar uma propriedade de nome {0} no tipo {1}.
+00022cb7  poss
+00022cbe vel encontrar um evento de nome {0} no tipo {1}.
+00022cf7  poss
+00022cfe vel anexar uma inst
+00022d13 ncia de Behavior a mais de um objeto simultaneamente.
+00022d53  poss
+00022d5a vel encontrar o m
+00022d6d todo de nome {0} no objeto de tipo {1} que corresponda a assinatura esperada.
+00022dbf  {0} semanas
+00022dcf  {0} segundos
+00022de3  {0} meses
+00022df3  {0} minutos
+00022e03  {0} horas
+00022e10 quarta-feira
+00022e25 a-feira
+00022e30 ESCOLHER HORA
+00022e40 quinta-feira
+00022e50 finais de semana
+00022e64 dias 
+00022e6b teis
+00022e70 somente uma vez
+00022e80 todos os dias
+00022e93  mais de um ano
+00022ea4 no(a) {0}
+00022eb0 segunda-feira
+00022ec2 ltimo(a) {0}
+00022ed0 sexta-feira
+00022edc conclu
+00022ee8 ESCOLHER DATA
+00022ef8 TOCAR ALARME
+00022f0b  cerca de uma semana
+00022f23  cerca de uma hora
+00022f3b  cerca de um m
+00022f53  cerca de um minuto
+00022f70 [mrm_dataitem] 
+00022fe9  BehaviorCollection 
+0002302f  IBehavior.
+00023051  ActionCollection 
+00023095  IAction.
+00023101  BehaviorCollection 
+000231f6  {0} 
+00023240  {1}.
+00023272  {0} 
+000232a4  {1} 
+000232ee  {2}.
+0002331e  {0} 
+00023368  {1}.
+0002338b  {0} 
+000233c3  VisualStateGroups.
+000233e6  {0} 
+000234aa  IBehavior.
+000234c8  {0}, 
+000234f1  {1}, 
+000235c1  {0} 
+000235d6  {1} 
+000235e3  {2}. 
+000235f9  {1} 
+00023642  {2}.
+00023688  {0} 
+00023698  {1}.
+000236de  {0} 
+000236ee  {1}.
+0002372e  {0} 
+0002374d  {1}, 
+000237b0 [mrm_dataitem] 
+00023827  BehaviorCollection 
+0002386b  Behavior.
+0002388b  ActionCollection 
+000238cd  Action.
+00023931  BehaviorCollection 
+00023a28  {0} 
+00023a76  {1}.
+00023aad  {0} 
+00023ae5  {1} 
+00023b33  {2}.
+00023b6d  {0} 
+00023bbb  {1}.
+00023be0  {0} 
+00023c10  VisualStateGroups.
+00023c2e  {0} 
+00023cec  IBehavior.
+00023d0e  {0}, 
+00023d3e  {1}, 
+00023de5  {0} 
+00023e00  {1} 
+00023e0d  {2}. 
+00023e29  {1} 
+00023e74  {2}.
+00023ebf  {0} 
+00023ecf  {1}.
+00023f0f  {0} 
+00023f1f  {1}.
+00023f5f  {0} 
+00023f7d  {1}, 
+00023fd8 [mrm_dataitem] 
+000240af  BehaviorCollection 
+000240cf  IBehavior 
+000240e7  ActionCollection 
+00024105  IAction 
+0002413f  BehaviorCollection
+00024167 N!kD
+0002417c {0} 
+00024189  Value 
+000241ab  {1}
+000241b4 {0} 
+000241c1  Binding 
+000241d6  {1} 
+000241e4  Value 
+00024206  {2}
+00024210 {0} 
+0002421d  Binding 
+00024241  {1}
+00024252  {0} 
+00024266  VisualStateGroups
+0002429d [IN 
+000242db v^\'` 
+000242ef c:y 
+00024329 v<PK
+0002433f v^\'` 
+00024356 ^\'`
+0002437c (W{|
+00024395 T:N 
+000243a3 v^\'`
+000243ac (W{|
+000243c5 T:N 
+000243f7 N0R&{
+000243fd Tcknx~{
+00024409 T:N 
+00024420 {0} 
+0002442c {0} 
+00024438 {0} 
+00024448 {0} 
+00024458 {0} 
+00024494 hTmQ
+0002449c hT+g
+000244bc pet^MR
+00024558 [mrm_dataitem] 
+00024614 BehaviorCollection 
+00024630  IBehavior 
+00024648 ActionCollection 
+00024662  IAction 
+0002469f  BehaviorCollection
+000246e6  {0} 
+000246ee  Value 
+00024710  {1} 
+0002472e  {0} 
+00024736  Binding 
+0002474e  {1} 
+00024756  Value 
+00024778  {2} 
+00024796  {0} 
+0002479e  Binding 
+000247c2  {1} 
+000247de  {0} 
+000247f2  VisualStateGroups
+00024869 vl\'` 
+00024878 *glQ
+0002488f Vdk!q
+000248b9 c>mf}^
+000248cd vl\'` 
+000248f7 c>mf} 
+00024906 l\'`
+00024939 vl\'`
+00024993 N0R&{
+000249c0 {0} 
+000249cc {0} 
+000249dc {0} 
+000249ec {0} 
+000249fc {0} 
+00024aa5 \BfMR
+00024ad8 [mrm_dataitem] 
+00024b41 $c'8L
+000254b8 YXAccountManager\YXAccountManager.xr.xml
+00025528 E8DCDA3EFAF59D90EAE4481758900BB05A89448EE161AD60B64C5F168B1FC386
+000258cc Y.Music.xr.xml
+000258dc Y.Music.Core\e_sqlite3.dll
+0002593c 5D56ED225D65C4AE6DC4B607C2B24BE9
+00025d5f !XBF
+00025da4 FC7CEF976B8BBE1E96D3455F613CF4EF
+00025dd4 31AC0EE79172B5FB
+00025faf !winsdkfb\Images\fb_blank_profile_portrait.png
+00026024 BB56899A4AE1AFB1D07D0642EDF9BB29
+0002637f !XBF
+000263c4 31AC0EE79172B5FB4DCFA7579392CF51
+000263f4 BB56899A4AE1AFB1
+000268c8 280D42B104A404D772B3E41FC7B6061C
+000268f8 5D56ED225D65C4AE'
+00027480 WinMetadata\Windows.winmd
+0002749c VK.WindowsPhone.SDK-XAML\VK.WindowsPhone.SDK-XAML.xr.xml
+000274d8 VK.WindowsPhone.SDK-XAML\Pages\VKLoginUserControl.xbf
+00027510 VK.WindowsPhone.SDK-XAML\Pages\VKCaptchaRequestUserControl.xbf
+00027594 642DED66EED6A5A3538138DF10EC63DA0B5FDE40F46DF8CCB848A841B89BF00E
+000279d0 A6AA3E940A79B249A3461C11230D5A26735A26B40CD65E5FB384E70472A9739F`
+00029c40 @4D!
+0002a134 785E704AE43FFC7A77E3973AF14140D85801240F9228D834F87350AD9FA85D6F!
+0002adb8 9EBBC13EABC646154B7A212BC5C65B90CB6A7F26B4C1C4F1BB09E20C2E2174AC
+0002b280 8335223CA022FC564FBC16CEA94F5ED03C39E0898C1531DFC8A85003CE5DC1E0H
+0002d1c0 679AE7F51C48A15C33A988C9B582A5D40BBD2F2FBA72B6B2FCF60F0F585E50E1
+0002d3d4 Properties\Default.rd.xml
+0002d3f0 Microsoft.Toolkit.Uwp.UI.Controls.Media\Microsoft.Toolkit.Uwp.UI.Controls.Media.xr.xml
+0002d448 Microsoft.Toolkit.Uwp.UI.Controls.Markdown\Microsoft.Toolkit.Uwp.UI.Controls.Markdown.xr.xml
+0002d4ec CAE6B90419004279E2A57C8D68D7B4B3793B1371E3EFBCEA7B89F1A14E6B0D98
+0002da28 54B5F8B62F0848DD9EC654EB8795E23752E8A163B448382D335162C05F54916E
+0002deac 7F7B903FD2E8661E1B5C968154C08AF50A046E581437E7BE7D4CC04902C16B7E
+00031af3 !XBF
+00031b38 D9668D02F215A877E2B1B234EB198D56C20B0D35731D3C9F58A37711DFB0A5993
+00032a30 FC7BCC346B2F279478901AFE67F288C93363E74F16D5DB6639ED42D6AE7F655E\
+000346ec @4D!
+0003487c 34AC2ADEFA9DF68B7D17170A0A5D627920DDFB6D367A05F2096F66213AFDAD2A
+000352f3 !XBF
+00035338 BF9366B86865D569BA72EF4FAF17D2D3E67299393E3BE25BA8EE819463DB8BAA_
+00037a10 C277F868FAF38304D9D6800ECBEAFBC4803EF70A92699F0288D62D5F81B3BCA4
+0003b1c5 @ D!
+0003c1c4 6B05D72D5D35FB79C7F552C48366984147D006382793F4603F26256FAEBD0683%
+0003e800 B9BA2788A563CC665F3ED5DB04DFCAAA6A5F0A81187E870D038B5FA1E95921FF/
+0003faf8 E7CACCAF9C4D27309E3A640E59D0D5E2C6EF4B02E734AE891847FDFBA01DBE3C&
+00040adc 4A1B045E9C3670DABDF7CAE274DD12A8F744875375243EC88D9FF3E21A504F87&
+0004181c 157311B36C997E7E8D4AA0A7FF120E6963F3D3817A1D6224746F8C72D9E5A52CH
+00043148 C3C3757DF3B18E65FDB1D8E185F337AEA483145C7A3463BAAC1F85F07F4A1C42}
+00044b16  B&j
+00045a48 BD3AFF2EA7F9D232A25A8315CF775410A29B16E8B074FA89E3C4EFF4CC177D6A9
+00046c60 13DE5759C5C535CA2B2EBC8F0B42D98C5EACEE18D10102744F701A93F9673BE5M
+00048224 @4D!
+00048323 @4D!
+0004844c 389EE983B27A5B4054896BEEAEEACB6F746FBF92F3B6F714BA9600689A448069D
+000498c8 64790F670E6038BFDA48EC4EC35055EBA8CD341B82DBC7551D02D54215EEDBC9
+00049d0b !XBF
+00049d50 B8BF28AEFFA438230DA94F6F0A6BEEFEFA5AA85030EE8DAE0F3E66C649C598CBw
+0004ba6c @A$H
+0004baa3 @A$H
+0004bb35 @A$H
+0004bb6c @A$H
+0004c474 34591B2E5F702014E6104666955D06609473534B124C5445D6D2425DDD6BADA0E
+0004d8e3 @4D!
+0004d97c 8FD833AA0B8968E8FC54D31FF7563BFB22F8F7E2683F52BE0BB7018D0A63952F6
+0004ea3f @4D!
+0004eafc B3AFA674D127C56EEACDFBE9CA6C739CDCC6B54E805025DA3DEC6C481D9F8F48E
+0004fe62 @4D!
+0004fefc 21DA4003E092476408FC1DFE5BF4E9C18B31FC785EE2BED24BE0E1C703AFA0C1E
+000511fe @4D!
+0005142f @4D!
+00051688 087579317242A58E90F0BD96CF0AD3CC39B6BBF2C00BF0D0A6BE8C7C72327378O
+00052c8c @4D!
+00052d8b @4D!
+00052eb4 2E346F9F5CDC45269A370FC620251A860E44890D8D5FB7DF5E7598CA96373BE5
+00059000 0AD672C67198187CE85B5B9A4CACE62D4FABD7995F3B8B923A4BCB72459677D9@
+0005a304 9FD7AFFE9359532368E33C54D657A214D5D8B3D3248962E32915C8E25ACB2E7E
+0005aba8 F3D716999E36BF560E832C598267E1381B7BBA110195756243826ABB630502F15
+0005ba3c ABAD7639A70FFD80D0F3453B3E7719E761D39AF0DA2D7AE19D841E68FDB85909
+0005fe5c 901E4CA6B34AEB586ACFC331029B3741D2DF16623905944A224ECF704F8B768F
+00065e60 BE0F52888886E3AA26295C4F26E194BD5A129830DCAF3AF25C68B835088DBDD2g
+00068210 1107E3C010CA59BC10E3A8F3E1E3920E140A7B8A01AC207059788A9142ADC425[
+00069c11 @4D!
+00069e42 @4D!
+0006a09c 3D7AB5A873423D7FA57B673147CAD3042A9D452613C083ED1407817D3B353ACEk
+0006beb8 @4D!
+0006c0dd @4D!
+0006c32c 58F6A3F58561FE079943DD58535026B27D2EF1446C9DC96B04AD47339024C7F6U
+0006dc33 @4D!
+0006de52 @4D!
+0006e09c D5F9E80278BDE5D2ABDD190750048C81508F10B0A69B8CD5308391E768D35F03
+0007260d %6GXi
+0007384c F56DECEE2CCAE420C17E1C82F8442CEB3FD59EE1C2ADF609C8E3579F0CD59708
+00077760 908ABBF063D9147B05FB667E3FFD295B3E2DB39E86404453AE26B84D50080AEC
+0007cf5c 4021AC002717CFB12229E0641E2B253102BB3E63079981121AB6DA6510961E65
+0007d518 B44EB8F2AE442F7E655F2E87801D2A7061C5DAEC73B52DC8FF9E0B4B8692D151H
+0007e9be @4D!
+0007ea58 08D94E66132728C1E43C12130708CB3EE22B677248F9E1659B64F9AE1480B9B9N
+00080134 @4D!
+00080388 D2D7C25CC39B46B6E711F7649BBC6FF91508265D2F97553793434122C66B62239
+0008143c @4D!
+0008169c A4BCABA39636F625DC1B1EB191356A282608338BEA9FBFDD1F66B9F6AD9C131A
+00081f2b !XBF
+00081f70 D159800120BA26486A30721F04AD2097B535EAAA07C4B8C809E5951611816BAF
+000827a4 CF0E3B818B94BB0B0EF749BFA46A2D2828D0B96B4730BB2A36FE27B6AFE6B9EFV
+00084158 11B856558162D9F5CA52566AC244DB896CDEFBDE1030B3008473CA9E1EF6DB11
+0008458f !XBF
+000845d4 FA7377BAEC522C167DFD271C1053C1A593D6DE6DB77177DA0255961C049546C0
+00084a13 !XBF
+00084a58 3A7DC6C48E3DF9D0E1BE26049055E89A091264DF9BBB9BC8276D6D92C9CE4ED67
+00085ba0 C7C5D537888AB7092E15B2E6B341BD866C72BE96A29F9D4AFDAE37461E21D88EH
+00087254 87D641A93E8193ABFE63F35B2173D5A7982DE336864978A26635DB982C29DD15'
+00087e14 8F05E5EC4D60C5A8AEF973CA232508E967B57758702DE180332F924EE6CEF7D80
+00089490 BFB0D60599519CDF15AD0C9A48670695FA163266E8E3F49006432C5E4C09296D?
+0008ac04 0B4BB239D580A129D8775B2C9794AFD318388742C51FF1BBF8330D7DF49C628E7
+0008bc23 @4D!
+0008bcbc 9C292F721A1A98E7804E8F209A7408527CF66641A64CF31A83295581BC4BC9A7L
+0008d1ed @4D!
+0008d3a8 F6A482BBDFA88F0DC1C8EEB860DCB8DC0E205C85326E0EC5F8C9762EF050399E^
+0008e8fe Q-B!
+00090db8 13FF2BAEB9382312586CC706E5443AC64D3866F413A043BC61CA56207A4ED6AB
+0009446f ):Kp
+00094faf ):K\m~
+00095f64 )L]n
+00097068 ):K\m~
+0009844d )L]n
+0009940c )L]n
+00099d98 )L]n
+0009a2e7 fff?
+0009a306 fff?
+0009a3e6 )L]n
+0009a990 5D09C5C6EC81E43128BF293CD94544C45FFAA3F1BB0AD0277B366AEF5DD43086
+000a15d8 `B0X
+000a1657 `B0X
+000a1857 @@q=
+000a1e6b @@0#
+000a1e9b <B0X
+000a246d @A0X
+000ab894 8C1CFE48BB174D4DB1CE605B901364F9143223706749B941042904178283AD2CV
+000b00cb @B0)
+000b062e !2CT
+000b0ea3 !2CTe
+000b2d20 56AD4B137DD76B843C643DADC19224C383D1DC834A2D1E81D98871CF49A512F0V
+000b44b8 PA0)
+000b5870 1BE4D14A2D9ADA336606EB511FC9957D54DF64205869313C8E624ED11781C214
+000b7b53 %6GX
+000b7e11 ):Sd
+000b8625 %6GXiz
+000b89f7 %6GXiz
+000b93c8 62760D882DED0F4544FFD3D9DAC55A0B85F5E7144478AF2ABBDBB7FAFA4544BAn
+000cd150 663EE14D87C784DC92AB88B543D2E389745FB6DC69ADDDBD0F97519FB7BC6D42m
+000cfccc C5EDC110EFFB734E0BC98BFDB0D20F49AB048E0F8704D1096F820A8ED9000AFA
+000d2e43 @4D!
+000d52a4 @4D!
+000d6cd0 14AF9FEB44D3291697583E03B366216149659BA10E7200CF5EB3B8A12C88181A
+000d921c """L!
+000d925d www$!
+000d92c9 fff?&j
+000d9348 KKK"!
+000d937e KKK"!
+000d966c DB86770EF6D99AD6AFF103B06A35758463F2DA399F13BA6952BF9DB1FBF9D8C2
+000dbc71 L?&j
+000dbcf7 """K!
+000dbd1b """K!
+000dbe05 JJJ"
+000dc000 8EA6819C9DAAF13AF8F6C4C1E7A7322078F8D62656822517D35715D04C6A6461
+000dc714 `B0(
+000dcb70 CA3B2D6F6EF4653C5C53577F76E12723C9DA05C131C0E10F5CD03FDEE155087E
+000dced0 1C677812981D842B46818C03F245CC5C
+000dd063 !XBF
+000dd0a8 80DA46CE0B661126858D415D1860A6D3BE340D2CBBEA4E3CFEDFEDB049A0BF85
+000dd5c8 8114EC0C5C1F2187128F15883AEFCBF5F82A02826261ED9C48A1FBF54F9CE90FX
+000decc0 F37B398CF32E7EDE32995CAED99F1C3B5A095025035711238ADEAB264455DDFF
+000df040 6BB152A804551FD391F51D7189EF62E9118AAB8F9709876220DF8D357BBDFC4A
+000df7ff !XBF
+000df844 6B4148B2DD16C5751991AB016E2022C072B2F4D3B6B29934F5D584C73FA2FBF8#
+000e06ac A929723EBC1B3663692F863907D3D01EB7DFB63A8A15E8CE7DF4C0E7398FDBBA
+000e0a28 `A0-
+000e0d68 07288332077567728A6132C81AE6A494EDCD1C7CD42535E73A2ED142DD8838DA
+000e0fd0 3F3886965FD8C8904DC0E46953949B51DFD3583F90CE469D834B4D6D2D549F5C\
+000e23d3 !XBF
+000e2418 C3D4A0EAC2A8CED71C1421753F330B95BDD55BB014631D519DBC1EF129EF3D97
+000e2c34 C31E83C4C625E37A86F006ABD37917362D45E72527BFC085FF9C2656FDE46349
+000e35f8 Microsoft.Toolkit.Uwp.UI.Controls.Layout\Microsoft.Toolkit.Uwp.UI.Controls.Layout.xr.xml
+000e3698 C3DE86FACE297561FEC4A480F135142320DD97BB4D5754E3E61DB1BF19583293>
+000e4a04 A223613FD9D2EAA3A69D1E77B4DF60B90101DACEC7C4EA1C54A921A0DA17F4FC
+000e4cdc 98264E1EBB54733294FF33E4BC8F59BA670F72C9476E59AD54667B120BAC42EA
+000e4ffc 4C7C993B81BCC9E2AB1D85D53F3178575AF28F3FC766F87D327F0E4D154065A6
+000e54d9 !2CT
+000e55d0 0D2EE4203ECDF459B6BFC9EDD427F5DC0125B1360622C32680044BFC43988291
+000e5ca4 800606A53EA2C7994EDFE25FCE8439B3196E20D7A4AC6C94681C0028F09B8C75v
+000e81a5 ):K\m~
+000e9280 4A98ED1C75FEF2AD4BE12357D83D6559BA3E6A67FE81CE199E9929BC6707B0F0
+000e9924 46760E4757C8B93E4C3DBC54C9806230D77B27ABC3E7C04CCECD5D4A238F6BDA-
+000ea7e4 3773DB9DE4A864A04D0967FE0B4F29F45507C7F265865BA9401CBDC77F6F6FDD&
+000eb618 C53C4AFBA19C9B8760DE740D81E0812B01742C7057FE7A4E3F97B0241E63D26BY
+000ed520 5368B6BD14F293CEE8A98DC1CE5BCE539F1777D3410558C0C11757CC1B3D4700:
+000ee920 743245F784182B396CE0BABFE0E8438F73CD612DD980D03AFBB321B0D1B8E295
+000ef078 57862AEE0D4489B96E94D7AB2D7C2456FC0765F8ED03B19F15D2C868340B9B7B;
+000f0107 !XBF
+000f014c 0B16F8ACD24BDCC43497450B35FC846E0EF10F81CE1512991584078F8F566FAA9
+000f1528 540B4ECA39103765F566A97423764991EF6DBCFDCCFA6D9907CCE08A5061725B(
+000f229c 61DBD822E6B5CDDC5F113559CF8639CA2CE1CDE829EA7FD0DEEF4A7DAC488E9C 
+000f2c0c Microsoft.Toolkit.Uwp.UI.Controls.Input\Microsoft.Toolkit.Uwp.UI.Controls.Input.xr.xml
+000f2ca8 2FAD13A8E74C4F4D7EFCD7BF190E8AA546B703BA95C464717B16949D57127BEA*
+000f3bbc D227912A157D2839419316B5197F18CD4B511E8588A06E9BC48752B59C168282-
+000f4a30 2180EB67878EA9A3F6984DB253F7B187EB22F7CC9A3F2F4567B56D3998147782#
+000f82a5  A0$
+000fae8c 3F6EE5097CE715D6960E9CEA755FA10EEDCEB07B1098D4F67B8096E1B3238B8D
+000fb08c Microsoft.Toolkit.Uwp.UI.Controls.DataGrid\Microsoft.Toolkit.Uwp.UI.Controls.DataGrid.xr.xml
+000fb130 6F842084D82596C70625192891FFEBB20580E06AEB4F738413C1C4B893619FB8
+000fe0e6 fff?!
+000fe2bc L?!"
+000fe598 @A$H
+000ff3b1 @A$H
+00100602 @A$H
+00100714 582808B6D2C0D18647910F0BDB383D7A48AE7D727C7E0BDD6C6200A21B289604
+001009f4 5E3AAAF09151DC27ACCE77C467A836719B22DAD90DF0DB93D969008BC75DCC93
+001013b4 8D399CA3B5B2CB39F044AC108AC4E5884C4F4B2D70654EB1EE44E4E4CC381AED
+001016a3 !XBF
+001016e8 4B472EEE1ACB62A11407C5E9219D4A0345DF97E1AC03CF2E959A4536AD13CBF3,
+0010248c 368F169F132D857D7A74456496044F22731B5B52849283AAFF29D11C4114BEC1
+00102eb8 F2FDF52A062D10F6C795B377EA4C4504F705FCE8BAA56D9C011A36DBA5767124
+00103904 EBF82A84439A97DA8DF92C1D0F7360CEE029748F7083D9D536B5C37F0EA43FF7v
+0010570e !2CTe
+00105a21 7HYj
+00106158 25AA80374A7B885CDE18797FFC536BD43B339B57B138E5FF2456027F5C118F3Ei
+001084f0 565EB915BECD6F4E000E162AA60747BFB2BB6C5ABB00752DD2EDD728437EB79F
+001088e8 FBDE6A24CB668B38443E732928D13E52A7809FBFEA7242166CA1121E5CF919DF
+00108d58 Microsoft.Toolkit.Uwp.UI.Controls.Core\Microsoft.Toolkit.Uwp.UI.Controls.Core.xr.xml
+00108df4 3B71BDDF0B35B6E4AD0DE2E44336FE756628BACB39EC16C09A3EABC9D9AEB3CB
+00109077 !XBF
+001090bc E29829CB3ECE5975C42DF2CD320F9276E93A1959E364EABF806747E81B971F3E
+00109353 !XBF
+00109398 9CF3B7F8161A25F05E1859C6906E20BC8BD0BD7864A3CB8980BB270DDA476934B
+0010a52d  B01
+0010ab7c DB4DEA85502E579BFE978712B060C7E5EFAE2C63B38E6D5BC588D706B95A517C
+0010b1e4 7800808C2CE82DBF9B4EBD7C401CD6C6ADC24CC3CC6C7D90EDBAEA2BB2E6389F*
+0010bd37 `A0-
+0010c2d8 661B1B6DA6B523FFFB91002B6744E92840040F83FC5DDEC02E5615DD29F8A34F=
+0010d335 \B0$
+0010d363 @A0-
+0010d9cc 474B0883E95EB84BA35958BE2432C6C098C9B76E5EB232AAF04851FCE81D5284
+0010e0d9 \B0$
+0010e0e1 `A04
+0010e107 @A0-
+0010e208 06B5970FEE613F5B051581873D2ABC967B6355704A9C737F8D4A00CE2B485473
+0010e868 5CFC5209D68CC09EE86D070B32B92C57AA5E7A2AE7A94FBED731168C3D3B77CA
+0010eb23 !XBF
+0010eb68 727E6880B978CEE8FDBB97409A527A207636A614DC31A24A0F056A74FF56CE2C
+0010ef34 33E31DABF7D55701E1FEC0E7C0551CD7B551AF20E127FA60642042D9C3285E04
+0010f468 FA13410525B1B43EB8DAFA7E13F9E7AB8BD531F77C1C001504DE79E86A8EF79B
+0010fa50 99C17B6EE36F1A5AB9D8A3C1704746947FD29BE3DBBE914106EBACF95F34DA8BA
+00110d94 95229463D5CC94498F24BD923AFDC9A993A8EF76C0BC37073D6D74147C358A24`
+001130cc 431F9DBBC82102B8877D0DC9793C4CCE7940C38D76BF061EA50A2C2B842C4E77
+001135ec 90B708BE91F7E26D1E05B20FDD31EEF6AF7097E16165B14ED7509AB9342FB1ECN
+001152f4 C99DC06785EC4B65A99C889EC8D6AAF6C91076AA4E8A5DE6EF9DE98E3200A067
+00115c2c F392EC0535B747BBD609FF5FDB4510757E94C57D4D635695BF0299701DB9AC86N
+00117964 05786A463B96C2223EA5DDC130F4E05B03549B4701ACC46DEF523F50344BA351O
+0011935b !XBF
+001193a0 F764350559A46E8BF26606CEE5B336519D1B34E14E37D3D669CB57CA6FB7F1EF
+0011f0cc 1DD3DE52A7A8A168CEBC91E887108A15E64F1E1FC410EAD0D7A99FCA153FE30B!
+0011fb7c 16D3BB82671E9DA23BFEBCDC812D48C2CC315EDAC42F1EABAA7828D65683A25F
+00120891 @A0x
+00120ac0 829E0A7F3B92CE320CE09995CE275A84256B77E16EB2AA109C0F3E19BA6E8C96
+001219c4 0C02079488D1C11C1154BF810A740E43FEE93C72844B56EA08A3372818B30E79
+001220a8 90B0ACFAD9688CF708547CE081C7812625A9D06EF98CEEA45A45E68E68921449
+00122467 !XBF
+001224ac 5061E0B1ECEBE98B23648ADA09BE1C53B3417CC9C767F9A4E6EF308321BE12DD
+001230e8 3609F163540B87578CE0B0DCB6BADE37DD84ADC56AD45EDD1D33008DB48BB4A8
+00123f20 D5822FBD2F2DDEC7CDC2A2BDBC198519775179A1744268866342BFFC6F41E122a
+001276f4 EBFBD326872890C41659FFFC34F236C09E2DDF3712A2218670B52E6FBE4A575CR
+001291d8 F6C6D28A332EA5094BC0E494382AF886A568C7ED55F1E34B303D9C9A8D470EF8"
+00129fdc AC4A42456D221BBEC8852F8D9427C99FC5A8427C15B7F3EC06BACCA5AFCF97E3
+0012aa00 8D6B320F907FBBA6128CADCCEF7B5A89D96769B3E1F5B968C0870A1CC1CA5F45-
+0012b7c4 3E3A91EDAD12391915A9EA14749A60F9FEB5C2B105F01CFCA23443EF6E99C83A
+0012c008 C1FA097885766419DBC60A9868F6AFEEB194E88AA7B59851E171C37BB9B486B8
+0012c9c0 FFB464BFE35CD6D4B8A19F5E6C10523AF738B3ABC93F4C997FE595FB512BB9CFp
+0012ee1c A868ACD56C8184DD3B036B8B8DF2F09FB5E951076F2AB271BA2CDD2CFB99A844
+0012f198 078486C3392F41EC2EF18222F0FA594C00D9DB37ADE9B0E0BE27BE3AD41C70A2
+0012f57f !XBF
+0012f5c4 A3C7089A56C300C796C27CDB3ABFCE75691EB6EB757CB3E0AD6D1B47524CC28AP
+00130533 +<Mr
+00130fd8 A40B42164A32CFF64427C57EE0C436AD68DEC54E5B6DD3A2F3C413203CB707FE
+00131430 0721E89B3FAACFD2748C574A48644C042ED0AD1C571A21B7635193631AC129D3
+00131994 pA$(
+00131b5a pA$(
+00131bc8 Callisto\themes\Generic.xbf
+00131be4 Assets\ya_ru_devices_qr.png
+00131c00 Assets\VectorIcons\play_icon.svg
+00131c24 Assets\VectorIcons\pause_icon.svg
+00131c48 Assets\VectorIcons\logo.svg
+00131c64 Assets\VectorIcons\downloaded_icon.svg
+00131c8c Assets\Tutorial\PlayerTutorialArrow.png
+00131cb4 Assets\Tutorial\LikeTutorialArrow.png
+00131cdc Assets\Social\youtube.png
+00131cf8 Assets\Social\web.png
+00131d10 Assets\Social\vk.png
+00131d28 Assets\Social\twitter.png
+00131d44 Assets\Social\instagram.png
+00131d60 Assets\Social\facebook.png
+00131d7c Assets\Settings\wifi-true.png
+00131d9c Assets\Settings\wifi-false.png
+00131dbc Assets\Settings\logo_about.png
+00131ddc Assets\Settings\device.png
+00131df8 Assets\Settings\cell-true.png
+00131e18 Assets\Settings\cell-false.png
+00131e38 Assets\Settings\airplane-true.png
+00131e5c Assets\Settings\airplane-false.png
+00131e80 Assets\Radio\radioPlaceholder.png
+00131ea4 Assets\Radio\NoHistoryImage.png
+00131ec4 Assets\Radio\NoGenreImage.png
+00131ee4 Assets\Radio\NoArtistImage.png
+00131f04 Assets\Radio\Genre.png
+00131f1c Assets\Radio\Artist.png
+00131f34 Assets\Radio\Add.png
+00131f4c Assets\Player\volumeZero.png
+00131f6c Assets\Player\volumeOff.png
+00131f88 Assets\Player\volumeMedium.png
+00131fa8 Assets\Player\volumeFull.png
+00131fc8 Assets\Player\soundZero_white.png
+00131fec Assets\Player\soundZero_pressed.png
+00132010 Assets\Player\soundZero_disabled.png
+00132038 Assets\Player\soundZero.png
+00132054 Assets\Player\soundOff_white.png
+00132078 Assets\Player\soundOff_pressed.png
+0013209c Assets\Player\soundOff_disabled.png
+001320c0 Assets\Player\soundOff.png
+001320dc Assets\Player\soundMedium_white.png
+00132100 Assets\Player\soundMedium_pressed.png
+00132128 Assets\Player\soundMedium_disabled.png
+00132150 Assets\Player\soundMedium.png
+00132170 Assets\Player\soundFull_white.png
+00132194 Assets\Player\soundFull_pressed.png
+001321b8 Assets\Player\soundFull_disabled.png
+001321e0 Assets\Player\soundFull.png
+001321fc Assets\Player\shuffle_white.png
+0013221c Assets\Player\shuffle_invert.png
+00132240 Assets\Player\shuffle.png
+0013225c Assets\Player\rewind_white.png
+0013227c Assets\Player\rewind_disabled_white.png
+001322a4 Assets\Player\rewind_disabled.png
+001322c8 Assets\Player\rewind.png
+001322e4 Assets\Player\repeat_white.png
+00132304 Assets\Player\repeat_one.png
+00132324 Assets\Player\repeat_all.png
+00132344 Assets\Player\repeat.png
+00132360 Assets\Player\radioLike_white.png
+00132384 Assets\Player\radioLike_pressed.png
+001323a8 Assets\Player\radioLike_disabled.png
+001323d0 Assets\Player\radioLike.png
+001323ec Assets\Player\radioDislike_white.png
+00132414 Assets\Player\radioDislike_pressed.png
+0013243c Assets\Player\radioDislike_disabled.png
+00132464 Assets\Player\radioDislike.png
+00132484 Assets\Player\play_white.png
+001324a4 Assets\Player\play_disabled_white.png
+001324cc Assets\Player\play_disabled.png
+001324ec Assets\Player\playerHQ_white.png
+00132510 Assets\Player\playerHQ_pressed.png
+00132534 Assets\Player\playerHQ_disabled.png
+00132558 Assets\Player\playerHQ.png
+00132574 Assets\Player\playerHeart_white.png
+00132598 Assets\Player\playerHeart_pressed.png
+001325c0 Assets\Player\playerHeart.png
+001325e0 Assets\Player\playerDownload_white.png
+00132608 Assets\Player\playerDownload_pressed.png
+00132634 Assets\Player\playerDownload_disabled.png
+00132660 Assets\Player\playerDownload.png
+00132684 Assets\Player\playerDislike_white.png
+001326ac Assets\Player\playerDislike_pressed.png
+001326d4 Assets\Player\playerDislike_disabled.png
+00132700 Assets\Player\playerDislike.png
+00132720 Assets\Player\play.png
+00132738 Assets\Player\pause_white.png
+00132758 Assets\Player\pause_disabled_white.png
+00132780 Assets\Player\pause_disabled.png
+001327a4 Assets\Player\pause.png
+001327bc Assets\Player\list_white.png
+001327dc Assets\Player\list_pressed.png
+001327fc Assets\Player\list.png
+00132814 Assets\Player\fastfw_white.png
+00132834 Assets\Player\fastfw_disabled_white.png
+0013285c Assets\Player\fastfw_disabled.png
+00132880 Assets\Player\fastfw.png
+0013289c Assets\Player\emptytrack.png
+001328bc Assets\Placeholders\track_placeholder.svg
+001328e8 Assets\Payment\ym.png
+00132900 Assets\Payment\store.png
+0013291c Assets\Payment\star.png
+00132934 Assets\Payment\right.png
+00132950 Assets\Payment\phone.png
+0013296c Assets\Payment\ok.png
+00132984 Assets\Payment\lock.png
+0013299c Assets\Payment\left.png
+001329b4 Assets\Payment\cvn.png
+001329cc Assets\Payment\credit_card.png
+001329ec Assets\NoiseAsset_256x256_PNG.png
+00132a10 Assets\Menu\no_avatar.png
+00132a2c Assets\Logo.png
+00132a3c Assets\Cover\cover_tint.png
+00132a58 Assets\Cover\cover_mask.png
+00132a74 Assets\Common\wizard-like.png
+00132a94 Assets\Common\unlike.png
+00132ab0 Assets\Common\track100.png
+00132acc Assets\Common\star.png
+00132ae4 Assets\Common\Radio.png
+00132afc Assets\Common\playlist100.png
+00132b1c Assets\Common\player.png
+00132b38 Assets\Common\peek.png
+00132b50 Assets\Common\new.png
+00132b68 Assets\Common\like.png
+00132b80 Assets\Common\like-light.png
+00132ba0 Assets\Common\imloving.png
+00132bbc Assets\Common\imloving.jpg
+00132bd8 Assets\Common\hq.png
+00132bf0 Assets\Common\fonoteca.likes.jpg
+00132c14 Assets\Common\fonoteca.empty.jpg
+00132c38 Assets\Common\fonoteca-add.png
+00132c58 Assets\Common\fonoteca-add-light.png
+00132c80 Assets\Common\emptyArtist-feed.png
+00132ca4 Assets\Common\download.png
+00132cc0 Assets\Common\download-light.png
+00132ce4 Assets\Common\dislikes.png
+00132d00 Assets\Common\cross.png
+00132d18 Assets\Common\cloud-download.png
+00132d3c Assets\Common\cloud-download-light.png
+00132d64 Assets\Common\catalogArtist.png
+00132d84 Assets\Common\artistPlay.png
+00132da4 Assets\Common\artist100.png
+00132dc0 Assets\Common\album100.png
+00132ddc Assets\Benefits\devices.png
+00132df8 Assets\Benefits\customalertback.png
+00132e60 A69C0DC91A1478B69018D05B85C038F4408E0B5A338EB4B227A9BF34F3671B34
+001335a8 [mrm_dataitem] 
+001335f4 Assets\Wide310x150Logo.scale-100.png
+0013361c Assets\StoreLogo.scale-100.png
+0013363c Assets\Square71x71Logo.scale-100.png
+00133664 Assets\Square44x44Logo.scale-100.png
+0013368c Assets\Square310x310Logo.scale-100.png
+001336b4 Assets\Square150x150Logo.scale-100.png
+001336dc Assets\SplashScreen.scale-100.png
+00133700 Assets\Common\lost.scale-100.png
+00133730 [mrm_dataitem] 
+00133760 Assets\Square44x44Logo.targetsize-16_altform-lightunplated.png
+001337a8 [mrm_dataitem] 
+001337d8 Assets\Square44x44Logo.targetsize-16_altform-unplated.png
+00133820 [mrm_dataitem] 
+00133850 Assets\Square44x44Logo.targetsize-24_altform-lightunplated.png
+00133898 [mrm_dataitem] 
+001338c8 Assets\Square44x44Logo.targetsize-24_altform-unplated.png
+00133910 [mrm_dataitem] 
+00133940 Assets\Square44x44Logo.targetsize-256_altform-lightunplated.png
+00133988 [mrm_dataitem] 
+001339b8 Assets\Square44x44Logo.targetsize-256_altform-unplated.png
+00133a00 [mrm_dataitem] 
+00133a30 Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png
+00133a78 [mrm_dataitem] 
+00133aa8 Assets\Square44x44Logo.targetsize-48_altform-unplated.png
+00133af0 [mrm_dataitem] 
+00133b20 Assets\Square150x150Logo.devicefamily-xbox_scale-100.png
+00133b68 [mrm_dataitem] 
+00133b98 Assets\Files\FileExtension.targetsize-16.png
+00133bd0 [mrm_dataitem] 
+00133c00 Assets\Files\FileExtension.targetsize-20.png
+00133c38 [mrm_dataitem] 
+00133c68 Assets\Files\FileExtension.targetsize-24.png
+00133ca0 [mrm_dataitem] 
+00133cd0 Assets\Files\FileExtension.targetsize-256.png
+00133d08 [mrm_dataitem] 
+00133d38 Assets\Files\FileExtension.targetsize-32.png
+00133d70 [mrm_dataitem] 
+00133da0 Assets\Files\FileExtension.targetsize-336.png
+00133dd8 [mrm_dataitem] 
+00133e08 Assets\Files\FileExtension.targetsize-40.png
+00133e40 [mrm_dataitem] 
+00133e70 Assets\Files\FileExtension.targetsize-48.png
+00133ea8 [mrm_dataitem] 
+00133ed8 Assets\Files\FileExtension.targetsize-64.png
+00133f10 [mrm_dataitem] 
+00133faf ed {0} t
+00133fc3 ed {0} sekundami
+00133fd7 ed {0} m
+00133feb ed {0} minutami
+00133fff ed {0} hodinami
+00134020 ZVOLTE 
+0013402e tvrtek
+00134040 sobota
+0013404b kendy
+00134054 pracovn
+0013405d  dny
+00134064 pouze jednou
+0013407b  den
+00134083 ed v
+00134089 ce ne
+00134090  rokem
+0013409c pond
+001340ab edchoz
+001340b3  {0}
+001340c0 hotovo
+001340c8 storno
+001340d0 ZVOLTE DATUM
+001340e0 OPAKOV
+001340eb  BUD
+001340f4 asi p
+001340fb ed t
+00134101 dnem
+00134108 asi p
+0013410f ed hodinou
+0013411c asi p
+00134123 ed m
+00134130 asi p
+00134137 ed minutou
+00134150 [mrm_dataitem] 
+001341e8 for {0} uger siden
+001341fc for {0} sekunder siden
+00134214 for {0} m
+0013421f neder siden
+0013422c for {0} minutter siden
+00134244 for {0} timer siden
+00134258 onsdag
+00134260 tirsdag
+0013426b LG ET KLOKKESL
+00134280 torsdag
+0013428b ndag
+00134293 rdag
+00134298 weekender
+001342a4 hverdage
+001342b0 kun 
+001342b6 n gang
+001342c0 hver dag
+001342cc for mere end et 
+001342de r siden
+001342e8 mandag
+001342f0 sidste {0}
+001342fc fredag
+0013430c annuller
+0013431b LG EN DATO
+00134328 ALARM GENTAGES
+00134338 for ca. en uge siden
+00134350 for ca. en time siden
+00134368 for ca. en m
+00134376 ned siden
+00134380 for et minut siden
+001343a0 [mrm_dataitem] 
+0013443c {0} 
+0013446b  {0} 
+0013448c {0} 
+001344b3  {0} 
+001344d3  {0} 
+001345dc - {0}
+00134606  {0}
+00134728 [mrm_dataitem] 
+001347c0 {0} viikkoa sitten
+001347d4 {0} sekuntia sitten
+001347e8 {0} kuukautta sitten
+00134800 {0} minuuttia sitten
+00134818 {0} tuntia sitten
+0013482c keskiviikko
+00134838 tiistai
+00134840 VALITSE KELLONAIKA
+00134854 torstai
+0013485c sunnuntai
+00134868 lauantai
+00134874 viikonloppuisin
+00134884 arkip
+0013488b ivisin
+00134894 vain kerran
+001348a0 joka p
+001348b0 yli vuosi sitten
+001348c4 maanantai
+001348d0 viime {0}
+001348dc perjantai
+001348e8 valmis
+001348f0 peruuta
+001348f8 VALITSE P
+00134913 LYTYKSEN TOISTO K
+00134930 noin viikko sitten
+00134944 noin tunti sitten
+00134958 noin kuukausi sitten
+00134970 noin minuutti sitten
+00134990 [mrm_dataitem] 
+00134a28 {0} hete
+00134a34 {0} m
+00134a3b sodperce
+00134a44 {0} h
+00134a4b napja
+00134a54 {0} perce
+00134a60 {0} 
+00134a6c szerda
+00134a74 kedd
+00134a80  MEGAD
+00134aa1 rnap
+00134aa8 szombat
+00134ac7 znapokon
+00134ad0 csak egyszer
+00134ae0 mindennap
+00134aec egy 
+00134afb gebben
+00134b0f lt {0}
+00134b1b ntek
+00134b33 TUM MEGAD
+00134b44 A RIASZT
+00134b4e S ISM
+00134b59 DIK:
+00134b66 lbel
+00134b6c l egy hete
+00134b7e lbel
+00134b84 l egy 
+00134b9a lbel
+00134ba0 l egy h
+00134ba9 napja
+00134bb6 lbel
+00134bbc l egy perce
+00134bd0 [mrm_dataitem] 
+00134cc0 Bf;R
+00134cf4 j0W0
+00134d57 0n0p~
+00134da0 [mrm_dataitem] 
+00134eea  {0}
+00134f70 [mrm_dataitem] 
+00134fdc {0} uker siden
+00134fec VELG KLOKKESLETT
+00135000 helger
+00135008 ukedager
+00135014 bare 
+0013501b n gang
+00135024 for over et 
+00135032 r siden
+0013503f  {0}
+00135044 forrige {0}
+00135050 fullf
+0013505c avbryt
+00135064 VELG DATO
+00135070 ALARM GJENTAS P
+00135084 for omtrent en uke siden
+001350a0 for omtrent en time siden
+001350bc for en m
+001350c6 ned siden
+001350d0 for omtrent ett minutt siden
+001350f8 [mrm_dataitem] 
+00135194 {0} weken geleden
+001351a8 {0} seconden geleden
+001351c0 {0} maanden geleden
+001351d4 {0} minuten geleden
+001351e8 {0} uur geleden
+001351f8 woensdag
+00135204 dinsdag
+0013520c TIJD KIEZEN
+00135218 donderdag
+00135224 zondag
+0013522c zaterdag
+00135238 weekend
+00135240 werkdagen
+00135250 n keer
+00135258 elke dag
+00135264 meer dan een jaar geleden
+00135280 op {0}
+00135288 maandag
+00135290 afgelopen {0}
+001352a0 vrijdag
+001352a8 gereed
+001352b0 annuleren
+001352bc DATUM KIEZEN
+001352cc ALARM HERHALEN OP
+001352e0 ong. een week geleden
+001352f8 ong. een uur geleden
+00135310 ong. een maand geleden
+00135328 ong. een minuut geleden
+00135348 [mrm_dataitem] 
+001353f0 {0} tygodnie temu
+00135404 {0} sekund temu
+00135414 {0} sekundy temu
+00135428 {0} miesi
+00135433 cy temu
+0013543c {0} miesi
+00135447 ce temu
+00135450 {0} minut temu
+00135460 {0} minuty temu
+00135470 {0} godzin temu
+00135480 {0} godziny temu
+00135496 roda
+0013549c wtorek
+001354a4 WYBIERZ GODZIN
+001354b8 czwartek
+001354c4 niedziela
+001354d0 weekendy
+001354dc dni robocze
+001354e8 tylko raz
+001354f4 codziennie
+00135500 ponad rok temu
+00135510 ({0})
+00135518 poniedzia
+00135528 ostatni(a) {0}
+00135540 gotowe
+00135548 anuluj
+00135550 WYBIERZ DAT
+00135560 ALARM JEST POWTARZANY W
+0013557d o tydzie
+00135587  temu
+00135595 o godzin
+0013559f  temu
+001355ad o miesi
+001355b6 c temu
+001355c5 o minut
+001355ce  temu
+001355e0 [mrm_dataitem] 
+00135667 r {0} veckor sedan
+0013567f r {0} sekunder sedan
+00135697 r {0} m
+001356a0 nader sedan
+001356af r {0} minuter sedan
+001356c7 r {0} timmar sedan
+001356dc tisdag
+001356e7 LJ TID
+001356f3 ndag
+001356fb rdag
+00135700 vardagar
+0013570c endast en g
+0013571c varje dag
+0013572f ver ett 
+00135739 r sedan
+00135747 ndag
+0013574f rra {0}en
+0013575c klart
+00135767 LJ DATUM
+00135770 ALARMET UPPREPAS P
+0013578b r en vecka sedan
+0013579f r cirka en timme sedan
+001357bb r en m
+001357c3 nad sedan
+001357d3 r cirka en minut sedan
+001357f8 [mrm_dataitem] 
+00135830 {0} months ago
+00135840 {0} minutes ago
+00135850 {0} hours ago
+00135868 [mrm_dataitem] 
+001358c4 Quarta-feira
+001358d9 a-feira
+001358e4 Quinta-feira
+001358f4 Domingo
+001358ff bado
+00135904 fins de semana
+00135914 dias da semana
+00135924 apenas uma vez
+00135934 Segunda-feira
+00135946 ltima(o) {0}
+00135954 Sexta-feira
+00135960 O ALARME REPETE 
+00135988 mrm_pri2

@@ -1,0 +1,127 @@
+00135000 helger
+00135008 ukedager
+00135014 bare 
+0013501b n gang
+00135024 for over et 
+00135032 r siden
+0013503f  {0}
+00135044 forrige {0}
+00135050 fullf
+0013505c avbryt
+00135064 VELG DATO
+00135070 ALARM GJENTAS P
+00135084 for omtrent en uke siden
+001350a0 for omtrent en time siden
+001350bc for en m
+001350c6 ned siden
+001350d0 for omtrent ett minutt siden
+001350f8 [mrm_dataitem] 
+00135194 {0} weken geleden
+001351a8 {0} seconden geleden
+001351c0 {0} maanden geleden
+001351d4 {0} minuten geleden
+001351e8 {0} uur geleden
+001351f8 woensdag
+00135204 dinsdag
+0013520c TIJD KIEZEN
+00135218 donderdag
+00135224 zondag
+0013522c zaterdag
+00135238 weekend
+00135240 werkdagen
+00135250 n keer
+00135258 elke dag
+00135264 meer dan een jaar geleden
+00135280 op {0}
+00135288 maandag
+00135290 afgelopen {0}
+001352a0 vrijdag
+001352a8 gereed
+001352b0 annuleren
+001352bc DATUM KIEZEN
+001352cc ALARM HERHALEN OP
+001352e0 ong. een week geleden
+001352f8 ong. een uur geleden
+00135310 ong. een maand geleden
+00135328 ong. een minuut geleden
+00135348 [mrm_dataitem] 
+001353f0 {0} tygodnie temu
+00135404 {0} sekund temu
+00135414 {0} sekundy temu
+00135428 {0} miesi
+00135433 cy temu
+0013543c {0} miesi
+00135447 ce temu
+00135450 {0} minut temu
+00135460 {0} minuty temu
+00135470 {0} godzin temu
+00135480 {0} godziny temu
+00135496 roda
+0013549c wtorek
+001354a4 WYBIERZ GODZIN
+001354b8 czwartek
+001354c4 niedziela
+001354d0 weekendy
+001354dc dni robocze
+001354e8 tylko raz
+001354f4 codziennie
+00135500 ponad rok temu
+00135510 ({0})
+00135518 poniedzia
+00135528 ostatni(a) {0}
+00135540 gotowe
+00135548 anuluj
+00135550 WYBIERZ DAT
+00135560 ALARM JEST POWTARZANY W
+0013557d o tydzie
+00135587  temu
+00135595 o godzin
+0013559f  temu
+001355ad o miesi
+001355b6 c temu
+001355c5 o minut
+001355ce  temu
+001355e0 [mrm_dataitem] 
+00135667 r {0} veckor sedan
+0013567f r {0} sekunder sedan
+00135697 r {0} m
+001356a0 nader sedan
+001356af r {0} minuter sedan
+001356c7 r {0} timmar sedan
+001356dc tisdag
+001356e7 LJ TID
+001356f3 ndag
+001356fb rdag
+00135700 vardagar
+0013570c endast en g
+0013571c varje dag
+0013572f ver ett 
+00135739 r sedan
+00135747 ndag
+0013574f rra {0}en
+0013575c klart
+00135767 LJ DATUM
+00135770 ALARMET UPPREPAS P
+0013578b r en vecka sedan
+0013579f r cirka en timme sedan
+001357bb r en m
+001357c3 nad sedan
+001357d3 r cirka en minut sedan
+001357f8 [mrm_dataitem] 
+00135830 {0} months ago
+00135840 {0} minutes ago
+00135850 {0} hours ago
+00135868 [mrm_dataitem] 
+001358c4 Quarta-feira
+001358d9 a-feira
+001358e4 Quinta-feira
+001358f4 Domingo
+001358ff bado
+00135904 fins de semana
+00135914 dias da semana
+00135924 apenas uma vez
+00135934 Segunda-feira
+00135946 ltima(o) {0}
+00135954 Sexta-feira
+00135960 O ALARME REPETE 
+00135988 mrm_pri2

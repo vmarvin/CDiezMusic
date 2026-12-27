@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>CDiezMusic</AssemblyName>
+    <RootNamespace>CDiezMusic.Wpf</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>3.0.0</Version>
+    <Product>C-Diez Music — Music in C#</Product>
+    <Company>Independent reverse-engineering reconstruction</Company>
+    <Copyright>Independent C# client for Yandex Music. Not affiliated with or endorsed by Yandex; Yandex Music is a trademark of Yandex LLC.</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <TieredPGO>true</TieredPGO>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CDiezMusic.Core\CDiezMusic.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\**\*" />
+    <Resource Include="Styles\Icons.xaml" />
+  </ItemGroup>
+</Project>

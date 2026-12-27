@@ -1,0 +1,62 @@
+{
+  "_note": "Anonymous /account/status. With X-Yandex-Music-Client an `advertisement` key is added; without it only account+permissions. No uid => not logged in.",
+  "with_default_headers": {
+    "result": {
+      "account": {
+        "now": "2026-12-27T10:52:58+03:00",
+        "region": 225,
+        "regionCode": "ru",
+        "serviceAvailable": true
+      },
+      "permissions": {
+        "until": "2026-12-27T07:52:58+00:00",
+        "values": [
+          "landing-play",
+          "feed-play",
+          "mix-play"
+        ],
+        "default": [
+          "landing-play",
+          "feed-play",
+          "mix-play"
+        ]
+      },
+      "advertisement": "Оформите постоянную подписку – первый месяц бесплатно!"
+    },
+    "invocationInfo": {
+      "hostname": "hostname",
+      "req-id": "<ephemeral>",
+      "app-name": "music-accounts",
+      "exec-duration-millis": 0
+    }
+  },
+  "without_any_headers": {
+    "result": {
+      "account": {
+        "now": "2026-12-27T10:52:58+03:00",
+        "region": 225,
+        "regionCode": "ru",
+        "serviceAvailable": true
+      },
+      "permissions": {
+        "until": "2026-12-27T07:52:58+00:00",
+        "values": [
+          "landing-play",
+          "feed-play",
+          "mix-play"
+        ],
+        "default": [
+          "landing-play",
+          "feed-play",
+          "mix-play"
+        ]
+      }
+    },
+    "invocationInfo": {
+      "hostname": "hostname",
+      "req-id": "<ephemeral>",
+      "app-name": "music-accounts",
+      "exec-duration-millis": 0
+    }
+  }
+}

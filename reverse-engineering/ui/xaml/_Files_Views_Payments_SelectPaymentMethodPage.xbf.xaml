@@ -1,0 +1,231 @@
+﻿<SelectPaymentMethodPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:payments="using:Y.Music.Views.Payments"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:local="using:Y.Music"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    x:Class="Y.Music.Views.Payments.SelectPaymentMethodPage"
+    HideApplicationFrame="True">
+    <SelectPaymentMethodPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Margin" Value="32 -6 32 32" />
+                                <Setter Target="TopRow.Height" Value="0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                                <Setter Target="TitleTextBlock.Margin" Value="32 42 32 64" />
+                                <Setter Target="ContentGrid.Margin" Value="32 0" />
+                                <Setter Target="CreditCardButton.Width" Value="298" />
+                                <Setter Target="CreditCardDebugButton.Width" Value="298" />
+                                <Setter Target="WindowsStoreButton.Width" Value="298" />
+                                <Setter Target="CreditCardButton.HorizontalAlignment" Value="Left" />
+                                <Setter Target="CreditCardDebugButton.HorizontalAlignment" Value="Left" />
+                                <Setter Target="WindowsStoreButton.HorizontalAlignment" Value="Left" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition x:Name="TopRow" Height="48" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <TextBlock x:Name="TitleTextBlock" Row="1" Margin="14,32" Style="{StaticResource ModernPageTitleStyle}" />
+                        <LoadingItemsControl Row="2" />
+                        <Grid x:Name="ContentGrid" Row="2" Margin="14,0">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Button x:Name="CreditCardButton"
+                                    Row="0"
+                                    HorizontalAlignment="Stretch"
+                                    HorizontalContentAlignment="Stretch"
+                                    Style="{StaticResource SimpleButtonStyle}"
+                                    Margin="-4,23,0,0">
+                                    <Button.Content>
+                                        <Grid Background="#00FFFFFF">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Image
+                                                    Column="0"
+                                                    Source="/Assets/Payment/credit_card.png"
+                                                    Height="32"
+                                                    Width="32"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Center" />
+                                                <TextBlock
+                                                    Column="1"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="17"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Center"
+                                                    Margin="8,-5,0,0" />
+                                                <TextBlock
+                                                    Column="1"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="11"
+                                                    Foreground="#FFA8A8A8"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Bottom"
+                                                    Margin="8,0,0,-11" />
+                                                <TextBlock
+                                                    Column="2"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="17"
+                                                    HorizontalAlignment="Right"
+                                                    VerticalAlignment="Center"
+                                                    Margin="0,-5,0,0" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                                <Button x:Name="CreditCardDebugButton"
+                                    Row="1"
+                                    HorizontalAlignment="Stretch"
+                                    HorizontalContentAlignment="Stretch"
+                                    Style="{StaticResource SimpleButtonStyle}"
+                                    Margin="-4,23,0,0">
+                                    <Button.Content>
+                                        <Grid Background="#00FFFFFF">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Image
+                                                    Column="0"
+                                                    Source="/Assets/Payment/credit_card.png"
+                                                    Height="32"
+                                                    Width="32"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Center" />
+                                                <TextBlock
+                                                    Column="1"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="17"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Center"
+                                                    Margin="8,-5,0,0" />
+                                                <TextBlock
+                                                    Column="1"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="11"
+                                                    Foreground="#FFA8A8A8"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Bottom"
+                                                    Margin="8,0,0,-11" />
+                                                <TextBlock
+                                                    Column="2"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="17"
+                                                    HorizontalAlignment="Right"
+                                                    VerticalAlignment="Center"
+                                                    Margin="0,-5,0,0" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                                <Button x:Name="WindowsStoreButton"
+                                    Row="2"
+                                    HorizontalAlignment="Stretch"
+                                    HorizontalContentAlignment="Stretch"
+                                    Style="{StaticResource SimpleButtonStyle}"
+                                    Margin="-4,23,0,0">
+                                    <Button.Content>
+                                        <Grid Background="#00FFFFFF">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Image
+                                                    Column="0"
+                                                    Source="/Assets/Payment/store.png"
+                                                    Height="32"
+                                                    Width="32"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Center" />
+                                                <TextBlock
+                                                    Column="1"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="17"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Center"
+                                                    Margin="8,-5,0,0" />
+                                                <TextBlock
+                                                    Column="2"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="Normal"
+                                                    FontSize="17"
+                                                    HorizontalAlignment="Right"
+                                                    VerticalAlignment="Center"
+                                                    Margin="0,-5,0,0" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                            </Grid.Children>
+                        </Grid>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </SelectPaymentMethodPageBase.Content>
+</SelectPaymentMethodPageBase>

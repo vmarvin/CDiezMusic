@@ -1,0 +1,712 @@
+{
+  "_note": "Trimmed /search?type=all response (lists cut to 1-2 examples). Full per-type shapes are identical.",
+  "result": {
+    "misspellCorrected": false,
+    "nocorrect": false,
+    "searchRequestId": "<ephemeral>",
+    "text": "test",
+    "best": {
+      "type": "track",
+      "result": {
+        "id": 18743864,
+        "realId": "18743864",
+        "title": "Test & Recognise",
+        "version": "Flume Edit",
+        "major": {
+          "id": 0,
+          "name": "-"
+        },
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableFullWithoutPermission": false,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "disclaimers": [],
+        "storageDir": "51327_109b74ca.36526310.1.609676",
+        "durationMs": 304070,
+        "fileSize": 0,
+        "r128": {
+          "i": -9.52,
+          "tp": -0.17
+        },
+        "fade": {
+          "inStart": 0.0,
+          "inStop": 5.0,
+          "outStart": 296.3,
+          "outStop": 299.9
+        },
+        "previewDurationMs": 30000,
+        "artists": [
+          {
+            "id": 2385856,
+            "name": "Seekae",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+              "prefix": "731fdff3.a.9282967-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 1085059,
+            "name": "Flume",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/118603/e64bfc7d.p.1085059/%%",
+              "prefix": "e64bfc7d.p.1085059/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16450533/2843b3c4.c.117766/%%"
+            }
+          }
+        ],
+        "albums": [
+          {
+            "id": 9282967,
+            "title": "Test & Recognise",
+            "type": "single",
+            "metaType": "music",
+            "version": "Remixes",
+            "year": 2014,
+            "releaseDate": "2014-08-14T00:00:00+04:00",
+            "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+            "genre": "electronics",
+            "trackCount": 4,
+            "likesCount": 1085,
+            "recent": false,
+            "veryImportant": false,
+            "artists": [
+              {
+                "id": 2385856,
+                "name": "Seekae",
+                "various": false,
+                "composer": false,
+                "available": true,
+                "cover": {
+                  "type": "from-album-cover",
+                  "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+                  "prefix": "731fdff3.a.9282967-1"
+                },
+                "genres": [],
+                "disclaimers": []
+              }
+            ],
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "availableForMobile": true,
+            "availablePartially": false,
+            "bests": [
+              18743864
+            ],
+            "disclaimers": [],
+            "listeningFinished": false,
+            "labels": [
+              "Future Classic"
+            ],
+            "storageDir": "731fdff3.a.9282967-1",
+            "trackPosition": {
+              "volume": 1,
+              "index": 2
+            },
+            "regions": [
+              "RUSSIA",
+              "RUSSIA_PREMIUM"
+            ],
+            "availableRegions": []
+          }
+        ],
+        "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "derivedColors": {
+          "average": "#999999",
+          "waveText": "#e0e0e0",
+          "miniPlayer": "#b7b7b7",
+          "accent": "#999999"
+        },
+        "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "lyricsAvailable": true,
+        "type": "music",
+        "rememberPosition": false,
+        "trackSharingFlag": "COVER_ONLY",
+        "lyricsInfo": {
+          "hasAvailableSyncLyrics": true,
+          "hasAvailableTextLyrics": true
+        },
+        "trackSource": "OWN",
+        "specialAudioResources": [
+          "smart_preview"
+        ],
+        "availableAsRbt": true,
+        "explicit": false,
+        "regions": [
+          "RUSSIA",
+          "RUSSIA_PREMIUM"
+        ]
+      }
+    },
+    "blocks": {
+      "tracks": {
+        "total": 189021,
+        "perPage": 20,
+        "returned": 20,
+        "order": 0
+      },
+      "albums": {
+        "total": 3377,
+        "perPage": 10,
+        "returned": 10,
+        "order": 3
+      },
+      "artists": {
+        "total": 237,
+        "perPage": 10,
+        "returned": 10,
+        "order": 2
+      },
+      "playlists": {
+        "total": 94,
+        "perPage": 4,
+        "returned": 4,
+        "order": 1
+      },
+      "podcasts": {
+        "total": 179,
+        "perPage": 10,
+        "returned": 10,
+        "order": 4
+      },
+      "podcast_episodes": {
+        "total": 14701,
+        "perPage": 20,
+        "returned": 20,
+        "order": 5
+      }
+    },
+    "examples": {
+      "tracks": [
+        {
+          "id": 18743864,
+          "realId": "18743864",
+          "title": "Test & Recognise",
+          "version": "Flume Edit",
+          "major": {
+            "id": 0,
+            "name": "-"
+          },
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableFullWithoutPermission": false,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "disclaimers": [],
+          "storageDir": "51327_109b74ca.36526310.1.609676",
+          "durationMs": 304070,
+          "fileSize": 0,
+          "r128": {
+            "i": -9.52,
+            "tp": -0.17
+          },
+          "fade": {
+            "inStart": 0.0,
+            "inStop": 5.0,
+            "outStart": 296.3,
+            "outStop": 299.9
+          },
+          "previewDurationMs": 30000,
+          "artists": [
+            {
+              "id": 2385856,
+              "name": "Seekae",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+                "prefix": "731fdff3.a.9282967-1"
+              },
+              "genres": [],
+              "disclaimers": []
+            },
+            {
+              "id": 1085059,
+              "name": "Flume",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/118603/e64bfc7d.p.1085059/%%",
+                "prefix": "e64bfc7d.p.1085059/"
+              },
+              "genres": [],
+              "disclaimers": [],
+              "cutoutCover": {
+                "uri": "avatars.yandex.net/get-music-content/16450533/2843b3c4.c.117766/%%"
+              }
+            }
+          ],
+          "albums": [
+            {
+              "id": 9282967,
+              "title": "Test & Recognise",
+              "type": "single",
+              "metaType": "music",
+              "version": "Remixes",
+              "year": 2014,
+              "releaseDate": "2014-08-14T00:00:00+04:00",
+              "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+              "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+              "genre": "electronics",
+              "trackCount": 4,
+              "likesCount": 1085,
+              "recent": false,
+              "veryImportant": false,
+              "artists": [
+                {
+                  "id": 2385856,
+                  "name": "Seekae",
+                  "various": false,
+                  "composer": false,
+                  "available": true,
+                  "cover": {
+                    "type": "from-album-cover",
+                    "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+                    "prefix": "731fdff3.a.9282967-1"
+                  },
+                  "genres": [],
+                  "disclaimers": []
+                }
+              ],
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "availableForMobile": true,
+              "availablePartially": false,
+              "bests": [
+                18743864
+              ],
+              "disclaimers": [],
+              "listeningFinished": false,
+              "labels": [
+                "Future Classic"
+              ],
+              "storageDir": "731fdff3.a.9282967-1",
+              "trackPosition": {
+                "volume": 1,
+                "index": 2
+              },
+              "regions": [
+                "RUSSIA",
+                "RUSSIA_PREMIUM"
+              ],
+              "availableRegions": []
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+          "derivedColors": {
+            "average": "#999999",
+            "waveText": "#e0e0e0",
+            "miniPlayer": "#b7b7b7",
+            "accent": "#999999"
+          },
+          "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+          "lyricsAvailable": true,
+          "type": "music",
+          "rememberPosition": false,
+          "trackSharingFlag": "COVER_ONLY",
+          "lyricsInfo": {
+            "hasAvailableSyncLyrics": true,
+            "hasAvailableTextLyrics": true
+          },
+          "trackSource": "OWN",
+          "specialAudioResources": [
+            "smart_preview"
+          ],
+          "availableAsRbt": true,
+          "explicit": false,
+          "regions": [
+            "RUSSIA",
+            "RUSSIA_PREMIUM"
+          ]
+        },
+        {
+          "id": 26413511,
+          "realId": "26413511",
+          "title": "Test Drive",
+          "version": "From How To Train Your Dragon Music From The Motion Picture",
+          "major": {
+            "id": 0,
+            "name": "-"
+          },
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableFullWithoutPermission": false,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "disclaimers": [],
+          "storageDir": "51327_109b74ca.36526310.1.609676",
+          "durationMs": 156300,
+          "fileSize": 0,
+          "r128": {
+            "i": -11.32,
+            "tp": 0.09
+          },
+          "fade": {
+            "inStart": 0.2,
+            "inStop": 1.5,
+            "outStart": 145.6,
+            "outStop": 149.5
+          },
+          "previewDurationMs": 30000,
+          "artists": [
+            {
+              "id": 27155,
+              "name": "John Powell",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/49707/4dbc8e2d.a.3259224-1/%%",
+                "prefix": "4dbc8e2d.a.3259224-1"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "albums": [
+            {
+              "id": 14273848,
+              "title": "Epic Gaming",
+              "type": "compilation",
+              "metaType": "music",
+              "year": 2021,
+              "releaseDate": "2021-03-12T00:00:00+03:00",
+              "coverUri": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+              "ogImage": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+              "genre": "soundtrack",
+              "trackCount": 44,
+              "likesCount": 381,
+              "recent": false,
+              "veryImportant": false,
+              "artists": [
+                {
+                  "id": 171,
+                  "name": "сборник",
+                  "various": true,
+                  "composer": false,
+                  "available": true,
+                  "cover": {
+                    "type": "from-album-cover",
+                    "uri": "avatars.yandex.net/get-music-content/5457712/7bb2a265.a.18731878-1/%%",
+                    "prefix": "7bb2a265.a.18731878-1"
+                  },
+                  "genres": [],
+                  "disclaimers": []
+                }
+              ],
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "availableForMobile": true,
+              "availablePartially": false,
+              "bests": [
+                33893444,
+                47763,
+                15751961
+              ],
+              "disclaimers": [],
+              "listeningFinished": false,
+              "labels": [
+                "universal music publishing"
+              ],
+              "storageDir": "912d1941.a.14273848-1",
+              "trackPosition": {
+                "volume": 1,
+                "index": 9
+              },
+              "regions": [
+                "RUSSIA",
+                "RUSSIA_PREMIUM"
+              ],
+              "availableRegions": []
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+          "derivedColors": {
+            "average": "#999999",
+            "waveText": "#e0e0e0",
+            "miniPlayer": "#b7b7b7",
+            "accent": "#999999"
+          },
+          "ogImage": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+          "lyricsAvailable": false,
+          "type": "music",
+          "rememberPosition": false,
+          "trackSharingFlag": "COVER_ONLY",
+          "lyricsInfo": {
+            "hasAvailableSyncLyrics": false,
+            "hasAvailableTextLyrics": false
+          },
+          "trackSource": "OWN",
+          "specialAudioResources": [
+            "smart_preview"
+          ],
+          "availableAsRbt": true,
+          "explicit": false,
+          "regions": [
+            "RUSSIA",
+            "RUSSIA_PREMIUM"
+          ]
+        }
+      ],
+      "albums": [
+        {
+          "id": 33398702,
+          "title": "TESTOSTERONE",
+          "metaType": "music",
+          "contentWarning": "explicit",
+          "year": 2024,
+          "releaseDate": "2024-09-27T00:00:00+03:00",
+          "coverUri": "avatars.yandex.net/get-music-content/13911897/684065dd.a.33398702-1/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/13911897/684065dd.a.33398702-1/%%",
+          "genre": "electronics",
+          "trackCount": 4,
+          "likesCount": 26,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [
+            {
+              "id": 13900632,
+              "name": "DRXSN",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14247687/3b240c2e.p.13900632/%%",
+                "prefix": "3b240c2e.p.13900632/"
+              },
+              "genres": [],
+              "disclaimers": []
+            },
+            {
+              "id": 22605010,
+              "name": "whitenessis",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/13911897/684065dd.a.33398702-1/%%",
+                "prefix": "684065dd.a.33398702-1"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [
+            131393509
+          ],
+          "disclaimers": [
+            "explicit",
+            "exclamationIcon:671a23afcec5646906723a52",
+            "descriptionText:67370c8e13b92b0a60256675"
+          ],
+          "listeningFinished": false,
+          "labels": [
+            "DRXSN"
+          ],
+          "storageDir": "684065dd.a.33398702-1",
+          "regions": [
+            "RUSSIA",
+            "RUSSIA_PREMIUM"
+          ],
+          "availableRegions": [
+            "tj",
+            "bh",
+            "ru",
+            "iq",
+            "om",
+            "kw",
+            "uz",
+            "ae",
+            "kz",
+            "am",
+            "eg",
+            "pk",
+            "sa",
+            "kg",
+            "by",
+            "il",
+            "ua",
+            "ge",
+            "tm",
+            "az",
+            "qa",
+            "md",
+            "jo"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "name": "TEST",
+          "various": false,
+          "composer": false,
+          "cover": {
+            "type": "from-album-cover",
+            "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+            "prefix": "8eba16b2.a.43772545-1"
+          },
+          "ogImage": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+          "genres": [
+            "rap",
+            "foreignrap",
+            "alternative"
+          ],
+          "counts": {
+            "tracks": 122,
+            "directAlbums": 32,
+            "alsoAlbums": 32,
+            "alsoTracks": 36
+          },
+          "available": true,
+          "disclaimers": [],
+          "ratings": {
+            "month": 372091
+          },
+          "links": [],
+          "ticketsAvailable": false,
+          "id": 640570,
+          "regions": [
+            "RUSSIA",
+            "RUSSIA_PREMIUM"
+          ]
+        }
+      ],
+      "playlists": [
+        {
+          "owner": {
+            "uid": 103372440,
+            "login": "<redacted-pii>",
+            "name": "<redacted-pii>",
+            "sex": "male",
+            "verified": true
+          },
+          "playlistUuid": "ed.fa77498c-4011-0aa6-b953-966cd63a42d4",
+          "available": true,
+          "uid": 103372440,
+          "kind": 2533,
+          "title": "Test Drive 6",
+          "description": "Музыка из шестой части автомобильного симулятора Test Drive.",
+          "descriptionFormatted": "Музыка из шестой части автомобильного симулятора Test Drive.",
+          "revision": 38,
+          "snapshot": 93,
+          "trackCount": 9,
+          "visibility": "public",
+          "collective": false,
+          "created": "2021-04-09T12:11:49+00:00",
+          "modified": "2021-04-27T08:25:00+00:00",
+          "backgroundColor": "",
+          "textColor": "#000000",
+          "image": "",
+          "isBanner": false,
+          "isPremiere": false,
+          "durationMs": 2794100,
+          "cover": {
+            "type": "pic",
+            "dir": "/get-music-user-playlist/11423738/103372440.2533.362/",
+            "version": "1712594600362",
+            "uri": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+            "custom": true
+          },
+          "ogImage": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+          "tags": [
+            {
+              "id": "5eb58c251259080d9b4e8687",
+              "value": "video game music"
+            },
+            {
+              "id": "5c6e440ae63896007e00598c",
+              "value": "games"
+            },
+            {
+              "id": "57b454bb2d321384e9b87770",
+              "value": "cinema"
+            }
+          ],
+          "customWave": {
+            "title": "Test Drive 6",
+            "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+            "position": "default",
+            "header": "Моя волна по плейлисту",
+            "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%"
+          },
+          "regions": [
+            "RUSSIA"
+          ]
+        }
+      ],
+      "podcasts": [
+        {
+          "id": 25124067,
+          "title": "Test",
+          "type": "podcast",
+          "metaType": "podcast",
+          "coverUri": "avatars.yandex.net/get-music-content/8096180/4c8ee3cf.a.25124067-1/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/8096180/4c8ee3cf.a.25124067-1/%%",
+          "genre": "podcasts",
+          "trackCount": 1,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [],
+          "disclaimers": [],
+          "listeningFinished": false,
+          "labels": [],
+          "storageDir": "4c8ee3cf.a.25124067-1",
+          "regions": [
+            "RUSSIA",
+            "RUSSIA_PREMIUM"
+          ],
+          "availableRegions": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_note": "Signed desktop /get-file-info without token returns quality 'preview' mp3 128 (downloadInfo.url/urls redacted). With token+subscription this is the endpoint for lossless/hq; not verified live.",
+  "response": {
+    "result": {
+      "downloadInfo": {
+        "trackId": "18743864",
+        "quality": "preview",
+        "codec": "mp3",
+        "bitrate": 128,
+        "transport": "raw",
+        "gain": false,
+        "urls": "<redacted-urls>",
+        "url": "<redacted-signed-download-url>"
+      }
+    }
+  }
+}

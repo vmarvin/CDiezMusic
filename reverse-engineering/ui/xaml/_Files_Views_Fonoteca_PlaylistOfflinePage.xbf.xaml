@@ -1,0 +1,990 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:local="using:Y.Music"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:toolkit="using:Microsoft.Toolkit.Uwp.UI.Controls"
+    xmlns:media="using:Microsoft.Toolkit.Uwp.UI.Media"
+    x:Class="Y.Music.Views.Fonoteca.PlaylistOfflinePage"
+    PreferedTitlebarForeground="White">
+    <MusicPageBase.DataContext>
+        <Binding Path="PlaylistOffline" Source="{StaticResource Locator}" />
+    </MusicPageBase.DataContext>
+    <MusicPageBase.PlayModeForPage>
+        <Binding Path="PlayMode" />
+    </MusicPageBase.PlayModeForPage>
+    <MusicPageBase.Content>
+        <Grid x:Name="RootGrid">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="RootGrid.Margin" Value="0 -24 0 0" />
+                                <Setter Target="MobileSearch.Margin" Value="0 24 0 0" />
+                                <Setter Target="MobileTopRow.Height" Value="72" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="RootGrid.Margin" Value="0 -32 0 0" />
+                                <Setter Target="MobileSearch.Margin" Value="0 32 0 0" />
+                                <Setter Target="MobileTopRow.Height" Value="80" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="MobileLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="SearchTextBox.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileSearch.Visibility" Value="Visible" />
+                                <Setter Target="MobileHeaderGrid.Visibility" Value="Visible" />
+                                <Setter Target="ListView.ContentPadding" Value="0 0 0 12" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="TabletLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="DesktopHeaderGrid.Visibility" Value="Visible" />
+                                <Setter Target="CompactDesktopLikeButton.Padding" Value="0" />
+                                <Setter Target="CompactDesktopLikeButton.Width" Value="40" />
+                                <Setter Target="CompactDesktopLikeButtonTitle.Visibility" Value="Collapsed" />
+                                <Setter Target="Cover.Width" Value="162" />
+                                <Setter Target="Cover.Height" Value="162" />
+                                <Setter Target="Cover.(Grid.RowSpan)" Value="5" />
+                                <Setter Target="ButtonsPanel.(Grid.Column)" Value="0" />
+                                <Setter Target="ButtonsPanel.Margin" Value="0 0 0 0" />
+                                <Setter Target="HeaderContent.Padding" Value="0 52 0 30" />
+                                <Setter Target="AlbumColumn.Width" Value="0" />
+                                <Setter Target="AlbumTextBlock.Visibility" Value="Collapsed" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="DesktopLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="1024" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="DesktopHeaderGrid.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <LoadingItemsControl>
+                    <LoadingItemsControl.Visibility>
+                        <Binding Path="CurrentTracks" Converter="{StaticResource NotNullToVisibilityConverter}" ConverterParameter="True" />
+                    </LoadingItemsControl.Visibility>
+                </LoadingItemsControl>
+                <StickyHeaderListView x:Name="ListView"
+                    TabIndex="0"
+                    ContentPadding="32,14,32,12"
+                    Margin="0"
+                    Padding="0"
+                    VerticalAlignment="Stretch"
+                    VerticalScrollbarMargin="0,81,0,2"
+                    ItemTemplateSelector="{StaticResource TrackTemplateSelector}"
+                    ItemContainerStyle="{StaticResource ListViewItemStyle}"
+                    FooterTemplate="{StaticResource ListViewFooterTemplate}">
+                    <StickyHeaderListView.ItemsSource>
+                        <Binding Path="CurrentTracks" />
+                    </StickyHeaderListView.ItemsSource>
+                    <StickyHeaderListView.StickyHeader>
+                        <Grid IsRightTapEnabled="True" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                            <Grid.Children>
+                                <Grid x:Name="DesktopHeaderGrid" Visibility="Collapsed" Padding="32,0" VerticalAlignment="Top">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="0" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <Border Row="3" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}" VerticalAlignment="Bottom" Margin="0">
+                                            <Border.Child>
+                                                <Grid x:Name="TitlesGrid" Row="2" Visibility="Visible" Padding="0,40,0,0">
+                                                    <Grid.Behaviors>
+                                                        <OnScrollTransitionAnimationBehavior
+                                                            Property="OffsetY"
+                                                            ClampSize="200"
+                                                            Velocity="1"
+                                                            StartValue="0"
+                                                            EndValue="-20" />
+                                                    </Grid.Behaviors>
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="48" />
+                                                        <ColumnDefinition Width="2*" />
+                                                        <ColumnDefinition x:Name="ArtistColumn" Width="*" />
+                                                        <ColumnDefinition x:Name="AlbumColumn" Width="*" />
+                                                        <ColumnDefinition x:Name="LikeButtonColumn" Width="36" />
+                                                        <ColumnDefinition Width="40" />
+                                                    </Grid.ColumnDefinitions>
+                                                    <Grid.Children>
+                                                        <TextBlock
+                                                            Column="1"
+                                                            TextTrimming="CharacterEllipsis"
+                                                            FontSize="12"
+                                                            HorizontalAlignment="Left"
+                                                            CharacterSpacing="100"
+                                                            Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                            Margin="18,0,0,0">
+                                                            <TextBlock.Text>
+                                                                <Binding Path="Fonoteca.TracksTableHeaderTrackTitle" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                            </TextBlock.Text>
+                                                        </TextBlock>
+                                                        <TextBlock x:Name="ArtistTextBlock"
+                                                            Column="2"
+                                                            TextTrimming="CharacterEllipsis"
+                                                            FontSize="12"
+                                                            HorizontalAlignment="Left"
+                                                            CharacterSpacing="100"
+                                                            Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                            Margin="18,0,0,0">
+                                                            <TextBlock.Text>
+                                                                <Binding Path="Fonoteca.TracksTableHeaderArtistTitle" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                            </TextBlock.Text>
+                                                        </TextBlock>
+                                                        <TextBlock x:Name="AlbumTextBlock"
+                                                            Column="3"
+                                                            TextTrimming="CharacterEllipsis"
+                                                            FontSize="12"
+                                                            HorizontalAlignment="Left"
+                                                            CharacterSpacing="100"
+                                                            Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                            Margin="18,0,0,0">
+                                                            <TextBlock.Text>
+                                                                <Binding Path="Fonoteca.TracksTableHeaderAlbumTitle" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                            </TextBlock.Text>
+                                                        </TextBlock>
+                                                        <PathIcon
+                                                            Column="5"
+                                                            Width="13"
+                                                            Height="13"
+                                                            Data="M 6.0605469 0.4062 C 2.7205022 0.4062 -1.1842379e-015 3.1189 0 6.459 C 0 9.799 2.7205022 12.5195 6.0605469 12.5195 C 9.4005917 12.5195 12.113281 9.799 12.113281 6.459 C 12.113281 3.1189 9.4005917 0.4062 6.0605469 0.4062 z M 6.0605469 1.4023 C 8.8593006 1.4023 11.117187 3.6602 11.117188 6.459 C 11.117188 9.2578 8.8593006 11.5156 6.0605469 11.5156 C 3.2617933 11.5156 1.0039062 9.2578 1.0039062 6.459 C 1.0039062 3.6602 3.2617933 1.4023 6.0605469 1.4023 z M 5.9726562 3.3652 L 5.9726562 6.3477 L 3.9707031 6.3477 L 3.9707031 7.3516 L 6.96875 7.3516 L 6.96875 3.3652 L 5.9726562 3.3652 z"
+                                                            HorizontalAlignment="Right"
+                                                            VerticalAlignment="Center"
+                                                            Foreground="{ThemeResource TrackHeaderForegroundBrush}"
+                                                            Margin="0,0,6,0" />
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </Border.Child>
+                                        </Border>
+                                        <Grid x:Name="HeaderBackground"
+                                            Margin="-32,0"
+                                            Background="#FF222222"
+                                            IsHitTestVisible="False"
+                                            Row="0"
+                                            RowSpan="2"
+                                            VerticalAlignment="Top"
+                                            Height="384">
+                                            <Grid.Children>
+                                                <Image IsHitTestVisible="False" Stretch="UniformToFill" VerticalAlignment="Center">
+                                                    <Image.Source>
+                                                        <Binding Path="Current.cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="100" />
+                                                    </Image.Source>
+                                                    <Image.VisualFactory>
+                                                        <PipelineVisualFactory>
+                                                            <PipelineVisualFactory.Effects>
+                                                                <BlurEffect Amount="50" />
+                                                            </PipelineVisualFactory.Effects>
+                                                        </PipelineVisualFactory>
+                                                    </Image.VisualFactory>
+                                                </Image>
+                                                <Border Background="#BB222222" IsHitTestVisible="False" />
+                                            </Grid.Children>
+                                        </Grid>
+                                        <Border Row="0" Margin="0,80,0,0">
+                                            <Border.Child>
+                                                <Border x:Name="Cropping">
+                                                    <Border.Behaviors>
+                                                        <OnScrollTransitionAnimationBehavior
+                                                            Property="OffsetY"
+                                                            ClampSize="214"
+                                                            Velocity="1"
+                                                            StartValue="0"
+                                                            EndValue="214" />
+                                                    </Border.Behaviors>
+                                                    <Border.Child>
+                                                        <Grid x:Name="HeaderContent" Padding="0,52,0,36" Height="304" VerticalAlignment="Top">
+                                                            <Grid.RowDefinitions>
+                                                                <RowDefinition Height="*" MinHeight="0" />
+                                                                <RowDefinition Height="16" />
+                                                                <RowDefinition Height="Auto" />
+                                                                <RowDefinition Height="18" />
+                                                                <RowDefinition Height="Auto" MaxHeight="56" />
+                                                                <RowDefinition Height="60" />
+                                                            </Grid.RowDefinitions>
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="Auto" />
+                                                                <ColumnDefinition Width="22" />
+                                                                <ColumnDefinition Width="*" />
+                                                            </Grid.ColumnDefinitions>
+                                                            <Grid.Behaviors>
+                                                                <OnScrollTransitionAnimationBehavior
+                                                                    Property="OffsetY"
+                                                                    ClampSize="214"
+                                                                    Velocity="1"
+                                                                    StartValue="0"
+                                                                    EndValue="-321" />
+                                                            </Grid.Behaviors>
+                                                            <Grid.Children>
+                                                                <DropShadowPanel x:Name="Cover"
+                                                                    Row="0"
+                                                                    RowSpan="6"
+                                                                    VerticalAlignment="Top"
+                                                                    IsHitTestVisible="False"
+                                                                    ShadowOpacity="0.4"
+                                                                    Color="#FF000000"
+                                                                    OffsetY="5"
+                                                                    BlurRadius="10"
+                                                                    HorizontalContentAlignment="Stretch"
+                                                                    VerticalContentAlignment="Stretch"
+                                                                    Width="216"
+                                                                    Height="216">
+                                                                    <DropShadowPanel.Behaviors>
+                                                                        <OnScrollTransitionAnimationBehavior
+                                                                            Property="Opacity"
+                                                                            BeginAfterOffset="164"
+                                                                            ClampSize="6"
+                                                                            Velocity="1"
+                                                                            StartValue="1"
+                                                                            EndValue="0" />
+                                                                    </DropShadowPanel.Behaviors>
+                                                                    <DropShadowPanel.Content>
+                                                                        <Grid Background="{ThemeResource CoverPlaceholderBackground}">
+                                                                            <Grid.Width>
+                                                                                <Binding Path="Width" ElementName="Cover" />
+                                                                            </Grid.Width>
+                                                                            <Grid.Height>
+                                                                                <Binding Path="Height" ElementName="Cover" />
+                                                                            </Grid.Height>
+                                                                            <Grid.Children>
+                                                                                <PathIcon Style="{StaticResource PlaylistPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                                                                <Image Stretch="UniformToFill" VerticalAlignment="Top">
+                                                                                    <Image.Source>
+                                                                                        <Binding Path="Current.cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                                                                    </Image.Source>
+                                                                                </Image>
+                                                                            </Grid.Children>
+                                                                        </Grid>
+                                                                    </DropShadowPanel.Content>
+                                                                </DropShadowPanel>
+                                                                <TextBlock x:Name="TitleTextBlock"
+                                                                    Row="1"
+                                                                    Column="2"
+                                                                    IsHitTestVisible="False"
+                                                                    VerticalAlignment="Bottom"
+                                                                    Foreground="#9AFFFFFF"
+                                                                    CharacterSpacing="100"
+                                                                    Margin="0,-4,0,0"
+                                                                    FontSize="12">
+                                                                    <TextBlock.Text>
+                                                                        <Binding Path="PageTitle" Converter="{StaticResource UpperCaseConverter}" />
+                                                                    </TextBlock.Text>
+                                                                </TextBlock>
+                                                                <AdaptiveTextBlock x:Name="Title"
+                                                                    Row="2"
+                                                                    Column="2"
+                                                                    Foreground="#FFFFFFFF"
+                                                                    TextWrapping="NoWrap"
+                                                                    TextTrimming="CharacterEllipsis"
+                                                                    FontFamily="Segoe UI"
+                                                                    FontWeight="Bold"
+                                                                    FontSize="58"
+                                                                    ShrinkFontSize="48"
+                                                                    CharacterSpacing="-10"
+                                                                    Margin="0,-6,0,0">
+                                                                    <AdaptiveTextBlock.Text>
+                                                                        <Binding Path="Current.title" />
+                                                                    </AdaptiveTextBlock.Text>
+                                                                    <AdaptiveTextBlock.ToolTip>
+                                                                        <Binding Path="Current.title" />
+                                                                    </AdaptiveTextBlock.ToolTip>
+                                                                </AdaptiveTextBlock>
+                                                                <TextBlock
+                                                                    Row="3"
+                                                                    Column="2"
+                                                                    FontSize="14"
+                                                                    Foreground="#FFFFFFFF"
+                                                                    TextTrimming="CharacterEllipsis"
+                                                                    VerticalAlignment="Bottom"
+                                                                    Margin="0">
+                                                                    <TextBlock.Inlines>
+                                                                        <Run Foreground="#9AFFFFFF">
+                                                                            <Run.Text>
+                                                                                <Binding Path="PlaylistAuthorText" />
+                                                                            </Run.Text>
+                                                                        </Run>
+                                                                        <Verbatim Value=" " />
+                                                                        <Run>
+                                                                            <Run.Text>
+                                                                                <Binding Path="Current.OwnerString" />
+                                                                            </Run.Text>
+                                                                        </Run>
+                                                                        <Verbatim Value=" " />
+                                                                        <Run Text=" · " />
+                                                                        <Verbatim Value=" " />
+                                                                        <Run>
+                                                                            <Run.Text>
+                                                                                <Binding Path="Current.trackCount" Converter="{StaticResource TrackCountConverter}" />
+                                                                            </Run.Text>
+                                                                        </Run>
+                                                                        <Verbatim Value=" " />
+                                                                        <Run>
+                                                                            <Run.Text>
+                                                                                <Binding Path="Current.durationMs" Converter="{StaticResource PlaylistDurationConverter}" />
+                                                                            </Run.Text>
+                                                                        </Run>
+                                                                    </TextBlock.Inlines>
+                                                                </TextBlock>
+                                                                <RichTextBlock
+                                                                    Row="4"
+                                                                    Column="2"
+                                                                    TextWrapping="WrapWholeWords"
+                                                                    TextTrimming="CharacterEllipsis"
+                                                                    MaxLines="3"
+                                                                    MaxWidth="550"
+                                                                    MaxHeight="56"
+                                                                    FontSize="14"
+                                                                    Foreground="#FFFFFFFF"
+                                                                    VerticalAlignment="Bottom"
+                                                                    HorizontalAlignment="Left"
+                                                                    Margin="0,6,0,0">
+                                                                    <RichTextBlock.ToolTip>
+                                                                        <Binding Path="Current.descriptionFormatted" />
+                                                                    </RichTextBlock.ToolTip>
+                                                                    <RichTextBlock.Visibility>
+                                                                        <Binding Path="Current.descriptionFormatted" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                                                    </RichTextBlock.Visibility>
+                                                                    <RichTextBlock.Blocks>
+                                                                        <Paragraph>
+                                                                            <Paragraph.Inlines>
+                                                                                <Run>
+                                                                                    <Run.Text>
+                                                                                        <Binding Path="Current.descriptionFormatted" />
+                                                                                    </Run.Text>
+                                                                                </Run>
+                                                                            </Paragraph.Inlines>
+                                                                        </Paragraph>
+                                                                    </RichTextBlock.Blocks>
+                                                                </RichTextBlock>
+                                                                <StackPanel x:Name="ButtonsPanel"
+                                                                    Row="5"
+                                                                    Column="2"
+                                                                    ColumnSpan="3"
+                                                                    Margin="0"
+                                                                    Height="60"
+                                                                    Orientation="Horizontal"
+                                                                    Padding="0,20,0,0">
+                                                                    <StackPanel.Behaviors>
+                                                                        <OnScrollTransitionAnimationBehavior
+                                                                            Property="Opacity"
+                                                                            BeginAfterOffset="164"
+                                                                            ClampSize="6"
+                                                                            Velocity="1"
+                                                                            StartValue="1"
+                                                                            EndValue="0" />
+                                                                    </StackPanel.Behaviors>
+                                                                    <StackPanel.Children>
+                                                                        <Button x:Name="DesktopPlayButton"
+                                                                            TabIndex="0"
+                                                                            Width="150"
+                                                                            Height="40"
+                                                                            BorderThickness="0"
+                                                                            Style="{StaticResource HeaderPlayButtonStyle}">
+                                                                            <Button.Command>
+                                                                                <Binding Path="PlaylistDetails.ShufflePlaylistCommand" Source="{StaticResource Locator}" />
+                                                                            </Button.Command>
+                                                                            <Button.CommandParameter>
+                                                                                <Binding Path="Current" />
+                                                                            </Button.CommandParameter>
+                                                                            <Button.Content>
+                                                                                <Grid>
+                                                                                    <Grid.ColumnDefinitions>
+                                                                                        <ColumnDefinition Width="24" />
+                                                                                        <ColumnDefinition Width="*" />
+                                                                                    </Grid.ColumnDefinitions>
+                                                                                    <Grid.Children>
+                                                                                        <Viewbox Width="20" Height="20">
+                                                                                            <Viewbox.Child>
+                                                                                                <PathIcon
+                                                                                                    Width="24"
+                                                                                                    Height="24"
+                                                                                                    HorizontalAlignment="Center"
+                                                                                                    VerticalAlignment="Center"
+                                                                                                    Style="{StaticResource PlayIcon}" />
+                                                                                            </Viewbox.Child>
+                                                                                        </Viewbox>
+                                                                                        <TextBlock
+                                                                                            FontSize="15"
+                                                                                            Column="1"
+                                                                                            Margin="4,0,6,2"
+                                                                                            LineHeight="13"
+                                                                                            VerticalAlignment="Center">
+                                                                                            <TextBlock.Text>
+                                                                                                <Binding Path="PlaylistDetails.SuffleButtonText" Source="{StaticResource Locator}" />
+                                                                                            </TextBlock.Text>
+                                                                                        </TextBlock>
+                                                                                    </Grid.Children>
+                                                                                </Grid>
+                                                                            </Button.Content>
+                                                                        </Button>
+                                                                        <Button TabIndex="1" Height="40" Margin="12,0,0,0" Style="{StaticResource HeaderActionsButtonStyle}">
+                                                                            <Button.Command>
+                                                                                <Binding Path="Fonoteca.Likes.LikePlaylistCommand" Source="{StaticResource Locator}" />
+                                                                            </Button.Command>
+                                                                            <Button.CommandParameter>
+                                                                                <Binding Path="Current" />
+                                                                            </Button.CommandParameter>
+                                                                            <Button.Content>
+                                                                                <Grid Background="#00FFFFFF">
+                                                                                    <Grid.ColumnDefinitions>
+                                                                                        <ColumnDefinition Width="Auto" />
+                                                                                        <ColumnDefinition Width="Auto" />
+                                                                                    </Grid.ColumnDefinitions>
+                                                                                    <Grid.Children>
+                                                                                        <PathIcon
+                                                                                            Width="24"
+                                                                                            Height="24"
+                                                                                            Margin="-1,0,0,0"
+                                                                                            HorizontalAlignment="Center"
+                                                                                            VerticalAlignment="Center">
+                                                                                            <PathIcon.Style>
+                                                                                                <Binding Path="Current.id" Converter="{StaticResource LikeIconConverter}" ConverterParameter="playlist" />
+                                                                                            </PathIcon.Style>
+                                                                                        </PathIcon>
+                                                                                        <TextBlock
+                                                                                            FontSize="13"
+                                                                                            Column="1"
+                                                                                            Margin="4,0,0,2"
+                                                                                            LineHeight="12"
+                                                                                            VerticalAlignment="Center">
+                                                                                            <TextBlock.Text>
+                                                                                                <Binding Path="Arguments.LikeButtonText" Source="{StaticResource Locator}" />
+                                                                                            </TextBlock.Text>
+                                                                                        </TextBlock>
+                                                                                    </Grid.Children>
+                                                                                </Grid>
+                                                                            </Button.Content>
+                                                                        </Button>
+                                                                        <Button
+                                                                            Height="40"
+                                                                            Width="40"
+                                                                            Margin="12,0,0,0"
+                                                                            Style="{StaticResource HeaderActionsButtonStyle}"
+                                                                            Padding="0">
+                                                                            <Button.Content>
+                                                                                <SymbolIcon Symbol="More" />
+                                                                            </Button.Content>
+                                                                        </Button>
+                                                                    </StackPanel.Children>
+                                                                </StackPanel>
+                                                                <Border
+                                                                    Row="0"
+                                                                    Column="0"
+                                                                    ColumnSpan="3"
+                                                                    RowSpan="6"
+                                                                    VerticalAlignment="Top"
+                                                                    Margin="0,156,0,0">
+                                                                    <Border.Child>
+                                                                        <Grid>
+                                                                            <Grid.ColumnDefinitions>
+                                                                                <ColumnDefinition Width="*" />
+                                                                                <ColumnDefinition Width="Auto" />
+                                                                            </Grid.ColumnDefinitions>
+                                                                            <Grid.Behaviors>
+                                                                                <OnScrollTransitionAnimationBehavior
+                                                                                    Property="OffsetY"
+                                                                                    BeginAfterOffset="164"
+                                                                                    ClampSize="6"
+                                                                                    Velocity="1"
+                                                                                    StartValue="122"
+                                                                                    EndValue="116" />
+                                                                                <OnScrollTransitionAnimationBehavior
+                                                                                    Property="Opacity"
+                                                                                    BeginAfterOffset="166"
+                                                                                    ClampSize="6"
+                                                                                    Velocity="1"
+                                                                                    StartValue="0"
+                                                                                    EndValue="1" />
+                                                                            </Grid.Behaviors>
+                                                                            <Grid.Children>
+                                                                                <DropShadowPanel
+                                                                                    HorizontalAlignment="Left"
+                                                                                    VerticalAlignment="Bottom"
+                                                                                    Row="0"
+                                                                                    RowSpan="6"
+                                                                                    IsHitTestVisible="False"
+                                                                                    ShadowOpacity="0.4"
+                                                                                    Color="#FF000000"
+                                                                                    OffsetY="5"
+                                                                                    BlurRadius="10"
+                                                                                    Width="48"
+                                                                                    Height="48">
+                                                                                    <DropShadowPanel.Content>
+                                                                                        <Grid Background="{StaticResource CoverPlaceholderBackground}" Width="48" Height="48">
+                                                                                            <Grid.Children>
+                                                                                                <PathIcon
+                                                                                                    Style="{StaticResource PlaylistsIcon}"
+                                                                                                    Width="24"
+                                                                                                    Height="24"
+                                                                                                    Foreground="{StaticResource CoverPlaceholderForeground}"
+                                                                                                    VerticalAlignment="Center"
+                                                                                                    HorizontalAlignment="Center" />
+                                                                                                <Image Stretch="UniformToFill" VerticalAlignment="Top">
+                                                                                                    <Image.Source>
+                                                                                                        <Binding Path="Current.cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                                                                                    </Image.Source>
+                                                                                                </Image>
+                                                                                            </Grid.Children>
+                                                                                        </Grid>
+                                                                                    </DropShadowPanel.Content>
+                                                                                </DropShadowPanel>
+                                                                                <TextBlock
+                                                                                    HorizontalAlignment="Left"
+                                                                                    VerticalAlignment="Bottom"
+                                                                                    Foreground="#FFFFFFFF"
+                                                                                    TextWrapping="NoWrap"
+                                                                                    TextTrimming="CharacterEllipsis"
+                                                                                    FontFamily="Segoe UI"
+                                                                                    FontWeight="Bold"
+                                                                                    FontSize="37"
+                                                                                    CharacterSpacing="-10"
+                                                                                    LineHeight="37"
+                                                                                    Margin="60,0,12,0">
+                                                                                    <TextBlock.Text>
+                                                                                        <Binding Path="Current.title" />
+                                                                                    </TextBlock.Text>
+                                                                                    <TextBlock.ToolTip>
+                                                                                        <Binding Path="Current.title" />
+                                                                                    </TextBlock.ToolTip>
+                                                                                </TextBlock>
+                                                                                <StackPanel HorizontalAlignment="Right" Column="1" Orientation="Horizontal" Padding="0,20,0,0">
+                                                                                    <StackPanel.Children>
+                                                                                        <Button
+                                                                                            TabIndex="0"
+                                                                                            Width="150"
+                                                                                            Height="40"
+                                                                                            BorderThickness="0"
+                                                                                            Style="{StaticResource HeaderPlayButtonStyle}">
+                                                                                            <Button.Command>
+                                                                                                <Binding Path="PlaylistDetails.ShufflePlaylistCommand" Source="{StaticResource Locator}" />
+                                                                                            </Button.Command>
+                                                                                            <Button.CommandParameter>
+                                                                                                <Binding Path="Current" />
+                                                                                            </Button.CommandParameter>
+                                                                                            <Button.Content>
+                                                                                                <Grid>
+                                                                                                    <Grid.ColumnDefinitions>
+                                                                                                        <ColumnDefinition Width="24" />
+                                                                                                        <ColumnDefinition Width="*" />
+                                                                                                    </Grid.ColumnDefinitions>
+                                                                                                    <Grid.Children>
+                                                                                                        <Viewbox Width="20" Height="20">
+                                                                                                            <Viewbox.Child>
+                                                                                                                <PathIcon
+                                                                                                                    Width="24"
+                                                                                                                    Height="24"
+                                                                                                                    HorizontalAlignment="Center"
+                                                                                                                    VerticalAlignment="Center"
+                                                                                                                    Style="{StaticResource PlayIcon}" />
+                                                                                                            </Viewbox.Child>
+                                                                                                        </Viewbox>
+                                                                                                        <TextBlock
+                                                                                                            FontSize="15"
+                                                                                                            Column="1"
+                                                                                                            Margin="4,0,6,2"
+                                                                                                            LineHeight="13"
+                                                                                                            VerticalAlignment="Center">
+                                                                                                            <TextBlock.Text>
+                                                                                                                <Binding Path="PlaylistDetails.SuffleButtonText" Source="{StaticResource Locator}" />
+                                                                                                            </TextBlock.Text>
+                                                                                                        </TextBlock>
+                                                                                                    </Grid.Children>
+                                                                                                </Grid>
+                                                                                            </Button.Content>
+                                                                                        </Button>
+                                                                                        <Button x:Name="CompactDesktopLikeButton" Height="40" Margin="12,0,0,0" Style="{StaticResource HeaderActionsButtonStyle}">
+                                                                                            <Button.Command>
+                                                                                                <Binding Path="Fonoteca.Likes.LikeAlbumCommand" Source="{StaticResource Locator}" />
+                                                                                            </Button.Command>
+                                                                                            <Button.CommandParameter>
+                                                                                                <Binding Path="Current" />
+                                                                                            </Button.CommandParameter>
+                                                                                            <Button.Content>
+                                                                                                <Grid Background="#00FFFFFF">
+                                                                                                    <Grid.ColumnDefinitions>
+                                                                                                        <ColumnDefinition Width="24" />
+                                                                                                        <ColumnDefinition Width="Auto" />
+                                                                                                    </Grid.ColumnDefinitions>
+                                                                                                    <Grid.Children>
+                                                                                                        <PathIcon
+                                                                                                            Width="24"
+                                                                                                            Height="24"
+                                                                                                            Margin="-1,0,0,0"
+                                                                                                            HorizontalAlignment="Center"
+                                                                                                            VerticalAlignment="Center">
+                                                                                                            <PathIcon.Style>
+                                                                                                                <Binding Path="Current.id" Converter="{StaticResource LikeIconConverter}" ConverterParameter="playlist" />
+                                                                                                            </PathIcon.Style>
+                                                                                                        </PathIcon>
+                                                                                                        <TextBlock x:Name="CompactDesktopLikeButtonTitle"
+                                                                                                            FontSize="13"
+                                                                                                            Column="1"
+                                                                                                            Margin="4,0,0,2"
+                                                                                                            LineHeight="12"
+                                                                                                            VerticalAlignment="Center">
+                                                                                                            <TextBlock.Text>
+                                                                                                                <Binding Path="Arguments.LikeButtonText" Source="{StaticResource Locator}" />
+                                                                                                            </TextBlock.Text>
+                                                                                                        </TextBlock>
+                                                                                                    </Grid.Children>
+                                                                                                </Grid>
+                                                                                            </Button.Content>
+                                                                                        </Button>
+                                                                                        <Button
+                                                                                            Height="40"
+                                                                                            Width="40"
+                                                                                            Margin="12,0,0,0"
+                                                                                            Style="{StaticResource HeaderActionsButtonStyle}"
+                                                                                            Padding="0">
+                                                                                            <Button.Content>
+                                                                                                <SymbolIcon Symbol="More" />
+                                                                                            </Button.Content>
+                                                                                        </Button>
+                                                                                    </StackPanel.Children>
+                                                                                </StackPanel>
+                                                                            </Grid.Children>
+                                                                        </Grid>
+                                                                    </Border.Child>
+                                                                </Border>
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Border.Child>
+                                                </Border>
+                                            </Border.Child>
+                                        </Border>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="MobileHeaderGrid" Visibility="Collapsed">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="27*" />
+                                        <ColumnDefinition x:Name="CoverColumn" Width="45*" MinWidth="145" />
+                                        <ColumnDefinition Width="27*" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition x:Name="MobileTopRow" Height="72" />
+                                        <RowDefinition x:Name="CoverRow" Height="400" />
+                                        <RowDefinition Height="225" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <StackPanel Row="2" ColumnSpan="3" HorizontalAlignment="Center" Margin="12,6,12,0">
+                                            <StackPanel.Children>
+                                                <AdaptiveTextBlock
+                                                    Height="63"
+                                                    TextAlignment="Center"
+                                                    TextTrimming="CharacterEllipsis"
+                                                    VerticalContentAlignment="Center"
+                                                    FontWeight="Bold"
+                                                    ShrinkFontSize="28"
+                                                    FontSize="48">
+                                                    <AdaptiveTextBlock.Text>
+                                                        <Binding Path="Current.title" />
+                                                    </AdaptiveTextBlock.Text>
+                                                    <AdaptiveTextBlock.ToolTip>
+                                                        <Binding Path="Current.title" />
+                                                    </AdaptiveTextBlock.ToolTip>
+                                                </AdaptiveTextBlock>
+                                                <TextBlock
+                                                    Row="3"
+                                                    Column="2"
+                                                    IsHitTestVisible="False"
+                                                    FontSize="14"
+                                                    TextTrimming="CharacterEllipsis"
+                                                    VerticalAlignment="Bottom"
+                                                    HorizontalAlignment="Center"
+                                                    Margin="0,-2,0,0">
+                                                    <TextBlock.Inlines>
+                                                        <Run>
+                                                            <Run.Text>
+                                                                <Binding Path="Current.OwnerString" />
+                                                            </Run.Text>
+                                                        </Run>
+                                                        <Verbatim Value=" " />
+                                                        <Run Text=" · " />
+                                                        <Verbatim Value=" " />
+                                                        <Run>
+                                                            <Run.Text>
+                                                                <Binding Path="Current.trackCount" Converter="{StaticResource TrackCountConverter}" />
+                                                            </Run.Text>
+                                                        </Run>
+                                                        <Verbatim Value=" " />
+                                                        <Run>
+                                                            <Run.Text>
+                                                                <Binding Path="Current.durationMs" Converter="{StaticResource PlaylistDurationConverter}" />
+                                                            </Run.Text>
+                                                        </Run>
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </StackPanel.Children>
+                                        </StackPanel>
+                                        <Grid
+                                            Width="144"
+                                            HorizontalAlignment="Center"
+                                            Row="2"
+                                            ColumnSpan="3"
+                                            Margin="12,126,12,0">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Button
+                                                    Height="36"
+                                                    HorizontalAlignment="Stretch"
+                                                    Background="{ThemeResource MobileTrackFlyoutButtonBackgroundBrush}"
+                                                    Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                                                    Template="{StaticResource FlyoutActionsButtonTemplate}">
+                                                    <Button.Command>
+                                                        <Binding Path="Fonoteca.Likes.LikePlaylistCommand" Source="{StaticResource Locator}" />
+                                                    </Button.Command>
+                                                    <Button.CommandParameter>
+                                                        <Binding Path="Current" />
+                                                    </Button.CommandParameter>
+                                                    <Button.Content>
+                                                        <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="24" />
+                                                                <ColumnDefinition Width="Auto" />
+                                                            </Grid.ColumnDefinitions>
+                                                            <Grid.Children>
+                                                                <PathIcon
+                                                                    Width="24"
+                                                                    Height="24"
+                                                                    Margin="-6,0,0,0"
+                                                                    HorizontalAlignment="Center"
+                                                                    VerticalAlignment="Center">
+                                                                    <PathIcon.Style>
+                                                                        <Binding Path="Current.id" Converter="{StaticResource LikeIconConverter}" ConverterParameter="playlist" />
+                                                                    </PathIcon.Style>
+                                                                </PathIcon>
+                                                                <TextBlock
+                                                                    FontSize="12"
+                                                                    Column="1"
+                                                                    Margin="0"
+                                                                    LineHeight="12"
+                                                                    VerticalAlignment="Center"
+                                                                    CharacterSpacing="40">
+                                                                    <TextBlock.Text>
+                                                                        <Binding Path="Arguments.LikeButtonText" Source="{StaticResource Locator}" Converter="{StaticResource CaseConverter}" />
+                                                                    </TextBlock.Text>
+                                                                </TextBlock>
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Grid.Children>
+                                        </Grid>
+                                        <Border x:Name="ColoredBackground"
+                                            Margin="0,0,0,34"
+                                            Background="#FF222222"
+                                            Row="0"
+                                            RowSpan="2"
+                                            ColumnSpan="3"
+                                            VerticalAlignment="Stretch">
+                                            <Border.Child>
+                                                <Grid x:Name="MobileBackground" Background="#FF222222">
+                                                    <Grid.Behaviors>
+                                                        <OnScrollTransitionAnimationBehavior x:Name="MobileBackgroundBehavior" Property="OffsetY" Velocity="1" StartValue="0" />
+                                                    </Grid.Behaviors>
+                                                    <Grid.Children>
+                                                        <Image Stretch="UniformToFill" VerticalAlignment="Center">
+                                                            <Image.Source>
+                                                                <Binding Path="Current.cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="100" />
+                                                            </Image.Source>
+                                                            <Image.VisualFactory>
+                                                                <PipelineVisualFactory>
+                                                                    <PipelineVisualFactory.Effects>
+                                                                        <BlurEffect Amount="50" />
+                                                                    </PipelineVisualFactory.Effects>
+                                                                </PipelineVisualFactory>
+                                                            </Image.VisualFactory>
+                                                        </Image>
+                                                        <Border Background="#99222222" />
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </Border.Child>
+                                        </Border>
+                                        <Border
+                                            Row="1"
+                                            Column="1"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False">
+                                            <Border.Behaviors>
+                                                <OnScrollTransitionAnimationBehavior
+                                                    Property="Opacity"
+                                                    Velocity="4"
+                                                    BeginAfterOffset="60"
+                                                    StartValue="1"
+                                                    EndValue="0" />
+                                                <OnScrollTransitionAnimationBehavior Property="Scale" Velocity="1" StartValue="1" EndValue="0.8" />
+                                            </Border.Behaviors>
+                                            <Border.Child>
+                                                <DropShadowPanel
+                                                    ShadowOpacity="0.2"
+                                                    Color="#FF000000"
+                                                    OffsetY="5"
+                                                    BlurRadius="10"
+                                                    HorizontalAlignment="Stretch"
+                                                    VerticalAlignment="Stretch"
+                                                    HorizontalContentAlignment="Stretch"
+                                                    VerticalContentAlignment="Stretch">
+                                                    <DropShadowPanel.Content>
+                                                        <Grid Background="{StaticResource CoverPlaceholderBackground}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                                            <Grid.Children>
+                                                                <PathIcon Style="{StaticResource PlaylistPlaceholderIcon}" Foreground="{StaticResource CoverPlaceholderForeground}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                                                <Image Stretch="UniformToFill" VerticalAlignment="Top">
+                                                                    <Image.Source>
+                                                                        <Binding Path="Current.cover.CoverUri" Converter="{StaticResource ImageDownloadConverter}" ConverterParameter="460" />
+                                                                    </Image.Source>
+                                                                </Image>
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </DropShadowPanel.Content>
+                                                </DropShadowPanel>
+                                            </Border.Child>
+                                        </Border>
+                                        <Border x:Name="MobileTitleContainer" Row="2" ColumnSpan="3" HorizontalAlignment="Center" Margin="48,18,48,0">
+                                            <Border.Child>
+                                                <TextBlock x:Name="MobileTitle"
+                                                    Foreground="#FFFFFFFF"
+                                                    FontWeight="Bold"
+                                                    VerticalAlignment="Top"
+                                                    TextTrimming="CharacterEllipsis"
+                                                    FontSize="28">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="Current.title" />
+                                                    </TextBlock.Text>
+                                                    <TextBlock.ToolTip>
+                                                        <Binding Path="Current.title" />
+                                                    </TextBlock.ToolTip>
+                                                    <TextBlock.Behaviors>
+                                                        <OnScrollTransitionAnimationBehavior
+                                                            Property="Opacity"
+                                                            ClampSize="24"
+                                                            Velocity="1"
+                                                            StartValue="0"
+                                                            EndValue="1" />
+                                                        <OnScrollTransitionAnimationBehavior Property="OffsetY" Velocity="1" StartValue="0" />
+                                                    </TextBlock.Behaviors>
+                                                </TextBlock>
+                                            </Border.Child>
+                                        </Border>
+                                        <Border x:Name="MobilePlayButtonContainer"
+                                            Height="48"
+                                            HorizontalAlignment="Center"
+                                            Row="2"
+                                            ColumnSpan="3"
+                                            Margin="0,24,0,0">
+                                            <Border.Child>
+                                                <Button x:Name="MobilePlayButton" Height="48" Width="220" Style="{StaticResource MobileHeaderPlayButtonStyle}">
+                                                    <Button.Command>
+                                                        <Binding Path="PlaylistDetails.ShufflePlaylistCommand" Source="{StaticResource Locator}" />
+                                                    </Button.Command>
+                                                    <Button.CommandParameter>
+                                                        <Binding Path="Current" />
+                                                    </Button.CommandParameter>
+                                                    <Button.Behaviors>
+                                                        <OnScrollTransitionAnimationBehavior Property="OffsetY" Velocity="1" StartValue="0" EndValue="124" />
+                                                    </Button.Behaviors>
+                                                    <Button.Content>
+                                                        <Grid>
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="24" />
+                                                                <ColumnDefinition Width="*" />
+                                                            </Grid.ColumnDefinitions>
+                                                            <Grid.Children>
+                                                                <Viewbox Width="20" Height="20">
+                                                                    <Viewbox.Child>
+                                                                        <PathIcon
+                                                                            Width="24"
+                                                                            Height="24"
+                                                                            HorizontalAlignment="Center"
+                                                                            VerticalAlignment="Center"
+                                                                            Style="{StaticResource PlayIcon}" />
+                                                                    </Viewbox.Child>
+                                                                </Viewbox>
+                                                                <TextBlock
+                                                                    FontSize="16"
+                                                                    Column="1"
+                                                                    Margin="4,0,0,2"
+                                                                    LineHeight="13"
+                                                                    VerticalAlignment="Center">
+                                                                    <TextBlock.Text>
+                                                                        <Binding Path="PlaylistDetails.SuffleButtonText" Source="{StaticResource Locator}" />
+                                                                    </TextBlock.Text>
+                                                                </TextBlock>
+                                                            </Grid.Children>
+                                                        </Grid>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Border.Child>
+                                        </Border>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </StickyHeaderListView.StickyHeader>
+                </StickyHeaderListView>
+                <Button x:Name="FakeButton" Width="0" Height="0" />
+                <TextBox x:Name="SearchTextBox"
+                    Row="0"
+                    Foreground="#FFFFFFFF"
+                    IsSpellCheckEnabled="False"
+                    Style="{StaticResource SearchTextBoxStyle}"
+                    Margin="32,32,32,0">
+                    <TextBox.PlaceholderText>
+                        <Binding Path="Arguments.SearchWatermark" Source="{StaticResource Locator}" />
+                    </TextBox.PlaceholderText>
+                </TextBox>
+                <Button x:Name="MobileSearch"
+                    Visibility="Collapsed"
+                    HorizontalAlignment="Right"
+                    Style="{StaticResource SearchButtonStyle}"
+                    Width="48"
+                    Height="48"
+                    Margin="0"
+                    VerticalAlignment="Top"
+                    Foreground="#FFFFFFFF">
+                    <Button.Content>
+                        <PathIcon
+                            Height="24"
+                            Width="24"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SearchIcon}" />
+                    </Button.Content>
+                </Button>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

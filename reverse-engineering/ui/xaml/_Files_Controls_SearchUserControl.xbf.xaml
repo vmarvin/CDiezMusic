@@ -1,0 +1,171 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:viewModels="using:Y.Music.ViewModels"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    x:Class="Y.Music.Controls.SearchUserControl"
+    RowSpan="30"
+    VerticalAlignment="Stretch">
+    <UserControl.Content>
+        <Grid x:Name="RootGrid" VerticalAlignment="Stretch" XYFocusKeyboardNavigation="Enabled">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup x:Name="DeviceFamiliState">
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="RootGrid.Margin" Value="0 -24 0 0" />
+                                <Setter Target="RootGrid.Padding" Value="0 24 0 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="RootGrid.Margin" Value="0 0 0 0" />
+                                <Setter Target="RootGrid.Padding" Value="0 0 0 0" />
+                                <Setter Target="SearchTextBox.Visibility" Value="Collapsed" />
+                                <Setter Target="XboxSearch.Visibility" Value="Collapsed" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="RootGrid.Margin" Value="0 -32 0 0" />
+                                <Setter Target="RootGrid.Padding" Value="0 32 0 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="SearchTextBox.Text" Value="" />
+                                <Setter Target="Suggestions.Visibility" Value="Collapsed" />
+                                <Setter Target="SearchTextBox.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileSearch.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Border Margin="0,-32,0,0" RowSpan="2">
+                    <Border.Visibility>
+                        <Binding Path="Text" ElementName="SearchTextBox" Converter="{StaticResource NotEqualsToVisibilityConverter}" ConverterParameter="" />
+                    </Border.Visibility>
+                    <Border.Background>
+                        <AcrylicBrush TintColor="{ThemeResource AlertBackgroundColor}" FallbackColor="{ThemeResource AlertBackgroundColor}" BackgroundSource="Backdrop" TintOpacity="0.6" />
+                    </Border.Background>
+                </Border>
+                <TextBox x:Name="SearchTextBox"
+                    Row="0"
+                    MaxWidth="1280"
+                    IsSpellCheckEnabled="False"
+                    Style="{StaticResource SearchTextBoxStyle}"
+                    Margin="32,0">
+                    <TextBox.Text>
+                        <Binding Path="SearchBoxText" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged" />
+                    </TextBox.Text>
+                    <TextBox.PlaceholderText>
+                        <Binding Path="SearchWatermark" Converter="{StaticResource CaseConverter}" ConverterParameter="title" />
+                    </TextBox.PlaceholderText>
+                </TextBox>
+                <Button x:Name="MobileSearch"
+                    Visibility="Collapsed"
+                    HorizontalAlignment="Right"
+                    IsTabStop="False"
+                    Style="{StaticResource SearchButtonStyle}"
+                    Width="48"
+                    Height="48"
+                    Margin="0"
+                    VerticalAlignment="Top">
+                    <Button.Content>
+                        <PathIcon
+                            Height="24"
+                            Width="24"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SearchIcon}" />
+                    </Button.Content>
+                </Button>
+                <StackPanel x:Name="XboxSearch"
+                    Visibility="Collapsed"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Center"
+                    Height="48"
+                    Orientation="Horizontal"
+                    Margin="0,0,32,0">
+                    <StackPanel.Children>
+                        <FontIcon x:Name="YButton"
+                            FontFamily="Segoe MDL2 Assets"
+                            Glyph=""
+                            Foreground="#FFE39727"
+                            VerticalAlignment="Center"
+                            Margin="0,0,8,0" />
+                        <TextBlock VerticalAlignment="Center" Margin="0,-2,0,0">
+                            <TextBlock.Text>
+                                <Binding Path="SearchWatermark" Converter="{StaticResource CaseConverter}" ConverterParameter="title" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                    </StackPanel.Children>
+                </StackPanel>
+                <Grid x:Name="Suggestions" Row="1" Margin="0,8,0,0" MaxWidth="1280">
+                    <Grid.Visibility>
+                        <Binding Path="DisplayMode" Converter="{StaticResource SearchPageDisplayModeToVisibilityConverter}" ConverterParameter="suggestions" />
+                    </Grid.Visibility>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <ContentControl Row="0" IsTabStop="False" HorizontalContentAlignment="Stretch">
+                            <ContentControl.Content>
+                                <Binding Path="Suggestions.best.result" />
+                            </ContentControl.Content>
+                            <ContentControl.ContentTemplateSelector>
+                                <EntityTemplateSelector TrackTemplate="{StaticResource SearchBestTrackDataTemplate}" AlbumTemplate="{StaticResource BestAlbumDataTemplate}" ArtistTemplate="{StaticResource BestArtistDataTemplate}" />
+                            </ContentControl.ContentTemplateSelector>
+                        </ContentControl>
+                        <ListView
+                            Row="1"
+                            ItemTemplate="{StaticResource SuggestionItemInSearchControlTemplate}"
+                            FooterTemplate="{StaticResource ListViewFooterTemplate}"
+                            ItemContainerStyle="{StaticResource ListViewItemStyle}"
+                            IsItemClickEnabled="True"
+                            IsSwipeEnabled="False"
+                            HorizontalContentAlignment="Stretch"
+                            Background="#00FFFFFF"
+                            Margin="0,7,0,0">
+                            <ListView.ItemsSource>
+                                <Binding Path="Suggestions.suggestions" />
+                            </ListView.ItemsSource>
+                        </ListView>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

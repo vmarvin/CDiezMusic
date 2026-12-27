@@ -1,0 +1,20 @@
+{
+  "_note": "Anonymous geo/subscription flags.",
+  "data": {
+    "result": {
+      "geoRegionIso": "ru",
+      "hasPlus": false,
+      "hasMusicSubscription": false,
+      "isChild": false,
+      "options": [],
+      "userSessionRegionIso": "ru",
+      "serviceAvailable": true
+    },
+    "invocationInfo": {
+      "hostname": "hostname",
+      "req-id": "<ephemeral>",
+      "app-name": "music-accounts",
+      "exec-duration-millis": 0
+    }
+  }
+}

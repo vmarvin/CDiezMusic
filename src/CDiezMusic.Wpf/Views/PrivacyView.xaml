@@ -1,0 +1,268 @@
+<UserControl x:Class="CDiezMusic.Wpf.Views.PrivacyView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:CDiezMusic.Wpf.Converters"
+             xmlns:controls="clr-namespace:CDiezMusic.Wpf.Controls"
+             SnapsToDevicePixels="True" Focusable="False">
+  <UserControl.Resources>
+    <conv:BoolToVisibilityConverter x:Key="BoolToVis" />
+    <conv:BoolToVisibilityConverter x:Key="InverseBoolToVis" Invert="True" />
+  </UserControl.Resources>
+  <ScrollViewer Style="{StaticResource PageScrollViewerStyle}">
+    <StackPanel Margin="34,0,30,34">
+      <Button Style="{StaticResource LinkButtonStyle}" Command="{Binding BackCommand}" Margin="4,18,0,0" HorizontalAlignment="Left" Foreground="{DynamicResource SecondaryTextBrush}">
+        <StackPanel Orientation="Horizontal">
+          <Path Data="{StaticResource IconBack}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.8" Stretch="Uniform" Width="13" Height="14" VerticalAlignment="Center" />
+          <TextBlock Text="Back" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontSize="13" FontWeight="SemiBold" Margin="7,0,0,0" />
+        </StackPanel>
+      </Button>
+
+      <Grid Margin="4,14,4,0">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="*" />
+          <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <StackPanel>
+          <TextBlock Text="Privacy &amp; network" FontSize="44" FontWeight="Bold" LineHeight="52" />
+          <TextBlock Text="A local firewall, an auditable request log and an explicit system-proxy transport — the two fixes this reconstruction adds to the original client."
+                     FontSize="15" Foreground="{DynamicResource SecondaryTextBrush}" Margin="2,4,0,0" TextWrapping="Wrap" MaxWidth="820" />
+        </StackPanel>
+        <Border Grid.Column="1" Background="{DynamicResource SuccessSoftBrush}" CornerRadius="12" Padding="13,8" VerticalAlignment="Bottom" Margin="0,0,0,8">
+          <StackPanel Orientation="Horizontal">
+            <Path Data="{StaticResource IconShield}" Stroke="{DynamicResource SuccessBrush}" StrokeThickness="1.4" Stretch="Uniform" Width="16" Height="16" VerticalAlignment="Center" />
+            <TextBlock Text="{Binding FirewallBadgeText}" FontSize="10" FontWeight="Bold" Foreground="{DynamicResource SuccessBrush}" Margin="7,0,0,0" VerticalAlignment="Center" />
+          </StackPanel>
+        </Border>
+      </Grid>
+
+      <!-- stat cards -->
+      <UniformGrid Columns="4" Margin="0,24,0,0">
+        <Border Style="{StaticResource PanelCardStyle}" Padding="18,15" Margin="4,0,6,0">
+          <StackPanel>
+            <TextBlock Text="ALLOWED REQUESTS" FontSize="9.5" FontWeight="Bold" Foreground="{DynamicResource MutedTextBrush}" />
+            <TextBlock Text="{Binding AllowedCountText}" FontSize="30" FontWeight="Bold" Foreground="{DynamicResource SuccessBrush}" Margin="0,4,0,0" />
+            <TextBlock Text="Allowed API calls this session" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,1,0,0" TextWrapping="Wrap" />
+          </StackPanel>
+        </Border>
+        <Border Style="{StaticResource PanelCardStyle}" Padding="18,15" Margin="6,0,6,0">
+          <StackPanel>
+            <TextBlock Text="BLOCKED BY POLICY" FontSize="9.5" FontWeight="Bold" Foreground="{DynamicResource MutedTextBrush}" />
+            <TextBlock Text="{Binding BlockedCountText}" FontSize="30" FontWeight="Bold" Foreground="{DynamicResource AccentBrush}" Margin="0,4,0,0" />
+            <TextBlock Text="Requests that never reached a socket" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,1,0,0" TextWrapping="Wrap" />
+          </StackPanel>
+        </Border>
+        <Border Style="{StaticResource PanelCardStyle}" Padding="18,15" Margin="6,0,6,0">
+          <StackPanel>
+            <TextBlock Text="ENDPOINT POLICY" FontSize="9.5" FontWeight="Bold" Foreground="{DynamicResource MutedTextBrush}" />
+            <TextBlock Text="{Binding PolicyModeTitle}" FontSize="26" FontWeight="Bold" Margin="0,7,0,0" />
+            <TextBlock Text="{Binding PolicyModeDetail}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,2,0,0" TextWrapping="Wrap" />
+          </StackPanel>
+        </Border>
+        <Border Style="{StaticResource PanelCardStyle}" Padding="18,15" Margin="6,0,4,0">
+          <StackPanel>
+            <TextBlock Text="TRANSPORT" FontSize="9.5" FontWeight="Bold" Foreground="{DynamicResource MutedTextBrush}" />
+            <TextBlock Text="System proxy" FontSize="21" FontWeight="Bold" Margin="0,10,0,0" />
+            <TextBlock Text="{Binding ProxyTechnical}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,3,0,0" TextWrapping="Wrap" />
+          </StackPanel>
+        </Border>
+      </UniformGrid>
+
+      <Grid Margin="0,12,0,0">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="1.55*" />
+          <ColumnDefinition Width="380" />
+        </Grid.ColumnDefinitions>
+
+        <!-- request log -->
+        <Border Grid.Column="0" Style="{StaticResource PanelCardStyle}" Padding="20,18" Margin="4,0,8,0">
+          <StackPanel>
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <StackPanel>
+                <TextBlock Text="Outbound request log" FontSize="19" FontWeight="SemiBold" />
+                <TextBlock Text="{Binding TotalCountText}" FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,2,0,0" />
+              </StackPanel>
+              <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding RefreshCommand}" ToolTip="Refresh">
+                  <Path Data="{StaticResource IconRefresh}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.7" Stretch="Uniform" Width="16" Height="16" />
+                </Button>
+                <Button Style="{StaticResource LinkButtonStyle}" Content="Clear log" Command="{Binding ClearLogCommand}" Margin="10,0,4,0" FontSize="12" />
+              </StackPanel>
+            </Grid>
+            <TextBlock Text="Only timestamp, method, host, path, status and duration are recorded locally in memory. Query strings, tokens, signed media URLs, bodies and headers are never captured."
+                       Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,9,0,12" />
+
+            <Border Background="{DynamicResource SoftDividerBrush}" CornerRadius="8" Padding="10,7,10,6">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="62" />
+                  <ColumnDefinition Width="48" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="54" />
+                  <ColumnDefinition Width="54" />
+                  <ColumnDefinition Width="60" />
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="TIME" Style="{StaticResource TableHeaderTextStyle}" FontSize="9.5" />
+                <TextBlock Grid.Column="1" Text="METHOD" Style="{StaticResource TableHeaderTextStyle}" FontSize="9.5" />
+                <TextBlock Grid.Column="2" Text="DESTINATION" Style="{StaticResource TableHeaderTextStyle}" FontSize="9.5" />
+                <TextBlock Grid.Column="3" Text="STATUS" Style="{StaticResource TableHeaderTextStyle}" FontSize="9.5" HorizontalAlignment="Right" />
+                <TextBlock Grid.Column="4" Text="TIME" Style="{StaticResource TableHeaderTextStyle}" FontSize="9.5" HorizontalAlignment="Right" />
+                <TextBlock Grid.Column="5" Text="OUTCOME" Style="{StaticResource TableHeaderTextStyle}" FontSize="9.5" HorizontalAlignment="Right" />
+              </Grid>
+            </Border>
+
+            <ScrollViewer MaxHeight="430" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="0,4,0,0">
+              <ItemsControl ItemsSource="{Binding Rows}" Visibility="{Binding HasRows, Converter={StaticResource BoolToVis}}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate>
+                    <Border BorderBrush="{DynamicResource SoftDividerBrush}" BorderThickness="0,0,0,1" Padding="10,8">
+                      <Grid>
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="62" />
+                          <ColumnDefinition Width="48" />
+                          <ColumnDefinition Width="*" />
+                          <ColumnDefinition Width="54" />
+                          <ColumnDefinition Width="54" />
+                          <ColumnDefinition Width="60" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="{Binding Time}" FontSize="11" Foreground="{DynamicResource SecondaryTextBrush}" VerticalAlignment="Center" />
+                        <TextBlock Grid.Column="1" Text="{Binding Method}" FontFamily="Cascadia Mono, Consolas" FontSize="10.5" FontWeight="SemiBold" Foreground="{DynamicResource LinkBrush}" VerticalAlignment="Center" />
+                        <TextBlock Grid.Column="2" Text="{Binding Target}" FontFamily="Cascadia Mono, Consolas" FontSize="10.5" Foreground="{DynamicResource PrimaryTextBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" ToolTip="{Binding Target}" Margin="0,0,8,0" />
+                        <TextBlock Grid.Column="3" Text="{Binding Status}" FontSize="11" Foreground="{DynamicResource SecondaryTextBrush}" VerticalAlignment="Center" HorizontalAlignment="Right" />
+                        <TextBlock Grid.Column="4" Text="{Binding Duration}" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" VerticalAlignment="Center" HorizontalAlignment="Right" />
+                        <Border Grid.Column="5" CornerRadius="7" Padding="6,2" HorizontalAlignment="Right" VerticalAlignment="Center">
+                          <Border.Style>
+                            <Style TargetType="Border">
+                              <Setter Property="Background" Value="{DynamicResource SuccessSoftBrush}" />
+                              <Style.Triggers>
+                                <DataTrigger Binding="{Binding Blocked}" Value="True">
+                                  <Setter Property="Background" Value="{DynamicResource ErrorSoftBrush}" />
+                                </DataTrigger>
+                              </Style.Triggers>
+                            </Style>
+                          </Border.Style>
+                          <TextBlock Text="{Binding Outcome}" FontSize="9.5" FontWeight="SemiBold">
+                            <TextBlock.Style>
+                              <Style TargetType="TextBlock">
+                                <Setter Property="Foreground" Value="{DynamicResource SuccessBrush}" />
+                                <Style.Triggers>
+                                  <DataTrigger Binding="{Binding Blocked}" Value="True">
+                                    <Setter Property="Foreground" Value="{DynamicResource ErrorBrush}" />
+                                  </DataTrigger>
+                                </Style.Triggers>
+                              </Style>
+                            </TextBlock.Style>
+                          </TextBlock>
+                        </Border>
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </ScrollViewer>
+            <StackPanel HorizontalAlignment="Center" Margin="0,34,0,28" Visibility="{Binding IsEmpty, Converter={StaticResource BoolToVis}}">
+              <Border Width="54" Height="54" CornerRadius="27" Background="{DynamicResource ChipBrush}" HorizontalAlignment="Center">
+                <Path Data="{StaticResource IconHistory}" Stroke="{DynamicResource SecondaryTextBrush}" StrokeThickness="1.6" Stretch="Uniform" Width="22" Height="22" />
+              </Border>
+              <TextBlock Text="No requests yet" FontSize="16" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,13,0,0" />
+              <TextBlock Text="Browse the home feed, search or play a preview and each outbound request will appear here." FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" HorizontalAlignment="Center" Margin="0,5,0,0" TextAlignment="Center" MaxWidth="360" TextWrapping="Wrap" />
+            </StackPanel>
+          </StackPanel>
+        </Border>
+
+        <!-- right column -->
+        <StackPanel Grid.Column="1">
+          <Border Style="{StaticResource PanelCardStyle}" Padding="19,17">
+            <StackPanel>
+              <TextBlock Text="Request allowlist" FontSize="16" FontWeight="SemiBold" />
+              <TextBlock Text="Anything outside this list is blocked before a connection is opened." Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,3,0,10" />
+              <ItemsControl ItemsSource="{Binding AllowedHosts}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate>
+                    <StackPanel Orientation="Horizontal" Margin="0,4">
+                      <Border Width="17" Height="17" CornerRadius="9" Background="{DynamicResource SuccessSoftBrush}" VerticalAlignment="Center">
+                        <Path Data="{StaticResource IconCheckmark}" Fill="{DynamicResource SuccessBrush}" Stretch="Uniform" Width="9" Height="9" />
+                      </Border>
+                      <TextBlock Text="{Binding}" FontFamily="Cascadia Mono, Consolas" FontSize="12" Margin="8,0,0,0" VerticalAlignment="Center" />
+                    </StackPanel>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+              <Border Height="1" Background="{DynamicResource DividerBrush}" Margin="0,10,0,9" />
+              <StackPanel Visibility="{Binding HasExtraAllowlist, Converter={StaticResource BoolToVis}}" Margin="0,0,0,9">
+                <TextBlock Text="ADDED BY YOUR OPT-IN SWITCHES" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource AccentBrush}" Margin="0,0,0,5" />
+                <ItemsControl ItemsSource="{Binding ExtraAllowlist}">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                      <StackPanel Orientation="Horizontal" Margin="0,3">
+                        <Border Width="17" Height="17" CornerRadius="9" Background="{DynamicResource AccentSoftBrush}" VerticalAlignment="Center">
+                          <Path Data="{StaticResource IconCheckmark}" Fill="{DynamicResource AccentBrush}" Stretch="Uniform" Width="9" Height="9" />
+                        </Border>
+                        <TextBlock Text="{Binding}" FontFamily="Cascadia Mono, Consolas" FontSize="11" Margin="8,0,0,0" VerticalAlignment="Center" TextWrapping="Wrap" />
+                      </StackPanel>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <Border Height="1" Background="{DynamicResource DividerBrush}" Margin="0,8,0,0" />
+              </StackPanel>
+              <TextBlock Text="{Binding PolicyModeSummary}" Style="{StaticResource CaptionTextStyle}" FontSize="11.5" />
+            </StackPanel>
+          </Border>
+
+          <Border Style="{StaticResource PanelCardStyle}" Padding="19,17" Margin="0,12,0,0">
+            <StackPanel>
+              <TextBlock Text="{Binding NeverSentTitle}" FontSize="16" FontWeight="SemiBold" />
+              <ItemsControl ItemsSource="{Binding NeverSent}" Margin="0,9,0,0">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate>
+                    <StackPanel Margin="0,0,0,10">
+                      <StackPanel Orientation="Horizontal">
+                        <Path Data="{StaticResource IconCross}" Stroke="{DynamicResource ErrorBrush}" StrokeThickness="1.8" Stretch="Uniform" Width="10" Height="10" VerticalAlignment="Center" Margin="1,0,7,0" />
+                        <TextBlock Text="{Binding Title}" FontSize="12.5" FontWeight="SemiBold" />
+                      </StackPanel>
+                      <TextBlock Text="{Binding Detail}" Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="18,2,0,0" />
+                    </StackPanel>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+          </Border>
+
+          <Border Style="{StaticResource PanelCardStyle}" Padding="19,17" Margin="0,12,0,0">
+            <StackPanel>
+              <TextBlock Text="Connection path" FontSize="16" FontWeight="SemiBold" />
+              <TextBlock Text="{Binding ProxyDescription}" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0" TextWrapping="Wrap" />
+              <TextBlock Text="{Binding SystemProxyState}" Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,5,0,0" />
+              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding TestConnectionCommand}" Content="Test API through current proxy" Height="36" Padding="14,0" FontSize="12" HorizontalAlignment="Left" Margin="0,11,0,0" />
+              <TextBlock Text="{Binding TestMessage}" FontSize="11.5" Margin="0,9,0,0" TextWrapping="Wrap"
+                         Visibility="{Binding HasTestResult, Converter={StaticResource BoolToVis}}">
+                <TextBlock.Style>
+                  <Style TargetType="TextBlock">
+                    <Setter Property="Foreground" Value="{DynamicResource SecondaryTextBrush}" />
+                    <Style.Triggers>
+                      <DataTrigger Binding="{Binding TestSuccess}" Value="True">
+                        <Setter Property="Foreground" Value="{DynamicResource SuccessBrush}" />
+                      </DataTrigger>
+                      <DataTrigger Binding="{Binding TestSuccess}" Value="False">
+                        <Setter Property="Foreground" Value="{DynamicResource ErrorBrush}" />
+                      </DataTrigger>
+                    </Style.Triggers>
+                  </Style>
+                </TextBlock.Style>
+              </TextBlock>
+              <Button Style="{StaticResource LinkButtonStyle}" Content="Open proxy settings" Command="{Binding OpenSettingsCommand}" HorizontalAlignment="Left" Margin="0,11,0,0" FontSize="12" />
+            </StackPanel>
+          </Border>
+        </StackPanel>
+      </Grid>
+
+      <Border Background="{DynamicResource InfoSoftBrush}" CornerRadius="12" Padding="15,11" Margin="4,14,4,0">
+        <TextBlock Text="This audit is a local, in-memory privacy feature — not analytics. Nothing on this page is uploaded anywhere. Closing the app clears the log."
+                   FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" />
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

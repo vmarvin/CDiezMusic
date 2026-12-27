@@ -1,0 +1,159 @@
+﻿<MainPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:music="using:Y.Music"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:views="using:Y.Music.Views"
+    x:Class="Y.Music.Views.MainPage"
+    SelectedMenuItem="main"
+    PlayModeForPage="Main"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <MainPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="Refresh.Visibility" Value="Collapsed" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleGrid.Padding" Value="0 0 0 32" />
+                                <Setter Target="HeaderGrid.Margin" Value="0 0 0 0" />
+                                <Setter Target="SearchRow.Height" Value="0" />
+                                <Setter Target="MainListView.Padding" Value="40 60 40 80" />
+                                <Setter Target="MainListView.BringIntoViewMargin" Value="0 42 0 35" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="MainListView.Padding" Value="14 0" />
+                                <Setter Target="HeaderGrid.Padding" Value="0" />
+                                <Setter Target="TitleGrid.Padding" Value="0 32 0 32" />
+                                <Setter Target="Commands.Margin" Value="0 0 -8 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition x:Name="SearchRow" Height="48" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <LoadingItemsControl Row="1" />
+                <StickyHeaderListView x:Name="MainListView"
+                    Row="1"
+                    IsTabStop="False"
+                    Padding="40,0,40,40"
+                    SlideValue="0"
+                    ShowsScrollingPlaceholders="True"
+                    XYFocusDownNavigationStrategy="NavigationDirectionDistance"
+                    XYFocusUpNavigationStrategy="NavigationDirectionDistance"
+                    ItemContainerStyle="{StaticResource ListViewItemFeedStyle}"
+                    ItemTemplateSelector="{StaticResource LandingBlockTemplateSelector}">
+                    <StickyHeaderListView.StickyHeader>
+                        <Grid x:Name="HeaderGrid" MaxWidth="1280">
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Grid x:Name="TitleGrid" Padding="0,42,0,44" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                                    <Grid.Children>
+                                        <TextBlock x:Name="TitleTextBlock" Row="0" VerticalAlignment="Bottom" Style="{StaticResource ModernPageTitleStyle}" />
+                                        <StackPanel x:Name="Commands" HorizontalAlignment="Right" Orientation="Horizontal" Margin="0,0,0,12" VerticalAlignment="Bottom">
+                                            <StackPanel.Children>
+                                                <Button x:Name="Refresh" Padding="10" Margin="8,0,0,0" Style="{StaticResource TrackActionsButtonStyle}">
+                                                    <Button.Content>
+                                                        <Viewbox>
+                                                            <Viewbox.Child>
+                                                                <SymbolIcon Symbol="Refresh" Margin="0,1,0,0" />
+                                                            </Viewbox.Child>
+                                                        </Viewbox>
+                                                    </Button.Content>
+                                                </Button>
+                                            </StackPanel.Children>
+                                        </StackPanel>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </StickyHeaderListView.StickyHeader>
+                </StickyHeaderListView>
+                <LinearRefreshIndicarorControl x:Name="PullIndicator" VerticalAlignment="Top" Margin="0" />
+                <Grid Row="1">
+                    <Grid.Children>
+                        <StackPanel Row="1" VerticalAlignment="Center" Margin="0,16,0,0">
+                            <StackPanel.Children>
+                                <TextBlock
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="24"
+                                    HorizontalAlignment="Center"
+                                    Margin="14,0" />
+                                <TextBlock
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="13"
+                                    Foreground="#FFA9A9A9"
+                                    HorizontalAlignment="Center"
+                                    Margin="14,1,14,0" />
+                                <Button HorizontalAlignment="Center" Style="{StaticResource SimpleButtonStyle}" Margin="14,14,14,0">
+                                    <Button.Content>
+                                        <TextBlock FontFamily="Segoe UI" FontWeight="Normal" FontSize="16" Foreground="{StaticResource YandexBlueBrush}" />
+                                    </Button.Content>
+                                </Button>
+                                <Button CommandParameter="account" HorizontalAlignment="Center" Style="{StaticResource SimpleButtonStyle}" Margin="14,14,14,0">
+                                    <Button.Command>
+                                        <Binding Path="Menu.NavigateToPageCommand" Source="{StaticResource Locator}" />
+                                    </Button.Command>
+                                    <Button.Content>
+                                        <TextBlock FontFamily="Segoe UI" FontWeight="Normal" FontSize="16" Foreground="{StaticResource YandexBlueBrush}" />
+                                    </Button.Content>
+                                </Button>
+                            </StackPanel.Children>
+                        </StackPanel>
+                    </Grid.Children>
+                </Grid>
+                <SearchUserControl x:Name="SearchControl" Row="0" />
+            </Grid.Children>
+        </Grid>
+    </MainPageBase.Content>
+</MainPageBase>

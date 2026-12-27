@@ -1,0 +1,55 @@
+{
+  "_note": "Observed error envelopes for common failures.",
+  "missing_auth_401": {
+    "status": 401,
+    "body": {
+      "invocationInfo": {
+        "req-id": "<ephemeral>",
+        "hostname": "hostname",
+        "exec-duration-millis": 0
+      },
+      "error": {
+        "name": "not-authenticated",
+        "message": ""
+      }
+    }
+  },
+  "library_401": {
+    "status": 401,
+    "body": {
+      "invocationInfo": {
+        "req-id": "<ephemeral>",
+        "hostname": "hostname"
+      },
+      "error": {
+        "name": "ownerOtherwiseUserBindingError",
+        "message": "User should be authenticated or ownerUid defined"
+      }
+    }
+  },
+  "invalid_oauth_token_401": {
+    "status": 401,
+    "body": {
+      "timestamp": "2026-12-27T07:53:13.737+00:00",
+      "path": "/account/status",
+      "status": 401,
+      "error": "Unauthorized",
+      "message": null,
+      "requestId": "<ephemeral>"
+    }
+  },
+  "rotor_tracks_anon_400": {
+    "status": 400,
+    "body": {
+      "invocationInfo": {
+        "req-id": "<ephemeral>",
+        "hostname": "hostname",
+        "exec-duration-millis": 1
+      },
+      "error": {
+        "name": "validate",
+        "message": "Cannot build either user id"
+      }
+    }
+  }
+}

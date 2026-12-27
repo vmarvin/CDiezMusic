@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>CDiezMusic.Core</AssemblyName>
+    <RootNamespace>CDiezMusic.Core</RootNamespace>
+    <Version>3.0.0</Version>
+    <Product>C-Diez Music — Core (Music in C#)</Product>
+    <Description>C-Diez Music: independent, privacy-minimized C# client core for Yandex Music — tolerant API models, explicit-proxy transport, endpoint policy + audit, local library, DPAPI token store, OAuth device flow and offline demo data.</Description>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>embedded</DebugType>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Demo\*.json" LogicalName="CDiezMusic.Core.Demo.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

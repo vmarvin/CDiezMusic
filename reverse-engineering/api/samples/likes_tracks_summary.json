@@ -1,0 +1,38 @@
+{
+  "_note": "Public user's liked tracks: only refs {id, albumId, timestamp} are returned; fetch metadata with POST /tracks. For the logged-in user use own uid + token.",
+  "result": {
+    "library": {
+      "uid": 103372440,
+      "revision": 2347,
+      "playlistUuid": "lk.b133eab3-42b6-498b-8855-18aafa130456",
+      "tracksCount": 209,
+      "tracks": [
+        {
+          "id": "157154155",
+          "albumId": "44490258",
+          "timestamp": "2026-11-10T14:22:40+00:00"
+        },
+        {
+          "id": "20935722",
+          "albumId": "8825951",
+          "timestamp": "2026-09-16T11:40:55+00:00"
+        },
+        {
+          "id": "149972244",
+          "albumId": "41455532",
+          "timestamp": "2026-08-03T11:38:00+00:00"
+        },
+        {
+          "id": "24142847",
+          "albumId": "42957112",
+          "timestamp": "2026-07-16T08:33:59+00:00"
+        },
+        {
+          "id": "150280876",
+          "albumId": "41593881",
+          "timestamp": "2026-06-22T10:03:34+00:00"
+        }
+      ]
+    }
+  }
+}

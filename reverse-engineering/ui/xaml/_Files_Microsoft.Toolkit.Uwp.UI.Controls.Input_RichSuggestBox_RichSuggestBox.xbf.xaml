@@ -1,0 +1,134 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:contract8Present="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:controls="using:Microsoft.Toolkit.Uwp.UI.Controls">
+    <Style x:Key="DefaultRichSuggestBoxStyle" TargetType="RichSuggestBox">
+        <Setter Property="VerticalAlignment" Value="Top" />
+        <Setter Property="VerticalContentAlignment" Value="Top" />
+        <Setter Property="HorizontalContentAlignment" Value="Left" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Prefixes" Value="@" />
+        <Setter Property="Padding" Value="{ThemeResource TextControlThemePadding}" />
+        <Setter Property="Foreground" Value="{ThemeResource TextControlForeground}" />
+        <Setter Property="Background" Value="{ThemeResource TextControlBackground}" />
+        <Setter Property="BorderBrush" Value="{ThemeResource TextControlBorderBrush}" />
+        <Setter Property="BorderThickness" Value="{ThemeResource TextControlBorderThemeThickness}" />
+        <Setter Property="FontFamily" Value="{ThemeResource ContentControlThemeFontFamily}" />
+        <Setter Property="FontSize" Value="{ThemeResource ControlContentThemeFontSize}" />
+        <Setter Property="TokenForeground" Value="{ThemeResource ContentLinkForegroundColor}" />
+        <Setter Property="TokenBackground" Value="Transparent" />
+        <Setter Property="RichEditBoxStyle" Value="{StaticResource DefaultRichEditBoxStyle}" />
+        <Setter Property="UseSystemFocusVisuals" Value="{ThemeResource IsApplicationFocusVisualKindReveal}" />
+        <Setter Property="CornerRadius" Value="{ThemeResource ControlCornerRadius}" />
+        <Setter Property="PopupCornerRadius" Value="{ThemeResource OverlayCornerRadius}" />
+        <Setter Property="ClipboardCopyFormat" Value="AllFormats" />
+        <Setter Property="ClipboardPasteFormat" Value="AllFormats" />
+        <Setter Property="DisabledFormattingAccelerators" Value="None" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="RichSuggestBox">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="LayoutRoot">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <DeferredElement>
+                                    <ContentPresenter x:Name="HeaderContentPresenter"
+                                        Row="0"
+                                        Column="0"
+                                        Margin="{ThemeResource TextBoxTopHeaderMargin}"
+                                        VerticalAlignment="Top"
+                                        FontWeight="Normal"
+                                        Foreground="{ThemeResource TextControlHeaderForeground}"
+                                        TextWrapping="Wrap"
+                                        Visibility="Collapsed">
+                                        <ContentPresenter.Content>
+                                            <TemplateBinding Property="Header" />
+                                        </ContentPresenter.Content>
+                                        <ContentPresenter.ContentTemplate>
+                                            <TemplateBinding Property="HeaderTemplate" />
+                                        </ContentPresenter.ContentTemplate>
+                                    </ContentPresenter>
+                                </DeferredElement>
+                                <RichEditBox x:Name="RichEditBox"
+                                    Row="1"
+                                    Margin="0"
+                                    Padding="{TemplateBinding Padding}"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"
+                                    HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                    VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                    Background="{TemplateBinding Background}"
+                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                    ZIndex="0"
+                                    DesiredCandidateWindowAlignment="BottomEdge"
+                                    FontFamily="{TemplateBinding FontFamily}"
+                                    FontSize="{TemplateBinding FontSize}"
+                                    FontStretch="{TemplateBinding FontStretch}"
+                                    FontWeight="{TemplateBinding FontWeight}"
+                                    Foreground="{TemplateBinding Foreground}"
+                                    BringIntoViewOnFocusChange="False"
+                                    UseSystemFocusVisuals="{TemplateBinding UseSystemFocusVisuals}">
+                                    <RichEditBox.ClipboardCopyFormat>
+                                        <TemplateBinding Property="ClipboardCopyFormat" />
+                                    </RichEditBox.ClipboardCopyFormat>
+                                    <RichEditBox.DisabledFormattingAccelerators>
+                                        <TemplateBinding Property="DisabledFormattingAccelerators" />
+                                    </RichEditBox.DisabledFormattingAccelerators>
+                                    <RichEditBox.PlaceholderText>
+                                        <TemplateBinding Property="PlaceholderText" />
+                                    </RichEditBox.PlaceholderText>
+                                    <RichEditBox.Style>
+                                        <TemplateBinding Property="RichEditBoxStyle" />
+                                    </RichEditBox.Style>
+                                </RichEditBox>
+                                <DeferredElement>
+                                    <ContentPresenter x:Name="DescriptionPresenter" Row="2" Column="0" AccessibilityView="Raw" Foreground="{ThemeResource SystemControlDescriptionTextForegroundBrush}">
+                                        <ContentPresenter.Content>
+                                            <TemplateBinding Property="Description" />
+                                        </ContentPresenter.Content>
+                                    </ContentPresenter>
+                                </DeferredElement>
+                                <Popup x:Name="SuggestionsPopup" Row="1" ShouldConstrainToRootBounds="False">
+                                    <Popup.Child>
+                                        <Border x:Name="SuggestionsContainer" Padding="{ThemeResource AutoSuggestListMargin}" Background="{ThemeResource AutoSuggestBoxSuggestionsListBackground}" BorderBrush="{ThemeResource AutoSuggestBoxSuggestionsListBorderBrush}" BorderThickness="{ThemeResource AutoSuggestListBorderThemeThickness}">
+                                            <Border.Child>
+                                                <ListView x:Name="SuggestionsList"
+                                                    MaxHeight="{ThemeResource AutoSuggestListMaxHeight}"
+                                                    Margin="{ThemeResource AutoSuggestListPadding}"
+                                                    DisplayMemberPath="{TemplateBinding DisplayMemberPath}"
+                                                    IsItemClickEnabled="True"
+                                                    ItemContainerStyle="{TemplateBinding ItemContainerStyle}"
+                                                    ItemTemplate="{TemplateBinding ItemTemplate}"
+                                                    ItemTemplateSelector="{TemplateBinding ItemTemplateSelector}"
+                                                    ItemsSource="{TemplateBinding ItemsSource}">
+                                                    <ListView.Footer>
+                                                        <TemplateBinding Property="PopupFooter" />
+                                                    </ListView.Footer>
+                                                    <ListView.FooterTemplate>
+                                                        <TemplateBinding Property="PopupFooterTemplate" />
+                                                    </ListView.FooterTemplate>
+                                                    <ListView.Header>
+                                                        <TemplateBinding Property="PopupHeader" />
+                                                    </ListView.Header>
+                                                    <ListView.HeaderTemplate>
+                                                        <TemplateBinding Property="PopupHeaderTemplate" />
+                                                    </ListView.HeaderTemplate>
+                                                </ListView>
+                                            </Border.Child>
+                                        </Border>
+                                    </Popup.Child>
+                                </Popup>
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style BasedOn="{StaticResource DefaultRichSuggestBoxStyle}" TargetType="RichSuggestBox" />
+</ResourceDictionary>

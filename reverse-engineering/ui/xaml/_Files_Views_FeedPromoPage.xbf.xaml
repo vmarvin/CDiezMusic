@@ -1,0 +1,147 @@
+﻿<FeedPromoPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:view="using:Y.Music.Views"
+    xmlns:local="using:Y.Music"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:behaviors="using:Microsoft.Toolkit.Uwp.UI.Animations.Behaviors"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    x:Class="Y.Music.Views.FeedPromoPage"
+    PreferedTitlebarForeground="White"
+    PlayModeForPage="Post">
+    <FeedPromoPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleGrid.Padding" Value="0 0 0 32" />
+                                <Setter Target="TitleGrid.Margin" Value="0 -8 0 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ItemsList.Padding" Value="14 0 16 0" />
+                                <Setter Target="TitleGrid.Padding" Value="0 32 0 32" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.FontSize" Value="58" />
+                                <Setter Target="TitleTextBlock.ShrinkFontSize" Value="48" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup x:Name="AdaptivePanelTriggers">
+                    <VisualStateGroup.States>
+                        <VisualState>
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" MinWindowHeight="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState>
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="400" MinWindowHeight="721" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ItemsList.(containers:AdaptiveWrapPanel.ItemsHorizontalSpacing)" Value="20" />
+                                <Setter Target="ItemsList.(containers:AdaptiveWrapPanel.ItemsMinWidth)" Value="162" />
+                                <Setter Target="ItemsList.(containers:AdaptiveWrapPanel.ItemsMaxWidth)" Value="254" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="48" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <StickyHeaderListView x:Name="ItemsList" Padding="32,0" Row="1" Style="{StaticResource AdaptiveStickyHeaderListView}" IsPullToRefreshEnabled="False">
+                    <StickyHeaderListView.Behaviors>
+                        <FocusOnCollectionLoadedBehavior />
+                    </StickyHeaderListView.Behaviors>
+                    <StickyHeaderListView.ItemTemplateSelector>
+                        <EntityTemplateSelector
+                            AlbumTemplate="{StaticResource AlbumDataTemplate}"
+                            ArtistTemplate="{StaticResource ArtistDataTemplate}"
+                            TrackTemplate="{StaticResource CatalogTrackDataTemplate}"
+                            PlaylistTemplate="{StaticResource PlaylistDataTemplate}"
+                            MixLinkDataTemplate="{StaticResource MixLinkDataTemplate}"
+                            GeneratedPlaylistTemplate="{StaticResource GeneratedPlaylistDataTemplate}" />
+                    </StickyHeaderListView.ItemTemplateSelector>
+                    <StickyHeaderListView.StickyHeader>
+                        <Grid x:Name="TitleGrid" MaxWidth="1280" Padding="0,42,0,64" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <AdaptiveTextBlock x:Name="TitleTextBlock"
+                                    Row="0"
+                                    VerticalAlignment="Bottom"
+                                    FontSize="28"
+                                    ShrinkFontSize="28"
+                                    FontWeight="Bold"
+                                    TextWrapping="NoWrap"
+                                    TextTrimming="CharacterEllipsis" />
+                                <RichTextBlock
+                                    Row="1"
+                                    TextWrapping="WrapWholeWords"
+                                    TextTrimming="CharacterEllipsis"
+                                    MaxLines="3"
+                                    MaxWidth="800"
+                                    MaxHeight="56"
+                                    FontSize="14"
+                                    VerticalAlignment="Bottom"
+                                    HorizontalAlignment="Left"
+                                    Margin="0,6,0,0">
+                                    <RichTextBlock.Blocks>
+                                        <Paragraph>
+                                            <Paragraph.Inlines>
+                                                <Run />
+                                            </Paragraph.Inlines>
+                                        </Paragraph>
+                                    </RichTextBlock.Blocks>
+                                </RichTextBlock>
+                            </Grid.Children>
+                        </Grid>
+                    </StickyHeaderListView.StickyHeader>
+                </StickyHeaderListView>
+                <LoadingItemsControl Row="1" />
+                <SearchUserControl />
+            </Grid.Children>
+        </Grid>
+    </FeedPromoPageBase.Content>
+</FeedPromoPageBase>

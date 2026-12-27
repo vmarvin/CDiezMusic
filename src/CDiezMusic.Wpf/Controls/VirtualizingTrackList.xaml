@@ -1,0 +1,63 @@
+<UserControl x:Class="CDiezMusic.Wpf.Controls.VirtualizingTrackList"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:CDiezMusic.Wpf.Controls"
+             Focusable="False"
+             SnapsToDevicePixels="True">
+  <UserControl.Resources>
+    <DataTemplate x:Key="TrackRowTemplate">
+      <controls:TrackRow />
+    </DataTemplate>
+  </UserControl.Resources>
+
+  <!-- Own ListView ScrollViewer with IScrollInfo scrolling: only realized rows are materialized.
+       The header is the first item so it scrolls with the list (as in the original app's
+       ListView-based track lists) instead of forcing a StackPanel that would disable
+       virtualization. The item container template removes selection chrome while keeping
+       the existing TrackRow click/button behaviour. -->
+  <ListView x:Name="ItemsHost"
+            Background="Transparent"
+            Foreground="{DynamicResource PrimaryTextBrush}"
+            BorderThickness="0"
+            Padding="0"
+            Focusable="False"
+            IsTabStop="False"
+            SelectionMode="Single"
+            ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+            ScrollViewer.VerticalScrollBarVisibility="Auto"
+            ScrollViewer.CanContentScroll="True"
+            VirtualizingPanel.IsVirtualizing="True"
+            VirtualizingPanel.VirtualizationMode="Recycling"
+            VirtualizingPanel.CacheLengthUnit="Page"
+            VirtualizingPanel.CacheLength="1,1"
+            VirtualizingPanel.ScrollUnit="Pixel">
+    <ListView.ItemsPanel>
+      <ItemsPanelTemplate>
+        <VirtualizingStackPanel Orientation="Vertical"
+                                IsVirtualizing="True"
+                                VirtualizationMode="Recycling"
+                                CacheLengthUnit="Page"
+                                CacheLength="1,1"
+                                ScrollUnit="Pixel" />
+      </ItemsPanelTemplate>
+    </ListView.ItemsPanel>
+    <ListView.ItemContainerStyle>
+      <Style TargetType="ListViewItem">
+        <Setter Property="Focusable" Value="False" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="MinHeight" Value="0" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="ListViewItem">
+              <ContentPresenter HorizontalAlignment="Stretch" />
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+    </ListView.ItemContainerStyle>
+  </ListView>
+</UserControl>

@@ -1,0 +1,261 @@
+<Window x:Class="CDiezMusic.Wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        xmlns:controls="clr-namespace:CDiezMusic.Wpf.Controls"
+        xmlns:conv="clr-namespace:CDiezMusic.Wpf.Converters"
+        Title="{Binding WindowTitle}"
+        Width="1420"
+        Height="830"
+        MinWidth="1120"
+        MinHeight="680"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        ResizeMode="CanResize"
+        Background="{DynamicResource BgBrush}"
+        Foreground="{DynamicResource PrimaryTextBrush}"
+        FontFamily="Segoe UI"
+        FontSize="14"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Display"
+        Icon="Assets/app.ico"
+        AllowDrop="False"
+        StateChanged="OnWindowStateChanged"
+        Closing="OnWindowClosing">
+  <shell:WindowChrome.WindowChrome>
+    <shell:WindowChrome CaptionHeight="36"
+                        ResizeBorderThickness="6"
+                        GlassFrameThickness="0"
+                        CornerRadius="0"
+                        UseAeroCaptionButtons="False" />
+  </shell:WindowChrome.WindowChrome>
+
+  <Window.Resources>
+    <conv:BoolToVisibilityConverter x:Key="BoolToVis" />
+    <conv:BoolToVisibilityConverter x:Key="InverseBoolToVis" Invert="True" />
+    <conv:StringNotEmptyToVisibilityConverter x:Key="TextToVis" />
+    <conv:StringNotEmptyToVisibilityConverter x:Key="EmptyTextToVis" Invert="True" />
+    <DataTemplate x:Key="NavItemTemplate">
+      <Button Style="{StaticResource NavButtonStyle}"
+              Content="{Binding Title}"
+              Tag="{Binding Icon}"
+              Command="{Binding SelectCommand}"
+              AutomationProperties.Name="{Binding Title}"
+              ToolTip="{Binding Title}" />
+    </DataTemplate>
+  </Window.Resources>
+
+  <Border Background="{DynamicResource BgBrush}" BorderBrush="{DynamicResource WindowBorderBrush}" BorderThickness="1">
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="36" />
+        <RowDefinition Height="54" />
+        <RowDefinition Height="*" />
+        <RowDefinition Height="Auto" />
+      </Grid.RowDefinitions>
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="252" />
+        <ColumnDefinition Width="*" />
+      </Grid.ColumnDefinitions>
+
+      <!-- ================= Title bar ================= -->
+      <Grid Grid.Row="0" Grid.ColumnSpan="2"
+            Background="{DynamicResource BgBrush}"
+            MouseLeftButtonDown="OnTitleBarMouseDown">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="*" />
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+
+        <Button Grid.Column="0"
+                Style="{StaticResource IconButtonStyle}"
+                Width="40" Height="36"
+                Command="{Binding BackCommand}"
+                Visibility="{Binding ShowBackButton, Converter={StaticResource BoolToVis}}"
+                shell:WindowChrome.IsHitTestVisibleInChrome="True"
+                ToolTip="Back"
+                Margin="2,0,0,0">
+          <Path Data="{StaticResource IconBack}"
+                Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
+                Stretch="Uniform" Width="20" Height="20" />
+        </Button>
+
+        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="14,0,0,0">
+          <Image Source="Assets/logo.png" Width="24" Height="24" RenderOptions.BitmapScalingMode="HighQuality" />
+          <TextBlock Text="C-Diez Music" FontSize="13" FontWeight="SemiBold" VerticalAlignment="Center" Margin="9,0,0,0" />
+          <Border Background="{DynamicResource AccentSoftBrush}" CornerRadius="6" Padding="6,1" Margin="9,1,0,0" VerticalAlignment="Center">
+            <TextBlock Text="C#" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource AccentBrush}" />
+          </Border>
+        </StackPanel>
+
+        <Button Grid.Column="3"
+                Style="{StaticResource CardButtonStyle}"
+                Command="{Binding OpenPrivacyCommand}"
+                shell:WindowChrome.IsHitTestVisibleInChrome="True"
+                Margin="0,0,8,0"
+                VerticalAlignment="Center"
+                ToolTip="Open privacy firewall and network audit">
+          <Border Background="{DynamicResource SuccessSoftBrush}" CornerRadius="10" Padding="10,4" Height="24">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+              <Path Data="{StaticResource IconShield}"
+                    Fill="{DynamicResource SuccessBrush}"
+                    Stroke="{DynamicResource SuccessBrush}"
+                    StrokeThickness="1"
+                    Stretch="Uniform" Width="12" Height="12"
+                    VerticalAlignment="Center" />
+              <TextBlock Text="{Binding PrivacySummaryText}"
+                         FontSize="10.5" FontWeight="SemiBold"
+                         Foreground="{DynamicResource SuccessBrush}"
+                         VerticalAlignment="Center" Margin="5,0,0,0" />
+            </StackPanel>
+          </Border>
+        </Button>
+
+        <StackPanel Grid.Column="4" Orientation="Horizontal" VerticalAlignment="Stretch" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+          <Button Style="{StaticResource WindowButtonStyle}" Click="OnMinimizeClick" ToolTip="Minimize">
+            <Path Data="M 0,0 L 10,0" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1" Stretch="None" />
+          </Button>
+          <Button Style="{StaticResource WindowButtonStyle}" Click="OnMaximizeClick" ToolTip="Maximize / restore">
+            <Grid Width="10" Height="10">
+              <Path x:Name="MaximizeGlyph"
+                    Data="M 0,0 L 10,0 L 10,10 L 0,10 Z"
+                    Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
+                    StrokeThickness="1" Stretch="Uniform" />
+              <Path x:Name="RestoreGlyph"
+                    Data="M 0,3 L 8,3 L 8,11 M 2,3 L 2,0 L 10,0 L 10,8 L 8,8"
+                    Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
+                    StrokeThickness="1" Stretch="Uniform"
+                    Visibility="Collapsed" />
+            </Grid>
+          </Button>
+          <Button Style="{StaticResource WindowCloseButtonStyle}" Click="OnCloseClick" ToolTip="Close">
+            <Path Data="M 0,0 L 10,10 M 10,0 L 0,10" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.15" Stretch="Uniform" Width="10" Height="10" />
+          </Button>
+        </StackPanel>
+      </Grid>
+
+      <!-- ================= Sidebar ================= -->
+      <Border Grid.Row="1" Grid.RowSpan="2" Grid.Column="0"
+              Background="{DynamicResource SidebarBrush}"
+              BorderBrush="{DynamicResource SoftDividerBrush}"
+              BorderThickness="0,0,1,0">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+          </Grid.RowDefinitions>
+
+          <ScrollViewer Grid.Row="0" Style="{StaticResource PageScrollViewerStyle}" VerticalScrollBarVisibility="Auto" Margin="0,8,0,0">
+            <StackPanel>
+              <ItemsControl ItemsSource="{Binding PrimaryNavItems}" ItemTemplate="{StaticResource NavItemTemplate}" />
+
+              <TextBlock Text="MY MUSIC"
+                         FontSize="10.5"
+                         FontWeight="SemiBold"
+                         Foreground="{DynamicResource MutedTextBrush}"
+                         Margin="28,22,0,8" />
+
+              <ItemsControl ItemsSource="{Binding LibraryNavItems}" ItemTemplate="{StaticResource NavItemTemplate}" />
+
+              <Border Height="1" Background="{DynamicResource DividerBrush}" Margin="22,18,22,16" />
+
+            </StackPanel>
+          </ScrollViewer>
+
+          <StackPanel Grid.Row="1" Margin="0,4,0,10">
+            <ItemsControl ItemsSource="{Binding FooterNavItems}" ItemTemplate="{StaticResource NavItemTemplate}" />
+            <Button Style="{StaticResource SidebarAccountButtonStyle}" Command="{Binding OpenAccountCommand}">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="44" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" Width="34" Height="34" CornerRadius="17" Background="{DynamicResource AccentSoftBrush}" HorizontalAlignment="Left" VerticalAlignment="Center">
+                  <TextBlock Text="{Binding AvatarInitial}" FontSize="14" FontWeight="Bold" Foreground="{DynamicResource AccentBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="2,0,0,0">
+                  <TextBlock Text="{Binding AccountName}" FontSize="14" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                  <TextBlock Text="{Binding AccountSubtitle}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" Margin="0,1,0,0" />
+                </StackPanel>
+                <Path Grid.Column="2" Data="{StaticResource IconChevronRight}" Stroke="{DynamicResource MutedTextBrush}" StrokeThickness="1.6" Stretch="Uniform" Width="10" Height="12" VerticalAlignment="Center" Margin="4,0,2,0" />
+              </Grid>
+            </Button>
+          </StackPanel>
+        </Grid>
+      </Border>
+
+      <!-- ================= Search row ================= -->
+      <Grid Grid.Row="1" Grid.Column="1" Margin="30,0,28,0">
+        <Grid VerticalAlignment="Center" Height="44">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="Auto" />
+          </Grid.ColumnDefinitions>
+          <Path Grid.Column="0" Data="{StaticResource IconSearch}" Fill="{DynamicResource SecondaryTextBrush}" Stretch="Uniform" Width="18" Height="18" VerticalAlignment="Center" Margin="1,0,10,0" />
+          <Grid Grid.Column="1">
+            <TextBox x:Name="SearchBox"
+                     Style="{StaticResource SearchTextBoxStyle}"
+                     Text="{Binding SearchText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                     VerticalAlignment="Center"
+                     MaxLength="200"
+                     AutomationProperties.Name="Search"
+                     KeyDown="OnSearchKeyDown" />
+            <TextBlock Text="Search songs, albums, artists, playlists…"
+                       FontSize="15"
+                       Foreground="{DynamicResource SecondaryTextBrush}"
+                       VerticalAlignment="Center"
+                       IsHitTestVisible="False"
+                       Visibility="{Binding HasSearchText, Converter={StaticResource InverseBoolToVis}}" />
+          </Grid>
+          <Button Grid.Column="2"
+                  Style="{StaticResource SmallIconButtonStyle}"
+                  Width="30" Height="30"
+                  Command="{Binding ClearSearchCommand}"
+                  Visibility="{Binding HasSearchText, Converter={StaticResource BoolToVis}}"
+                  ToolTip="Clear search"
+                  Margin="6,0,0,0">
+            <Path Data="{StaticResource IconCross}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.7" Stretch="Uniform" Width="14" Height="14" />
+          </Button>
+          <Border Grid.Column="3" Background="{DynamicResource ChipBrush}" CornerRadius="6" Padding="6,2" Margin="10,0,0,0" VerticalAlignment="Center"
+                  Visibility="{Binding HasSearchText, Converter={StaticResource InverseBoolToVis}}">
+            <TextBlock Text="Ctrl K" FontSize="9.5" FontWeight="SemiBold" Foreground="{DynamicResource MutedTextBrush}" />
+          </Border>
+        </Grid>
+        <Border VerticalAlignment="Bottom" Height="1" Background="{DynamicResource DividerBrush}" />
+      </Grid>
+
+      <!-- ================= Page content ================= -->
+      <ContentControl Grid.Row="2" Grid.Column="1"
+                      Content="{Binding CurrentPage}"
+                      Focusable="False"
+                      IsTabStop="False"
+                      ClipToBounds="True" />
+
+      <!-- Toast -->
+      <Border Grid.Row="2" Grid.RowSpan="2" Grid.ColumnSpan="2"
+              Panel.ZIndex="20"
+              HorizontalAlignment="Center"
+              VerticalAlignment="Bottom"
+              Margin="0,0,0,102"
+              Background="{DynamicResource ToolTipBrush}"
+              BorderBrush="{DynamicResource ToolTipBorderBrush}"
+              BorderThickness="1"
+              CornerRadius="11"
+              Padding="16,10"
+              IsHitTestVisible="False"
+              Visibility="{Binding IsToastVisible, Converter={StaticResource BoolToVis}}">
+        <TextBlock Text="{Binding ToastText}" Foreground="{DynamicResource ToolTipTextBrush}" FontSize="13" FontWeight="SemiBold" />
+      </Border>
+
+      <!-- ================= Player ================= -->
+      <controls:PlayerControl Grid.Row="3" Grid.ColumnSpan="2" DataContext="{Binding Player}" />
+    </Grid>
+  </Border>
+</Window>

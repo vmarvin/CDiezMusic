@@ -1,0 +1,65 @@
+﻿<WebViewAuthPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Views.Auth"
+    xmlns:music="using:Y.Music"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:controls="using:Y.Music.Controls"
+    x:Class="Y.Music.Views.Auth.WebViewAuthPage"
+    HideApplicationFrame="True"
+    RequiresPointer="WhenFocused"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <WebViewAuthPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="BackButton.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <ProgressRing
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    IsActive="True"
+                    Width="100"
+                    Height="100"
+                    Foreground="#FFFFCC00" />
+                <WebView x:Name="WebView" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+                <XboxAboveWebViewButton x:Name="BackButton"
+                    IsTabStop="False"
+                    Visibility="Collapsed"
+                    Style="{StaticResource NavigationBackButtonStyle}"
+                    Foreground="#FFFFFFFF"
+                    Background="#FF313131"
+                    Width="40"
+                    Height="40"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Top">
+                    <XboxAboveWebViewButton.Content>
+                        <Viewbox Width="11" Height="11" Margin="-1,-1,1,1">
+                            <Viewbox.Child>
+                                <SymbolIcon Symbol="Back" />
+                            </Viewbox.Child>
+                        </Viewbox>
+                    </XboxAboveWebViewButton.Content>
+                </XboxAboveWebViewButton>
+            </Grid.Children>
+        </Grid>
+    </WebViewAuthPageBase.Content>
+</WebViewAuthPageBase>

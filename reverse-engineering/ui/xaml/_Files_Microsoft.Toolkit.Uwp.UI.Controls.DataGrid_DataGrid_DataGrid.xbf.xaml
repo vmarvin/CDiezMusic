@@ -1,0 +1,1265 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="using:Microsoft.Toolkit.Uwp.UI.Controls" xmlns:localprimitives="using:Microsoft.Toolkit.Uwp.UI.Controls.Primitives">
+    <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Default">
+            <StaticResource x:Key="ScrollBarsSeparatorBackground" ResourceKey="SystemControlPageBackgroundChromeLowBrush" />
+            <SolidColorBrush x:Key="InvalidBrush" Color="#FFFFFF00" />
+            <SolidColorBrush x:Key="FillerGridLinesBrush" Color="#00FFFFFF" />
+            <StaticResource x:Key="DataGridRowHoveredBackgroundColor" ResourceKey="SystemListLowColor" />
+            <StaticResource x:Key="DataGridRowGroupHeaderPressedBackgroundBrush" ResourceKey="SystemControlBackgroundListMediumBrush" />
+            <StaticResource x:Key="DataGridRowGroupHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseHighBrush" />
+            <StaticResource x:Key="DataGridRowGroupHeaderBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderPressedBrush" ResourceKey="SystemControlHighlightListMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderPressedBackgroundColor" ResourceKey="SystemListMediumColor" />
+            <StaticResource x:Key="DataGridColumnHeaderPointerOverBrush" ResourceKey="SystemControlHighlightListLowBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderHoveredBackgroundColor" ResourceKey="SystemListLowColor" />
+            <StaticResource x:Key="DataGridColumnHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderDraggedBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumLowBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderBackgroundColor" ResourceKey="SystemAltHighColor" />
+            <SolidColorBrush x:Key="DataGridColumnHeaderBackgroundBrush" Color="{StaticResource DataGridColumnHeaderBackgroundColor}" />
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="HighContrast">
+            <StaticResource x:Key="ScrollBarsSeparatorBackground" ResourceKey="SystemControlPageBackgroundChromeLowBrush" />
+            <SolidColorBrush x:Key="InvalidBrush" Color="#FFFFFF00" />
+            <SolidColorBrush x:Key="FillerGridLinesBrush" Color="#00FFFFFF" />
+            <StaticResource x:Key="DataGridRowHoveredBackgroundColor" ResourceKey="SystemListLowColor" />
+            <StaticResource x:Key="DataGridRowGroupHeaderPressedBackgroundBrush" ResourceKey="SystemControlBackgroundListMediumBrush" />
+            <StaticResource x:Key="DataGridRowGroupHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseHighBrush" />
+            <StaticResource x:Key="DataGridRowGroupHeaderBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderPressedBrush" ResourceKey="SystemControlHighlightListMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderPressedBackgroundColor" ResourceKey="SystemListMediumColor" />
+            <StaticResource x:Key="DataGridColumnHeaderPointerOverBrush" ResourceKey="SystemControlHighlightListLowBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderHoveredBackgroundColor" ResourceKey="SystemListLowColor" />
+            <StaticResource x:Key="DataGridColumnHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderDraggedBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumLowBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderBackgroundColor" ResourceKey="SystemAltHighColor" />
+            <SolidColorBrush x:Key="DataGridColumnHeaderBackgroundBrush" Color="{StaticResource DataGridColumnHeaderBackgroundColor}" />
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Light">
+            <SolidColorBrush x:Key="ScrollBarsSeparatorBackground" Color="{StaticResource SystemChromeMediumColor}" Opacity="0.9" />
+            <SolidColorBrush x:Key="InvalidBrush" Color="#FFC50500" />
+            <SolidColorBrush x:Key="FillerGridLinesBrush" Color="#00FFFFFF" />
+            <StaticResource x:Key="DataGridRowHoveredBackgroundColor" ResourceKey="SystemListLowColor" />
+            <StaticResource x:Key="DataGridRowGroupHeaderPressedBackgroundBrush" ResourceKey="SystemControlBackgroundListMediumBrush" />
+            <StaticResource x:Key="DataGridRowGroupHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseHighBrush" />
+            <StaticResource x:Key="DataGridRowGroupHeaderBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderPressedBrush" ResourceKey="SystemControlHighlightListMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderPressedBackgroundColor" ResourceKey="SystemListMediumColor" />
+            <StaticResource x:Key="DataGridColumnHeaderPointerOverBrush" ResourceKey="SystemControlHighlightListLowBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderHoveredBackgroundColor" ResourceKey="SystemListLowColor" />
+            <StaticResource x:Key="DataGridColumnHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseMediumBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderDraggedBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumLowBrush" />
+            <StaticResource x:Key="DataGridColumnHeaderBackgroundColor" ResourceKey="SystemAltHighColor" />
+            <SolidColorBrush x:Key="DataGridColumnHeaderBackgroundBrush" Color="{StaticResource DataGridColumnHeaderBackgroundColor}" />
+        </ResourceDictionary>
+    </ResourceDictionary.ThemeDictionaries>
+    <SolidColorBrush x:Key="SystemControlRowGroupHeaderBackgroundMediumBrush" Color="{StaticResource SystemChromeMediumColor}" />
+    <SolidColorBrush x:Key="SystemControlGridLinesBaseMediumLowBrush" Color="{StaticResource SystemBaseMediumLowColor}" Opacity="0.4" />
+    <String x:Key="SortIconDescending" Value="" />
+    <String x:Key="SortIconAscending" Value="" />
+    <String x:Key="ScrollBarsSeparatorNoTouchDuration" Value="00:00:00.5" />
+    <String x:Key="ScrollBarsSeparatorExpandDuration" Value="00:00:00.1" />
+    <String x:Key="ScrollBarsSeparatorExpandBeginTime" Value="00:00:00.40" />
+    <String x:Key="ScrollBarsSeparatorContractFinalKeyframe" Value="00:00:02.1" />
+    <String x:Key="ScrollBarsSeparatorContractDuration" Value="00:00:00.1" />
+    <String x:Key="ScrollBarsSeparatorContractDelay" Value="00:00:02" />
+    <String x:Key="ScrollBarsSeparatorContractBeginTime" Value="00:00:02.00" />
+    <String x:Key="RowGroupHeaderIconOpened" Value="" />
+    <String x:Key="RowGroupHeaderIconClosed" Value="" />
+    <Double x:Key="ListAccentMediumOpacity" Value="0.8" />
+    <Double x:Key="ListAccentLowOpacity" Value="0.6" />
+    <StaticResource x:Key="GridLinesBrush" ResourceKey="SystemControlGridLinesBaseMediumLowBrush" />
+    <StaticResource x:Key="DataGridRowSelectedUnfocusedBackgroundOpacity" ResourceKey="ListAccentLowOpacity" />
+    <StaticResource x:Key="DataGridRowSelectedUnfocusedBackgroundColor" ResourceKey="SystemAccentColor" />
+    <StaticResource x:Key="DataGridRowSelectedHoveredUnfocusedBackgroundOpacity" ResourceKey="ListAccentMediumOpacity" />
+    <StaticResource x:Key="DataGridRowSelectedHoveredUnfocusedBackgroundColor" ResourceKey="SystemAccentColor" />
+    <StaticResource x:Key="DataGridRowSelectedHoveredBackgroundOpacity" ResourceKey="ListAccentMediumOpacity" />
+    <StaticResource x:Key="DataGridRowSelectedHoveredBackgroundColor" ResourceKey="SystemAccentColor" />
+    <StaticResource x:Key="DataGridRowSelectedBackgroundOpacity" ResourceKey="ListAccentLowOpacity" />
+    <StaticResource x:Key="DataGridRowSelectedBackgroundColor" ResourceKey="SystemAccentColor" />
+    <StaticResource x:Key="DataGridRowInvalidBrush" ResourceKey="InvalidBrush" />
+    <StaticResource x:Key="DataGridRowHeaderForegroundBrush" ResourceKey="SystemControlForegroundBaseMediumBrush" />
+    <StaticResource x:Key="DataGridRowHeaderBackgroundBrush" ResourceKey="SystemControlBackgroundAltHighBrush" />
+    <StaticResource x:Key="DataGridRowGroupHeaderHoveredBackgroundBrush" ResourceKey="SystemControlBackgroundListLowBrush" />
+    <StaticResource x:Key="DataGridFillerColumnGridLinesBrush" ResourceKey="FillerGridLinesBrush" />
+    <StaticResource x:Key="DataGridDetailsPresenterBackgroundBrush" ResourceKey="SystemControlBackgroundChromeMediumLowBrush" />
+    <SolidColorBrush x:Key="DataGridCurrencyVisualPrimaryBrush" Color="#00FFFFFF" />
+    <StaticResource x:Key="DataGridCellInvalidBrush" ResourceKey="InvalidBrush" />
+    <StaticResource x:Key="DataGridCellFocusVisualSecondaryBrush" ResourceKey="SystemControlFocusVisualSecondaryBrush" />
+    <StaticResource x:Key="DataGridCellFocusVisualPrimaryBrush" ResourceKey="SystemControlFocusVisualPrimaryBrush" />
+    <StaticResource x:Key="DataGridCellBackgroundBrush" ResourceKey="SystemControlTransparentBrush" />
+    <Style TargetType="DataGridRowHeader">
+        <Setter Property="Background" Value="{ThemeResource DataGridRowHeaderBackgroundBrush}" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="SeparatorBrush" Value="{ThemeResource GridLinesBrush}" />
+        <Setter Property="SeparatorVisibility" Value="Collapsed" />
+        <Setter Property="AccessibilityView" Value="Raw" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGridRowHeader">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="RowHeaderRoot">
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal" />
+                                        <VisualState x:Name="NormalCurrentRow" />
+                                        <VisualState x:Name="NormalSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="NormalEditingRow" />
+                                        <VisualState x:Name="NormalCurrentRowSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource SystemListLowColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverCurrentRow">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource SystemListLowColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverUnfocusedEditingRow">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource SystemListLowColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverEditingRow">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource SystemListLowColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverUnfocusedSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredUnfocusedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredUnfocusedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverUnfocusedCurrentRowSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredUnfocusedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredUnfocusedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverCurrentRowSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="UnfocusedEditingRow">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="UnfocusedSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedUnfocusedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedUnfocusedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="UnfocusedCurrentRowSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedUnfocusedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedUnfocusedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ValidationStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="RowValid" />
+                                        <VisualState x:Name="RowInvalid">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="0" />
+                                                        <DoubleAnimation TargetName="RowInvalidVisualElement" TargetProperty="Opacity" Duration="0" To="0.4" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <Border BorderThickness="0,0,1,0" RowSpan="3" ColumnSpan="2">
+                                    <Border.BorderBrush>
+                                        <TemplateBinding Property="SeparatorBrush" />
+                                    </Border.BorderBrush>
+                                    <Border.Child>
+                                        <Grid Background="{TemplateBinding Background}">
+                                            <Grid.Children>
+                                                <Rectangle x:Name="RowInvalidVisualElement" Stretch="Fill" Fill="{ThemeResource DataGridRowInvalidBrush}" Opacity="0" />
+                                                <Rectangle x:Name="BackgroundRectangle" Stretch="Fill" Fill="#00FFFFFF" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Border.Child>
+                                </Border>
+                                <Rectangle x:Name="HorizontalSeparator"
+                                    ColumnSpan="2"
+                                    Row="2"
+                                    Height="1"
+                                    Margin="1,0"
+                                    HorizontalAlignment="Stretch">
+                                    <Rectangle.Fill>
+                                        <TemplateBinding Property="SeparatorBrush" />
+                                    </Rectangle.Fill>
+                                    <Rectangle.Visibility>
+                                        <TemplateBinding Property="SeparatorVisibility" />
+                                    </Rectangle.Visibility>
+                                </Rectangle>
+                                <ContentPresenter
+                                    Content="{TemplateBinding Content}"
+                                    VerticalAlignment="Center"
+                                    HorizontalAlignment="Center"
+                                    Column="1"
+                                    RowSpan="2" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style TargetType="DataGridColumnHeader">
+        <Setter Property="Foreground" Value="{ThemeResource DataGridColumnHeaderForegroundBrush}" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="SeparatorBrush" Value="{ThemeResource GridLinesBrush}" />
+        <Setter Property="Padding" Value="12,0,0,0" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="MinHeight" Value="32" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGridColumnHeader">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="ColumnHeaderRoot">
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridColumnHeaderBackgroundColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridColumnHeaderHoveredBackgroundColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridColumnHeaderPressedBackgroundColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="FocusStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Unfocused" />
+                                        <VisualState x:Name="Focused">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="FocusVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="SortStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Unsorted" />
+                                        <VisualState x:Name="SortAscending">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="SortIcon" TargetProperty="Opacity" Duration="0" To="1" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="SortDescending">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="SortIcon" TargetProperty="Opacity" Duration="0" To="1" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                            <VisualState.Setters>
+                                                <Setter Target="SortIcon.Glyph" Value="{ThemeResource SortIconDescending}" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <Rectangle x:Name="BackgroundRectangle" Stretch="Fill" Fill="{ThemeResource DataGridColumnHeaderBackgroundBrush}" ColumnSpan="2" />
+                                <Grid HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" Margin="{TemplateBinding Padding}">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition MinWidth="32" Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <ContentPresenter Content="{TemplateBinding Content}" HorizontalAlignment="Left" VerticalAlignment="Center" />
+                                        <FontIcon x:Name="SortIcon"
+                                            Column="1"
+                                            FontFamily="{ThemeResource SymbolThemeFontFamily}"
+                                            Glyph="{ThemeResource SortIconAscending}"
+                                            FontSize="12"
+                                            Foreground="{ThemeResource DataGridColumnHeaderForegroundBrush}"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            Opacity="0" />
+                                    </Grid.Children>
+                                </Grid>
+                                <Rectangle x:Name="VerticalSeparator" Column="1" Width="1" VerticalAlignment="Stretch">
+                                    <Rectangle.Fill>
+                                        <TemplateBinding Property="SeparatorBrush" />
+                                    </Rectangle.Fill>
+                                    <Rectangle.Visibility>
+                                        <TemplateBinding Property="SeparatorVisibility" />
+                                    </Rectangle.Visibility>
+                                </Rectangle>
+                                <Grid x:Name="FocusVisual" IsHitTestVisible="False" Opacity="0">
+                                    <Grid.Children>
+                                        <Rectangle x:Name="FocusVisualPrimary"
+                                            Stroke="{ThemeResource DataGridCellFocusVisualPrimaryBrush}"
+                                            StrokeThickness="2"
+                                            Fill="#00FFFFFF"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False" />
+                                        <Rectangle x:Name="FocusVisualSecondary"
+                                            Stroke="{ThemeResource DataGridCellFocusVisualSecondaryBrush}"
+                                            StrokeThickness="1"
+                                            Fill="#00FFFFFF"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False"
+                                            Margin="2" />
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style TargetType="DataGrid">
+        <Setter Property="DragIndicatorStyle">
+            <Setter.Value>
+                <Style TargetType="ContentControl">
+                    <Setter Property="Foreground" Value="{ThemeResource DataGridColumnHeaderForegroundBrush}" />
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="ContentControl">
+                                <ControlTemplate.Template>
+                                    <Grid Background="{ThemeResource DataGridColumnHeaderDraggedBackgroundBrush}">
+                                        <Grid.VisualStateGroups>
+                                            <VisualStateGroup x:Name="SortStates">
+                                                <VisualStateGroup.States>
+                                                    <VisualState x:Name="Unsorted" />
+                                                    <VisualState x:Name="SortAscending">
+                                                        <VisualState.Storyboard>
+                                                            <Storyboard>
+                                                                <Storyboard.Children>
+                                                                    <DoubleAnimation TargetName="SortIcon" TargetProperty="Opacity" Duration="0" To="1" />
+                                                                </Storyboard.Children>
+                                                            </Storyboard>
+                                                        </VisualState.Storyboard>
+                                                    </VisualState>
+                                                    <VisualState x:Name="SortDescending">
+                                                        <VisualState.Storyboard>
+                                                            <Storyboard>
+                                                                <Storyboard.Children>
+                                                                    <DoubleAnimation TargetName="SortIcon" TargetProperty="Opacity" Duration="0" To="1" />
+                                                                </Storyboard.Children>
+                                                            </Storyboard>
+                                                        </VisualState.Storyboard>
+                                                        <VisualState.Setters>
+                                                            <Setter Target="SortIcon.Glyph" Value="{ThemeResource SortIconDescending}" />
+                                                        </VisualState.Setters>
+                                                    </VisualState>
+                                                </VisualStateGroup.States>
+                                            </VisualStateGroup>
+                                        </Grid.VisualStateGroups>
+                                        <Grid.Children>
+                                            <Grid HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" Margin="{TemplateBinding Padding}">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition MinWidth="32" Width="Auto" />
+                                                </Grid.ColumnDefinitions>
+                                                <Grid.Children>
+                                                    <ContentPresenter Content="{TemplateBinding Content}" />
+                                                    <FontIcon x:Name="SortIcon"
+                                                        Column="1"
+                                                        FontFamily="{ThemeResource SymbolThemeFontFamily}"
+                                                        Glyph="{ThemeResource SortIconAscending}"
+                                                        FontSize="12"
+                                                        Foreground="{ThemeResource DataGridColumnHeaderForegroundBrush}"
+                                                        HorizontalAlignment="Center"
+                                                        VerticalAlignment="Center"
+                                                        Opacity="0" />
+                                                </Grid.Children>
+                                            </Grid>
+                                        </Grid.Children>
+                                    </Grid>
+                                </ControlTemplate.Template>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Setter.Value>
+        </Setter>
+        <Setter Property="DropLocationIndicatorStyle">
+            <Setter.Value>
+                <Style TargetType="Control">
+                    <Setter Property="Background" Value="#FF3F4346" />
+                    <Setter Property="Width" Value="2" />
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Control">
+                                <ControlTemplate.Template>
+                                    <Rectangle Fill="{TemplateBinding Background}" Width="{TemplateBinding Width}" Height="{TemplateBinding Height}" />
+                                </ControlTemplate.Template>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Setter.Value>
+        </Setter>
+        <Setter Property="HorizontalGridLinesBrush" Value="{ThemeResource GridLinesBrush}" />
+        <Setter Property="UseSystemFocusVisuals" Value="False" />
+        <Setter Property="IsTabStop" Value="True" />
+        <Setter Property="VerticalGridLinesBrush" Value="{ThemeResource GridLinesBrush}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGrid">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="Root" BorderBrush="{TemplateBinding BorderBrush}" Background="{TemplateBinding Background}" BorderThickness="{TemplateBinding BorderThickness}">
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal" />
+                                        <VisualState x:Name="Disabled">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="DisabledVisualElement" TargetProperty="Opacity" Duration="0" To="1" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ScrollBarsStates">
+                                    <VisualStateGroup.Transitions>
+                                        <VisualTransition From="MouseIndicator" To="NoIndicator">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorContractDelay}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="None" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorContractDelay}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="None" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition From="MouseIndicatorFull" To="NoIndicator">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorContractDelay}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="None" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorContractDelay}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="None" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition From="MouseIndicatorFull" To="MouseIndicator">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorContractDelay}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="MouseIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorContractDelay}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="MouseIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition From="TouchIndicator" To="NoIndicator">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorNoTouchDuration}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="None" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="{ThemeResource ScrollBarsSeparatorNoTouchDuration}">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="None" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                    </VisualStateGroup.Transitions>
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="NoIndicator" />
+                                        <VisualState x:Name="TouchIndicator">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="TouchIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="TouchIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="MouseIndicator">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="MouseIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="MouseIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="MouseIndicatorFull">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="HorizontalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="MouseIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetName="VerticalScrollBar" TargetProperty="IndicatorMode">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <ScrollingIndicatorMode Value="MouseIndicator" />
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ScrollBarsSeparatorStates">
+                                    <VisualStateGroup.Transitions>
+                                        <VisualTransition From="SeparatorExpanded" To="SeparatorCollapsed">
+                                            <VisualTransition.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation
+                                                            Duration="{ThemeResource ScrollBarsSeparatorContractDuration}"
+                                                            BeginTime="{ThemeResource ScrollBarsSeparatorContractBeginTime}"
+                                                            TargetName="BottomRightCorner"
+                                                            TargetProperty="Opacity"
+                                                            To="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualTransition.Storyboard>
+                                        </VisualTransition>
+                                    </VisualStateGroup.Transitions>
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="SeparatorCollapsed" />
+                                        <VisualState x:Name="SeparatorExpanded">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation
+                                                            Duration="{ThemeResource ScrollBarsSeparatorExpandDuration}"
+                                                            BeginTime="{ThemeResource ScrollBarsSeparatorExpandBeginTime}"
+                                                            TargetName="BottomRightCorner"
+                                                            TargetProperty="Opacity"
+                                                            To="1" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="SeparatorExpandedWithoutAnimation">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation
+                                                            Duration="0"
+                                                            BeginTime="{ThemeResource ScrollBarsSeparatorExpandBeginTime}"
+                                                            TargetName="BottomRightCorner"
+                                                            TargetProperty="Opacity"
+                                                            To="1" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="SeparatorCollapsedWithoutAnimation">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation
+                                                            Duration="0"
+                                                            BeginTime="{ThemeResource ScrollBarsSeparatorContractBeginTime}"
+                                                            TargetName="BottomRightCorner"
+                                                            TargetProperty="Opacity"
+                                                            To="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.Children>
+                                <Grid Background="{TemplateBinding Background}">
+                                    <Grid.Resources>
+                                        <ControlTemplate x:Key="TopRightHeaderTemplate" TargetType="DataGridColumnHeader">
+                                            <ControlTemplate.Template>
+                                                <Grid x:Name="RootElement" />
+                                            </ControlTemplate.Template>
+                                        </ControlTemplate>
+                                        <ControlTemplate x:Key="TopLeftHeaderTemplate" TargetType="DataGridColumnHeader">
+                                            <ControlTemplate.Template>
+                                                <Grid x:Name="TopLeftHeaderRoot">
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="*" />
+                                                        <RowDefinition Height="*" />
+                                                        <RowDefinition Height="Auto" />
+                                                    </Grid.RowDefinitions>
+                                                    <Grid.Children>
+                                                        <Border BorderThickness="0,0,1,0" BorderBrush="{ThemeResource GridLinesBrush}" RowSpan="2" />
+                                                        <Rectangle
+                                                            VerticalAlignment="Bottom"
+                                                            Width="NaN"
+                                                            StrokeThickness="1"
+                                                            Height="1"
+                                                            Fill="{ThemeResource GridLinesBrush}"
+                                                            RowSpan="2" />
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </ControlTemplate.Template>
+                                        </ControlTemplate>
+                                    </Grid.Resources>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="*" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <DataGridColumnHeader x:Name="TopLeftCornerHeader" Template="{StaticResource TopLeftHeaderTemplate}" />
+                                        <DataGridColumnHeadersPresenter x:Name="ColumnHeadersPresenter" Column="1" ColumnSpan="2" AccessibilityView="Raw" />
+                                        <Rectangle x:Name="ColumnHeadersAndRowsSeparator"
+                                            ColumnSpan="3"
+                                            VerticalAlignment="Bottom"
+                                            Width="NaN"
+                                            StrokeThickness="1"
+                                            Height="1"
+                                            Fill="{ThemeResource GridLinesBrush}" />
+                                        <DataGridRowsPresenter x:Name="RowsPresenter" ColumnSpan="3" Row="1" RowSpan="2" AccessibilityView="Raw" />
+                                        <Rectangle x:Name="BottomRightCorner" Fill="{ThemeResource ScrollBarsSeparatorBackground}" Opacity="0" Row="2" Column="2" />
+                                        <ScrollBar x:Name="VerticalScrollBar" Orientation="Vertical" Visibility="Collapsed" Column="2" Row="1" />
+                                        <Grid Column="1" Row="2">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Rectangle x:Name="FrozenColumnScrollBarSpacer" />
+                                                <ScrollBar x:Name="HorizontalScrollBar" Column="1" Orientation="Horizontal" Visibility="Collapsed" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Grid.Children>
+                                </Grid>
+                                <Border x:Name="DisabledVisualElement"
+                                    IsHitTestVisible="False"
+                                    Height="NaN"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"
+                                    Width="NaN"
+                                    CornerRadius="2"
+                                    Background="#8CFFFFFF"
+                                    Opacity="0" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style TargetType="DataGridRow">
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGridRow">
+                    <ControlTemplate.Template>
+                        <DataGridFrozenGrid x:Name="RowRoot">
+                            <DataGridFrozenGrid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal" />
+                                        <VisualState x:Name="NormalAlternatingRow" />
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowHoveredBackgroundColor}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="NormalSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="PointerOverUnfocusedSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredUnfocusedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedHoveredUnfocusedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="UnfocusedSelected">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ColorAnimation TargetName="BackgroundRectangle" TargetProperty="(Shape.Fill).(SolidColorBrush.Color)" Duration="0" To="{ThemeResource DataGridRowSelectedUnfocusedBackgroundColor}" />
+                                                        <DoubleAnimation TargetName="BackgroundRectangle" TargetProperty="Opacity" Duration="0" To="{ThemeResource DataGridRowSelectedUnfocusedBackgroundOpacity}" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ValidationStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Valid" />
+                                        <VisualState x:Name="Invalid">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames Duration="0" TargetName="BackgroundRectangle" TargetProperty="Visibility">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="Collapsed" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <DoubleAnimation TargetName="InvalidVisualElement" TargetProperty="Opacity" Duration="0" To="0.4" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </DataGridFrozenGrid.VisualStateGroups>
+                            <DataGridFrozenGrid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </DataGridFrozenGrid.RowDefinitions>
+                            <DataGridFrozenGrid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </DataGridFrozenGrid.ColumnDefinitions>
+                            <DataGridFrozenGrid.Children>
+                                <Rectangle x:Name="BackgroundRectangle" ColumnSpan="2" Fill="{ThemeResource SystemControlTransparentBrush}" />
+                                <Rectangle x:Name="InvalidVisualElement" ColumnSpan="2" Opacity="0" Fill="{ThemeResource DataGridRowInvalidBrush}" />
+                                <DataGridRowHeader x:Name="RowHeader" RowSpan="3" IsFrozen="True" />
+                                <DataGridCellsPresenter x:Name="CellsPresenter" Column="1" IsFrozen="True" MinHeight="32" AccessibilityView="Raw" />
+                                <DataGridDetailsPresenter x:Name="DetailsPresenter" Row="1" Column="1" Background="{ThemeResource DataGridDetailsPresenterBackgroundBrush}" AccessibilityView="Raw" />
+                                <Rectangle x:Name="BottomGridLine" Row="2" Column="1" HorizontalAlignment="Stretch" Height="1" />
+                            </DataGridFrozenGrid.Children>
+                        </DataGridFrozenGrid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style TargetType="DataGridRowGroupHeader">
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Foreground" Value="{ThemeResource DataGridRowGroupHeaderForegroundBrush}" />
+        <Setter Property="FontSize" Value="15" />
+        <Setter Property="MinHeight" Value="32" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGridRowGroupHeader">
+                    <ControlTemplate.Template>
+                        <DataGridFrozenGrid x:Name="RowGroupHeaderRoot" Background="{ThemeResource DataGridRowGroupHeaderBackgroundBrush}" MinHeight="{TemplateBinding MinHeight}">
+                            <DataGridFrozenGrid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal" />
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Setters>
+                                                <Setter Target="RowGroupHeaderRoot.Background" Value="{ThemeResource DataGridRowGroupHeaderHoveredBackgroundBrush}" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <VisualState.Setters>
+                                                <Setter Target="RowGroupHeaderRoot.Background" Value="{ThemeResource DataGridRowGroupHeaderPressedBackgroundBrush}" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="CurrentStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Regular" />
+                                        <VisualState x:Name="Current">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="CurrencyVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                        <DoubleAnimation TargetName="FocusVisual" TargetProperty="Opacity" To="0" Duration="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="CurrentWithFocus">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="CurrencyVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                        <DoubleAnimation TargetName="FocusVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </DataGridFrozenGrid.VisualStateGroups>
+                            <DataGridFrozenGrid.Resources>
+                                <ControlTemplate x:Key="ToggleButtonTemplate" TargetType="ToggleButton">
+                                    <ControlTemplate.Template>
+                                        <Grid Background="{TemplateBinding Background}">
+                                            <Grid.VisualStateGroups>
+                                                <VisualStateGroup x:Name="CommonStates">
+                                                    <VisualStateGroup.States>
+                                                        <VisualState x:Name="Normal">
+                                                            <VisualState.Setters>
+                                                                <Setter Target="Arrow.Glyph" Value="{ThemeResource RowGroupHeaderIconClosed}" />
+                                                            </VisualState.Setters>
+                                                        </VisualState>
+                                                        <VisualState x:Name="PointerOver">
+                                                            <VisualState.Setters>
+                                                                <Setter Target="Arrow.Glyph" Value="{ThemeResource RowGroupHeaderIconClosed}" />
+                                                            </VisualState.Setters>
+                                                        </VisualState>
+                                                        <VisualState x:Name="Pressed">
+                                                            <VisualState.Setters>
+                                                                <Setter Target="Arrow.Glyph" Value="{ThemeResource RowGroupHeaderIconClosed}" />
+                                                            </VisualState.Setters>
+                                                        </VisualState>
+                                                        <VisualState x:Name="Disabled">
+                                                            <VisualState.Setters>
+                                                                <Setter Target="Arrow.Glyph" Value="{ThemeResource RowGroupHeaderIconClosed}" />
+                                                            </VisualState.Setters>
+                                                        </VisualState>
+                                                        <VisualState x:Name="Checked" />
+                                                        <VisualState x:Name="CheckedPointerOver" />
+                                                        <VisualState x:Name="CheckedPressed" />
+                                                        <VisualState x:Name="CheckedDisabled" />
+                                                    </VisualStateGroup.States>
+                                                </VisualStateGroup>
+                                            </Grid.VisualStateGroups>
+                                            <Grid.Children>
+                                                <FontIcon x:Name="Arrow"
+                                                    FontFamily="{ThemeResource SymbolThemeFontFamily}"
+                                                    Glyph="{ThemeResource RowGroupHeaderIconOpened}"
+                                                    FontSize="12"
+                                                    Foreground="{ThemeResource DataGridRowGroupHeaderForegroundBrush}"
+                                                    HorizontalAlignment="Right"
+                                                    VerticalAlignment="Center" />
+                                            </Grid.Children>
+                                        </Grid>
+                                    </ControlTemplate.Template>
+                                </ControlTemplate>
+                            </DataGridFrozenGrid.Resources>
+                            <DataGridFrozenGrid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </DataGridFrozenGrid.ColumnDefinitions>
+                            <DataGridFrozenGrid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </DataGridFrozenGrid.RowDefinitions>
+                            <DataGridFrozenGrid.Children>
+                                <Rectangle x:Name="IndentSpacer" Column="1" />
+                                <ToggleButton x:Name="ExpanderButton"
+                                    Column="2"
+                                    Height="12"
+                                    Width="12"
+                                    Template="{StaticResource ToggleButtonTemplate}"
+                                    IsTabStop="False"
+                                    Margin="12,0,0,0"
+                                    Background="{TemplateBinding Background}"
+                                    Foreground="{TemplateBinding Foreground}" />
+                                <StackPanel Column="3" Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0">
+                                    <StackPanel.Children>
+                                        <TextBlock x:Name="PropertyNameElement" Margin="4,0,0,0" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{TemplateBinding Foreground}">
+                                            <TextBlock.Visibility>
+                                                <TemplateBinding Property="PropertyNameVisibility" />
+                                            </TextBlock.Visibility>
+                                        </TextBlock>
+                                        <TextBlock x:Name="PropertyValueElement" Margin="4,0,0,0" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{TemplateBinding Foreground}" />
+                                        <TextBlock x:Name="ItemCountElement" Margin="4,0,0,0" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{TemplateBinding Foreground}">
+                                            <TextBlock.Visibility>
+                                                <TemplateBinding Property="ItemCountVisibility" />
+                                            </TextBlock.Visibility>
+                                        </TextBlock>
+                                    </StackPanel.Children>
+                                </StackPanel>
+                                <Rectangle x:Name="CurrencyVisual"
+                                    ColumnSpan="5"
+                                    Stroke="{ThemeResource DataGridCurrencyVisualPrimaryBrush}"
+                                    StrokeThickness="1"
+                                    Fill="#00FFFFFF"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"
+                                    IsHitTestVisible="False"
+                                    Opacity="0" />
+                                <Grid x:Name="FocusVisual" ColumnSpan="5" IsHitTestVisible="False" Opacity="0">
+                                    <Grid.Children>
+                                        <Rectangle
+                                            Stroke="{ThemeResource DataGridCellFocusVisualPrimaryBrush}"
+                                            StrokeThickness="2"
+                                            Fill="#00FFFFFF"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False" />
+                                        <Rectangle
+                                            Stroke="{ThemeResource DataGridCellFocusVisualSecondaryBrush}"
+                                            StrokeThickness="1"
+                                            Fill="#00FFFFFF"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False"
+                                            Margin="2" />
+                                    </Grid.Children>
+                                </Grid>
+                                <DataGridRowHeader x:Name="RowHeader" RowSpan="2" IsFrozen="True" />
+                                <Rectangle x:Name="BottomGridLine" ColumnSpan="5" Height="1" Row="1" />
+                            </DataGridFrozenGrid.Children>
+                        </DataGridFrozenGrid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style TargetType="DataGridCell">
+        <Setter Property="Background" Value="{ThemeResource DataGridCellBackgroundBrush}" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="VerticalContentAlignment" Value="Stretch" />
+        <Setter Property="FontSize" Value="15" />
+        <Setter Property="MinHeight" Value="32" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGridCell">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="CellRoot" Background="{TemplateBinding Background}">
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CurrentStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Regular" />
+                                        <VisualState x:Name="Current">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="CurrencyVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                        <DoubleAnimation TargetName="FocusVisual" TargetProperty="Opacity" To="0" Duration="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="CurrentWithFocus">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="CurrencyVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                        <DoubleAnimation TargetName="FocusVisual" TargetProperty="Opacity" To="1" Duration="0" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ValidationStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Valid" />
+                                        <VisualState x:Name="Invalid">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation TargetName="InvalidVisualElement" TargetProperty="Opacity" Duration="0" To="1" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <Rectangle x:Name="CurrencyVisual"
+                                    Stroke="{ThemeResource DataGridCurrencyVisualPrimaryBrush}"
+                                    StrokeThickness="1"
+                                    Fill="#00FFFFFF"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"
+                                    IsHitTestVisible="False"
+                                    Opacity="0" />
+                                <Grid x:Name="FocusVisual" IsHitTestVisible="False" Opacity="0">
+                                    <Grid.Children>
+                                        <Rectangle
+                                            Stroke="{ThemeResource DataGridCellFocusVisualPrimaryBrush}"
+                                            StrokeThickness="2"
+                                            Fill="#00FFFFFF"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False" />
+                                        <Rectangle
+                                            Stroke="{ThemeResource DataGridCellFocusVisualSecondaryBrush}"
+                                            StrokeThickness="1"
+                                            Fill="#00FFFFFF"
+                                            HorizontalAlignment="Stretch"
+                                            VerticalAlignment="Stretch"
+                                            IsHitTestVisible="False"
+                                            Margin="2" />
+                                    </Grid.Children>
+                                </Grid>
+                                <ContentPresenter Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                                <Rectangle x:Name="InvalidVisualElement"
+                                    IsHitTestVisible="False"
+                                    StrokeThickness="1"
+                                    Stroke="{ThemeResource DataGridCellInvalidBrush}"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"
+                                    Opacity="0" />
+                                <Rectangle x:Name="RightGridLine" Column="1" VerticalAlignment="Stretch" Width="1" Fill="{ThemeResource DataGridFillerColumnGridLinesBrush}" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

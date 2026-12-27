@@ -1,0 +1,1225 @@
+﻿<MiniPlayerControlBase x:Name="PlayerControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:miniplayer="using:Y.Music.Controls.MiniPlayer"
+    xmlns:i="using:Microsoft.Xaml.Interactivity"
+    xmlns:community="using:Microsoft.Toolkit.Uwp.UI.Controls"
+    xmlns:menus="using:Y.Music.Controls.ContextMenus"
+    xmlns:contract7presented="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:brushes="using:Y.Music.Brushes"
+    xmlns:winui="using:Microsoft.UI.Xaml.Controls"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:model="using:Y.Music.Core.Model"
+    x:Class="Y.Music.Controls.MiniPlayerControl"
+    XYFocusKeyboardNavigation="Enabled">
+    <MiniPlayerControlBase.DataContext>
+        <Binding Path="CommonPlayer" Source="{StaticResource Locator}" />
+    </MiniPlayerControlBase.DataContext>
+    <MiniPlayerControlBase.CurrentTrackTitle>
+        <Binding Path="Track.Title" />
+    </MiniPlayerControlBase.CurrentTrackTitle>
+    <MiniPlayerControlBase.Resources>
+        <TeachingTip x:Name="XboxMultistreamingRestrictionTip" x:Key="XboxMultistreamingRestrictionTip" RequestedTheme="Dark" IsLightDismissEnabled="True" />
+        <TeachingTip x:Name="MultistreamingRestrictionTip" x:Key="MultistreamingRestrictionTip" />
+    </MiniPlayerControlBase.Resources>
+    <MiniPlayerControlBase.OverflowItems>
+        <MenuFlyoutItem x:Name="OverflowDislikeItem" Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="DislikeButtonText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.IsEnabled>
+                <Binding Path="IsLikeButtonEnabled" />
+            </MenuFlyoutItem.IsEnabled>
+            <MenuFlyoutItem.Command>
+                <Binding Path="DislikeCommand" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Margin="0,-4,0,0">
+                    <PathIcon.Style>
+                        <Binding Path="Track.Record" Converter="{StaticResource TrackStatusToDislikeIconConverter}" />
+                    </PathIcon.Style>
+                </PathIcon>
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutSeparator x:Name="OverflowItemsSeparator" />
+        <MenuFlyoutItem x:Name="FullscreenOverflowItem" Height="44">
+            <MenuFlyoutItem.Text>
+                <Binding Path="FullscreenButtonText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Command>
+                <Binding Path="OpenPlayerCommand" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource FullscreenIcon}" Margin="0,-3,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem x:Name="CompactOverlayOverflowItem" Height="44">
+            <MenuFlyoutItem.Command>
+                <Binding Path="ShowCompactOverlayPlayerCommand" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Text>
+                <Binding Path="CompactOverlayButtonText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource CompactOverlayIcon}" Margin="0,-4,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem x:Name="TrackListButtonOverflowItem" Visibility="Collapsed" Height="44">
+            <MenuFlyoutItem.Command>
+                <Binding Path="ShowPlayerTracksCommand" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Text>
+                <Binding Path="PlayerQueueText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.IsEnabled>
+                <Binding Path="IsPlayerTracksButtonVisible" />
+            </MenuFlyoutItem.IsEnabled>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource TrackListIcon}" Margin="0,-6,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutItem x:Name="RadioSettingsButtonOverflowItem" Visibility="Collapsed" Height="44">
+            <MenuFlyoutItem.Command>
+                <Binding Path="ShowPlayerTracksCommand" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Text>
+                <Binding Path="RadioSettingsTitle" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.IsEnabled>
+                <Binding Path="IsRadioSettingsVisible" />
+            </MenuFlyoutItem.IsEnabled>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Style="{StaticResource RadioSettingsIcon}" Margin="0,-6,0,0" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+        <MenuFlyoutSubItem x:Name="RepeatModeOverflowSubItem" Visibility="Collapsed" Height="44">
+            <MenuFlyoutSubItem.Background>
+                <Binding Path="RepeatModeOverflowSubItemBackground" />
+            </MenuFlyoutSubItem.Background>
+            <MenuFlyoutSubItem.Text>
+                <Binding Path="RepeatModeOverflowSubItemText" />
+            </MenuFlyoutSubItem.Text>
+            <MenuFlyoutSubItem.Icon>
+                <PathIcon Margin="2,-1,0,0">
+                    <PathIcon.Style>
+                        <Binding Path="RepeatMode" Converter="{StaticResource RepeatModeToIconConverter}" />
+                    </PathIcon.Style>
+                </PathIcon>
+            </MenuFlyoutSubItem.Icon>
+            <MenuFlyoutSubItem.Items>
+                <MenuFlyoutItem>
+                    <MenuFlyoutItem.Text>
+                        <Binding Path="NoRepeatOverflowItemText" />
+                    </MenuFlyoutItem.Text>
+                    <MenuFlyoutItem.Command>
+                        <Binding Path="ChangeRepeatModeCommand" />
+                    </MenuFlyoutItem.Command>
+                    <MenuFlyoutItem.CommandParameter>
+                        <RepeatMode Value="NoRepeat" />
+                    </MenuFlyoutItem.CommandParameter>
+                </MenuFlyoutItem>
+                <MenuFlyoutItem>
+                    <MenuFlyoutItem.Text>
+                        <Binding Path="RepeatAllOverflowItemText" />
+                    </MenuFlyoutItem.Text>
+                    <MenuFlyoutItem.Command>
+                        <Binding Path="ChangeRepeatModeCommand" />
+                    </MenuFlyoutItem.Command>
+                    <MenuFlyoutItem.CommandParameter>
+                        <RepeatMode Value="RepeatAll" />
+                    </MenuFlyoutItem.CommandParameter>
+                </MenuFlyoutItem>
+                <MenuFlyoutItem>
+                    <MenuFlyoutItem.Text>
+                        <Binding Path="RepeatOneTrackOverflowItemText" />
+                    </MenuFlyoutItem.Text>
+                    <MenuFlyoutItem.Command>
+                        <Binding Path="ChangeRepeatModeCommand" />
+                    </MenuFlyoutItem.Command>
+                    <MenuFlyoutItem.CommandParameter>
+                        <RepeatMode Value="RepeatOne" />
+                    </MenuFlyoutItem.CommandParameter>
+                </MenuFlyoutItem>
+            </MenuFlyoutSubItem.Items>
+        </MenuFlyoutSubItem>
+        <MenuFlyoutItem x:Name="ShuffleButtonOverflowItem" Visibility="Collapsed" Height="44">
+            <MenuFlyoutItem.Command>
+                <Binding Path="ShuffleCommand" />
+            </MenuFlyoutItem.Command>
+            <MenuFlyoutItem.Background>
+                <Binding Path="ShuffleOverflowItemBackground" />
+            </MenuFlyoutItem.Background>
+            <MenuFlyoutItem.Text>
+                <Binding Path="ShuffleOverflowItemText" />
+            </MenuFlyoutItem.Text>
+            <MenuFlyoutItem.Icon>
+                <PathIcon Margin="2,-1,0,0" Style="{StaticResource ShuffleIcon}" />
+            </MenuFlyoutItem.Icon>
+        </MenuFlyoutItem>
+    </MiniPlayerControlBase.OverflowItems>
+    <MiniPlayerControlBase.Content>
+        <Grid x:Name="MiniPlayerGrid" Background="{ThemeResource MiniPlayerBackgroundBrush}">
+            <Grid.Visibility>
+                <Binding Path="MiniPlayerVisibility" />
+            </Grid.Visibility>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup x:Name="DeviceFamilyStates">
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="CompactOverlayButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="CompactOverlayOverflowItem.IsEnabled" Value="False" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup x:Name="LayoutStates">
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="PreviousButton.Visibility" Value="Collapsed" />
+                                <Setter Target="NextButton.Visibility" Value="Collapsed" />
+                                <Setter Target="TrackGrid.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileMoreButton.Visibility" Value="Visible" />
+                                <Setter Target="PhoneTitleArea.Visibility" Value="Visible" />
+                                <Setter Target="MoreButton.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileMoreButton.Visibility" Value="Visible" />
+                                <Setter Target="AudioSettingsToggle.Visibility" Value="Collapsed" />
+                                <Setter Target="TracksListButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="PlaybackSpeedToggleContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="RepeatShuffleRadioSettingsButtonsContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="DesktopMiniPlayerGrid.Padding" Value="0 4" />
+                                <Setter Target="TrackListButtonOverflowItem.Visibility" Value="Visible" />
+                                <Setter Target="RadioSettingsButtonOverflowItem.Visibility" Value="Visible" />
+                                <Setter Target="RepeatModeOverflowSubItem.Visibility" Value="Visible" />
+                                <Setter Target="ShuffleButtonOverflowItem.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Tablet470Layout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="470" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="AudioSettingsToggle.Visibility" Value="Collapsed" />
+                                <Setter Target="RepeatShuffleRadioSettingsButtonsContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="PlaybackSpeedToggleContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="TracksListButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="MoreButton.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileMoreButton.Visibility" Value="Visible" />
+                                <Setter Target="TrackGrid.Margin" Value="2 0 0 0" />
+                                <Setter Target="DesktopMiniPlayerGrid.Padding" Value="0 4" />
+                                <Setter Target="TrackListButtonOverflowItem.Visibility" Value="Visible" />
+                                <Setter Target="RadioSettingsButtonOverflowItem.Visibility" Value="Visible" />
+                                <Setter Target="RepeatModeOverflowSubItem.Visibility" Value="Visible" />
+                                <Setter Target="ShuffleButtonOverflowItem.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Tablet600Layout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="600" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="AudioSettingsToggle.Visibility" Value="Visible" />
+                                <Setter Target="RepeatShuffleRadioSettingsButtonsContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="PlaybackSpeedToggleContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="TracksListButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="MoreButton.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileMoreButton.Visibility" Value="Visible" />
+                                <Setter Target="TrackGrid.Margin" Value="2 0 0 0" />
+                                <Setter Target="DesktopMiniPlayerGrid.Padding" Value="0 4" />
+                                <Setter Target="TrackListButtonOverflowItem.Visibility" Value="Visible" />
+                                <Setter Target="RadioSettingsButtonOverflowItem.Visibility" Value="Visible" />
+                                <Setter Target="RepeatModeOverflowSubItem.Visibility" Value="Visible" />
+                                <Setter Target="ShuffleButtonOverflowItem.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Tablet740Layout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="740" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="MoreButton.Visibility" Value="Collapsed" />
+                                <Setter Target="MobileMoreButton.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="DesktopLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="950" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="CompactOverlayButton.Visibility" Value="Visible" />
+                                <Setter Target="CompactOverlayOverflowItem.Visibility" Value="Collapsed" />
+                                <Setter Target="FullScreenButton.Visibility" Value="Visible" />
+                                <Setter Target="BlockButtonContainer.Visibility" Value="Visible" />
+                                <Setter Target="OverflowDislikeItem.Visibility" Value="Collapsed" />
+                                <Setter Target="OverflowItemsSeparator.Visibility" Value="Collapsed" />
+                                <Setter Target="FullscreenOverflowItem.Visibility" Value="Collapsed" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup x:Name="BigCompactStates">
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="CompactState" />
+                        <VisualState x:Name="BigState">
+                            <VisualState.Setters>
+                                <Setter Target="MiniPlayerGrid.Background" Value="Transparent" />
+                                <Setter Target="PlayerControlsGrid.Margin" Value="0 0 8 0" />
+                                <Setter Target="PlayButton.Margin" Value="4 0 4 0" />
+                                <Setter Target="PreviousButton.Padding" Value="11" />
+                                <Setter Target="PlayButton.Padding" Value="11" />
+                                <Setter Target="NextButton.Padding" Value="11" />
+                                <Setter Target="MoreButton.Margin" Value="4 0 0 0" />
+                                <Setter Target="MoreButton.Padding" Value="11" />
+                                <Setter Target="Repeat.Margin" Value="4 0 0 0" />
+                                <Setter Target="Shuffle.Margin" Value="4 0 0 0" />
+                                <Setter Target="RadioSettingsButton.Margin" Value="4 0 0 0" />
+                                <Setter Target="Repeat.Padding" Value="11" />
+                                <Setter Target="Shuffle.Padding" Value="11" />
+                                <Setter Target="RadioSettingsButton.Padding" Value="11" />
+                                <Setter Target="LikeButton.Margin" Value="0 0 4 0" />
+                                <Setter Target="LikeButton.Padding" Value="9" />
+                                <Setter Target="BlockButton.Padding" Value="9" />
+                                <Setter Target="Cover.Margin" Value="0 0 16 0" />
+                                <Setter Target="ProgressSlider.TrackHeight" Value="4" />
+                                <Setter Target="TracksListButton.Margin" Value="0 0 4 0" />
+                                <Setter Target="PlaybackSpeedToggle.Margin" Value="0 0 4 0" />
+                                <Setter Target="AudioSettingsToggle.Margin" Value="0 0 4 0" />
+                                <Setter Target="CompactOverlayButton.Margin" Value="0 0 4 0" />
+                                <Setter Target="TracksListButton.Padding" Value="9" />
+                                <Setter Target="PlaybackSpeedToggle.Padding" Value="9" />
+                                <Setter Target="AudioSettingsToggle.Padding" Value="9" />
+                                <Setter Target="CompactOverlayButton.Padding" Value="9" />
+                                <Setter Target="FullScreenButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="FullscreenOverflowItem.IsEnabled" Value="False" />
+                                <Setter Target="OverflowItemsSeparator.Visibility" Value="Collapsed" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="XboxOverlayState">
+                            <VisualState.Setters>
+                                <Setter Target="DesktopMiniPlayerGrid.Visibility" Value="Collapsed" />
+                                <Setter Target="ProgressSlider.Visibility" Value="Collapsed" />
+                                <Setter Target="XboxOverlayMiniPlayerGrid.Visibility" Value="Visible" />
+                                <Setter Target="MiniPlayerGrid.Background" Value="Transparent" />
+                                <Setter Target="MiniPlayerGrid.Margin" Value="0 -96 0 0" />
+                                <Setter Target="MiniPlayerGrid.IsHitTestVisible" Value="False" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.Behaviors>
+                <MiddleButtonClickBehavior>
+                    <MiddleButtonClickBehavior.Command>
+                        <Binding Path="OpenPlayerCommand" />
+                    </MiddleButtonClickBehavior.Command>
+                </MiddleButtonClickBehavior>
+            </Grid.Behaviors>
+            <Grid.Children>
+                <Grid x:Name="DesktopMiniPlayerGrid" Row="1">
+                    <Grid.Padding>
+                        <Binding Path="PlayerPanelPaddig" ElementName="PlayerControl" />
+                    </Grid.Padding>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.Children>
+                        <Grid x:Name="PlayerControlsGrid" Column="0" VerticalAlignment="Center">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <Button x:Name="PreviousButton" Column="0" Style="{StaticResource MiniPlayerButtonStyle}" Width="50" Height="50">
+                                    <Button.ToolTip>
+                                        <Binding Path="PrevButtonTooltip" />
+                                    </Button.ToolTip>
+                                    <Button.Command>
+                                        <Binding Path="PlayPreviousTrackCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsPreviousButtonEnabled" />
+                                    </Button.IsEnabled>
+                                    <Button.Content>
+                                        <PathIcon
+                                            Width="24"
+                                            Height="24"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            Style="{StaticResource PrevIcon}" />
+                                    </Button.Content>
+                                </Button>
+                                <Button x:Name="PlayButton"
+                                    Column="1"
+                                    Style="{StaticResource MiniPlayerButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Margin="2,0">
+                                    <Button.ToolTip>
+                                        <Binding Path="PlayButtonTooltip" />
+                                    </Button.ToolTip>
+                                    <Button.Command>
+                                        <Binding Path="PlayOrPauseCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsMediaControlsEnabled" />
+                                    </Button.IsEnabled>
+                                    <Button.Content>
+                                        <PathIcon Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <PathIcon.Style>
+                                                <Binding Path="IsPlayButtonVisible" Converter="{StaticResource PlayButtonStatusToIconConverter}" ConverterParameter="big" />
+                                            </PathIcon.Style>
+                                        </PathIcon>
+                                    </Button.Content>
+                                </Button>
+                                <Button x:Name="NextButton" Column="2" Style="{StaticResource MiniPlayerButtonStyle}" Width="50" Height="50">
+                                    <Button.ToolTip>
+                                        <Binding Path="NextButtonTooltip" />
+                                    </Button.ToolTip>
+                                    <Button.Command>
+                                        <Binding Path="PlayNextTrackCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsMediaControlsEnabled" />
+                                    </Button.IsEnabled>
+                                    <Button.Content>
+                                        <PathIcon
+                                            Width="24"
+                                            Height="24"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            Style="{StaticResource NextIcon}" />
+                                    </Button.Content>
+                                </Button>
+                            </Grid.Children>
+                        </Grid>
+                        <Grid x:Name="RepeatShuffleRadioSettingsButtonsContainer" Visibility="Visible" Column="1" Margin="0" Padding="0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition />
+                                <ColumnDefinition />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <MiniPlayerToggleButton x:Name="Repeat"
+                                    Column="0"
+                                    Width="50"
+                                    Height="50"
+                                    Margin="2,0,0,0"
+                                    Background="#00FFFFFF"
+                                    Style="{StaticResource MiniPlayerToggleButtonStyle}">
+                                    <MiniPlayerToggleButton.ToolTip>
+                                        <Binding Path="RepeatButtonTooltip" />
+                                    </MiniPlayerToggleButton.ToolTip>
+                                    <MiniPlayerToggleButton.Command>
+                                        <Binding Path="RepeatCommand" />
+                                    </MiniPlayerToggleButton.Command>
+                                    <MiniPlayerToggleButton.Visibility>
+                                        <Binding Path="IsPlayerTracksButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </MiniPlayerToggleButton.Visibility>
+                                    <MiniPlayerToggleButton.IsChecked>
+                                        <Binding Path="RepeatMode" Mode="OneWay" Converter="{StaticResource RepeatModeToIsCheckedConverter}" />
+                                    </MiniPlayerToggleButton.IsChecked>
+                                    <MiniPlayerToggleButton.Content>
+                                        <PathIcon
+                                            Width="24"
+                                            Height="24"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            Margin="0,1,0,0">
+                                            <PathIcon.Style>
+                                                <Binding Path="RepeatMode" Converter="{StaticResource RepeatModeToIconConverter}" />
+                                            </PathIcon.Style>
+                                        </PathIcon>
+                                    </MiniPlayerToggleButton.Content>
+                                </MiniPlayerToggleButton>
+                                <MiniPlayerToggleButton x:Name="Shuffle"
+                                    Column="1"
+                                    Width="50"
+                                    Height="50"
+                                    Margin="2,0,0,0"
+                                    Style="{StaticResource MiniPlayerToggleButtonStyle}">
+                                    <MiniPlayerToggleButton.ToolTip>
+                                        <Binding Path="ShuffleButtonTooltip" />
+                                    </MiniPlayerToggleButton.ToolTip>
+                                    <MiniPlayerToggleButton.Command>
+                                        <Binding Path="ShuffleCommand" />
+                                    </MiniPlayerToggleButton.Command>
+                                    <MiniPlayerToggleButton.Visibility>
+                                        <Binding Path="IsPlayerTracksButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </MiniPlayerToggleButton.Visibility>
+                                    <MiniPlayerToggleButton.IsChecked>
+                                        <Binding Path="IsShuffle" Mode="OneWay" />
+                                    </MiniPlayerToggleButton.IsChecked>
+                                    <MiniPlayerToggleButton.Content>
+                                        <PathIcon
+                                            Width="24"
+                                            Height="24"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            Margin="0"
+                                            Style="{StaticResource ShuffleIcon}" />
+                                    </MiniPlayerToggleButton.Content>
+                                </MiniPlayerToggleButton>
+                                <MiniPlayerToggleButton x:Name="RadioSettingsButton"
+                                    Column="0"
+                                    Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Padding="12"
+                                    Margin="2,0,0,0"
+                                    VerticalAlignment="Center">
+                                    <MiniPlayerToggleButton.ToolTip>
+                                        <Binding Path="RadioSettingsTitle" />
+                                    </MiniPlayerToggleButton.ToolTip>
+                                    <MiniPlayerToggleButton.Visibility>
+                                        <Binding Path="IsRadioSettingsVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </MiniPlayerToggleButton.Visibility>
+                                    <MiniPlayerToggleButton.IsEnabled>
+                                        <Binding Path="Settings.IsOfflineMode" Source="{StaticResource Locator}" Converter="{StaticResource InvertBoolConverter}" />
+                                    </MiniPlayerToggleButton.IsEnabled>
+                                    <MiniPlayerToggleButton.AttachedFlyout>
+                                        <Flyout FlyoutPresenterStyle="{StaticResource MiniPlayerRadioSettingsFlyoutPresenterStyle}">
+                                            <Flyout.Content>
+                                                <MiniPlayerRadioSettingsControl />
+                                            </Flyout.Content>
+                                        </Flyout>
+                                    </MiniPlayerToggleButton.AttachedFlyout>
+                                    <MiniPlayerToggleButton.Content>
+                                        <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <Viewbox.Child>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    Style="{StaticResource RadioSettingsIcon}" />
+                                            </Viewbox.Child>
+                                        </Viewbox>
+                                    </MiniPlayerToggleButton.Content>
+                                </MiniPlayerToggleButton>
+                            </Grid.Children>
+                        </Grid>
+                        <Grid x:Name="TrackGrid" Column="2" Margin="16,0" Background="#01000000" HorizontalAlignment="Left">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <Grid x:Name="TrackInfo" Height="50" VerticalAlignment="Center" Margin="0,0,16,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" MaxWidth="310" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <Button x:Name="Cover"
+                                            Column="0"
+                                            RowSpan="2"
+                                            CornerRadius="4"
+                                            Margin="0,0,12,0"
+                                            Style="{StaticResource MiniPlayerButtonStyle}">
+                                            <Button.Command>
+                                                <Binding Path="OpenPlayerCommand" />
+                                            </Button.Command>
+                                            <Button.Content>
+                                                <Grid Width="50" Height="50" CornerRadius="4" Background="{ThemeResource CoverPlaceholderBackground}">
+                                                    <Grid.Children>
+                                                        <Viewbox Width="32" Height="32">
+                                                            <Viewbox.Child>
+                                                                <PathIcon
+                                                                    Width="24"
+                                                                    Height="24"
+                                                                    Style="{StaticResource TracksIcon}"
+                                                                    Foreground="{StaticResource CoverPlaceholderForeground}"
+                                                                    VerticalAlignment="Center"
+                                                                    HorizontalAlignment="Center" />
+                                                            </Viewbox.Child>
+                                                        </Viewbox>
+                                                        <Image Width="50" Height="50">
+                                                            <Image.Source>
+                                                                <Binding Path="TrackCoverImage" />
+                                                            </Image.Source>
+                                                        </Image>
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </Button.Content>
+                                        </Button>
+                                        <Button x:Name="TitleButton"
+                                            Style="{StaticResource MiniPlayerTitleButtonStyle}"
+                                            AllowFocusWhenDisabled="False"
+                                            Row="0"
+                                            Column="1"
+                                            Margin="0,2,0,0">
+                                            <Button.IsEnabled>
+                                                <Binding Path="TrackInfoClickable" />
+                                            </Button.IsEnabled>
+                                            <Button.Command>
+                                                <Binding Path="Arguments.OpenAlbumDetailsCommand" Source="{StaticResource Locator}" />
+                                            </Button.Command>
+                                            <Button.CommandParameter>
+                                                <Binding Path="Track.CoverAlbum" />
+                                            </Button.CommandParameter>
+                                            <Button.Content>
+                                                <TextBlock
+                                                    TextWrapping="NoWrap"
+                                                    TextTrimming="CharacterEllipsis"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="SemiBold"
+                                                    FontSize="14"
+                                                    LineHeight="20"
+                                                    Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Top"
+                                                    Margin="0,2,0,0">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="Track.Title" />
+                                                    </TextBlock.Text>
+                                                    <TextBlock.ToolTip>
+                                                        <Binding Path="Track.Title" />
+                                                    </TextBlock.ToolTip>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                        <Button x:Name="ArtistButton" Style="{StaticResource MiniPlayerTitleButtonStyle}" AllowFocusWhenDisabled="False" Row="1" Column="1">
+                                            <Button.IsEnabled>
+                                                <Binding Path="TrackInfoClickable" />
+                                            </Button.IsEnabled>
+                                            <Button.Visibility>
+                                                <Binding Path="Track.IsPodcast" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock
+                                                    Row="1"
+                                                    TextWrapping="NoWrap"
+                                                    TextTrimming="CharacterEllipsis"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="SemiBold"
+                                                    FontSize="12"
+                                                    LineHeight="16"
+                                                    Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Top"
+                                                    Margin="0,2,0,0">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="TrackArtist" />
+                                                    </TextBlock.Text>
+                                                    <TextBlock.ToolTip>
+                                                        <Binding Path="TrackArtist" />
+                                                    </TextBlock.ToolTip>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                        <Button x:Name="PodcastButton" Style="{StaticResource MiniPlayerTitleButtonStyle}" AllowFocusWhenDisabled="False" Row="1" Column="1">
+                                            <Button.IsEnabled>
+                                                <Binding Path="TrackInfoClickable" />
+                                            </Button.IsEnabled>
+                                            <Button.Visibility>
+                                                <Binding Path="Track.IsPodcast" Converter="{StaticResource BoolToVisibilityConverter}" FallbackValue="Collapsed" />
+                                            </Button.Visibility>
+                                            <Button.Command>
+                                                <Binding Path="Arguments.OpenAlbumDetailsCommand" Source="{StaticResource Locator}" />
+                                            </Button.Command>
+                                            <Button.CommandParameter>
+                                                <Binding Path="Track.CoverAlbum" />
+                                            </Button.CommandParameter>
+                                            <Button.Content>
+                                                <TextBlock
+                                                    Row="1"
+                                                    TextWrapping="NoWrap"
+                                                    TextTrimming="CharacterEllipsis"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="SemiBold"
+                                                    FontSize="12"
+                                                    LineHeight="16"
+                                                    Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                                                    HorizontalAlignment="Left"
+                                                    VerticalAlignment="Top"
+                                                    Margin="0,2,0,0">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="Track.CoverAlbum.Title" />
+                                                    </TextBlock.Text>
+                                                    <TextBlock.ToolTip>
+                                                        <Binding Path="Track.CoverAlbum.Title" />
+                                                    </TextBlock.ToolTip>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Border x:Name="LikeButtonContainer" Visibility="Visible" Column="1" Margin="0" Padding="0">
+                                    <Border.Child>
+                                        <Button x:Name="LikeButton"
+                                            Column="1"
+                                            Style="{StaticResource MiniPlayerButtonStyle}"
+                                            Width="50"
+                                            Height="50"
+                                            Padding="12"
+                                            VerticalAlignment="Center"
+                                            Margin="0,0,2,0">
+                                            <Button.ToolTip>
+                                                <Binding Path="LikeButtonTooltip" />
+                                            </Button.ToolTip>
+                                            <Button.Command>
+                                                <Binding Path="LikeCommand" />
+                                            </Button.Command>
+                                            <Button.IsEnabled>
+                                                <Binding Path="IsLikeButtonEnabled" />
+                                            </Button.IsEnabled>
+                                            <Button.Visibility>
+                                                <Binding Path="IsLikeButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <Viewbox VerticalAlignment="Center" HorizontalAlignment="Center">
+                                                    <Viewbox.Child>
+                                                        <PathIcon Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                            <PathIcon.Style>
+                                                                <Binding Path="Track.Record" Converter="{StaticResource TrackStatusToLikeIconConverter}" />
+                                                            </PathIcon.Style>
+                                                        </PathIcon>
+                                                    </Viewbox.Child>
+                                                </Viewbox>
+                                            </Button.Content>
+                                        </Button>
+                                    </Border.Child>
+                                </Border>
+                                <Border x:Name="BlockButtonContainer" Visibility="Collapsed" Column="2" Margin="0" Padding="0">
+                                    <Border.Child>
+                                        <Button x:Name="BlockButton"
+                                            Column="2"
+                                            Style="{StaticResource MiniPlayerButtonStyle}"
+                                            Width="50"
+                                            Height="50"
+                                            Padding="12"
+                                            VerticalAlignment="Center"
+                                            Margin="0">
+                                            <Button.ToolTip>
+                                                <Binding Path="DislikeButtonText" />
+                                            </Button.ToolTip>
+                                            <Button.Visibility>
+                                                <Binding Path="IsBlockButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.IsEnabled>
+                                                <Binding Path="IsLikeButtonEnabled" />
+                                            </Button.IsEnabled>
+                                            <Button.Command>
+                                                <Binding Path="DislikeCommand" />
+                                            </Button.Command>
+                                            <Button.Content>
+                                                <Viewbox VerticalAlignment="Center" HorizontalAlignment="Center">
+                                                    <Viewbox.Child>
+                                                        <PathIcon Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                            <PathIcon.Style>
+                                                                <Binding Path="Track.Record" Converter="{StaticResource TrackStatusToDislikeIconConverter}" />
+                                                            </PathIcon.Style>
+                                                        </PathIcon>
+                                                    </Viewbox.Child>
+                                                </Viewbox>
+                                            </Button.Content>
+                                        </Button>
+                                    </Border.Child>
+                                </Border>
+                                <MiniPlayerToggleButton x:Name="MoreButton"
+                                    VerticalAlignment="Center"
+                                    Column="3"
+                                    Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Padding="12"
+                                    Margin="2,0,0,0">
+                                    <MiniPlayerToggleButton.IsEnabled>
+                                        <Binding Path="IsMediaControlsEnabled" />
+                                    </MiniPlayerToggleButton.IsEnabled>
+                                    <MiniPlayerToggleButton.Content>
+                                        <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <Viewbox.Child>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    Style="{StaticResource MoreIcon}" />
+                                            </Viewbox.Child>
+                                        </Viewbox>
+                                    </MiniPlayerToggleButton.Content>
+                                </MiniPlayerToggleButton>
+                            </Grid.Children>
+                        </Grid>
+                        <Grid x:Name="PhoneTitleArea"
+                            Visibility="Collapsed"
+                            Height="50"
+                            Background="#00FFFFFF"
+                            Column="2"
+                            VerticalAlignment="Center">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Button x:Name="PhoneTrackButton" Row="0" HorizontalAlignment="Center" Style="{StaticResource MiniPlayerTitleButtonStyle}" Margin="4,0">
+                                    <Button.IsEnabled>
+                                        <Binding Path="TrackInfoClickable" />
+                                    </Button.IsEnabled>
+                                    <Button.Command>
+                                        <Binding Path="Arguments.OpenAlbumDetailsCommand" Source="{StaticResource Locator}" />
+                                    </Button.Command>
+                                    <Button.CommandParameter>
+                                        <Binding Path="Track.CoverAlbum" />
+                                    </Button.CommandParameter>
+                                    <Button.ToolTip>
+                                        <Binding Path="PlayButtonTooltip" />
+                                    </Button.ToolTip>
+                                    <Button.Content>
+                                        <TextBlock
+                                            TextWrapping="NoWrap"
+                                            TextTrimming="CharacterEllipsis"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="SemiBold"
+                                            FontSize="14"
+                                            LineHeight="20"
+                                            Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Top"
+                                            Margin="0,5,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="Track.Title" />
+                                            </TextBlock.Text>
+                                            <TextBlock.ToolTip>
+                                                <Binding Path="Track.Title" />
+                                            </TextBlock.ToolTip>
+                                        </TextBlock>
+                                    </Button.Content>
+                                </Button>
+                                <Button Row="1" HorizontalAlignment="Center" Style="{StaticResource MiniPlayerTitleButtonStyle}" Margin="4,0">
+                                    <Button.IsEnabled>
+                                        <Binding Path="TrackInfoClickable" />
+                                    </Button.IsEnabled>
+                                    <Button.Visibility>
+                                        <Binding Path="Track.IsPodcast" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                    </Button.Visibility>
+                                    <Button.Content>
+                                        <TextBlock
+                                            Row="1"
+                                            TextWrapping="NoWrap"
+                                            TextTrimming="CharacterEllipsis"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="SemiBold"
+                                            FontSize="12"
+                                            LineHeight="16"
+                                            Foreground="#FF999999"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Top"
+                                            Margin="0,2,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="TrackArtist" />
+                                            </TextBlock.Text>
+                                            <TextBlock.ToolTip>
+                                                <Binding Path="TrackArtist" />
+                                            </TextBlock.ToolTip>
+                                        </TextBlock>
+                                    </Button.Content>
+                                </Button>
+                                <Button x:Name="MobilePodcastButton" Style="{StaticResource MiniPlayerTitleButtonStyle}" AllowFocusWhenDisabled="False" Row="1" Column="1">
+                                    <Button.IsEnabled>
+                                        <Binding Path="TrackInfoClickable" />
+                                    </Button.IsEnabled>
+                                    <Button.Visibility>
+                                        <Binding Path="Track.IsPodcast" Converter="{StaticResource BoolToVisibilityConverter}" FallbackValue="Collapsed" />
+                                    </Button.Visibility>
+                                    <Button.Command>
+                                        <Binding Path="Arguments.OpenAlbumDetailsCommand" Source="{StaticResource Locator}" />
+                                    </Button.Command>
+                                    <Button.CommandParameter>
+                                        <Binding Path="Track.CoverAlbum" />
+                                    </Button.CommandParameter>
+                                    <Button.Content>
+                                        <TextBlock
+                                            Row="1"
+                                            TextAlignment="Center"
+                                            TextWrapping="NoWrap"
+                                            TextTrimming="CharacterEllipsis"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="SemiBold"
+                                            FontSize="12"
+                                            LineHeight="16"
+                                            Foreground="#FF999999"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Top"
+                                            Margin="0,2,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="Track.CoverAlbum.Title" />
+                                            </TextBlock.Text>
+                                            <TextBlock.ToolTip>
+                                                <Binding Path="Track.CoverAlbum.Title" />
+                                            </TextBlock.ToolTip>
+                                        </TextBlock>
+                                    </Button.Content>
+                                </Button>
+                            </Grid.Children>
+                        </Grid>
+                        <Border x:Name="TracksListButtonContainer" Column="3">
+                            <Border.Child>
+                                <MiniPlayerToggleButton x:Name="TracksListButton"
+                                    VerticalAlignment="Center"
+                                    Column="3"
+                                    Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Padding="12"
+                                    Margin="0,0,2,0">
+                                    <MiniPlayerToggleButton.ToolTip>
+                                        <Binding Path="PlayerQueueText" />
+                                    </MiniPlayerToggleButton.ToolTip>
+                                    <MiniPlayerToggleButton.IsChecked>
+                                        <Binding Path="PlayerTracksToggleIsChecked" Mode="OneWay" />
+                                    </MiniPlayerToggleButton.IsChecked>
+                                    <MiniPlayerToggleButton.Command>
+                                        <Binding Path="ShowPlayerTracksCommand" />
+                                    </MiniPlayerToggleButton.Command>
+                                    <MiniPlayerToggleButton.IsEnabled>
+                                        <Binding Path="IsMediaControlsEnabled" />
+                                    </MiniPlayerToggleButton.IsEnabled>
+                                    <MiniPlayerToggleButton.Visibility>
+                                        <Binding Path="IsPlayerTracksButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </MiniPlayerToggleButton.Visibility>
+                                    <MiniPlayerToggleButton.Content>
+                                        <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <Viewbox.Child>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    Style="{StaticResource TrackListIcon}" />
+                                            </Viewbox.Child>
+                                        </Viewbox>
+                                    </MiniPlayerToggleButton.Content>
+                                </MiniPlayerToggleButton>
+                            </Border.Child>
+                        </Border>
+                        <Border x:Name="PlaybackSpeedToggleContainer" Column="4">
+                            <Border.Child>
+                                <MiniPlayerToggleButton x:Name="PlaybackSpeedToggle"
+                                    VerticalAlignment="Center"
+                                    Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Margin="0,0,2,0">
+                                    <MiniPlayerToggleButton.Visibility>
+                                        <Binding Path="ClockRateVisibility" />
+                                    </MiniPlayerToggleButton.Visibility>
+                                    <MiniPlayerToggleButton.AttachedFlyout>
+                                        <Flyout FlyoutPresenterStyle="{StaticResource ClockRatesFlyoutPresenterStyle}">
+                                            <Flyout.Content>
+                                                <ItemsSlider Style="{StaticResource ItemSliderStyle}" Width="407" Height="39">
+                                                    <ItemsSlider.ItemsSource>
+                                                        <Binding Path="ClockRates" />
+                                                    </ItemsSlider.ItemsSource>
+                                                    <ItemsSlider.SelectedItem>
+                                                        <Binding Path="CurrentClockRate" Mode="TwoWay" />
+                                                    </ItemsSlider.SelectedItem>
+                                                    <ItemsSlider.ItemTemplate>
+                                                        <DataTemplate>
+                                                            <DataTemplate.Template>
+                                                                <StackPanel Orientation="Horizontal">
+                                                                    <StackPanel.Children>
+                                                                        <TextBlock FontFamily="SegoeUI" FontSize="14">
+                                                                            <TextBlock.Text>
+                                                                                <Binding Converter="{StaticResource StringFormatConverter}" />
+                                                                            </TextBlock.Text>
+                                                                        </TextBlock>
+                                                                        <TextBlock Text="×" FontFamily="SegoeUI" FontSize="12" />
+                                                                    </StackPanel.Children>
+                                                                </StackPanel>
+                                                            </DataTemplate.Template>
+                                                        </DataTemplate>
+                                                    </ItemsSlider.ItemTemplate>
+                                                </ItemsSlider>
+                                            </Flyout.Content>
+                                        </Flyout>
+                                    </MiniPlayerToggleButton.AttachedFlyout>
+                                    <MiniPlayerToggleButton.Content>
+                                        <StackPanel Orientation="Horizontal">
+                                            <StackPanel.Children>
+                                                <TextBlock FontFamily="SegoeUI" FontSize="14">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="CurrentClockRate" Converter="{StaticResource StringFormatConverter}" />
+                                                    </TextBlock.Text>
+                                                </TextBlock>
+                                                <TextBlock Text="×" FontFamily="SegoeUI" FontSize="12" />
+                                            </StackPanel.Children>
+                                        </StackPanel>
+                                    </MiniPlayerToggleButton.Content>
+                                </MiniPlayerToggleButton>
+                            </Border.Child>
+                        </Border>
+                        <MiniPlayerToggleButton x:Name="AudioSettingsToggle"
+                            Column="5"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                            Width="50"
+                            Height="50"
+                            Margin="0,0,2,0">
+                            <MiniPlayerToggleButton.AttachedFlyout>
+                                <Flyout FlyoutPresenterStyle="{StaticResource MiniPlayerFlyoutPresenterStyle}">
+                                    <Flyout.Content>
+                                        <MiniAudioSettingsFlyout />
+                                    </Flyout.Content>
+                                </Flyout>
+                            </MiniPlayerToggleButton.AttachedFlyout>
+                            <MiniPlayerToggleButton.Content>
+                                <VolumeIcon>
+                                    <VolumeIcon.Value>
+                                        <Binding Path="Volume" Converter="{StaticResource VolumeConverter}" />
+                                    </VolumeIcon.Value>
+                                    <VolumeIcon.IsMuted>
+                                        <Binding Path="IsMuted" />
+                                    </VolumeIcon.IsMuted>
+                                </VolumeIcon>
+                            </MiniPlayerToggleButton.Content>
+                        </MiniPlayerToggleButton>
+                        <Border x:Name="CompactOverlayButtonContainer" Column="6">
+                            <Border.Child>
+                                <Button x:Name="CompactOverlayButton"
+                                    Visibility="Collapsed"
+                                    Style="{StaticResource MiniPlayerButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Padding="12"
+                                    VerticalAlignment="Center"
+                                    Margin="0,0,2,0">
+                                    <Button.ToolTip>
+                                        <Binding Path="CompactOverlayButtonText" />
+                                    </Button.ToolTip>
+                                    <Button.Command>
+                                        <Binding Path="ShowCompactOverlayPlayerCommand" />
+                                    </Button.Command>
+                                    <Button.Content>
+                                        <Viewbox VerticalAlignment="Center" HorizontalAlignment="Center">
+                                            <Viewbox.Child>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    Style="{StaticResource CompactOverlayIcon}" />
+                                            </Viewbox.Child>
+                                        </Viewbox>
+                                    </Button.Content>
+                                </Button>
+                            </Border.Child>
+                        </Border>
+                        <Border x:Name="FullScreenButtonContainer" Column="7">
+                            <Border.Child>
+                                <Button x:Name="FullScreenButton"
+                                    Visibility="Collapsed"
+                                    Style="{StaticResource MiniPlayerButtonStyle}"
+                                    Width="50"
+                                    Height="50"
+                                    Padding="12"
+                                    VerticalAlignment="Center"
+                                    Margin="0,0,2,0">
+                                    <Button.ToolTip>
+                                        <Binding Path="FullscreenButtonText" />
+                                    </Button.ToolTip>
+                                    <Button.Command>
+                                        <Binding Path="OpenPlayerCommand" />
+                                    </Button.Command>
+                                    <Button.Content>
+                                        <Viewbox VerticalAlignment="Center" HorizontalAlignment="Center">
+                                            <Viewbox.Child>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    Style="{StaticResource FullscreenIcon}" />
+                                            </Viewbox.Child>
+                                        </Viewbox>
+                                    </Button.Content>
+                                </Button>
+                            </Border.Child>
+                        </Border>
+                        <MiniPlayerToggleButton x:Name="MobileMoreButton"
+                            Column="8"
+                            Visibility="Collapsed"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                            Width="50"
+                            Height="50"
+                            Padding="12"
+                            Margin="2,0,0,0">
+                            <MiniPlayerToggleButton.Content>
+                                <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <Viewbox.Child>
+                                        <PathIcon
+                                            Width="24"
+                                            Height="24"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            Style="{StaticResource MoreIcon}" />
+                                    </Viewbox.Child>
+                                </Viewbox>
+                            </MiniPlayerToggleButton.Content>
+                        </MiniPlayerToggleButton>
+                    </Grid.Children>
+                </Grid>
+                <MiniPlayerProgressSlider x:Name="ProgressSlider" Row="0" Visibility="Visible" Height="12" Margin="0,-12,0,0" />
+                <Grid x:Name="XboxOverlayMiniPlayerGrid" RequestedTheme="Dark" HorizontalAlignment="Right" Margin="0,24,18,0" Visibility="Collapsed">
+                    <Grid.Background>
+                        <AcrylicBrush BackgroundSource="Backdrop" TintOpacity="0.3" TintColor="{ThemeResource MiniPlayerBackgroundColor}" FallbackColor="{ThemeResource MiniPlayerBackgroundColor}" />
+                    </Grid.Background>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="46" />
+                        <ColumnDefinition Width="200" />
+                        <ColumnDefinition Width="30" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="30" />
+                        <RowDefinition Height="25" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <ProgressBar
+                            ColumnSpan="3"
+                            RowSpan="2"
+                            CornerRadius="0"
+                            Foreground="{ThemeResource YandexAccentBrush50}"
+                            VerticalAlignment="Stretch"
+                            Background="#00FFFFFF">
+                            <ProgressBar.Value>
+                                <Binding Path="SliderPosition" />
+                            </ProgressBar.Value>
+                        </ProgressBar>
+                        <Viewbox RowSpan="2" Width="8" Height="8" Margin="0,0,-20,-10">
+                            <Viewbox.Child>
+                                <PathIcon x:Name="PlayPauseIcon"
+                                    Width="24"
+                                    Height="24"
+                                    RowSpan="2"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center">
+                                    <PathIcon.Style>
+                                        <Binding Path="IsPlayButtonVisible" Converter="{StaticResource PlayButtonStatusToIconConverter}" ConverterParameter="big" />
+                                    </PathIcon.Style>
+                                </PathIcon>
+                            </Viewbox.Child>
+                        </Viewbox>
+                        <FontIcon x:Name="ThumbstickIcon"
+                            Width="48"
+                            Height="48"
+                            RowSpan="2"
+                            FontFamily="Segoe MDL2 Assets"
+                            Glyph=""
+                            FontSize="24"
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Center"
+                            Margin="0,-8,0,0" />
+                        <FontIcon x:Name="ViewIcon"
+                            Width="48"
+                            Height="48"
+                            Column="2"
+                            FontFamily="Segoe MDL2 Assets"
+                            Glyph=""
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Right"
+                            Margin="0,0,-8,0" />
+                        <TextBlock
+                            Column="1"
+                            TextWrapping="NoWrap"
+                            TextTrimming="CharacterEllipsis"
+                            FontFamily="Segoe UI"
+                            FontWeight="SemiBold"
+                            FontSize="14"
+                            LineHeight="20"
+                            Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                            VerticalAlignment="Top"
+                            Margin="0,7,0,0">
+                            <TextBlock.Text>
+                                <Binding Path="Track.Title" />
+                            </TextBlock.Text>
+                            <TextBlock.ToolTip>
+                                <Binding Path="Track.Title" />
+                            </TextBlock.ToolTip>
+                        </TextBlock>
+                        <TextBlock
+                            Row="1"
+                            Column="1"
+                            TextWrapping="NoWrap"
+                            TextTrimming="CharacterEllipsis"
+                            FontFamily="Segoe UI"
+                            FontWeight="SemiBold"
+                            FontSize="12"
+                            LineHeight="16"
+                            Foreground="#FFCCCCCC"
+                            VerticalAlignment="Top"
+                            Margin="0,-1,0,0">
+                            <TextBlock.Text>
+                                <Binding Path="TrackArtist" />
+                            </TextBlock.Text>
+                            <TextBlock.ToolTip>
+                                <Binding Path="TrackArtist" />
+                            </TextBlock.ToolTip>
+                            <TextBlock.Visibility>
+                                <Binding Path="Track.IsPodcast" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" FallbackValue="Visible" />
+                            </TextBlock.Visibility>
+                        </TextBlock>
+                        <TextBlock
+                            Row="1"
+                            Column="1"
+                            TextWrapping="NoWrap"
+                            TextTrimming="CharacterEllipsis"
+                            FontFamily="Segoe UI"
+                            FontWeight="SemiBold"
+                            FontSize="12"
+                            LineHeight="16"
+                            Foreground="#FFCCCCCC"
+                            VerticalAlignment="Top"
+                            Margin="0,-1,0,0">
+                            <TextBlock.Visibility>
+                                <Binding Path="Track.IsPodcast" Converter="{StaticResource BoolToVisibilityConverter}" FallbackValue="Collapsed" />
+                            </TextBlock.Visibility>
+                            <TextBlock.Text>
+                                <Binding Path="Track.CoverAlbum.Title" />
+                            </TextBlock.Text>
+                            <TextBlock.ToolTip>
+                                <Binding Path="Track.CoverAlbum.Title" />
+                            </TextBlock.ToolTip>
+                        </TextBlock>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </MiniPlayerControlBase.Content>
+</MiniPlayerControlBase>

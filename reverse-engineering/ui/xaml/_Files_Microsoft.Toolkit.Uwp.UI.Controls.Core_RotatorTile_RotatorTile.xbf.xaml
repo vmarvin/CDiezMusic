@@ -1,0 +1,56 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="using:Microsoft.Toolkit.Uwp.UI.Controls">
+    <Style TargetType="RotatorTile">
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="RotatorTile">
+                    <ControlTemplate.Template>
+                        <Grid Background="{TemplateBinding Background}">
+                            <Grid.Children>
+                                <Canvas x:Name="Scroller">
+                                    <Canvas.DataContext>
+                                        <NullExtension />
+                                    </Canvas.DataContext>
+                                    <Canvas.Children>
+                                        <StackPanel x:Name="Stack">
+                                            <StackPanel.RenderTransform>
+                                                <TranslateTransform x:Name="Translate" Y="0" />
+                                            </StackPanel.RenderTransform>
+                                            <StackPanel.Children>
+                                                <ContentPresenter x:Name="Current">
+                                                    <ContentPresenter.Content>
+                                                        <Binding />
+                                                    </ContentPresenter.Content>
+                                                    <ContentPresenter.ContentTemplate>
+                                                        <TemplateBinding Property="ItemTemplate" />
+                                                    </ContentPresenter.ContentTemplate>
+                                                    <ContentPresenter.DataContext>
+                                                        <NullExtension />
+                                                    </ContentPresenter.DataContext>
+                                                </ContentPresenter>
+                                                <ContentPresenter x:Name="Next">
+                                                    <ContentPresenter.Content>
+                                                        <Binding />
+                                                    </ContentPresenter.Content>
+                                                    <ContentPresenter.ContentTemplate>
+                                                        <TemplateBinding Property="ItemTemplate" />
+                                                    </ContentPresenter.ContentTemplate>
+                                                    <ContentPresenter.DataContext>
+                                                        <NullExtension />
+                                                    </ContentPresenter.DataContext>
+                                                </ContentPresenter>
+                                            </StackPanel.Children>
+                                        </StackPanel>
+                                    </Canvas.Children>
+                                </Canvas>
+                                <Border BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <Setter Property="RotationDelay" Value="0:0:5" />
+        <Setter Property="ExtraRandomDuration" Value="0:0:5" />
+    </Style>
+</ResourceDictionary>

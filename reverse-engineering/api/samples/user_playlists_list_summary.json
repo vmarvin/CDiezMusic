@@ -1,0 +1,130 @@
+{
+  "_note": "Public user playlist list is huge and unpaged: 1063 playlists / 1.98 MB in ~5 s in this probe. Only first 2 kept. Avoid on startup for accounts with many playlists.",
+  "count": 1063,
+  "first2": [
+    {
+      "owner": {
+        "uid": 103372440,
+        "login": "<redacted-pii>",
+        "name": "<redacted-pii>",
+        "sex": "male",
+        "verified": true
+      },
+      "playlistUuid": "ed.c8e3c192-898f-68ac-94de-7a5266e576bf",
+      "available": true,
+      "uid": 103372440,
+      "kind": 2581,
+      "title": "Они взлетели в Нитро: фоновая музыка",
+      "description": "На обложке: deignokid\r\nНовое поколение артистов. Они сделали первые шаги к популярности с Нитро",
+      "descriptionFormatted": "На обложке: deignokid\r\nНовое поколение артистов. Они сделали первые шаги к популярности с Нитро",
+      "revision": 172,
+      "snapshot": 346,
+      "trackCount": 81,
+      "visibility": "public",
+      "collective": false,
+      "created": "2021-06-18T03:08:47+00:00",
+      "modified": "2026-12-08T11:15:08+00:00",
+      "isBanner": false,
+      "isPremiere": false,
+      "durationMs": 13844580,
+      "cover": {
+        "type": "pic",
+        "dir": "/get-music-user-playlist/11300361/103372440.2581.5088/",
+        "version": "1796111405088",
+        "uri": "avatars.yandex.net/get-music-user-playlist/11300361/103372440.2581.5088/%%?1796111405088",
+        "custom": true
+      },
+      "ogImage": "avatars.yandex.net/get-music-user-playlist/11300361/103372440.2581.5088/%%?1796111405088",
+      "tags": [
+        {
+          "id": "5efb73f7e630943eea37ed89",
+          "value": "newartists"
+        },
+        {
+          "id": "647f3c3c2268f016079c77e2",
+          "value": "nitro"
+        }
+      ],
+      "backgroundImageUrl": "avatars.yandex.net/get-music-user-playlist/11300361/103372440.2581.rnd-1475846324.playlist-branding/%%",
+      "customWave": {
+        "title": "Они взлетели в Нитро: фоновая музыка",
+        "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+        "position": "default",
+        "header": "Моя волна по плейлисту",
+        "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%",
+        "squareAgentAnimation": "https://music-custom-wave-media.music.yandex.net/OLRwjRlyUe"
+      },
+      "derivedColors": {
+        "average": "#72a328",
+        "waveText": "#e6ffc1",
+        "miniPlayer": "#c0e38b",
+        "accent": "#a6d859"
+      }
+    },
+    {
+      "owner": {
+        "uid": 103372440,
+        "login": "<redacted-pii>",
+        "name": "<redacted-pii>",
+        "sex": "male",
+        "verified": true
+      },
+      "playlistUuid": "ed.e1bb61b5-360d-e3c5-124c-ef58d981ca7d",
+      "available": true,
+      "uid": 103372440,
+      "kind": 1382,
+      "title": "Танцуем до утра",
+      "description": "Треки для тех, кто хочет танцевать всю ночь напролёт",
+      "descriptionFormatted": "Треки для тех, кто хочет танцевать всю ночь напролёт",
+      "revision": 2120,
+      "snapshot": 2707,
+      "trackCount": 298,
+      "visibility": "public",
+      "collective": false,
+      "created": "2016-07-06T07:38:31+00:00",
+      "modified": "2026-12-24T21:00:00+00:00",
+      "backgroundColor": "",
+      "textColor": "#000000",
+      "image": "",
+      "isBanner": false,
+      "isPremiere": false,
+      "durationMs": 54427910,
+      "cover": {
+        "type": "pic",
+        "dir": "/get-music-user-playlist/17884433/103372440.1382.51042/",
+        "version": "1786342751042",
+        "uri": "avatars.yandex.net/get-music-user-playlist/17884433/103372440.1382.51042/%%?1786342751042",
+        "custom": true
+      },
+      "ogImage": "avatars.yandex.net/get-music-user-playlist/17884433/103372440.1382.51042/%%?1786342751042",
+      "tags": [
+        {
+          "id": "5795cf8277d30f7fda41bcac",
+          "value": "party"
+        },
+        {
+          "id": "5795cfcd77d30f7fda41bcb7",
+          "value": "summer"
+        },
+        {
+          "id": "5795cf2c93aee1813dc8e185",
+          "value": "dance"
+        }
+      ],
+      "customWave": {
+        "title": "Танцуем до утра",
+        "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+        "position": "default",
+        "header": "Моя волна по плейлисту",
+        "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%",
+        "squareAgentAnimation": "https://music-custom-wave-media.music.yandex.net/OLRwjRlyUe"
+      },
+      "derivedColors": {
+        "average": "#847947",
+        "waveText": "#fff3c1",
+        "miniPlayer": "#cdc5a2",
+        "accent": "#b7ac7a"
+      }
+    }
+  ]
+}

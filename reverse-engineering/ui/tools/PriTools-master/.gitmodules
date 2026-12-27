@@ -1,0 +1,3 @@
+[submodule "XbfTools"]
+	path = XbfTools
+	url = https://github.com/chausner/XbfTools.git

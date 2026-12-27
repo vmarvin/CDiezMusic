@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="C-Diez logo: unfinished yellow C overlapped by a red sharp sign">
+  <title>C-Diez — C# music</title>
+  <path d="M395.7 381.8 A188 188 0 1 1 395.7 130.2" fill="none" stroke="#FFCC00" stroke-width="62" stroke-linecap="round"/>
+  <g fill="none" stroke="#FF3B30" stroke-linecap="round">
+    <path d="M320 118 V394" stroke-width="26"/>
+    <path d="M380 118 V394" stroke-width="26"/>
+    <path d="M268 212 L432 172" stroke-width="24"/>
+    <path d="M268 300 L432 260" stroke-width="24"/>
+  </g>
+</svg>

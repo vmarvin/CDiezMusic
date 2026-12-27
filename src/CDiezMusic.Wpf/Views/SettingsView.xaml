@@ -1,0 +1,361 @@
+<UserControl x:Class="CDiezMusic.Wpf.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:CDiezMusic.Wpf.Converters"
+             xmlns:controls="clr-namespace:CDiezMusic.Wpf.Controls"
+             SnapsToDevicePixels="True" Focusable="False">
+  <UserControl.Resources>
+    <conv:BoolToVisibilityConverter x:Key="BoolToVis" />
+    <conv:BoolToVisibilityConverter x:Key="InverseBoolToVis" Invert="True" />
+    <conv:StringNotEmptyToVisibilityConverter x:Key="TextToVis" />
+  </UserControl.Resources>
+
+  <ScrollViewer Style="{StaticResource PageScrollViewerStyle}">
+    <StackPanel Margin="34,0,30,34">
+      <StackPanel Margin="4,26,4,0">
+        <TextBlock Text="Settings" Style="{StaticResource PageTitleStyle}" />
+        <TextBlock Text="Connection, privacy, appearance and local data — with the two fixes the original client needed." FontSize="15" Foreground="{DynamicResource SecondaryTextBrush}" Margin="2,3,0,0" />
+      </StackPanel>
+
+      <!-- Optional server features: every switch is OFF by default -->
+      <Border Style="{StaticResource PanelCardStyle}" Padding="24,20" Margin="0,24,0,0">
+        <StackPanel>
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Orientation="Horizontal">
+              <Border Width="34" Height="34" CornerRadius="17" Background="{DynamicResource AccentSoftBrush}">
+                <Path Data="{StaticResource IconShield}" Fill="{DynamicResource AccentBrush}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="0.8" Stretch="Uniform" Width="18" Height="18" />
+              </Border>
+              <StackPanel Margin="11,0,0,0" VerticalAlignment="Center">
+                <TextBlock Text="Optional server features" Style="{StaticResource SettingsHeadingStyle}" FontSize="18" />
+                <TextBlock Text="OFF by default · explicit opt-in extends the strict allowlist" FontSize="11.5" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}" />
+              </StackPanel>
+            </StackPanel>
+            <Border Grid.Column="1" Background="{DynamicResource ChipBrush}" CornerRadius="9" Padding="10,5" VerticalAlignment="Center">
+              <TextBlock Text="{Binding OptionalFeaturesSummary}" FontSize="9.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" />
+            </Border>
+          </Grid>
+          <TextBlock Style="{StaticResource SettingsDescriptionStyle}" Margin="0,12,0,0"
+                     Text="These three switches deliberately relax the strict privacy firewall for account features. They stay off until you turn them on; with all switches off, none of the extended endpoints exist for the client. Account-bound switches require sign-in and are automatically switched off when you sign out." />
+
+          <Border Background="{DynamicResource AccentSoftBrush}" CornerRadius="9" Padding="12,8" Margin="0,12,0,0"
+                  Visibility="{Binding IsSignedIn, Converter={StaticResource InverseBoolToVis}}">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <TextBlock Text="Sign in from Profile to unlock these account-bound switches. Until then they stay off and disabled." FontSize="11.5" Foreground="{DynamicResource AccentBrush}" TextWrapping="Wrap" VerticalAlignment="Center" />
+              <Button Grid.Column="1" Style="{StaticResource LinkButtonStyle}" Content="Open profile" Command="{Binding DataContext.OpenAccountCommand, RelativeSource={RelativeSource AncestorType=Window}}" FontSize="12" Margin="12,0,0,0" VerticalAlignment="Center" />
+            </Grid>
+          </Border>
+
+          <!-- 1. server library & playlist sync -->
+          <Border Background="{DynamicResource ElevatedBrush}" BorderBrush="{DynamicResource DividerBrush}" BorderThickness="1" CornerRadius="12" Padding="14,12" Margin="0,14,0,0">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <Border Width="36" Height="36" CornerRadius="18" Background="{DynamicResource ChipBrush}" VerticalAlignment="Top">
+                <Path Data="{StaticResource IconRefresh}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" Width="19" Height="19" />
+              </Border>
+              <StackPanel Grid.Column="1" Margin="12,0,18,0">
+                <TextBlock Text="Server library &amp; playlist sync" FontSize="14.5" FontWeight="SemiBold" />
+                <TextBlock Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,3,0,0" TextWrapping="Wrap"
+                           Text="Two-way sync of liked tracks, albums, artists and saved playlists, plus your own Yandex playlists. Enabling uploads your local favorites once, then mirrors likes/saves both ways; Sync now pulls remote changes. Requires sign-in." />
+                <TextBlock Text="{Binding ServerSyncStatus}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,7,0,0" TextWrapping="Wrap" />
+                <Button Style="{StaticResource OutlinePillButtonStyle}" Content="Sync now" Command="{Binding SyncServerNowCommand}" Height="30" Padding="13,0" FontSize="11.5" HorizontalAlignment="Left" Margin="0,9,0,0"
+                        Visibility="{Binding ServerSyncEnabled, Converter={StaticResource BoolToVis}}" />
+              </StackPanel>
+              <StackPanel Grid.Column="2" VerticalAlignment="Top">
+                <Button Style="{StaticResource SwitchButtonStyle}" Tag="{Binding ServerSyncEnabled}" Command="{Binding ToggleServerSyncCommand}" IsEnabled="{Binding CanToggleServerSync}"
+                        AutomationProperties.Name="Server library and playlist sync" ToolTip="Enable or disable server library and playlist sync" />
+                <TextBlock Text="{Binding ServerSyncSwitchLabel}" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" HorizontalAlignment="Center" Margin="0,4,0,0" />
+              </StackPanel>
+            </Grid>
+          </Border>
+
+          <!-- 2. personalized recommendations -->
+          <Border Background="{DynamicResource ElevatedBrush}" BorderBrush="{DynamicResource DividerBrush}" BorderThickness="1" CornerRadius="12" Padding="14,12" Margin="0,10,0,0">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <Border Width="36" Height="36" CornerRadius="18" Background="{DynamicResource ChipBrush}" VerticalAlignment="Top">
+                <Path Data="{StaticResource IconSpark}" Fill="{DynamicResource AccentBrush}" Stretch="Uniform" Width="18" Height="18" />
+              </Border>
+              <StackPanel Grid.Column="1" Margin="12,0,18,0">
+                <TextBlock Text="Personalized recommendations" FontSize="14.5" FontWeight="SemiBold" />
+                <TextBlock Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,3,0,0" TextWrapping="Wrap"
+                           Text="Use your Yandex profile for a personal Home feed and “More like this” suggestions based on the track that is playing. When off, Home always uses the shared non-personalized feed and no similar-track requests are made." />
+                <TextBlock Text="{Binding RecommendationsStatus}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,7,0,0" TextWrapping="Wrap" />
+              </StackPanel>
+              <StackPanel Grid.Column="2" VerticalAlignment="Top">
+                <Button Style="{StaticResource SwitchButtonStyle}" Tag="{Binding RecommendationsEnabled}" Command="{Binding ToggleRecommendationsCommand}" IsEnabled="{Binding CanToggleRecommendations}"
+                        AutomationProperties.Name="Personalized recommendations" ToolTip="Enable or disable personalized recommendations" />
+                <TextBlock Text="{Binding RecommendationsSwitchLabel}" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" HorizontalAlignment="Center" Margin="0,4,0,0" />
+              </StackPanel>
+            </Grid>
+          </Border>
+
+          <!-- 3. share listening activity -->
+          <Border Background="{DynamicResource ElevatedBrush}" BorderBrush="{DynamicResource DividerBrush}" BorderThickness="1" CornerRadius="12" Padding="14,12" Margin="0,10,0,0">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <Border Width="36" Height="36" CornerRadius="18" Background="{DynamicResource ChipBrush}" VerticalAlignment="Top">
+                <Path Data="{StaticResource IconHistory}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" Width="19" Height="19" />
+              </Border>
+              <StackPanel Grid.Column="1" Margin="12,0,18,0">
+                <TextBlock Text="Share listening activity for recommendations" FontSize="14.5" FontWeight="SemiBold" />
+                <TextBlock Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,3,0,0" TextWrapping="Wrap"
+                           Text="Sends one compact POST /play-audio report when a track finishes or is skipped: track, album, seconds played and a date/time. No continuous progress, no listening history, no queues, no device data, no ads. Requires the recommendations switch above." />
+                <TextBlock Text="{Binding ListeningActivityStatus}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,7,0,0" TextWrapping="Wrap" />
+              </StackPanel>
+              <StackPanel Grid.Column="2" VerticalAlignment="Top">
+                <Button Style="{StaticResource SwitchButtonStyle}" Tag="{Binding ListeningActivityEnabled}" Command="{Binding ToggleListeningActivityCommand}" IsEnabled="{Binding CanToggleListeningActivity}"
+                        AutomationProperties.Name="Share listening activity for recommendations" ToolTip="Enable or disable compact listening-activity reports" />
+                <TextBlock Text="{Binding ListeningActivitySwitchLabel}" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" HorizontalAlignment="Center" Margin="0,4,0,0" />
+              </StackPanel>
+            </Grid>
+          </Border>
+
+          <TextBlock Text="{Binding FeatureMessage}" FontSize="11.5" Margin="0,12,0,0" TextWrapping="Wrap" Visibility="{Binding HasFeatureMessage, Converter={StaticResource BoolToVis}}">
+            <TextBlock.Style>
+              <Style TargetType="TextBlock">
+                <Setter Property="Foreground" Value="{DynamicResource SecondaryTextBrush}" />
+                <Style.Triggers>
+                  <DataTrigger Binding="{Binding FeatureMessageIsError}" Value="False">
+                    <Setter Property="Foreground" Value="{DynamicResource AccentBrush}" />
+                  </DataTrigger>
+                  <DataTrigger Binding="{Binding FeatureMessageIsError}" Value="True">
+                    <Setter Property="Foreground" Value="{DynamicResource ErrorBrush}" />
+                  </DataTrigger>
+                </Style.Triggers>
+              </Style>
+            </TextBlock.Style>
+          </TextBlock>
+          <TextBlock Style="{StaticResource CaptionTextStyle}" FontSize="11" Margin="0,10,0,0" TextWrapping="Wrap"
+                     Text="Turning a switch off stops its traffic immediately. Favorites already kept locally remain on this device; data already written to your Yandex profile stays in your account. Everything else in Privacy &amp; network — no analytics SDK, no advertising ID, no experiments, no search feedback — remains blocked in every mode." />
+        </StackPanel>
+      </Border>
+
+      <Grid Margin="0,24,0,0">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="1.5*" />
+          <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- left column -->
+        <StackPanel Grid.Column="0" Margin="4,0,8,0">
+          <!-- connection / proxy -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="22,20">
+            <StackPanel>
+              <StackPanel Orientation="Horizontal">
+                <Border Width="34" Height="34" CornerRadius="17" Background="{DynamicResource AccentSoftBrush}">
+                  <Path Data="{StaticResource IconGlobe}" Fill="{DynamicResource AccentBrush}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="0.8" Stretch="Uniform" Width="18" Height="18" />
+                </Border>
+                <StackPanel Margin="11,0,0,0" VerticalAlignment="Center">
+                  <TextBlock Text="Connection &amp; system proxy" Style="{StaticResource SettingsHeadingStyle}" FontSize="18" />
+                  <TextBlock Text="Fix for the original UWP proxy bug" FontSize="11.5" Foreground="{DynamicResource AccentBrush}" FontWeight="SemiBold" />
+                </StackPanel>
+              </StackPanel>
+              <TextBlock Text="The original UWP app reads the WinINET proxy but runs in an AppContainer, so a localhost system proxy is normally blocked by loopback isolation. This WPF client is a normal desktop process: it reads the same Windows settings and explicitly routes every API, image and audio request through the configured proxy."
+                         Style="{StaticResource SettingsDescriptionStyle}" Margin="0,12,0,0" />
+
+              <TextBlock Text="PROXY MODE" FontSize="9.5" FontWeight="Bold" Foreground="{DynamicResource MutedTextBrush}" Margin="0,18,0,8" />
+              <StackPanel Orientation="Horizontal">
+                <Button Style="{StaticResource ChipButtonStyle}" Content="System proxy" Tag="{Binding IsProxySystem}" Command="{Binding SetSystemProxyCommand}" />
+                <Button Style="{StaticResource ChipButtonStyle}" Content="Direct" Tag="{Binding IsProxyDirect}" Command="{Binding SetDirectProxyCommand}" />
+                <Button Style="{StaticResource ChipButtonStyle}" Content="Custom" Tag="{Binding IsProxyCustom}" Command="{Binding ApplyCustomProxyCommand}" />
+              </StackPanel>
+
+              <Border Background="{DynamicResource InputBrush}" BorderBrush="{DynamicResource DividerBrush}" BorderThickness="1" CornerRadius="10" Padding="12,0" Margin="0,13,0,0">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                  </Grid.ColumnDefinitions>
+                  <TextBox Style="{StaticResource InputTextBoxStyle}" Text="{Binding CustomProxyText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Height="40" AutomationProperties.Name="Custom proxy URL" />
+                  <Button Grid.Column="1" Style="{StaticResource SubtleButtonStyle}" Content="Apply" Command="{Binding ApplyCustomProxyCommand}" FontSize="12.5" FontWeight="SemiBold" Margin="8,0,-4,0" />
+                </Grid>
+              </Border>
+              <TextBlock Text="Optional custom endpoint, e.g. http://127.0.0.1:8080 or socks5://127.0.0.1:1080. System proxy is the default and needs no manual entry." Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,6,0,0" />
+
+              <Border Background="{DynamicResource ElevatedBrush}" CornerRadius="11" Padding="14,11" Margin="0,14,0,0">
+                <StackPanel>
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="*" />
+                      <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                      <TextBlock Text="CURRENT TRANSPORT" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource MutedTextBrush}" />
+                      <TextBlock Text="{Binding ProxyModeText}" FontSize="14" FontWeight="SemiBold" Margin="0,3,0,0" />
+                    </StackPanel>
+                    <Button Grid.Column="1" Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding TestConnectionCommand}" Height="34" Padding="13,0" FontSize="12" Content="Test connection" />
+                  </Grid>
+                  <TextBlock Text="{Binding ProxyDescriptionText}" FontFamily="Cascadia Mono, Consolas" FontSize="11.5" Foreground="{DynamicResource AccentBrush}" Margin="0,9,0,0" TextWrapping="Wrap" />
+                  <TextBlock Text="{Binding ProxyTechnicalText}" Style="{StaticResource CaptionTextStyle}" FontSize="11" Margin="0,4,0,0" />
+                </StackPanel>
+              </Border>
+
+              <Border Background="{DynamicResource AccentSoftBrush}" CornerRadius="9" Padding="11,8" Margin="0,11,0,0">
+                <TextBlock Text="Fail-closed by design: when a system proxy is enabled but unavailable, requests fail with a clear error instead of silently bypassing the proxy and exposing your real connection." FontSize="11.5" Foreground="{DynamicResource AccentBrush}" TextWrapping="Wrap" />
+              </Border>
+
+              <TextBlock Text="{Binding ProxyTestMessage}" FontSize="12" Margin="0,10,0,0" TextWrapping="Wrap" Visibility="{Binding HasProxyTestMessage, Converter={StaticResource BoolToVis}}">
+                <TextBlock.Style>
+                  <Style TargetType="TextBlock">
+                    <Setter Property="Foreground" Value="{DynamicResource SecondaryTextBrush}" />
+                    <Style.Triggers>
+                      <DataTrigger Binding="{Binding HasProxyTestResult}" Value="True">
+                        <Setter Property="Foreground" Value="{DynamicResource AccentBrush}" />
+                      </DataTrigger>
+                      <DataTrigger Binding="{Binding ProxyTestSuccess}" Value="True">
+                        <Setter Property="Foreground" Value="{DynamicResource SuccessBrush}" />
+                      </DataTrigger>
+                      <DataTrigger Binding="{Binding ProxyTestSuccess}" Value="False">
+                        <Setter Property="Foreground" Value="{DynamicResource ErrorBrush}" />
+                      </DataTrigger>
+                    </Style.Triggers>
+                  </Style>
+                </TextBlock.Style>
+              </TextBlock>
+            </StackPanel>
+          </Border>
+
+          <!-- appearance -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="22,20" Margin="0,14,0,0">
+            <StackPanel>
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                  <TextBlock Text="App theme" Style="{StaticResource SettingsHeadingStyle}" FontSize="18" />
+                  <TextBlock Text="Changes apply immediately — no restart required." Style="{StaticResource SettingsDescriptionStyle}" Margin="0,3,0,0" />
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="{Binding EffectiveThemeText}" FontSize="11.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" VerticalAlignment="Center" />
+              </Grid>
+              <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                <Button Style="{StaticResource ChipButtonStyle}" Content="From system" Tag="{Binding IsThemeSystem}" Command="{Binding SetThemeCommand}" CommandParameter="System" />
+                <Button Style="{StaticResource ChipButtonStyle}" Content="Light" Tag="{Binding IsThemeLight}" Command="{Binding SetThemeCommand}" CommandParameter="Light" />
+                <Button Style="{StaticResource ChipButtonStyle}" Content="Dark" Tag="{Binding IsThemeDark}" Command="{Binding SetThemeCommand}" CommandParameter="Dark" />
+              </StackPanel>
+              <TextBlock Text="The original app asks you to restart after changing the theme. We simply swap the WPF resource dictionary live." Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,12,0,0" />
+            </StackPanel>
+          </Border>
+
+          <!-- storage -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="22,20" Margin="0,14,0,0">
+            <StackPanel>
+              <TextBlock Text="Storage &amp; cache" Style="{StaticResource SettingsHeadingStyle}" FontSize="18" />
+              <TextBlock Text="Covers and audio previews are cached locally so repeat plays avoid extra requests. Cache files are never uploaded; favorites metadata is stored in this local library and, when optional server sync is on, mirrored with Yandex (including your own playlists)."
+                         Style="{StaticResource SettingsDescriptionStyle}" Margin="0,4,0,0" />
+              <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                <TextBlock Text="{Binding CacheSizeText}" FontSize="34" FontWeight="Light" Foreground="{DynamicResource PrimaryTextBrush}" />
+                <TextBlock Text="on this PC" FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" VerticalAlignment="Bottom" Margin="9,0,0,7" />
+              </StackPanel>
+              <TextBlock Text="{Binding CacheDetailsText}" Style="{StaticResource CaptionTextStyle}" FontSize="12" Margin="0,4,0,0" />
+              <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ClearAudioCacheCommand}" Content="Clear audio cache" Height="36" Padding="14,0" FontSize="12" />
+                <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ClearImageCacheCommand}" Content="Clear cover cache" Height="36" Padding="14,0" FontSize="12" Margin="8,0,0,0" />
+                <Button Style="{StaticResource LinkButtonStyle}" Command="{Binding OpenDataFolderCommand}" Content="Open data folder" FontSize="12" Margin="12,0,0,0" VerticalAlignment="Center" />
+              </StackPanel>
+              <TextBlock Text="{Binding DataDirectory}" FontFamily="Cascadia Mono, Consolas" FontSize="10.5" Foreground="{DynamicResource MutedTextBrush}" Margin="0,12,0,0" TextWrapping="Wrap" />
+              <TextBlock Text="library.json and the DPAPI-encrypted session file stay in this folder. Without server sync favorites are local only; with it on, favorites and own playlists are mirrored with Yandex. Signing out deletes only the session." Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,5,0,0" />
+            </StackPanel>
+          </Border>
+        </StackPanel>
+
+        <!-- right column -->
+        <StackPanel Grid.Column="1" Margin="8,0,4,0">
+          <!-- privacy -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="21,19" Background="{DynamicResource SuccessSoftBrush}" BorderBrush="{DynamicResource SuccessBrush}" BorderThickness="1">
+            <StackPanel>
+              <StackPanel Orientation="Horizontal">
+                <Border Width="36" Height="36" CornerRadius="18" Background="{DynamicResource SuccessSoftBrush}">
+                  <Path Data="{StaticResource IconShield}" Stroke="{DynamicResource SuccessBrush}" StrokeThickness="1.5" Stretch="Uniform" Width="19" Height="19" />
+                </Border>
+                <StackPanel Margin="10,0,0,0" VerticalAlignment="Center">
+                  <TextBlock Text="Privacy firewall" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource SuccessBrush}" />
+                  <TextBlock Text="ON by default · cannot be disabled into telemetry" FontSize="11" Foreground="{DynamicResource SuccessBrush}" />
+                </StackPanel>
+              </StackPanel>
+              <TextBlock Text="The original app ships AppMetrica UWP, event upload endpoints, a device fingerprint header and detailed playback reporting. None of that exists in this WPF build. A strict host + endpoint allowlist rejects anything outside the read-only music API."
+                         Style="{StaticResource SettingsDescriptionStyle}" FontSize="12.5" Margin="0,12,0,0" />
+              <Border Background="{DynamicResource BgBrush}" CornerRadius="10" Padding="12,10" Margin="0,13,0,0" Opacity="0.94">
+                <StackPanel>
+                  <TextBlock Text="{Binding PrivacyModeText}" FontSize="12.5" FontWeight="SemiBold" />
+                  <TextBlock Text="{Binding PrivacyRequestsText}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,3,0,0" />
+                </StackPanel>
+              </Border>
+              <Button Style="{StaticResource AccentPillButtonStyle}" Command="{Binding OpenPrivacyCommand}" Height="38" Padding="16,0" HorizontalAlignment="Left" Margin="0,14,0,0">
+                <StackPanel Orientation="Horizontal">
+                  <TextBlock Text="Open privacy &amp; network audit" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="12.5" />
+                  <Path Data="{StaticResource IconChevronRight}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.8" Stretch="Uniform" Width="8" Height="10" Margin="7,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
+              </Button>
+            </StackPanel>
+          </Border>
+
+          <!-- about -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="21,19" Margin="0,14,0,0">
+            <StackPanel>
+              <StackPanel Orientation="Horizontal">
+                <Image Source="Assets/logo.png" Width="42" Height="42" RenderOptions.BitmapScalingMode="HighQuality" />
+                <StackPanel Margin="11,1,0,0">
+                  <TextBlock Text="C-Diez Music" FontSize="19" FontWeight="Bold" />
+                  <TextBlock Text="Music in C# · Си-Диез Music" FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,1,0,0" />
+                </StackPanel>
+              </StackPanel>
+              <Border Height="1" Background="{DynamicResource DividerBrush}" Margin="0,16,0,12" />
+              <TextBlock Text="{Binding VersionText}" FontSize="14" FontWeight="SemiBold" />
+              <TextBlock Text="{Binding BuildText}" Style="{StaticResource CaptionTextStyle}" FontSize="12" Margin="0,4,0,0" />
+              <TextBlock Text="Reconstructed from the installed UWP package 4.54.8517.0 (AppxManifest, Y.Music.dll, resources.pri, decompiled XBF views). Built on .NET 8 WPF with no third-party packages and no analytics SDKs."
+                         Style="{StaticResource CaptionTextStyle}" FontSize="12" Margin="0,11,0,0" />
+              <Border Background="{DynamicResource ChipBrush}" CornerRadius="9" Padding="11,8" Margin="0,13,0,0">
+                <StackPanel>
+                  <TextBlock Text="Deliberate differences from the original" FontSize="12" FontWeight="SemiBold" />
+                  <TextBlock Text="{Binding GoodToKnowText}"
+                             Style="{StaticResource CaptionTextStyle}" FontSize="11.5" LineHeight="19" Margin="0,5,0,0" />
+                </StackPanel>
+              </Border>
+            </StackPanel>
+          </Border>
+
+          <!-- support facts -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="21,19" Margin="0,14,0,0">
+            <StackPanel>
+              <TextBlock Text="Good to know" FontSize="16" FontWeight="SemiBold" />
+              <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                <Path Data="{StaticResource IconLock}" Stroke="{DynamicResource SecondaryTextBrush}" StrokeThickness="1.3" Stretch="Uniform" Width="15" Height="15" VerticalAlignment="Top" Margin="0,2,9,0" />
+                <TextBlock Text="OAuth token: Windows DPAPI encrypted at %LocalAppData%\CDiezMusic\session.dat. Never written to logs." Style="{StaticResource CaptionTextStyle}" FontSize="12" MaxWidth="320" />
+              </StackPanel>
+              <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                <Path Data="{StaticResource IconGlobe}" Fill="{DynamicResource SecondaryTextBrush}" Stretch="Uniform" Width="15" Height="15" VerticalAlignment="Top" Margin="0,2,9,0" />
+                <TextBlock Text="System proxy: resolved from WinINET (HKCU) and applied to API, OAuth, covers and streams. WinHTTP settings are not used by this app." Style="{StaticResource CaptionTextStyle}" FontSize="12" MaxWidth="320" />
+              </StackPanel>
+              <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                <Path Data="{StaticResource IconInfo}" Stroke="{DynamicResource SecondaryTextBrush}" StrokeThickness="1.6" Stretch="Uniform" Width="15" Height="15" VerticalAlignment="Top" Margin="0,2,9,0" />
+                <TextBlock Text="Third-party client: the unofficial Yandex Music API can change. This app is not affiliated with or endorsed by Yandex." Style="{StaticResource CaptionTextStyle}" FontSize="12" MaxWidth="320" />
+              </StackPanel>
+            </StackPanel>
+          </Border>
+        </StackPanel>
+      </Grid>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

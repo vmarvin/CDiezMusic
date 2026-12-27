@@ -1,0 +1,5 @@
+{
+  "_note": "Valid HMAC timestamp+sign were sent; lyrics still require an OAuth token (401 not-authenticated). Response shape per reference: {downloadUrl, lyricId, externalLyricId, writers, major}; actual lyrics text is fetched from downloadUrl. NOT verified live.",
+  "status": 401,
+  "error": "not-authenticated:"
+}

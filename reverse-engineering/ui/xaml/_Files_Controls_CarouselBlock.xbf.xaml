@@ -1,0 +1,279 @@
+﻿<UserControl x:Name="BlockControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:community="using:Microsoft.Toolkit.Uwp.UI.Controls"
+    x:Class="Y.Music.Controls.CarouselBlock">
+    <UserControl.Resources>
+        <Storyboard x:Name="TranslateZeroAnimation" x:Key="TranslateZeroAnimation">
+            <Storyboard.Children>
+                <DoubleAnimation
+                    TargetName="Carousel"
+                    TargetProperty="AnimatableTranslation"
+                    EnableDependentAnimation="True"
+                    To="0"
+                    Duration="0:0:0.1" />
+                <DoubleAnimation TargetName="Left" TargetProperty="Opacity" To="0" Duration="0:0:0.1" />
+                <DoubleAnimation TargetName="Right" TargetProperty="Opacity" To="0" Duration="0:0:0.1" />
+                <ObjectAnimationUsingKeyFrames TargetName="LeftButtonContainer" TargetProperty="Visibility">
+                    <ObjectAnimationUsingKeyFrames.KeyFrames>
+                        <DiscreteObjectKeyFrame KeyTime="0.21" Value="Collapsed" />
+                    </ObjectAnimationUsingKeyFrames.KeyFrames>
+                </ObjectAnimationUsingKeyFrames>
+                <ObjectAnimationUsingKeyFrames TargetName="RightButtonContainer" TargetProperty="Visibility">
+                    <ObjectAnimationUsingKeyFrames.KeyFrames>
+                        <DiscreteObjectKeyFrame KeyTime="0.21" Value="Collapsed" />
+                    </ObjectAnimationUsingKeyFrames.KeyFrames>
+                </ObjectAnimationUsingKeyFrames>
+            </Storyboard.Children>
+        </Storyboard>
+        <Storyboard x:Name="TranslateRightAnimation" x:Key="TranslateRightAnimation">
+            <Storyboard.Children>
+                <DoubleAnimation
+                    TargetName="Carousel"
+                    TargetProperty="AnimatableTranslation"
+                    EnableDependentAnimation="True"
+                    To="40"
+                    Duration="0:0:0.1" />
+                <ObjectAnimationUsingKeyFrames TargetName="LeftButtonContainer" TargetProperty="Visibility">
+                    <ObjectAnimationUsingKeyFrames.KeyFrames>
+                        <DiscreteObjectKeyFrame KeyTime="0" Value="Visible" />
+                    </ObjectAnimationUsingKeyFrames.KeyFrames>
+                </ObjectAnimationUsingKeyFrames>
+                <DoubleAnimation TargetName="Left" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+            </Storyboard.Children>
+        </Storyboard>
+        <Storyboard x:Name="TranslateLeftAnimation" x:Key="TranslateLeftAnimation">
+            <Storyboard.Children>
+                <DoubleAnimation
+                    TargetName="Carousel"
+                    TargetProperty="AnimatableTranslation"
+                    EnableDependentAnimation="True"
+                    To="-40"
+                    Duration="0:0:0.1" />
+                <ObjectAnimationUsingKeyFrames TargetName="RightButtonContainer" TargetProperty="Visibility">
+                    <ObjectAnimationUsingKeyFrames.KeyFrames>
+                        <DiscreteObjectKeyFrame KeyTime="0" Value="Visible" />
+                    </ObjectAnimationUsingKeyFrames.KeyFrames>
+                </ObjectAnimationUsingKeyFrames>
+                <DoubleAnimation TargetName="Right" TargetProperty="Opacity" To="1" Duration="0:0:0.15" />
+            </Storyboard.Children>
+        </Storyboard>
+    </UserControl.Resources>
+    <UserControl.Content>
+        <Grid Background="{ThemeResource ApplicationPage01TransparentBackgroundThemeBrush}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition x:Name="BottomRow" MaxHeight="94" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="Carousel.ItemSpacing" Value="16" />
+                                <Setter Target="Carousel.ColumnsCount" Value="2" />
+                                <Setter Target="Left.Margin" Value="-10 0 0 0" />
+                                <Setter Target="Right.Margin" Value="0 0 -10 0" />
+                                <Setter Target="WideMoreButton.Visibility" Value="Collapsed" />
+                                <Setter Target="NarrowMoreButton.Visibility" Value="Visible" />
+                                <Setter Target="TitleTextBlock.TextAlignment" Value="Center" />
+                                <Setter Target="DescriptionTextBlock.TextAlignment" Value="Center" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="NarrowThreeColumnsLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="500" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="Carousel.ItemSpacing" Value="16" />
+                                <Setter Target="Carousel.ColumnsCount" Value="3" />
+                                <Setter Target="Left.Margin" Value="-10 0 0 0" />
+                                <Setter Target="Right.Margin" Value="0 0 -10 0" />
+                                <Setter Target="WideMoreButton.Visibility" Value="Collapsed" />
+                                <Setter Target="NarrowMoreButton.Visibility" Value="Visible" />
+                                <Setter Target="TitleTextBlock.TextAlignment" Value="Center" />
+                                <Setter Target="DescriptionTextBlock.TextAlignment" Value="Center" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="ThreeColumnsLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="Carousel.ColumnsCount" Value="3" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="FourColumnsLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="800" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="Carousel.ColumnsCount" Value="4" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="FullLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="1280" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="LeftButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="RightButtonContainer.Visibility" Value="Collapsed" />
+                                <Setter Target="Carousel.ColumnsCount" Value="5" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <TextBlock x:Name="TitleTextBlock" Style="{StaticResource FeedHeaderStyle}" Margin="0,24,0,20" />
+                <TextBlock x:Name="DescriptionTextBlock"
+                    Row="1"
+                    Margin="0,-18,0,20"
+                    LineHeight="18"
+                    TextTrimming="CharacterEllipsis"
+                    Foreground="{ThemeResource TracksGrayBrush}" />
+                <ContentControl x:Name="CustomTitlePresenter" IsTabStop="False" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" RowSpan="2" />
+                <Grid RowSpan="2">
+                    <Grid.Children>
+                        <Button x:Name="WideMoreButton"
+                            XYFocusDownNavigationStrategy="NavigationDirectionDistance"
+                            XYFocusUpNavigationStrategy="NavigationDirectionDistance"
+                            VerticalAlignment="Bottom"
+                            Margin="0,0,0,4"
+                            Padding="0,16"
+                            Style="{StaticResource SimpleButtonStyle}"
+                            HorizontalAlignment="Right" />
+                    </Grid.Children>
+                </Grid>
+                <CompositionCarousel x:Name="Carousel"
+                    Row="2"
+                    RowSpan="2"
+                    Background="{ThemeResource ApplicationPage01TransparentBackgroundThemeBrush}"
+                    CycleCarousel="False"
+                    XYFocusDownNavigationStrategy="NavigationDirectionDistance"
+                    XYFocusUpNavigationStrategy="NavigationDirectionDistance"
+                    DetectPointerWheelChange="False"
+                    ItemSpacing="20"
+                    ColumnsCount="6"
+                    ScrollOnFocusEnabled="True"
+                    AutoScrolling="False"
+                    VerticalAlignment="Top" />
+                <Grid x:Name="LeftButtonContainer" Row="2" VerticalAlignment="Top" HorizontalAlignment="Left">
+                    <Grid.Children>
+                        <RepeatButton x:Name="Left"
+                            Interval="50"
+                            Delay="300"
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Left"
+                            Width="40"
+                            Height="40"
+                            Style="{StaticResource SimpleButtonStyle}"
+                            Margin="-20,0,0,0"
+                            Opacity="0">
+                            <RepeatButton.Content>
+                                <Grid Width="40" Height="40">
+                                    <Grid.Children>
+                                        <DropShadowPanel RowSpan="3" Color="{ThemeResource MainPageCarouselShadowColor}" ShadowOpacity="0.2" BlurRadius="12">
+                                            <DropShadowPanel.Content>
+                                                <Ellipse Fill="{ThemeResource MainPageCarouselBackgroundBrush}" Width="40" Height="40" />
+                                            </DropShadowPanel.Content>
+                                        </DropShadowPanel>
+                                        <FontIcon Glyph="" FontSize="10" />
+                                    </Grid.Children>
+                                </Grid>
+                            </RepeatButton.Content>
+                        </RepeatButton>
+                    </Grid.Children>
+                </Grid>
+                <Grid x:Name="RightButtonContainer" Row="2" Background="{ThemeResource ApplicationPage01TransparentBackgroundThemeBrush}" VerticalAlignment="Top" HorizontalAlignment="Right">
+                    <Grid.Children>
+                        <RepeatButton x:Name="Right"
+                            Interval="50"
+                            Delay="300"
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Right"
+                            Width="40"
+                            Height="40"
+                            Style="{StaticResource SimpleButtonStyle}"
+                            Margin="20,0,-20,0"
+                            Opacity="0">
+                            <RepeatButton.Content>
+                                <Grid Width="40" Height="40">
+                                    <Grid.Children>
+                                        <DropShadowPanel RowSpan="3" Color="{ThemeResource MainPageCarouselShadowColor}" ShadowOpacity="0.2" BlurRadius="12">
+                                            <DropShadowPanel.Content>
+                                                <Ellipse Fill="{ThemeResource MainPageCarouselBackgroundBrush}" Width="40" Height="40" />
+                                            </DropShadowPanel.Content>
+                                        </DropShadowPanel>
+                                        <FontIcon Glyph="" FontSize="10" />
+                                    </Grid.Children>
+                                </Grid>
+                            </RepeatButton.Content>
+                        </RepeatButton>
+                    </Grid.Children>
+                </Grid>
+                <Grid HorizontalAlignment="Stretch" VerticalAlignment="Bottom" Row="4">
+                    <Grid.Children>
+                        <Button x:Name="NarrowMoreButton"
+                            Visibility="Collapsed"
+                            HorizontalContentAlignment="Stretch"
+                            FontWeight="SemiBold"
+                            FontSize="16"
+                            Margin="0,-10,0,4"
+                            Padding="0,10"
+                            Style="{StaticResource SimpleButtonStyle}"
+                            HorizontalAlignment="Stretch">
+                            <Button.Content>
+                                <Grid HorizontalAlignment="Stretch">
+                                    <Grid.Children>
+                                        <TextBlock LineHeight="20" />
+                                        <TextBlock
+                                            Text="  "
+                                            HorizontalAlignment="Right"
+                                            VerticalAlignment="Bottom"
+                                            FontFamily="Segoe MDL2 Assets"
+                                            FontWeight="Bold"
+                                            LineHeight="16"
+                                            FontSize="11" />
+                                    </Grid.Children>
+                                </Grid>
+                            </Button.Content>
+                        </Button>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

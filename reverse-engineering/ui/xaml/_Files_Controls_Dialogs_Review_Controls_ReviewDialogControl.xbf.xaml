@@ -1,0 +1,199 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:viewModels="using:Y.Music.Controls.Dialogs.Review.ViewModels"
+    xmlns:controls="using:Callisto.Controls"
+    x:Class="Y.Music.Controls.Dialogs.Review.Controls.ReviewDialogControl">
+    <UserControl.Transitions>
+        <TransitionCollection>
+            <EntranceThemeTransition FromVerticalOffset="50" />
+        </TransitionCollection>
+    </UserControl.Transitions>
+    <UserControl.Content>
+        <Grid Background="#00FFFFFF">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="NarrowContentGrid.Visibility" Value="Collapsed" />
+                                <Setter Target="WideContentGrid.Visibility" Value="Visible" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid Background="{ThemeResource ApplicationPageBackgroundThemeBrush}" VerticalAlignment="Center" MaxWidth="475" Margin="24,0">
+                    <Grid.Children>
+                        <Grid x:Name="NarrowContentGrid" Margin="24">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Image
+                                    Row="0"
+                                    Source="/Assets/Common/star.png"
+                                    Height="72"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top" />
+                                <TextBlock
+                                    Row="1"
+                                    TextWrapping="Wrap"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="20"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Margin="-1,18,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PopupTitle" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock
+                                    Row="2"
+                                    TextWrapping="Wrap"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="13"
+                                    LineHeight="19"
+                                    LineStackingStrategy="BlockLineHeight"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Margin="0,10,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PopupContent" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <Rating
+                                    Row="3"
+                                    ItemCount="5"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Background="#00FFFFFF"
+                                    ItemContainerStyle="{StaticResource RatingItemStyle}"
+                                    Margin="-3,8,0,0">
+                                    <Rating.Value>
+                                        <Binding Path="Rating" Mode="TwoWay" />
+                                    </Rating.Value>
+                                </Rating>
+                                <Button Row="4" Style="{StaticResource YandexButtonStyle}" Margin="0,24,0,0">
+                                    <Button.Content>
+                                        <Binding Path="ReviewButtonText" />
+                                    </Button.Content>
+                                    <Button.Command>
+                                        <Binding Path="RateApplicationCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsRateButtonEnabled" />
+                                    </Button.IsEnabled>
+                                </Button>
+                                <Button Row="5" Style="{StaticResource YandexGrayButtonStyle}" Margin="0,16,0,0">
+                                    <Button.Content>
+                                        <Binding Path="NotNowButtonText" />
+                                    </Button.Content>
+                                    <Button.Command>
+                                        <Binding Path="CancelCommand" />
+                                    </Button.Command>
+                                </Button>
+                            </Grid.Children>
+                        </Grid>
+                        <Grid x:Name="WideContentGrid" Visibility="Collapsed" Margin="64,32">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Image
+                                    Row="0"
+                                    Source="/Assets/Common/star.png"
+                                    Height="72"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top" />
+                                <TextBlock
+                                    Row="1"
+                                    TextWrapping="NoWrap"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="SemiLight"
+                                    FontSize="32"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Margin="-1,18,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PopupTitle" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock
+                                    Row="2"
+                                    TextWrapping="Wrap"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="SemiLight"
+                                    FontSize="20"
+                                    LineHeight="28"
+                                    LineStackingStrategy="BlockLineHeight"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Margin="0,10,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PopupContent" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <Rating x:Name="Rating"
+                                    Row="3"
+                                    IsTabStop="False"
+                                    ItemCount="5"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Background="#00FFFFFF"
+                                    ItemContainerStyle="{StaticResource RatingItemStyle}"
+                                    Margin="-3,8,0,0">
+                                    <Rating.Value>
+                                        <Binding Path="Rating" Mode="TwoWay" />
+                                    </Rating.Value>
+                                </Rating>
+                                <Button Row="4" FontSize="18" Style="{StaticResource YandexButtonStyle}" Margin="0,24,0,0">
+                                    <Button.Content>
+                                        <Binding Path="ReviewButtonText" />
+                                    </Button.Content>
+                                    <Button.Command>
+                                        <Binding Path="RateApplicationCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsRateButtonEnabled" />
+                                    </Button.IsEnabled>
+                                </Button>
+                                <Button Row="5" FontSize="18" Style="{StaticResource YandexGrayButtonStyle}" Margin="0,24,0,0">
+                                    <Button.Content>
+                                        <Binding Path="NotNowButtonText" />
+                                    </Button.Content>
+                                    <Button.Command>
+                                        <Binding Path="CancelCommand" />
+                                    </Button.Command>
+                                </Button>
+                            </Grid.Children>
+                        </Grid>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

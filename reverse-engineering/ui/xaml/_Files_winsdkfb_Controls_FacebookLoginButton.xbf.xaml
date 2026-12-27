@@ -1,0 +1,183 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="using:winsdkfb">
+    <Style TargetType="local:FBLoginButton">
+        <Setter Property="Background">
+            <Setter.Value>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <LinearGradientBrush.GradientStops>
+                        <GradientStop Color="#FF506DA0" />
+                        <GradientStop Color="#FF385588" Offset="1" />
+                    </LinearGradientBrush.GradientStops>
+                </LinearGradientBrush>
+            </Setter.Value>
+        </Setter>
+        <Setter Property="Foreground" Value="{ThemeResource ButtonForegroundThemeBrush}" />
+        <Setter Property="BorderBrush" Value="{ThemeResource ButtonBorderThemeBrush}" />
+        <Setter Property="BorderThickness" Value="{ThemeResource ButtonBorderThemeThickness}" />
+        <Setter Property="Padding" Value="12,2" />
+        <Setter Property="HorizontalAlignment" Value="Left" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="FontWeight" Value="Medium" />
+        <Setter Property="FontFamily" Value="Segoe UI" />
+        <Setter Property="Width" Value="140" />
+        <Setter Property="Height" Value="50" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="local:FBLoginButton">
+                    <ControlTemplate.Template>
+                        <Grid>
+                            <Grid.Resources>
+                                <local:ScaleConverter x:Key="ScaleConverter" />
+                                <local:ColorLuminosityConverter x:Key="ColorLuminosityConverter" />
+                            </Grid.Resources>
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Normal" />
+                                        <VisualState x:Name="PointerOver">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="Border">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <Binding Path="Background" Converter="{StaticResource ColorLuminosityConverter}" ConverterParameter="0.7">
+                                                                            <Binding.RelativeSource>
+                                                                                <RelativeSource Mode="TemplatedParent" />
+                                                                            </Binding.RelativeSource>
+                                                                        </Binding>
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Foreground" TargetName="ContentPresenter">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{StaticResource ButtonPointerOverForegroundThemeBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="Border">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <Binding Path="Background" Converter="{StaticResource ColorLuminosityConverter}" ConverterParameter="1.3">
+                                                                            <Binding.RelativeSource>
+                                                                                <RelativeSource Mode="TemplatedParent" />
+                                                                            </Binding.RelativeSource>
+                                                                        </Binding>
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="Border">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0">
+                                                                    <DiscreteObjectKeyFrame.Value>
+                                                                        <Binding Path="Background" Converter="{StaticResource ColorLuminosityConverter}" ConverterParameter="0.7">
+                                                                            <Binding.RelativeSource>
+                                                                                <RelativeSource Mode="TemplatedParent" />
+                                                                            </Binding.RelativeSource>
+                                                                        </Binding>
+                                                                    </DiscreteObjectKeyFrame.Value>
+                                                                </DiscreteObjectKeyFrame>
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="BorderBrush" TargetName="Border">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{StaticResource ButtonDisabledBorderThemeBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                        <ObjectAnimationUsingKeyFrames TargetProperty="Foreground" TargetName="ContentPresenter">
+                                                            <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{StaticResource ButtonDisabledForegroundThemeBrush}" />
+                                                            </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                        </ObjectAnimationUsingKeyFrames>
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="FocusStates">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="Focused">
+                                            <VisualState.Storyboard>
+                                                <Storyboard>
+                                                    <Storyboard.Children>
+                                                        <DoubleAnimation Duration="0" To="1" TargetProperty="Opacity" TargetName="FocusVisualWhite" />
+                                                        <DoubleAnimation Duration="0" To="1" TargetProperty="Opacity" TargetName="FocusVisualBlack" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                            </VisualState.Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Unfocused" />
+                                        <VisualState x:Name="PointerFocused" />
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.Children>
+                                <Border x:Name="Border"
+                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                    Background="{TemplateBinding Background}"
+                                    CornerRadius="8"
+                                    Padding="{TemplateBinding Padding}">
+                                    <Border.Child>
+                                        <ContentPresenter x:Name="ContentPresenter" Foreground="{TemplateBinding Foreground}">
+                                            <ContentPresenter.Content>
+                                                <TextBlock
+                                                    Padding="10"
+                                                    HorizontalAlignment="Center"
+                                                    VerticalAlignment="Center"
+                                                    TextWrapping="Wrap"
+                                                    TextAlignment="Center"
+                                                    Text="Login">
+                                                    <TextBlock.FontSize>
+                                                        <Binding Path="Width" Converter="{StaticResource ScaleConverter}" ConverterParameter="0.11">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </TextBlock.FontSize>
+                                                </TextBlock>
+                                            </ContentPresenter.Content>
+                                        </ContentPresenter>
+                                    </Border.Child>
+                                </Border>
+                                <Rectangle x:Name="FocusVisualWhite"
+                                    IsHitTestVisible="False"
+                                    Opacity="0"
+                                    StrokeDashOffset="1.5"
+                                    StrokeEndLineCap="Square"
+                                    Stroke="{StaticResource FocusVisualWhiteStrokeThemeBrush}"
+                                    StrokeDashArray="1,1" />
+                                <Rectangle x:Name="FocusVisualBlack"
+                                    IsHitTestVisible="False"
+                                    Opacity="0"
+                                    StrokeDashOffset="0.5"
+                                    StrokeEndLineCap="Square"
+                                    Stroke="{StaticResource FocusVisualBlackStrokeThemeBrush}"
+                                    StrokeDashArray="1,1" />
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

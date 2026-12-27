@@ -1,0 +1,405 @@
+{
+  "_note": "GET /landing3/chart works anonymously; result.chart is a playlist whose tracks are chart entries {id, track, timestamp, playCount, chart, recent}. First 2 entries kept.",
+  "result": {
+    "id": "v0bcNvtm",
+    "type": "chart",
+    "typeForFrom": "chart",
+    "title": "Треки, популярные на Яндекс Музыке прямо сейчас",
+    "chartDescription": "Слушателей за день",
+    "menu": {
+      "items": [
+        {
+          "title": "Россия",
+          "url": "russia",
+          "selected": true
+        },
+        {
+          "title": "Глобальный чарт",
+          "url": "world"
+        }
+      ]
+    },
+    "chart": {
+      "owner": {
+        "uid": 414787002,
+        "login": "<redacted-pii>",
+        "name": "<redacted-pii>",
+        "sex": "male",
+        "verified": true
+      },
+      "playlistUuid": "ch.448df3eb-daee-408a-a60a-252259db2f3b",
+      "available": true,
+      "uid": 414787002,
+      "kind": 1076,
+      "title": "Чарт",
+      "revision": 0,
+      "snapshot": 1,
+      "trackCount": 100,
+      "visibility": "public",
+      "collective": false,
+      "created": "2026-12-26T16:53:25+00:00",
+      "modified": "2026-12-25T16:23:25+00:00",
+      "durationMs": 16378300,
+      "cover": {
+        "type": "pic",
+        "dir": "/get-music-user-playlist/59900/chart-RUSSIA-RU-JhM0/",
+        "version": "1705042490135",
+        "uri": "avatars.yandex.net/get-music-user-playlist/59900/chart-RUSSIA-RU-JhM0/%%?1705042490135",
+        "custom": true
+      },
+      "ogImage": "avatars.yandex.net/get-music-user-playlist/59900/chart-RUSSIA-RU-JhM0/%%?1705042490135",
+      "tags": [],
+      "likesCount": 672429,
+      "tracksCount": 100,
+      "tracks": [
+        {
+          "id": 159811486,
+          "track": {
+            "id": "159811486",
+            "realId": "159811486",
+            "title": "Нас укроет ночь",
+            "trackSource": "OWN",
+            "major": {
+              "id": 701,
+              "name": "PULSE"
+            },
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableFullWithoutPermission": false,
+            "disclaimers": [],
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "durationMs": 168750,
+            "storageDir": "51327_109b74ca.36526310.1.609676",
+            "fileSize": 0,
+            "r128": {
+              "i": -7.85,
+              "tp": -0.04
+            },
+            "fade": {
+              "inStart": 0.0,
+              "inStop": 1.5,
+              "outStart": 159.0,
+              "outStop": 164.0
+            },
+            "previewDurationMs": 30000,
+            "artists": [
+              {
+                "id": 3892062,
+                "name": "MACAN",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "77471f61.p.3892062/",
+                  "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                }
+              },
+              {
+                "id": 22407304,
+                "name": "Kiliana",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "4e12ccf8.p.22407304/",
+                  "uri": "avatars.yandex.net/get-music-content/17699177/4e12ccf8.p.22407304/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/18132539/1503e553.c.165570/%%"
+                }
+              }
+            ],
+            "albums": [
+              {
+                "id": 45533401,
+                "title": "I AM 2",
+                "metaType": "music",
+                "contentWarning": "explicit",
+                "year": 2026,
+                "releaseDate": "2026-12-18T00:00:00+03:00",
+                "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                "genre": "rusrap",
+                "listeningFinished": false,
+                "trackCount": 24,
+                "likesCount": 202147,
+                "recent": true,
+                "veryImportant": true,
+                "artists": [
+                  {
+                    "id": 3892062,
+                    "name": "MACAN",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "77471f61.p.3892062/",
+                      "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                    }
+                  }
+                ],
+                "labels": [
+                  {
+                    "id": 6684874,
+                    "name": "GS18"
+                  }
+                ],
+                "available": true,
+                "availableForPremiumUsers": true,
+                "disclaimers": [
+                  "explicit",
+                  "exclamationIcon:671a23afcec5646906723a52",
+                  "descriptionText:67370c8e13b92b0a60256675"
+                ],
+                "availableForOptions": [
+                  "bookmate"
+                ],
+                "availableForMobile": true,
+                "availablePartially": false,
+                "bests": [
+                  159811491,
+                  159811472,
+                  159811486
+                ],
+                "trackPosition": {
+                  "volume": 1,
+                  "index": 16
+                }
+              }
+            ],
+            "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+            "lyricsAvailable": false,
+            "lyricsInfo": {
+              "hasAvailableSyncLyrics": true,
+              "hasAvailableTextLyrics": true
+            },
+            "derivedColors": {
+              "average": "#999999",
+              "waveText": "#e0e0e0",
+              "miniPlayer": "#b7b7b7",
+              "accent": "#999999"
+            },
+            "type": "music",
+            "rememberPosition": false,
+            "trackSharingFlag": "COVER_ONLY",
+            "chart": {
+              "position": 1,
+              "progress": "same",
+              "listeners": 456552,
+              "shift": 0
+            },
+            "specialAudioResources": [
+              "smart_preview"
+            ]
+          },
+          "timestamp": "2026-12-18T08:23:16+00:00",
+          "playCount": 0,
+          "chart": {
+            "position": 1,
+            "progress": "same",
+            "listeners": 456552,
+            "shift": 0,
+            "bgColor": "#BDBDBD"
+          },
+          "recent": false
+        },
+        {
+          "id": 153919218,
+          "track": {
+            "id": "153919218",
+            "realId": "153919218",
+            "title": "ДИНАСТИЯ",
+            "contentWarning": "explicit",
+            "trackSource": "OWN",
+            "major": {
+              "id": 591,
+              "name": "KOALA_MUSIC"
+            },
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableFullWithoutPermission": false,
+            "disclaimers": [
+              "explicit",
+              "exclamationIcon:671a23afcec5646906723a52",
+              "descriptionText:67370c8e13b92b0a60256675"
+            ],
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "durationMs": 150420,
+            "storageDir": "51327_109b74ca.36526310.1.609676",
+            "fileSize": 0,
+            "r128": {
+              "i": -5.51,
+              "tp": 1.05
+            },
+            "fade": {
+              "inStart": 0.0,
+              "inStop": 1.5,
+              "outStart": 148.7,
+              "outStop": 150.4
+            },
+            "previewDurationMs": 30000,
+            "artists": [
+              {
+                "id": 24322167,
+                "name": "VILLIAN",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "a2c4f517.p.24322167/",
+                  "uri": "avatars.yandex.net/get-music-content/20712233/a2c4f517.p.24322167/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/17730916/627bf5cc.c.1055182/%%"
+                }
+              },
+              {
+                "id": 13992820,
+                "name": "madk1d",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "8c926995.p.13992820/",
+                  "uri": "avatars.yandex.net/get-music-content/16154377/8c926995.p.13992820/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/20031403/f83ad211.c.1088571/%%"
+                }
+              }
+            ],
+            "albums": [
+              {
+                "id": 43177815,
+                "title": "Красивое Зло",
+                "metaType": "music",
+                "contentWarning": "explicit",
+                "year": 2026,
+                "releaseDate": "2026-07-24T00:00:00+03:00",
+                "coverUri": "avatars.yandex.net/get-music-content/17740720/822ddd48.a.43177815-1/%%",
+                "ogImage": "avatars.yandex.net/get-music-content/17740720/822ddd48.a.43177815-1/%%",
+                "genre": "rusrap",
+                "listeningFinished": false,
+                "trackCount": 7,
+                "likesCount": 42973,
+                "recent": false,
+                "veryImportant": false,
+                "artists": [
+                  {
+                    "id": 24322167,
+                    "name": "VILLIAN",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "a2c4f517.p.24322167/",
+                      "uri": "avatars.yandex.net/get-music-content/20712233/a2c4f517.p.24322167/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/17730916/627bf5cc.c.1055182/%%"
+                    }
+                  }
+                ],
+                "labels": [
+                  {
+                    "id": 20042,
+                    "name": "Alive"
+                  }
+                ],
+                "available": true,
+                "availableForPremiumUsers": true,
+                "disclaimers": [
+                  "explicit",
+                  "exclamationIcon:671a23afcec5646906723a52",
+                  "descriptionText:67370c8e13b92b0a60256675"
+                ],
+                "availableForOptions": [
+                  "bookmate"
+                ],
+                "availableForMobile": true,
+                "availablePartially": false,
+                "bests": [
+                  153751510,
+                  153919218
+                ],
+                "actionButton": {
+                  "text": "Рецензии «Риса за Творчество» ",
+                  "url": "yandexmusic://cards/promo/rzt_villian",
+                  "color": "#27272A"
+                },
+                "trackPosition": {
+                  "volume": 1,
+                  "index": 5
+                }
+              }
+            ],
+            "coverUri": "avatars.yandex.net/get-music-content/17740720/822ddd48.a.43177815-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/17740720/822ddd48.a.43177815-1/%%",
+            "lyricsAvailable": false,
+            "lyricsInfo": {
+              "hasAvailableSyncLyrics": true,
+              "hasAvailableTextLyrics": true
+            },
+            "derivedColors": {
+              "average": "#632418",
+              "waveText": "#ffcbc1",
+              "miniPlayer": "#ea9584",
+              "accent": "#e16750"
+            },
+            "type": "music",
+            "rememberPosition": false,
+            "trackSharingFlag": "COVER_ONLY",
+            "chart": {
+              "position": 2,
+              "progress": "same",
+              "listeners": 330534,
+              "shift": 0
+            },
+            "specialAudioResources": [
+              "smart_preview"
+            ]
+          },
+          "timestamp": "2026-07-27T18:07:32+00:00",
+          "playCount": 0,
+          "chart": {
+            "position": 2,
+            "progress": "same",
+            "listeners": 330534,
+            "shift": 0,
+            "bgColor": "#6A2012"
+          },
+          "recent": false
+        }
+      ]
+    }
+  }
+}

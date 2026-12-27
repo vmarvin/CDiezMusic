@@ -1,0 +1,234 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.Payments.SuccessfulPaymentPage"
+    HideApplicationFrame="True">
+    <MusicPageBase.DataContext>
+        <Binding Path="SuccessfulPayment" Source="{StaticResource Locator}" />
+    </MusicPageBase.DataContext>
+    <MusicPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ContentGrid.VerticalAlignment" Value="Center" />
+                                <Setter Target="ContentGrid.Margin" Value="0,-32,0,0" />
+                                <Setter Target="CloseButton.MaxWidth" Value="295" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Image
+                    Source="/Assets/Payment/left.png"
+                    Width="97.33"
+                    Height="156"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Top" />
+                <Image
+                    Source="/Assets/Payment/right.png"
+                    Width="97.33"
+                    Height="156"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top" />
+                <Grid x:Name="ContentGrid" VerticalAlignment="Top">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <Image
+                            Row="0"
+                            Source="/Assets/Payment/star.png"
+                            Width="65.33"
+                            Height="65.33"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Top" />
+                        <Image
+                            Row="0"
+                            Source="/Assets/Payment/ok.png"
+                            Width="76.66"
+                            Height="68"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Top"
+                            Margin="8,60,0,0" />
+                        <Grid Row="0" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,135,0,0">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <TextBlock
+                                    Row="0"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="SemiBold"
+                                    FontSize="16"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top">
+                                    <TextBlock.Text>
+                                        <Binding Path="PageTitle" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock
+                                    Row="1"
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="14"
+                                    Width="267"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top"
+                                    Margin="0,3,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PageSubtitle" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                            </Grid.Children>
+                        </Grid>
+                        <Grid Row="1" HorizontalAlignment="Center" Margin="-6,33,0,0">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Grid Row="0" VerticalAlignment="Top" Margin="0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="50" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <PathIcon
+                                            Data="M15,27 C8.372583,27 3,21.627417 3,15 C3,8.372583 8.372583,3 15,3 C21.627417,3 27,8.372583 27,15 C27,21.627417 21.627417,27 15,27 Z M15,25 C20.5228475,25 25,20.5228475 25,15 C25,9.4771525 20.5228475,5 15,5 C9.4771525,5 5,9.4771525 5,15 C5,20.5228475 9.4771525,25 15,25 Z M12,20 L12,10 L20,15 L12,20 Z"
+                                            Width="30"
+                                            Height="30"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center" />
+                                        <TextBlock
+                                            Column="1"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="17"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center"
+                                            Margin="0,-3,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="SubscriptionBenefitsFeature1" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid Row="1" VerticalAlignment="Top" Margin="0,8,0,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="50" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <PathIcon
+                                            Data="M16,15.9991259 L18.4981605,13.5 L20.0005646,14.9953633 L14.996994,20 L13.5011444,18.4989471 L9.99647591,14.9953633 L11.4997534,13.4980988 L14,15.9989061 L14,3 L16,3 L16,3.04107378 C22.1595305,3.54922468 27,8.70933623 27,15 C27,21.627417 21.627417,27 15,27 C8.372583,27 3,21.627417 3,15 C3,12.1956818 3.96194251,9.61603732 5.5738604,7.57303369 L6.9998764,8.9991896 C5.74413014,10.6706495 5,12.7484243 5,15 C5,20.5228475 9.4771525,25 15,25 C20.5228475,25 25,20.5228475 25,15 C25,9.8146519 21.0533227,5.55109967 16,5.04937524 L16,15.9991259 Z"
+                                            Width="30"
+                                            Height="30"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center" />
+                                        <TextBlock
+                                            Column="1"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="17"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center"
+                                            Margin="0,-3,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="SubscriptionBenefitsFeature2" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid Row="2" VerticalAlignment="Top" Margin="0,4,0,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="50" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <PathIcon
+                                            Data="M19.1921543,20.5869265 L18.183795,18.8219307 C19.8150005,18.3172543 21,16.7970129 21,15 C21,13.2032011 19.8152827,11.6831078 18.1843777,11.1782496 L19.192973,9.413395 C21.4220065,10.2890674 23,12.4602537 23,15 C23,17.5400573 21.4216201,19.7114642 19.1921543,20.5869265 Z M20.5804229,23.6246169 L19.6174658,21.8121968 C22.7036324,21.0821889 25,18.3092672 25,15 C25,11.7654176 22.8061134,9.04324495 19.825191,8.24033269 L20.8366355,6.4561469 C24.4172848,7.64435163 27,11.0205631 27,15 C27,19.0737379 24.2934289,22.5153222 20.5804229,23.6246169 Z M16,12.1707057 C17.1651924,12.5825421 18,13.6937812 18,15 C18,16.3062188 17.1651924,17.4174579 16,17.8292943 L16,27 C8.82029825,27 3,21.627417 3,15 C3,8.372583 8.82029825,3 16,3 L16,12.1707057 Z M14,25 L14,5 C10.9984955,5 5,8.99807471 5,15 C5,21.0019253 10.9969733,25 14,25 Z"
+                                            Width="30"
+                                            Height="30"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center" />
+                                        <TextBlock
+                                            Column="1"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="17"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center"
+                                            Margin="0,-3,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="SubscriptionBenefitsFeature3" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid Row="3" VerticalAlignment="Top" Margin="0,6,0,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="50" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.Children>
+                                        <PathIcon
+                                            Data="M16.4134802,14.988288 L18.5348006,17.1096084 L17.1220537,18.5223552 L15.0007333,16.4010349 L12.881613,18.5201552 L11.4673995,17.1059416 L13.5865198,14.9868213 L11.4651994,12.865501 L12.8779463,11.4527541 L14.9992667,13.5740745 L17.118387,11.4549542 L18.5326005,12.8691677 L16.4134802,14.988288 Z M7.62863938,21.6803424 L5.75,25.2269243 C6.22205046,25.2739331 6.97712054,25.1074393 8.01521025,24.7274428 C8.7798661,24.4475378 9.44053554,24.080993 9.99721858,23.6278084 L9.99721858,23.6391412 C11.4687138,24.4901036 13.177416,24.9771836 15,24.9771836 C20.5228475,24.9771836 25,20.5046744 25,14.9875547 C25,9.47043498 20.5228475,4.99792578 15,4.99792578 C9.4771525,4.99792578 5,9.47043498 5,14.9875547 C5,17.5439925 5.96127482,19.8761455 7.54243732,21.6429805 L7.62863938,21.6803424 Z M9.99721858,25.8868777 L9.99721858,25.8923171 C9.66741846,26.2085591 8.73223719,26.4859223 7.19167475,26.7244067 C5.65111231,26.9628912 4.25386318,27.0465964 2.99992736,26.9755223 L5.40271273,22.1848616 C3.8940865,20.180539 3,17.6883511 3,14.9875547 C3,8.36701104 8.372583,3 15,3 C21.627417,3 27,8.36701104 27,14.9875547 C27,21.6080983 21.627417,26.9751093 15,26.9751093 C13.214485,26.9751093 11.5200503,26.5855524 9.99721858,25.8868777 Z"
+                                            Width="30"
+                                            Height="30"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center" />
+                                        <TextBlock
+                                            Column="1"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="17"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Center"
+                                            Margin="0,-3,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="SubscriptionBenefitsFeature4" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                        <Button x:Name="CloseButton" Row="2" Style="{StaticResource YandexButtonStyle}" Margin="24,47,24,0">
+                            <Button.Content>
+                                <Binding Path="CloseButtonText" />
+                            </Button.Content>
+                            <Button.Command>
+                                <Binding Path="CloseCommand" />
+                            </Button.Command>
+                        </Button>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

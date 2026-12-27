@@ -1,0 +1,26 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="using:Microsoft.Toolkit.Uwp.UI.Controls">
+    <Style TargetType="MenuItem">
+        <Setter Property="Padding" Value="2,0,0,0" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="MenuItem">
+                    <ControlTemplate.Template>
+                        <StackPanel>
+                            <StackPanel.Children>
+                                <ContentPresenter>
+                                    <ContentPresenter.Content>
+                                        <TemplateBinding Property="Header" />
+                                    </ContentPresenter.Content>
+                                    <ContentPresenter.ContentTemplate>
+                                        <TemplateBinding Property="HeaderTemplate" />
+                                    </ContentPresenter.ContentTemplate>
+                                </ContentPresenter>
+                                <ItemsPresenter Margin="{TemplateBinding Padding}" />
+                            </StackPanel.Children>
+                        </StackPanel>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

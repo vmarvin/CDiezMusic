@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-27T07:53:32Z",
+  "base_url": "https://api.music.yandex.net",
+  "proxy": "http://127.0.0.1:10808",
+  "suites": [
+    {
+      "label": "/account/status",
+      "requests": 20,
+      "statuses": {
+        "200": 20
+      },
+      "latency_ms": {
+        "min": 155,
+        "median": 177.0,
+        "max": 204
+      }
+    },
+    {
+      "label": "/search?type=track",
+      "requests": 10,
+      "statuses": {
+        "200": 10
+      },
+      "latency_ms": {
+        "min": 268,
+        "median": 311.5,
+        "max": 507
+      }
+    },
+    {
+      "label": "/tracks/18743864/download-info",
+      "requests": 6,
+      "statuses": {
+        "200": 6
+      },
+      "latency_ms": {
+        "min": 164,
+        "median": 175.5,
+        "max": 189
+      }
+    }
+  ],
+  "geo": {
+    "ipinfo_observed_by_proxy": {
+      "country": "FI",
+      "region": "Uusimaa",
+      "city": "Helsinki",
+      "org": "AS203003 Magna Capax Finland Oy"
+    },
+    "yandex_account_status": {
+      "region": 225,
+      "regionCode": "ru",
+      "serviceAvailable": true
+    },
+    "yandex_account_about": {
+      "geoRegionIso": "ru",
+      "userSessionRegionIso": "ru",
+      "serviceAvailable": true
+    }
+  },
+  "observations": "No HTTP 429, no CAPTCHA, no Retry-After/rate-limit headers observed in this modest burst (36 requests in the recorded run). This is not a guarantee; label requests with a real User-Agent and keep concurrency low. Proxy exit node was reported as FI by ipinfo.io while Yandex returned regionCode=ru and serviceAvailable=true, i.e. no geo block was hit."
+}

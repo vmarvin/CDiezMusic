@@ -1,0 +1,278 @@
+area	source	offset	expected_substring	what_it_shows	confidence
+proxy	app	0132888c	Windows.Web.Http.Filters.HttpBaseProtocolFilter	App pool directly names WinRT HTTP filter; UWP HTTP stack uses WinINet	high
+proxy	app	013353c4	Windows.Web.Http.HttpClient	Windows.Web.Http client (also used by bundled VK SDK)	high
+proxy	app	013282cc	System.Net.Http.HttpRequestMessage	System.Net.Http request type present in app pool; on UWP it is layered over Windows.Web.Http/WinINet	high
+proxy	asc	00c52195	HttpClientHandler	System.Net.Http handler implementation compiled in	high
+proxy	asc	00a68e42	set_UseProxy	Framework HttpClientHandler->HttpBaseProtocolFilter bridge exposes UseProxy; not proof the app sets it	high
+proxy	asc	00a68ebc	CreateFilter	Bridge creates WinRT HttpBaseProtocolFilter from HttpClientHandler	high
+proxy	asc	00a68f86	SetFilterProxyCredential	Bridge manages proxy credential on the filter	high
+proxy	asc	00c32e55	UseProxy	HttpBaseProtocolFilter/HttpClientHandler property metadata (default true per MS docs)	high
+proxy	app	013509ec	Windows.Networking.Connectivity.NetworkInformation	App references network connectivity API (online/offline checks)	high
+proxy	app	01359c34	Errors_NoInternetConnection	Resource key for no-internet error content	high
+proxy	app	01359c84	Errors_NoInternetConnectionTitle	Resource key for no-internet error title	high
+proxy	app	013ac23c	NetworkDiagnosticsDialog_Title	In-app network diagnostics dialog exists	high
+proxy	app	013ac8ac	NetworkDiagnostics	Diagnostics command/setting surfaced in About page	high
+proxy	asc	00d09f5e	ExecuteNetworkDiagnostics	AboutViewModel diagnostic command	high
+proxy	asc	00d22e4e	DiagnosticsTextBox	Diagnostics dialog output text box	high
+proxy	asc	00d22e28	urls	Diagnostics dialog URL list variable	high
+proxy	asc	00d22d71	SendRequest	Diagnostics dialog HTTP request method	high
+proxy	app	013e003c	Downloaded {0} in {1} ({2} kbps)	Diagnostics reports download speed	high
+proxy	app	013e0094	Response timeout to 	Diagnostics timeout message	high
+proxy	app	013e00d4	Error during request to '	Diagnostics error message	high
+proxy	app	013ddeac	s09man.storage.yandex.net/mds-test/5mb.dump	One of five 5 MB test files; likely diagnostics targets	medium
+proxy	app	013ddf2c	s09sas.storage.yandex.net/mds-test/5mb.dump	Diagnostics test file 2	medium
+proxy	app	013ddfac	s09vla.storage.yandex.net/mds-test/5mb.dump	Diagnostics test file 3	medium
+proxy	app	013de02c	s09myt.storage.yandex.net/mds-test/5mb.dump	Diagnostics test file 4	medium
+proxy	app	013de0ac	s09iva.storage.yandex.net/mds-test/5mb.dump	Diagnostics test file 5	medium
+proxy	u16	00ed8193	net_NoLoopback	Framework network error key; no app loopback logic found	high
+headers	app	01336bbc	X-Yandex-Music-Client	Client header name	high
+headers	app	01336c1c	; os_version=	Client header fragment: OS version	high
+headers	app	01336c4c	; manufacturer=	Client header fragment: device manufacturer	high
+headers	app	01336c84	; model=	Client header fragment: device model	high
+headers	app	01336cac	; clid=	Client header fragment: client id (clid)	high
+headers	app	01336cd4	; device_id=	Client header fragment: stable device_id	high
+headers	app	01336d04	; uuid=	Client header fragment: uuid	high
+headers	app	01336d44	X-Yandex-Music-Device	Device header name	high
+headers	app	01336dd4	X-Yandex-Music-Client-Now	Client timestamp header name	high
+headers	app	01336d84	yyyy-MM-ddTHH:mm:ss.fffzzz	Timestamp format for Client-Now	high
+headers	asc	00f46be4	get_GeneralClientId	App DeviceInfo exposes GeneralClientId	high
+headers	asc	00f46c28	get_Manufacturer	App DeviceInfo exposes Manufacturer	high
+headers	asc	00f46c3d	get_DeviceModel	App DeviceInfo exposes DeviceModel	high
+headers	asc	00f46c50	get_DeviceId	App DeviceInfo exposes DeviceId	high
+headers	asc	00f46c5f	get_DeviceScreenWidth	App DeviceInfo exposes screen width	high
+headers	asc	00f46c78	get_DeviceScreenHeight	App DeviceInfo exposes screen height	high
+headers	asc	00d95df9	get_GeneralClientId	Second wrapper exposes GeneralClientId/PartnerId/Os/OsVersion/screen	high
+headers	asc	00d95e0e	get_PartnerId	PartnerId field	high
+headers	utf16	013f988c	Device: {DeviceModel} ({DeviceManufacturer});	App log line formats device model/manufacturer	high
+headers	utf16	013f9664	A025C540.Yandex.Music_vfvw9svesycw6	Package family name embedded in app	high
+headers	app	013bf144	ms-app://S-1-15-2-854309635-507244792-3839856979-3106749862-1975154029-3002879641-4084177615	App package SID embedded as ms-app:// URI (used by push/reporting)	high
+headers	app	013bf214	ASID	AppMetrica push/ping application SID field	medium
+headers	app	0136a0e4	Windows.System.Profile.HardwareIdentification	HardwareIdentification API type in app type table	medium
+headers	app	013cd134	Get hardware ID Error	App logs failure to obtain hardware ID; suggests hardware-derived identifier	medium
+headers	app	013cd174	Get ScreenResolution Error	App reads screen resolution; corresponds to screen fields	high
+metrica-sdk	app	0133d994	Yandex.Metrica	AppMetrica namespace literal	high
+metrica-sdk	app	0133d9cc	3.6.0	AppMetrica UWP SDK version	high
+metrica-sdk	app	0133d9ec	com.yandex.mobile.metrica.sdk	SDK name sent in requests	high
+metrica-sdk	asc	016a79e1	Yandex.Metrica.UWP10.dll	Embedded SDK module: Yandex.Metrica.UWP10.dll : 3.6.0	high
+metrica-sdk	asc	016a79a2	Yandex.Metrica.Push.UWP10.dll	Embedded push module: Yandex.Metrica.Push.UWP10.dll : 0.3.1	high
+metrica-sdk	asc	00c1c9b8	YandexMetricaActivator	XAML activator for AppMetrica	high
+metrica-sdk	asc	00c1ca13	YandexMetricaFolder	AppMetrica folder class	high
+metrica-sdk	asc	00ca93fd	YandexMetricaPush	AppMetrica Push SDK class	high
+metrica-sdk	app	01366924	MetricaApiKey	Secret-store key name for AppMetrica API key (value redacted)	high
+metrica-sdk	app	0133d8fc	Windows.System.UserProfile.AdvertisingManager	AdvertisingManager referenced adjacent to AppMetrica SDK literals	medium
+metrica-sdk	asc	00d77f48	GetAdvertisingId	SDK reads advertising ID and limited-ad-tracking flag	high
+metrica-sdk	asc	00d77f48	GetLimitedAdTracking	SDK reads limited-ad-tracking flag	high
+metrica-sdk	asc	00d77f92	EasDeviceInfo	Windows device-info provider in SDK	high
+metrica-sdk	asc	00d77f48	GetNetworkAdapterId	SDK reads network adapter ID	high
+metrica-sdk	asc	00cab59c	ReportUnhandledException	SDK crash reporting API	high
+metrica-sdk	asc	00cab613	ReportUserProfile	SDK user-profile reporting API	high
+metrica-sdk	asc	00cab5fb	SetUserProfileID	SDK user-profile ID API	high
+metrica-sdk	asc	00d77a43	TrackLocationEnabled	SDK config field for location tracking	high
+metrica-sdk	asc	00d77a60	ReportCrashesEnabled	SDK config field for crash reporting	high
+metrica-fields	app	01366954	api_key_128	Analytics field: API key	high
+metrica-fields	app	01366984	app_framework	Analytics field: app framework	high
+metrica-fields	app	013669b4	windows_aid	Analytics field: Windows advertising ID	high
+metrica-fields	app	013669e4	native	Value of app_framework	high
+metrica-fields	app	01366a0c	limit_ad_tracking	Analytics field: limited ad tracking flag	high
+metrica-fields	app	01366a44	device_type	Analytics field: device type	high
+metrica-fields	app	01366a74	analytics_sdk_build_number	Analytics field: SDK build number	high
+metrica-fields	app	01366ac4	analytics_sdk_build_type	Analytics field: SDK build type	high
+metrica-fields	app	01366b0c	app_build_number	Analytics field: app build number	high
+metrica-fields	app	01366b44	uwp10	Value of analytics_sdk_build_type / platform	high
+metrica-fields	app	01366b64	app_version_name	Analytics field: app version name	high
+metrica-fields	app	01366b9c	app_platform	Analytics field: app platform	high
+metrica-fields	app	01366bcc	WindowsPhone	Platform literal	medium
+metrica-fields	app	01366bfc	Windows.Universal	Device family literal	high
+metrica-fields	app	01366c34	Windows.Devices.Input.TouchCapabilities	SDK probes touch capability for device_type	medium
+metrica-fields	app	01366c9c	app_id	Analytics field: app id	high
+metrica-fields	app	01366cc4	model	Analytics field: device model	high
+metrica-fields	app	01366ce4	locale	Analytics field: locale	high
+metrica-fields	app	01366d0c	os_version	Analytics field: OS version	high
+metrica-fields	app	01366d3c	manufacturer	Analytics field: device manufacturer	high
+metrica-fields	app	01366d6c	screen_dpi	Analytics field: screen DPI	high
+metrica-fields	app	01366d9c	scalefactor	Analytics field: scale factor	high
+metrica-fields	app	01366dcc	screen_width	Analytics field: screen width	high
+metrica-fields	app	01366dfc	screen_height	Analytics field: screen height	high
+metrica-fields	app	01366e2c	analytics_sdk_version	Analytics field: SDK version	high
+metrica-fields	asc	00d74264	adv_id	Generic SDK device model includes adv_id	medium
+metrica-fields	asc	00d742c3	app_framework	SDK device model field list	high
+metrica-fields	asc	00d742e0	windows_aid	SDK device model field list	high
+metrica-fields	asc	00d741ff	device_type	SDK device model field list	high
+metrica-fields	asc	00d7421a	is_rooted	SDK device model field list (root flag; mostly Android)	medium
+metrica-fields	asc	00eab00d	wifi_networks	Report model can carry Wi-Fi network list	medium
+metrica-fields	asc	00eab025	connection_type	Report model can carry connection type	medium
+metrica-fields	asc	00eab48d	cellular_network_info	Report model can carry cellular info	medium
+metrica-fields	asc	00d72c2c	imei	Report model has IMEI field (not available/supported on UWP)	medium
+metrica-fields	asc	00d72c39	sim_info	Report model has SIM info field	medium
+metrica-fields	asc	00d72e43	time_zone	Report model has time zone	medium
+metrica-fields	asc	00d7307d	ssid	Report model has Wi-Fi SSID	medium
+metrica-fields	asc	00d7347e	cell_id	Report model has cell id	medium
+metrica-fields	asc	00eab025	connection_type	Network info field	high
+metrica-net	app	013e9f94	https://startup.mobile.yandex.net/	AppMetrica startup host	high
+metrica-net	app	013e9ff4	analytics/startup?query_hosts=1&	AppMetrica startup path/query	high
+metrica-net	app	013ea04c	&uuid=	Startup query parameter uuid	high
+metrica-net	app	013ea074	&deviceid=	Startup query parameter deviceid	high
+metrica-net	app	013e9e1c	/report?	AppMetrica/queue report path literal	high
+metrica-net	app	013e9e44	user-agent	AppMetrica report request header	high
+metrica-net	app	013e9df4	deviceid	Report query parameter	high
+metrica-net	app	013e9e74	Incorrect uuid	AppMetrica uuid validation	medium
+metrica-net	app	013e9f0c	protocol_version	AppMetrica report/startup parameter	high
+metrica-net	app	013e9f44	analytics_sdk_version_name	AppMetrica report/startup parameter	high
+metrica-net	app	01322bdc	Yandex.Metrica.{0}.json	Persisted AppMetrica state file pattern	high
+metrica-net	app	01322c44	Yandex.Metrica.{0}.b.json	Second persisted AppMetrica file pattern (backup/batch)	high
+metrica-net	app	01322c8c	YandexMetricaFolder.Current	AppMetrica current-folder API	high
+metrica-net	app	01322d24	Yandex.Metrica.Config	Persisted AppMetrica config	high
+metrica-net	app	01322d64	Yandex.Metrica.Sessions	Persisted AppMetrica sessions	high
+metrica-net	asc	00d77daa	Yandex.Metrica.Config	Legacy config file name in SDK	high
+metrica-net	app	01322b94	appmetrica_push_version	Persisted AppMetrica push version key	high
+metrica-net	app	013982e4	NetworkMetricaEvents.txt	Persisted network analytics counters file	high
+metrica-net	app	013c6b9c	YXAccountManager_MetricaEvents	Account-manager container for metrica events	high
+metrica-net	app	0133ea9c	<REDACTED>	Embedded secrets/metadata JSON blob (values REDACTED; includes passport/Metrica/HLS/download secret names)	high
+metrica-net	app	013c246c	<REDACTED>	Hardcoded WebDAV Basic Authorization value for log upload (REDACTED)	high
+metrica-events	app	013b400c	account/app-metrica-events	Backend endpoint: fetch AppMetrica events	high
+metrica-events	app	013b3fa4	account/mark-received-app-metrica-events	Backend endpoint: mark AppMetrica events received	high
+metrica-events	app	013b3f7c	eventIds	Request/model field for marking received events	high
+metrica-events	app	013b3f24	CheckForBackendMetricaInfo error	App log string for backend metrica polling	high
+metrica-events	asc	00d949f6	GetAppMetricaEvents	API method fetching backend events	high
+metrica-events	asc	00d94a13	ReportAppMetricaEventsRecived	API method reporting/acknowledging received events	high
+metrica-events	asc	00db0c6e	CheckForBackendMetricaInfo	ViewModel method polling backend metrica info	high
+metrica-events	asc	00db0c93	ReportDailyMetricaUserEvent	Daily metrica user event	high
+metrica-events	asc	00ccdf32	MetricaEvents	Backend response model	high
+metrica-events	asc	00cd0e2d	MetricaEventsResponse	Backend response model	high
+metrica-events	app	013b3564	ApplicationStart	Analytics event literal	high
+metrica-events	app	01362494	Funnel_PurchaseAlert_Shown	Purchase-funnel analytics event	high
+metrica-events	app	0136252c	Funnel_PurchaseAlert_ButtonClicked	Purchase-funnel analytics event	high
+metrica-events	app	0136258c	Funnel_PurchaseAlert_Closed	Purchase-funnel analytics event	high
+metrica-events	app	013c353c	Funnel_PurchaseAlert_ProductSelected	Purchase-funnel analytics event	high
+metrica-events	app	013b0c94	Funnel_PurchaseAlert_PurchaseCompleted	Purchase-funnel analytics event	high
+metrica-events	app	013b4624	Funnel_PurchaseAlert_MSStorePurchaseError	Purchase-funnel analytics event	high
+metrica-events	app	013c3634	Funnel_PurchaseAlert_MSStorePurchaseCancelled	Purchase-funnel analytics event	high
+metrica-events	app	013bed8c	LocalMusicLibrary_Statistics_Collected	Music-library statistics analytics event	high
+metrica-events	app	013bed04	"total_size_mb":{0},"number_of_files_by_type ":[{1}]	Payload shape of library statistics (size + file types)	high
+metrica-events	app	013bf00c	fonotecaSize	Library-size parameter (fonoteca)	high
+metrica-events	app	013bee5c	CollectStatAndSendToMetricaAsync fail.	App sends library stats to Metrica	high
+metrica-events	app	013bf234	ReportInternalEvent	App calls AppMetrica internal event API	high
+metrica-events	app	013bf274	You should activate Yandex.Metrica before.	SDK guard; implies AppMetrica is expected active	high
+metrica-events	asc	00db0ff3	LoginMetricaParams	Login-flow analytics params	high
+metrica-events	asc	00dbdc0a	ExperimentsMetricaKey	Experiments analytics key	high
+metrica-events	asc	00d8f45b	FunnelPurchaseAlertMetricaKeys	Purchase-funnel keys	high
+metrica-events	asc	00d91109	SaveCookieReceivedSuccessfully	Cookie-reception analytics event	high
+metrica-events	asc	00d91144	SaveCookieReceiveFailure	Cookie-reception analytics event	high
+metrica-events	asc	00d911dc	LoadAndReportSavedCookieReceptionMetricaEvents	Reports saved cookie-reception events later	high
+metrica-events	app	0139832c	Network_WiFi_Counter_1MB_Subscribed	Network data-counter analytics event	high
+metrica-events	app	0139838c	Network_WiFi_Counter_1MB_Not_Subscribed	Network data-counter analytics event	high
+metrica-events	app	013983f4	Network_WWAN_Counter_1MB_Subscribed	Network data-counter analytics event	high
+metrica-events	app	01398454	Network_WWAN_Counter_1MB_Not_Subscribed	Network data-counter analytics event	high
+metrica-events	asc	00d91974	CountDownloadData	Network counter data type/method	high
+metrica-events	asc	00d91a04	SaveDownloadEvent	Saves download event for analytics	high
+metrica-events	asc	00d91a27	_bytesDownload	Byte counter for network analytics	high
+push	app	0136986c	PushNotificationChannelManager	App uses Windows push notification channel	high
+push	app	013bf2e4	push_token	Analytics event/param for push token	high
+push	app	013b7334	push_notification	Push analytics event name	high
+push	app	013b7294	"notification_id":"	Push payload field	high
+push	app	013b72d4	"action":{"type":"	Push payload field	high
+push	app	013b7244	yamp_l=	Push deeplink query parameter	high
+push	app	013b726c	yamp_i=	Push deeplink query parameter	high
+push	app	013e0e94	Procassing push from metrica	App handles AppMetrica pushes	high
+push	app	013e0ee4	decoded link from metrica push {link}	AppMetrica push deeplink is processed	high
+push	asc	00d704ad	ProcessPushNotification	AppMetrica Push SDK method	high
+push	asc	00d70517	ReportPushNotification	AppMetrica Push SDK method	high
+push	asc	00d704d1	TryActivatePushChannel	AppMetrica Push SDK method	high
+push	app	013c1704	yandexmusic://subscription_push	Push-related deep link scheme	medium
+push	asc	00a870b3	HandleException	App-level exception handler	high
+feedback	app	013cb634	account/feedback	Feedback submission endpoint	high
+feedback	app	013cb544	feedbackType	Feedback form field	high
+feedback	app	013cb24c	multipart/form-data	Feedback is multipart	high
+feedback	app	013cb5bc	logs.zip	Log archive attached to feedback	high
+feedback	app	013cb5e4	logFile	Feedback form field for log file	high
+feedback	app	013cb60c	isContent	Feedback form field	high
+feedback	app	013cb2dc	upload-url	Log upload URL field/response	high
+feedback	app	013b0474	Application Version: {2};	Feedback/error body includes app version, OS, manufacturer, model	high
+feedback	asc	00d234b7	BuildMessageWithDeviceInfo	Builds message with device info for error/feedback	high
+feedback	app	01337324	ms-appx:///Views/SendErrorDialog.xaml	Error send dialog	high
+feedback	app	01337384	Windows.UI.Xaml.Controls.ContentDialog	SendErrorDialog uses ContentDialog	high
+feedback	app	013ddddc	ms-appx:///Views/SendFeedbackDialog.xaml	Feedback dialog	high
+feedback	app	013c23e4	https://webdav.yandex.ru/	Log upload target (Yandex.Disk WebDAV)	high
+feedback	app	013c2044	PROPPATCH	WebDAV method used to publish upload	high
+feedback	app	013c214e	public_url	WebDAV property to create public link	high
+feedback	app	013c2334	yadi.sk	Public link regex for uploaded logs	high
+feedback	app	013c1f34	Uploaded logs to {url}	Log upload success message	high
+feedback	asc	00dbdfa3	UploadLogsToYaDisk	App log-upload implementation	high
+feedback	asc	00dbdfc0	GetZippedLogsAsync	Zips logs for upload	high
+feedback	asc	00dbdfe7	ZipAllLogsAsync	Zips all logs	high
+feedback	app	013674ec	log.txt	Local log file	high
+feedback	asc	00d1763b	SubmitError	App crash/error submission method	high
+feedback	asc	00d17465	ProcessExceptionAsync	App exception processing	high
+feedback	asc	00a87183	OnBeforeSubmitError	Crash/error submission hook	high
+feedback	asc	00a87164	SubmitError	Crash/error submit hook (base class)	high
+feedback	asc	016a79e1	Yandex.Metrica.UWP10.dll	AppMetrica is the only crash/analytics SDK module found	medium
+social	app	013351ac	VKHttpRequestHelper	Bundled VK SDK performs HTTP requests (baseUri/params logged)	high
+social	app	0132219c	oauth.vk.com/authorize	VK OAuth authorize endpoint, response_type=token	high
+social	app	013222ac	https://api.vk.com/method/{0}	VK API method base	high
+social	app	013b9b44	VKSDK_ACCESS_TOKEN_DONTTOUCH	VK SDK access token storage key	high
+social	app	013e077c	winsdkfb.FBSession	Facebook SDK session (winsdkfb.dll in package)	high
+social	app	013e07bc	winsdkfb.FBPermissions	Facebook permissions object	high
+social	app	013e0684	public_profile	Facebook permission requested	high
+social	app	013e06bc	user_birthday	Facebook permission requested	high
+social	app	013e06ec	user_likes	Facebook permission requested	high
+social	app	013e071c	public_profile,user_birthday,email	Facebook permission set requested	high
+social	app	013ab51c	Google	Google label only; no Google SDK/analytics host found	medium
+social	app	013c3ff4	Google Play	Google Play subscription label (not a Google SDK)	high
+social	app	013c434c	ManageSubscriptionsPage_GooglePlay	Google Play subscription management text	high
+location	app	01369034	Windows.Devices.Geolocation.Geolocator	Geolocation API type referenced	medium
+location	asc	00d70c9c	get_Lat	AppMetrica model has Latitude	high
+location	asc	00d70cac	get_Lon	AppMetrica model has Longitude	high
+location	ascii	00d70d07	<REDACTED>	AppMetrica location model fields Lat/Lon/Precision/Speed/Altitude	high
+location	utf16	01434910	CrashTracking	AppMetrica data-contract config field	high
+location	utf16	01434afe	LocationTracking	AppMetrica data-contract config field	high
+location	utf16	0143507c	location	AppMetrica message has location field	high
+location	utf16	0143508e	location_tracking_enabled	AppMetrica message has location_tracking_enabled field	high
+feature	app	01364364	Custom	Equalizer preset Custom	high
+feature	app	013643b4	Classical	Equalizer preset Classical	high
+feature	app	013643dc	Club	Equalizer preset Club	high
+feature	app	013643fc	Dance	Equalizer preset Dance	high
+feature	app	0136441c	Full Bass	Equalizer preset Full Bass	high
+feature	app	01364444	Full Bass and Treble	Equalizer preset Full Bass and Treble	high
+feature	app	01364484	Full Treble	Equalizer preset Full Treble	high
+feature	app	013644b4	Laptop Speakers	Equalizer preset Laptop Speakers	high
+feature	app	013644ec	Large Hall	Equalizer preset Large Hall	high
+feature	app	0136451c	Live	Equalizer preset Live	high
+feature	app	0136453c	Party	Equalizer preset Party	high
+feature	app	0136457c	Reggae	Equalizer preset Reggae	high
+feature	app	013645a4	Rock	Equalizer preset Rock	high
+feature	app	013645e4	Soft	Equalizer preset Soft	high
+feature	app	01364604	Soft Rock	Equalizer preset Soft Rock	high
+feature	app	0136462c	Techno	Equalizer preset Techno	high
+feature	app	0136423c	frequencyCenters	Equalizer band centers	high
+feature	app	01364294	gains	Equalizer gains	high
+feature	app	01364274	isOn	Equalizer on/off	high
+feature	app	013cb1a4	Windows.Media.Audio.EqualizerEffectDefinition	Native AudioGraph equalizer effect	high
+feature	app	013cb174	equalizerType	Equalizer type enum	high
+feature	asc	00d9b0d1	IsEqualizerOn	Persisted audio-settings flag	high
+feature	asc	00d9b0ef	EqualizerGains	Persisted equalizer gains	high
+feature	app	0135a8a4	/tracks?settings2=true	API: tracks with settings2	high
+feature	app	01364bbc	rotor/stations/dashboard	API: rotor dashboard	high
+feature	app	01364c04	rotor/stations/list	API: rotor station list	high
+feature	app	0135ffbc	queues/{0}/update-position	API: queue position update	high
+feature	app	0136035c	tracks/{0}/download-info	API: track download info	high
+feature	app	013c6e1c	device/code	OAuth device-code endpoint path	high
+feature	app	013b4544	account/status	API: account status	high
+feature	app	013b4cf4	account/experiments	API: account experiments	high
+feature	app	013c8b44	search/suggest	API: search suggestions	high
+feature	app	013cb634	account/feedback	API: feedback	high
+feature	app	013b84ec	api/events/raw	Serilog Seq sink endpoint path (log shipping)	high
+feature	app	013b84bc	X-Seq-ApiKey	Serilog Seq sink API key header (key value not found)	high
+feature	app	0136670c	musicdb_{0}.sqlite	SQLite music DB name	high
+feature	app	0135a024	ms-appdata:///local/	Local app-data URI	high
+feature	app	01359ff4	CachedCovers	Cover cache folder	high
+feature	app	013cbc34	MusicCache	Cache folder	high
+feature	app	013b6c1c	.cached	Cached marker	high
+feature	app	013affcc	#EXT-X-KEY:	HLS playlist key handling	high
+feature	app	013afbdc	/get-mp3/	Legacy mp3 download path	high
+feature	app	013be744	index.m3u8	HLS index file	high
+feature	app	01366344	MusicAppSettings.txt	App settings file	high
+feature	app	013caedc	ScheduledAgentSettings.txt	Background agent settings	high
+feature	app	0136477c	BackgroundAgentSettings.txt	Background agent settings	high
+feature	app	013b485c	InAppSettings.txt	In-app purchase settings	high
+feature	app	013c1f0c	{0}.zip	Zip file naming	high
+feature	app	0133a574	XmlCharType.bin	Framework data (not app data)	low

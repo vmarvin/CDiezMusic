@@ -1,0 +1,123 @@
+﻿<ContentDialog
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Views"
+    xmlns:model="using:Y.Music.Core.Model"
+    xmlns:toolkit="using:Microsoft.Toolkit.Uwp.UI"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Views.PlaylistSelectorDialog"
+    Background="{ThemeResource PopupsBackgroundBrush}">
+    <ContentDialog.Resources>
+        <DataTemplate x:Key="SelectorPlaylistDataTemplate">
+            <DataTemplate.Template>
+                <Grid x:Name="RootGrid" Margin="0,4,14,4">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="1" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="40" />
+                        <ColumnDefinition Width="14" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.Children>
+                        <Grid
+                            RowSpan="2"
+                            VerticalAlignment="Top"
+                            Width="40"
+                            Height="40"
+                            Background="{ThemeResource CoverPlaceholderBackground}">
+                            <Grid.Children>
+                                <PathIcon
+                                    Width="24"
+                                    Height="24"
+                                    Style="{StaticResource PlaylistsIcon}"
+                                    Foreground="{StaticResource CoverPlaceholderForeground}"
+                                    VerticalAlignment="Center"
+                                    HorizontalAlignment="Center" />
+                                <Image Width="40" Height="40" VerticalAlignment="Top" />
+                            </Grid.Children>
+                        </Grid>
+                        <TextBlock
+                            Row="0"
+                            Column="2"
+                            FontWeight="SemiBold"
+                            FontSize="14"
+                            LineHeight="20"
+                            TextTrimming="CharacterEllipsis"
+                            Foreground="{ThemeResource TrackButtonsForegroundBrush}"
+                            VerticalAlignment="Top"
+                            Margin="0,-2,0,0" />
+                        <PathIcon
+                            Style="{StaticResource CheckmarkIcon}"
+                            Row="0"
+                            Column="3"
+                            Margin="8,2,0,0"
+                            HorizontalAlignment="Left"
+                            Foreground="{ThemeResource TracksGrayBrush}" />
+                        <TextBlock
+                            Row="1"
+                            Column="2"
+                            FontFamily="Segoe UI"
+                            FontWeight="Normal"
+                            FontSize="13"
+                            Foreground="{ThemeResource TracksGrayBrush}"
+                            VerticalAlignment="Top"
+                            Margin="0,-4,0,0" />
+                    </Grid.Children>
+                </Grid>
+            </DataTemplate.Template>
+        </DataTemplate>
+    </ContentDialog.Resources>
+    <ContentDialog.Content>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Grid.Children>
+                <TextBox x:Name="FilterBox" Margin="0,8" />
+                <Button x:Name="Add"
+                    Column="1"
+                    Width="32"
+                    Height="32"
+                    Margin="8,0,0,0"
+                    Background="#00FFFFFF">
+                    <Button.Content>
+                        <Viewbox>
+                            <Viewbox.Child>
+                                <SymbolIcon Symbol="Add" Margin="0,1,0,0" />
+                            </Viewbox.Child>
+                        </Viewbox>
+                    </Button.Content>
+                </Button>
+                <ListView x:Name="PlaylistsList"
+                    Row="1"
+                    ColumnSpan="2"
+                    Padding="0,8"
+                    SingleSelectionFollowsFocus="False"
+                    ItemContainerStyle="{StaticResource RevealNoAccentListViewItemContainerStyle}"
+                    ItemTemplate="{StaticResource SelectorPlaylistDataTemplate}">
+                    <ListView.ItemsSource>
+                        <AdvancedCollectionView x:Name="PlaylistsView" />
+                    </ListView.ItemsSource>
+                </ListView>
+                <Button x:Name="CancelButton"
+                    Row="2"
+                    ColumnSpan="2"
+                    MinWidth="150"
+                    Padding="24,8"
+                    Margin="0,16,0,0"
+                    HorizontalAlignment="Right" />
+            </Grid.Children>
+        </Grid>
+    </ContentDialog.Content>
+</ContentDialog>

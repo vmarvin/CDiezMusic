@@ -1,0 +1,144 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:Windows10version1903="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+    <SolidColorBrush x:Key="YandexPlusBrush" Color="#FF2E46E6" />
+    <Color x:Key="YandexBlue" Value="#FF177BC9" />
+    <SolidColorBrush x:Key="YandexBlueBrush" Color="{StaticResource YandexBlue}" />
+    <Color x:Key="YandexAccentColor" Value="#FFFFCC00" />
+    <Color x:Key="YandexAccentColor50" Value="#80FFCC00" />
+    <Color x:Key="YandexAccentButtonPressedColor" Value="#FFFFCC00" />
+    <SolidColorBrush x:Key="YandexAccentButtonPressedBrush" Color="{StaticResource YandexAccentButtonPressedColor}" />
+    <Color x:Key="YandexAccentButtonHoverColor" Value="#FFFFD633" />
+    <SolidColorBrush x:Key="YandexAccentButtonHoverBrush" Color="{StaticResource YandexAccentButtonHoverColor}" />
+    <Color x:Key="YandexAccentButtonColor" Value="#FFFFDB4D" />
+    <SolidColorBrush x:Key="YandexAccentButtonBrush" Color="{StaticResource YandexAccentButtonColor}" />
+    <SolidColorBrush x:Key="YandexAccentBrush" Color="{StaticResource YandexAccentColor}" />
+    <SolidColorBrush x:Key="YandexAccentBrush50" Color="{StaticResource YandexAccentColor50}" />
+    <RevealBackgroundBrush x:Key="TracksRevealBackgroundBrush" Color="{StaticResource TracksHoverColor}" TargetTheme="Light" FallbackColor="{StaticResource TracksHoverColor}" />
+    <Color x:Key="TracksHoverColor" Value="#82EEEEEE" />
+    <SolidColorBrush x:Key="TracksHoverBrush" Color="{StaticResource TracksHoverColor}" />
+    <Color x:Key="TracksGrayColor" Value="#FF888888" />
+    <SolidColorBrush x:Key="TracksGrayBrush" Color="{StaticResource TracksGrayColor}" />
+    <Color x:Key="TrackNowplayingBackgroundColor" Value="#99EEEEEE" />
+    <SolidColorBrush x:Key="TrackNowplayingBackgroundBrush" Color="{StaticResource TrackNowplayingBackgroundColor}" />
+    <Color x:Key="TrackHeaderForegroundColor" Value="#FFA9A9A9" />
+    <SolidColorBrush x:Key="TrackHeaderForegroundBrush" Color="{StaticResource TrackHeaderForegroundColor}" />
+    <Color x:Key="TrackButtonsPressedBackgroundColor" Value="#FFE3E3E3" />
+    <SolidColorBrush x:Key="TrackButtonsPressedBackgroundBrush" Color="{StaticResource TrackButtonsPressedBackgroundColor}" />
+    <Color x:Key="TrackButtonsHoverBackgroundColor" Value="#FFEEEEEE" />
+    <SolidColorBrush x:Key="TrackButtonsHoverBackgroundBrush" Color="{StaticResource TrackButtonsHoverBackgroundColor}" />
+    <Color x:Key="TrackButtonsForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="TrackButtonsForegroundBrush" Color="{StaticResource TrackButtonsForegroundColor}" />
+    <Color x:Key="TrackButtonsBackgroundColor" Value="#00FFFFFF" />
+    <SolidColorBrush x:Key="TrackButtonsBackgroundBrush" Color="{StaticResource TrackButtonsBackgroundColor}" />
+    <Color x:Key="TitlebarSeparatorColor" Value="#FFE5E5E5" />
+    <SolidColorBrush x:Key="TitlebarSeparatorBrush" Color="{StaticResource TitlebarSeparatorColor}" />
+    <Color x:Key="TitlebarForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="TitlebarForegroundBrush" Color="{StaticResource TitlebarForegroundColor}" />
+    <Color x:Key="TitleBarButtonForegroundColor" Value="#FF222222" />
+    <Color x:Key="TitleBarButtonBackgroundColor" Value="#00E6E6E6" />
+    <Color x:Key="SubtitlesForegroundColor" Value="#FF777777" />
+    <SolidColorBrush x:Key="SubtitlesForegroundBrush" Color="{StaticResource SubtitlesForegroundColor}" />
+    <Color x:Key="SubscriptionAlertUnderlineColor" Value="#FF7BCF51" />
+    <SolidColorBrush x:Key="SubscriptionAlertUnderlineBrush" Color="{StaticResource SubscriptionAlertUnderlineColor}" />
+    <Color x:Key="SideBarSubtitleColor" Value="#FF777777" />
+    <SolidColorBrush x:Key="SideBarSubtitleBrush" Color="{StaticResource SideBarSubtitleColor}" />
+    <Color x:Key="SideBarItemPressedColor" Value="#24777777" />
+    <SolidColorBrush x:Key="SideBarItemPressedBrush" Color="{StaticResource SideBarItemPressedColor}" />
+    <Color x:Key="SideBarItemHoverColor" Value="#14777777" />
+    <SolidColorBrush x:Key="SideBarItemHoverBrush" Color="{StaticResource SideBarItemHoverColor}" />
+    <Color x:Key="SideBarForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="SideBarForegroundBrush" Color="{StaticResource SideBarForegroundColor}" />
+    <Color x:Key="SideBarBackgroundColor" Value="#FFF6F8F9" />
+    <Color x:Key="SemitransparenttForegroundColor" Value="#4C222222" />
+    <SolidColorBrush x:Key="SemitransparenttForegroundBrush" Color="{StaticResource SemitransparenttForegroundColor}" />
+    <Color x:Key="RoundButtonBorderHoverColor" Value="#82E5E5E5" />
+    <SolidColorBrush x:Key="RoundButtonBorderHoverBrush" Color="{StaticResource RoundButtonBorderHoverColor}" />
+    <Color x:Key="RoundButtonBorderColor" Value="#F6E5E5E5" />
+    <SolidColorBrush x:Key="RoundButtonBorderBrush" Color="{StaticResource RoundButtonBorderColor}" />
+    <Color x:Key="RadioSettingsSettingsTitleMobileForegroundColor" Value="#FF999999" />
+    <SolidColorBrush x:Key="RadioSettingsSettingsTitleMobileForegroundBrush" Color="{StaticResource RadioSettingsSettingsTitleMobileForegroundColor}" />
+    <Color x:Key="RadioSettingsSelectedForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="RadioSettingsSelectedForegroundBrush" Color="{StaticResource RadioSettingsSelectedForegroundColor}" />
+    <Color x:Key="RadioSettingsHoverBackgroundColor" Value="#FFDCDCDC" />
+    <RevealBackgroundBrush x:Key="RadioSettingsHoverBackgroundBrush" Color="#22000000" FallbackColor="{StaticResource RadioSettingsHoverBackgroundColor}" TargetTheme="Light" />
+    <Color x:Key="RadioSettingsForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="RadioSettingsForegroundBrush" Color="{StaticResource RadioSettingsForegroundColor}" />
+    <Color x:Key="RadioSettingsBackgroundColor" Value="#FFE6E7E8" />
+    <AcrylicBrush x:Key="RadioSettingsBackgroundBrush" TintColor="#22C0C0C0" FallbackColor="{StaticResource RadioSettingsBackgroundColor}" />
+    <Color x:Key="PopupsBackgroundColor" Value="#FFF2F2F2" />
+    <AcrylicBrush x:Key="PopupsBackgroundBrush" TintColor="{StaticResource PopupsAcrylicTintColor}" TintOpacity="0.8" FallbackColor="{ThemeResource PopupsBackgroundColor}" BackgroundSource="Backdrop" />
+    <Color x:Key="PopupsAcrylicTintColor" Value="#FFFFFFFF" />
+    <Color x:Key="NotifyDotColor" Value="#FF0077CC" />
+    <SolidColorBrush x:Key="NotifyDotBrush" Color="{StaticResource NotifyDotColor}" />
+    <AcrylicBrush x:Key="NavigationViewTopPaneBackground"
+        BackgroundSource="Backdrop"
+        TintOpacity="0.6"
+        TintLuminosityOpacity="0.6"
+        TintColor="{StaticResource SideBarBackgroundColor}"
+        FallbackColor="{StaticResource SideBarBackgroundColor}" />
+    <AcrylicBrush x:Key="NavigationViewExpandedPaneBackground"
+        BackgroundSource="HostBackdrop"
+        TintOpacity="0.9"
+        TintLuminosityOpacity="0.9"
+        TintColor="{StaticResource SideBarBackgroundColor}"
+        FallbackColor="{StaticResource SideBarBackgroundColor}" />
+    <AcrylicBrush x:Key="NavigationViewDefaultPaneBackground"
+        BackgroundSource="Backdrop"
+        TintOpacity="0.6"
+        TintLuminosityOpacity="0.6"
+        TintColor="{StaticResource SideBarBackgroundColor}"
+        FallbackColor="{StaticResource SideBarBackgroundColor}" />
+    <Color x:Key="MobileTrackFlyoutButtonBackgroundColor" Value="#0C000000" />
+    <SolidColorBrush x:Key="MobileTrackFlyoutButtonBackgroundBrush" Color="{StaticResource MobileTrackFlyoutButtonBackgroundColor}" />
+    <Color x:Key="MiniPlayerToggleButtonCheckedBackgroundColor" Value="#224B4B4B" />
+    <SolidColorBrush x:Key="MiniPlayerToggleButtonCheckedBackgroundBrush" Color="{StaticResource MiniPlayerToggleButtonCheckedBackgroundColor}" />
+    <Color x:Key="MiniPlayerTimePopupForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="MiniPlayerTimePopupForegroundBrush" Color="{StaticResource MiniPlayerTimePopupForegroundColor}" />
+    <Color x:Key="MiniPlayerTimePopupBackgroundColor" Value="#4BFFFFFF" />
+    <SolidColorBrush x:Key="MiniPlayerTimePopupBackgroundBrush" Color="{StaticResource MiniPlayerTimePopupBackgroundColor}" />
+    <Color x:Key="MiniPlayerSliderStreamingForegroundColor" Value="#14222222" />
+    <SolidColorBrush x:Key="MiniPlayerSliderStreamingForegroundBrush" Color="{StaticResource MiniPlayerSliderStreamingForegroundColor}" />
+    <Color x:Key="MiniPlayerSliderBackgroundColor" Value="#14000000" />
+    <SolidColorBrush x:Key="MiniPlayerSliderBackgroundBrush" Color="{StaticResource MiniPlayerSliderBackgroundColor}" />
+    <RevealBorderBrush x:Key="MiniPlayerRevealBorderBrush" Color="#00FFFFFF" TargetTheme="Light" />
+    <RevealBackgroundBrush x:Key="MiniPlayerRevealBackgroundBrush" Color="{StaticResource MiniPlayerRevalBackgroundHoverColor}" FallbackColor="{StaticResource MiniPlayerRevalBackgroundHoverFallbackColor}" TargetTheme="Light" />
+    <Color x:Key="MiniPlayerRevalBackgroundHoverFallbackColor" Value="#224B4B4B" />
+    <Color x:Key="MiniPlayerRevalBackgroundHoverColor" Value="#00FFFFFF" />
+    <Color x:Key="MiniPlayerPlayButtonEllipseColor" Value="#FFBDBDBD" />
+    <SolidColorBrush x:Key="MiniPlayerPlayButtonEllipseBrush" Color="{StaticResource MiniPlayerPlayButtonEllipseColor}" />
+    <Color x:Key="MiniPlayerOverflowTrackLabelColor" Value="#99777777" />
+    <SolidColorBrush x:Key="MiniPlayerOverflowTrackLabelBrush" Color="{StaticResource MiniPlayerOverflowTrackLabelColor}" />
+    <Color x:Key="MiniPlayerForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="MiniPlayerForegroundBrush" Color="{StaticResource MiniPlayerForegroundColor}" />
+    <Color x:Key="MiniPlayerBackgroundColor" Value="#FFF2F2F2" />
+    <SolidColorBrush x:Key="MiniPlayerBackgroundBrush" Color="{StaticResource MiniPlayerBackgroundColor}" />
+    <Color x:Key="MainSeparatorColor" Value="#FFE5E5E5" />
+    <SolidColorBrush x:Key="MainSeparatorBrush" Color="{StaticResource MainSeparatorColor}" />
+    <Color x:Key="MainPageCarouselShadowColor" Value="#FF000000" />
+    <SolidColorBrush x:Key="MainPageCarouselShadowBrush" Color="{StaticResource MainPageCarouselShadowColor}" />
+    <Color x:Key="MainPageCarouselBackgroundColor" Value="#FFFFFFFF" />
+    <SolidColorBrush x:Key="MainPageCarouselBackgroundBrush" Color="{StaticResource MainPageCarouselBackgroundColor}" />
+    <Color x:Key="MainForegroundSemitransparentColor" Value="#7F222222" />
+    <SolidColorBrush x:Key="MainForegroundSemitransparentBrush" Color="{StaticResource MainForegroundSemitransparentColor}" />
+    <Color x:Key="MainForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="MainForegroundBrush" Color="{StaticResource MainForegroundColor}" />
+    <String x:Key="LogoImage" Value="ms-appx:///Assets/VectorIcons/text_logo.svg" />
+    <Boolean x:Key="IsDarkTheme" Value="False" />
+    <Color x:Key="DefaultForegroundColor" Value="#FF222222" />
+    <SolidColorBrush x:Key="DefaultForegroundBrush" Color="{StaticResource DefaultForegroundColor}" />
+    <LinearGradientBrush x:Key="CoverPlaceholderBackground" EndPoint="0 1">
+        <LinearGradientBrush.GradientStops>
+            <GradientStop Color="#FF323232" />
+            <GradientStop Color="#FF272727" Offset="1" />
+        </LinearGradientBrush.GradientStops>
+    </LinearGradientBrush>
+    <Color x:Key="CloseButtonBackgroundColor" Value="#0C000000" />
+    <SolidColorBrush x:Key="CloseButtonBackgroundBrush" Color="{StaticResource CloseButtonBackgroundColor}" />
+    <AcrylicBrush x:Key="BigPlayerPageBackgound" TintOpacity="0.6" TintColor="{StaticResource MiniPlayerBackgroundColor}" FallbackColor="{StaticResource MiniPlayerBackgroundColor}" BackgroundSource="HostBackdrop" />
+    <Color x:Key="ApplicationPageTransparentBackgroundThemeColor" Value="#00FFFFFF" />
+    <Color x:Key="ApplicationPageBackgroundThemeColor" Value="#FFFFFFFF" />
+    <SolidColorBrush x:Key="ApplicationPageBackgroundThemeBrush" Color="{StaticResource ApplicationPageBackgroundThemeColor}" />
+    <Color x:Key="ApplicationPage01TransparentBackgroundThemeColor" Value="#01FFFFFF" />
+    <SolidColorBrush x:Key="ApplicationPage01TransparentBackgroundThemeBrush" Color="{StaticResource ApplicationPage01TransparentBackgroundThemeColor}" />
+    <Color x:Key="AlertBackgroundColor" Value="#FFFFFFFF" />
+    <SolidColorBrush x:Key="AlertBackgroundBrush" Color="{StaticResource AlertBackgroundColor}" />
+</ResourceDictionary>

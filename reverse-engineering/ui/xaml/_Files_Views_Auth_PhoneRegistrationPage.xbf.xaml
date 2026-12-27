@@ -1,0 +1,170 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.Auth.PhoneRegistrationPage"
+    HideApplicationFrame="True">
+    <MusicPageBase.DataContext>
+        <Binding Path="PhoneRegistration" Source="{StaticResource Locator}" />
+    </MusicPageBase.DataContext>
+    <MusicPageBase.Content>
+        <Grid x:Name="LayoutRoot" Background="#00FFFFFF">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="PhoneNumberTextBox.MaxWidth" Value="295" />
+                                <Setter Target="PhoneRegistrationNextButton.MaxWidth" Value="295" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ContentGrid.Margin" Value="0,49,0,0" />
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource DesktopPageTitleStyle}" />
+                                <Setter Target="TitleTextBlock.HorizontalAlignment" Value="Center" />
+                                <Setter Target="TitleTextBlock.Margin" Value="0,-3,0,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid x:Name="ContentGrid">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="48" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <TextBlock x:Name="TitleTextBlock" Row="0" Style="{StaticResource PageTitleStyle}" Margin="13,0,0,0">
+                            <TextBlock.Text>
+                                <Binding Path="PhoneRegistrationPageTitle" Converter="{StaticResource UpperCaseConverter}" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                        <Grid Row="1">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <TextBox x:Name="PhoneNumberTextBox"
+                                    Row="0"
+                                    TextAlignment="Center"
+                                    InputScope="TelephoneNumber"
+                                    Style="{StaticResource PhoneRegistrationTextBoxStyle}"
+                                    Margin="14,32,14,0">
+                                    <TextBox.Text>
+                                        <Binding Path="PhoneNumber" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged" />
+                                    </TextBox.Text>
+                                    <TextBox.PlaceholderText>
+                                        <Binding Path="PhoneRegistrationWatermark" />
+                                    </TextBox.PlaceholderText>
+                                    <TextBox.IsEnabled>
+                                        <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                                    </TextBox.IsEnabled>
+                                </TextBox>
+                                <TextBlock
+                                    Row="1"
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="SemiLight"
+                                    FontSize="13"
+                                    Foreground="#FF8E8E8E"
+                                    LineHeight="20"
+                                    LineStackingStrategy="BlockLineHeight"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top"
+                                    Margin="0,12,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PhoneRegistrationHelpMessage" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <Button x:Name="PhoneRegistrationNextButton" Row="2" Style="{StaticResource PhoneRegistrationButtonStyle}" Margin="14,36,14,0">
+                                    <Button.Content>
+                                        <Binding Path="PhoneRegistrationNextButtonText" />
+                                    </Button.Content>
+                                    <Button.Command>
+                                        <Binding Path="StartRegistrationCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsNextButtonEnabled" />
+                                    </Button.IsEnabled>
+                                </Button>
+                                <Grid Row="3" Margin="0,27,0,0">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock
+                                            Row="0"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="SemiLight"
+                                            FontSize="13"
+                                            Foreground="#FF8E8E8E"
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Top">
+                                            <TextBlock.Text>
+                                                <Binding Path="PhoneRegistrationLicenseAgreementLine1" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                        <Button Row="1" Style="{StaticResource SimpleButtonStyle}" HorizontalAlignment="Center" Margin="0,2,0,0">
+                                            <Button.Command>
+                                                <Binding Path="OpenLicenseAgreementCommand" />
+                                            </Button.Command>
+                                            <Button.Content>
+                                                <Grid Background="#00FFFFFF">
+                                                    <Grid.Children>
+                                                        <TextBlock
+                                                            TextAlignment="Center"
+                                                            FontFamily="Segoe UI"
+                                                            FontWeight="SemiLight"
+                                                            FontSize="13"
+                                                            Foreground="{StaticResource YandexBlueBrush}">
+                                                            <TextBlock.Text>
+                                                                <Binding Path="PhoneRegistrationLicenseAgreementLine2" />
+                                                            </TextBlock.Text>
+                                                        </TextBlock>
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

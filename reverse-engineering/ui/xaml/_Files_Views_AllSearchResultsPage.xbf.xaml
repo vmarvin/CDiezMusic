@@ -1,0 +1,172 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:viewModels="using:Y.Music.ViewModels"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:model="using:Y.Music.Core.Model"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    x:Class="Y.Music.Views.AllSearchResultsPage"
+    PlayModeForPage="Search">
+    <MusicPageBase.Resources>
+        <DataTemplate x:Key="SearchTrackDataTemplate">
+            <DataTemplate.Template>
+                <TrackButton Context="Search">
+                    <TrackButton.IsPlayable>
+                        <Binding Path="UserAuth.IsNonShufflePlayAllowed" Source="{StaticResource Locator}" />
+                    </TrackButton.IsPlayable>
+                </TrackButton>
+            </DataTemplate.Template>
+        </DataTemplate>
+    </MusicPageBase.Resources>
+    <MusicPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ResultsList.Padding" Value="14 0 16 18" />
+                                <Setter Target="ResultsList.Margin" Value="0 48 0 0" />
+                                <Setter Target="TitleGrid.Padding" Value="0 32 0 32" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup x:Name="AdaptivePanelTriggers">
+                    <VisualStateGroup.States>
+                        <VisualState>
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" MinWindowHeight="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState>
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="400" MinWindowHeight="721" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ResultsList.(containers:AdaptiveWrapPanel.ItemsHorizontalSpacing)" Value="20" />
+                                <Setter Target="ResultsList.(containers:AdaptiveWrapPanel.ItemsMinWidth)" Value="162" />
+                                <Setter Target="ResultsList.(containers:AdaptiveWrapPanel.ItemsMaxWidth)" Value="254" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup x:Name="DeviceFamilyGroup">
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ResultsList.BringIntoViewMargin" Value="0 60 0 80" />
+                                <Setter Target="ResultsList.Padding" Value="32 0 12 80" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <LoadingItemsControl Row="1">
+                            <LoadingItemsControl.Visibility>
+                                <Binding Path="SearchResultCollectionViewSource" Converter="{StaticResource NotNullToVisibilityConverter}" ConverterParameter="True" />
+                            </LoadingItemsControl.Visibility>
+                        </LoadingItemsControl>
+                        <StickyHeaderListView x:Name="ResultsList" Padding="32,0,32,18" SlideValue="0" Row="1">
+                            <StickyHeaderListView.ItemsSource>
+                                <Binding Path="SearchResultCollectionViewSource.View" />
+                            </StickyHeaderListView.ItemsSource>
+                            <StickyHeaderListView.Style>
+                                <Binding Path="ListViewStyle" />
+                            </StickyHeaderListView.Style>
+                            <StickyHeaderListView.ItemTemplateSelector>
+                                <EntityTemplateSelector TrackTemplate="{StaticResource SearchTrackDataTemplate}" AlbumTemplate="{StaticResource AlbumDataTemplate}" ArtistTemplate="{StaticResource ArtistDataTemplate}" PlaylistTemplate="{StaticResource PlaylistDataTemplate}" />
+                            </StickyHeaderListView.ItemTemplateSelector>
+                            <StickyHeaderListView.StickyHeader>
+                                <Grid x:Name="TitleGrid" MaxWidth="1280" Padding="0,42,0,64" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                                    <Grid.Children>
+                                        <TextBlock x:Name="TitleTextBlock" Row="0" VerticalAlignment="Bottom" Style="{StaticResource ModernPageTitleStyle}">
+                                            <TextBlock.Text>
+                                                <Binding Path="PageSubtitle" Converter="{StaticResource UpperCaseConverter}" ConverterParameter="titlecase" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                            </StickyHeaderListView.StickyHeader>
+                        </StickyHeaderListView>
+                        <StackPanel Row="1" VerticalAlignment="Center" Margin="0,-23,0,0">
+                            <StackPanel.Visibility>
+                                <Binding Path="SearchResult.failReason" ConverterParameter="noconnection" Converter="{StaticResource FailReasonEqualityToVisibilityConverter}" FallbackValue="{StaticResource Visibility.Collapsed}" />
+                            </StackPanel.Visibility>
+                            <StackPanel.Children>
+                                <TextBlock
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="24"
+                                    HorizontalAlignment="Center"
+                                    Margin="14,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="Fonoteca.NoConnectionLine1Text" Source="{StaticResource Locator}" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="13"
+                                    Foreground="#FFA9A9A9"
+                                    HorizontalAlignment="Center"
+                                    Margin="14,1,14,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="Fonoteca.NoConnectionLine2Text" Source="{StaticResource Locator}" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <Button HorizontalAlignment="Center" Style="{StaticResource SimpleButtonStyle}" Margin="14,14,14,0">
+                                    <Button.Command>
+                                        <Binding Path="RetryCommand" />
+                                    </Button.Command>
+                                    <Button.Content>
+                                        <TextBlock FontFamily="Segoe UI" FontWeight="Normal" FontSize="16" Foreground="{StaticResource YandexBlueBrush}">
+                                            <TextBlock.Text>
+                                                <Binding Path="Fonoteca.RetryButtonText" Source="{StaticResource Locator}" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Button.Content>
+                                </Button>
+                            </StackPanel.Children>
+                        </StackPanel>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

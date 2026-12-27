@@ -1,0 +1,30 @@
+﻿<ContentDialog
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Views"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Views.SendErrorDialog">
+    <ContentDialog.Content>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition />
+                <RowDefinition />
+                <RowDefinition />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <TextBlock x:Name="MessageFromUserLabel" Row="0" />
+                <TextBox x:Name="MessageFromUser"
+                    Row="1"
+                    TextWrapping="Wrap"
+                    Height="100"
+                    AcceptsReturn="True"
+                    HorizontalAlignment="Stretch"
+                    VerticalScrollBarVisibility="Auto" />
+                <TextBlock x:Name="EmailLabel" Row="2" Margin="0,15,0,5" FontFamily="Segoe UI" />
+                <TextBox x:Name="Email" Row="3" HorizontalAlignment="Stretch" />
+            </Grid.Children>
+        </Grid>
+    </ContentDialog.Content>
+</ContentDialog>

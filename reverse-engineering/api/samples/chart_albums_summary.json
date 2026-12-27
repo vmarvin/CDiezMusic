@@ -1,0 +1,130 @@
+{
+  "_note": "Album chart: chartPositions[] = {album, chartPosition}; first 2 kept.",
+  "result": {
+    "chartType": "albums",
+    "typeForFrom": "chart",
+    "title": "Топ-100 альбомов года",
+    "description": "Альбомы, популярные на Яндекс.Музыке в 2020 году",
+    "backgroundImageUrl": "avatars.yandex.net/get-music-user-playlist/27701/chart-background-preview-040424/%%",
+    "backgroundVideoUrl": "https://runtime.strm.yandex.ru/videos/vplvcy7wbza25cne77y7/outputs/92da3ac6cf152e1eedc0a381baa32c.mp4",
+    "backgroundVideoId": "vplvcy7wbza25cne77y7",
+    "positionsCount": 88,
+    "chartPositions": [
+      {
+        "album": {
+          "id": 9823163,
+          "title": "7 (Part 2)",
+          "metaType": "music",
+          "year": 2020,
+          "releaseDate": "2020-02-07T00:00:00+03:00",
+          "coverUri": "avatars.yandex.net/get-music-content/2390047/c8af4302.a.9823163-1/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/2390047/c8af4302.a.9823163-1/%%",
+          "genre": "ruspop",
+          "trackCount": 7,
+          "likesCount": 46175,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [
+            {
+              "id": 666984,
+              "name": "ARTIK & ASTI",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/20189877/91c817e2.p.666984/%%",
+                "prefix": "91c817e2.p.666984/"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "labels": [
+            {
+              "id": 11660,
+              "name": "Self Made"
+            }
+          ],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [
+            62352387,
+            62352384
+          ],
+          "disclaimers": [],
+          "listeningFinished": false
+        },
+        "chartPosition": {
+          "position": 1,
+          "progress": "same",
+          "shift": 0
+        }
+      },
+      {
+        "album": {
+          "id": 7737767,
+          "title": "Список твоих мыслей",
+          "metaType": "music",
+          "year": 2019,
+          "releaseDate": "2019-06-21T00:00:00+03:00",
+          "coverUri": "avatars.yandex.net/get-music-content/16616584/9fe2e9fd.a.7737767-2/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/16616584/9fe2e9fd.a.7737767-2/%%",
+          "genre": "ruspop",
+          "trackCount": 9,
+          "likesCount": 40788,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [
+            {
+              "id": 257461,
+              "name": "JONY",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/16496077/e4a7c9d6.p.257461/%%",
+                "prefix": "e4a7c9d6.p.257461/"
+              },
+              "genres": [],
+              "disclaimers": [],
+              "cutoutCover": {
+                "uri": "avatars.yandex.net/get-music-content/20031403/ef2fa742.c.166125/%%"
+              }
+            }
+          ],
+          "labels": [
+            {
+              "id": 2988970,
+              "name": "Atlantic Records Russia"
+            }
+          ],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [
+            51298376,
+            45348713
+          ],
+          "disclaimers": [],
+          "listeningFinished": false
+        },
+        "chartPosition": {
+          "position": 2,
+          "progress": "same",
+          "shift": 0
+        }
+      }
+    ]
+  }
+}

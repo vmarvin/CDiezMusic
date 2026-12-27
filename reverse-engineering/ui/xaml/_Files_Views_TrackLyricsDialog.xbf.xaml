@@ -1,0 +1,147 @@
+﻿<ContentDialog
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Views"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:community="using:Microsoft.Toolkit.Uwp.UI.Controls"
+    xmlns:viewmodel="using:Y.Music.ViewModels"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    x:Class="Y.Music.Views.TrackLyricsDialog"
+    Background="{ThemeResource PopupsBackgroundBrush}"
+    Padding="0"
+    MinWidth="320">
+    <ContentDialog.Resources>
+        <Thickness x:Key="ContentDialogPadding" Value="0" />
+        <Thickness x:Key="ContentDialogContentScrollViewerMargin" Value="0" />
+    </ContentDialog.Resources>
+    <ContentDialog.Content>
+        <Grid MaxHeight="600" MinHeight="430">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="98" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <Grid Height="98" MaxWidth="500" Padding="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="74" />
+                        <ColumnDefinition Width="14" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <DropShadowPanel
+                            Height="74"
+                            RowSpan="3"
+                            Color="#FF000000"
+                            ShadowOpacity="0.17"
+                            BlurRadius="10"
+                            OffsetY="5">
+                            <DropShadowPanel.Content>
+                                <Grid Background="{ThemeResource CoverPlaceholderBackground}">
+                                    <Grid.Children>
+                                        <Viewbox Width="48" Height="48">
+                                            <Viewbox.Child>
+                                                <PathIcon
+                                                    Width="24"
+                                                    Height="24"
+                                                    Style="{StaticResource TracksIcon}"
+                                                    Foreground="{StaticResource CoverPlaceholderForeground}"
+                                                    VerticalAlignment="Center"
+                                                    HorizontalAlignment="Center" />
+                                            </Viewbox.Child>
+                                        </Viewbox>
+                                        <Image Width="74" Height="74" />
+                                    </Grid.Children>
+                                </Grid>
+                            </DropShadowPanel.Content>
+                        </DropShadowPanel>
+                        <TextBlock
+                            Column="2"
+                            Foreground="{ThemeResource MiniPlayerOverflowTrackLabelBrush}"
+                            FontSize="12"
+                            LineHeight="20"
+                            Margin="0,9,0,0"
+                            CharacterSpacing="1" />
+                        <TextBlock
+                            Row="1"
+                            Column="2"
+                            Foreground="{ThemeResource MiniPlayerForegroundBrush}"
+                            FontSize="16"
+                            LineHeight="21"
+                            FontWeight="SemiBold"
+                            TextWrapping="Wrap"
+                            MaxLines="2"
+                            TextTrimming="CharacterEllipsis"
+                            VerticalAlignment="Bottom" />
+                        <Button x:Name="ArtistsButton"
+                            Row="2"
+                            Column="2"
+                            Foreground="#FF777777"
+                            IsTabStop="False"
+                            Style="{StaticResource SimpleButtonStyle}">
+                            <Button.Content>
+                                <TextBlock
+                                    Column="2"
+                                    Row="2"
+                                    FontSize="14"
+                                    LineHeight="21"
+                                    Margin="0,0,0,5"
+                                    TextTrimming="CharacterEllipsis" />
+                            </Button.Content>
+                        </Button>
+                    </Grid.Children>
+                </Grid>
+                <CornerRadiusButton x:Name="CloseButton"
+                    IsTabStop="False"
+                    Width="30"
+                    Height="30"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    Background="#00FFFFFF"
+                    CornerRadius="0">
+                    <CornerRadiusButton.Content>
+                        <Viewbox>
+                            <Viewbox.Child>
+                                <PathIcon Style="{StaticResource CrossIcon}" Margin="-2,0,2,0" />
+                            </Viewbox.Child>
+                        </Viewbox>
+                    </CornerRadiusButton.Content>
+                </CornerRadiusButton>
+                <ScrollViewer Row="1" Padding="12" VerticalAlignment="Stretch">
+                    <ScrollViewer.Content>
+                        <RichTextBlock x:Name="RTB">
+                            <RichTextBlock.Blocks>
+                                <Paragraph>
+                                    <Paragraph.Inlines>
+                                        <Run />
+                                    </Paragraph.Inlines>
+                                </Paragraph>
+                                <Paragraph x:Name="WrongLyricsParagraph">
+                                    <Paragraph.Inlines>
+                                        <LineBreak />
+                                        <Run />
+                                        <Verbatim Value=" " />
+                                        <Run Text=" " />
+                                        <Verbatim Value=" " />
+                                        <Hyperlink>
+                                            <Hyperlink.Inlines>
+                                                <Run />
+                                            </Hyperlink.Inlines>
+                                        </Hyperlink>
+                                        <LineBreak />
+                                    </Paragraph.Inlines>
+                                </Paragraph>
+                            </RichTextBlock.Blocks>
+                        </RichTextBlock>
+                    </ScrollViewer.Content>
+                </ScrollViewer>
+            </Grid.Children>
+        </Grid>
+    </ContentDialog.Content>
+</ContentDialog>

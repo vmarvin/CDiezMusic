@@ -1,0 +1,140 @@
+﻿<MatatagPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Views.Metatags"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:containers="using:Y.Music.Controls.CustomCollectionContainers"
+    xmlns:selectors="using:Y.Music.Logic.Selectors"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:controls="using:Y.Music.Controls"
+    x:Class="Y.Music.Views.Metatags.MetatagPage"
+    NavigationCacheMode="Enabled"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <MatatagPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Xbox">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleGrid.Padding" Value="0 0 0 32" />
+                                <Setter Target="TitleGrid.Margin" Value="0 -8 0 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ItemsList.Padding" Value="14 0 16 0" />
+                                <Setter Target="TitleGrid.Padding" Value="0 32 0 32" />
+                                <Setter Target="Commands.Margin" Value="0 0 -10 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.FontSize" Value="58" />
+                                <Setter Target="TitleTextBlock.ShrinkFontSize" Value="48" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup x:Name="AdaptivePanelTriggers">
+                    <VisualStateGroup.States>
+                        <VisualState>
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" MinWindowHeight="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState>
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="400" MinWindowHeight="721" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ItemsList.(containers:AdaptiveWrapPanel.ItemsHorizontalSpacing)" Value="20" />
+                                <Setter Target="ItemsList.(containers:AdaptiveWrapPanel.ItemsMinWidth)" Value="162" />
+                                <Setter Target="ItemsList.(containers:AdaptiveWrapPanel.ItemsMaxWidth)" Value="254" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="48" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <StickyHeaderListView x:Name="ItemsList" Padding="32,0,32,32" Row="1" IsPullToRefreshEnabled="False">
+                    <StickyHeaderListView.Behaviors>
+                        <FocusOnCollectionLoadedBehavior />
+                    </StickyHeaderListView.Behaviors>
+                    <StickyHeaderListView.StickyHeader>
+                        <Grid x:Name="TitleGrid" MaxWidth="1280" Padding="0,42,0,64" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.Children>
+                                <AdaptiveTextBlock x:Name="TitleTextBlock"
+                                    Row="0"
+                                    VerticalAlignment="Bottom"
+                                    FontSize="28"
+                                    ShrinkFontSize="28"
+                                    FontWeight="Bold"
+                                    TextWrapping="NoWrap"
+                                    TextTrimming="CharacterEllipsis" />
+                                <StackPanel x:Name="Commands"
+                                    HorizontalAlignment="Right"
+                                    Column="1"
+                                    Orientation="Horizontal"
+                                    Margin="0,0,0,12"
+                                    VerticalAlignment="Bottom">
+                                    <StackPanel.Visibility>
+                                        <Binding Path="Settings.IsOfflineMode" Source="{StaticResource Locator}" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                                    </StackPanel.Visibility>
+                                    <StackPanel.Children>
+                                        <Button x:Name="Radio" Margin="8,0,0,0" Style="{StaticResource TrackActionsButtonStyle}">
+                                            <Button.Content>
+                                                <PathIcon Width="24" Height="24" Style="{StaticResource RadioIcon}" HorizontalAlignment="Center" />
+                                            </Button.Content>
+                                        </Button>
+                                    </StackPanel.Children>
+                                </StackPanel>
+                            </Grid.Children>
+                        </Grid>
+                    </StickyHeaderListView.StickyHeader>
+                    <StickyHeaderListView.Items>
+                        <CarouselBlock ItemTemplate="{StaticResource PlaylistDataTemplate}" MoreButtonCommandParameter="playlists" />
+                        <CarouselBlock ItemTemplate="{StaticResource AlbumDataTemplate}" MoreButtonCommandParameter="albums" />
+                        <CarouselBlock ItemTemplate="{StaticResource ArtistDataTemplate}" MoreButtonCommandParameter="artists" />
+                        <CarouselBlock ItemTemplate="{StaticResource ArtistDataTemplate}" MoreButtonCommandParameter="composers" />
+                    </StickyHeaderListView.Items>
+                </StickyHeaderListView>
+                <LoadingItemsControl Row="1" />
+                <SearchUserControl />
+            </Grid.Children>
+        </Grid>
+    </MatatagPageBase.Content>
+</MatatagPageBase>

@@ -1,0 +1,13 @@
+{
+  "_note": "Anonymous download-info: one item, preview:true, mp3 128 kbps. downloadInfoUrl is a signed, short-lived URL (redacted). Follow it -> XML -> md5 -> direct URL; see stream_direct_info.json.",
+  "result": [
+    {
+      "codec": "mp3",
+      "gain": false,
+      "preview": true,
+      "downloadInfoUrl": "<REDACTED len=1083>",
+      "direct": false,
+      "bitrateInKbps": 128
+    }
+  ]
+}

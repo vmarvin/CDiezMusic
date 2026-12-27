@@ -1,0 +1,463 @@
+{
+  "_note": "Public playlist detail. tracks[] entries are {id, originalIndex, timestamp, track, recent, originalShuffleIndex}; first 3 kept. For a private/own playlist the same endpoint is used with the own uid + token.",
+  "result": {
+    "owner": {
+      "uid": 103372440,
+      "login": "<redacted-pii>",
+      "name": "<redacted-pii>",
+      "sex": "male",
+      "verified": true
+    },
+    "playlistUuid": "ed.fa77498c-4011-0aa6-b953-966cd63a42d4",
+    "available": true,
+    "uid": 103372440,
+    "kind": 2533,
+    "title": "Test Drive 6",
+    "description": "Музыка из шестой части автомобильного симулятора Test Drive.",
+    "descriptionFormatted": "Музыка из шестой части автомобильного симулятора Test Drive.",
+    "revision": 38,
+    "snapshot": 93,
+    "trackCount": 9,
+    "visibility": "public",
+    "collective": false,
+    "created": "2021-04-09T12:11:49+00:00",
+    "modified": "2021-04-27T08:25:00+00:00",
+    "backgroundColor": "",
+    "textColor": "#000000",
+    "image": "",
+    "isBanner": false,
+    "isPremiere": false,
+    "durationMs": 2794100,
+    "cover": {
+      "type": "pic",
+      "dir": "/get-music-user-playlist/11423738/103372440.2533.362/",
+      "version": "1712594600362",
+      "uri": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+      "custom": true
+    },
+    "ogImage": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+    "tags": [
+      {
+        "id": "5eb58c251259080d9b4e8687",
+        "value": "video game music"
+      },
+      {
+        "id": "5c6e440ae63896007e00598c",
+        "value": "games"
+      },
+      {
+        "id": "57b454bb2d321384e9b87770",
+        "value": "cinema"
+      }
+    ],
+    "likesCount": 416,
+    "pager": {
+      "total": 9,
+      "page": 0,
+      "perPage": 9
+    },
+    "hasTrailer": true,
+    "tracksCount": 9,
+    "tracks": [
+      {
+        "id": 169283,
+        "originalIndex": 0,
+        "timestamp": "2021-04-27T08:25:00+00:00",
+        "track": {
+          "id": "169283",
+          "realId": "169283",
+          "title": "Replica",
+          "major": {
+            "id": 0,
+            "name": "-"
+          },
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableFullWithoutPermission": false,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "disclaimers": [],
+          "storageDir": "51327_109b74ca.36526310.1.609676",
+          "durationMs": 237360,
+          "fileSize": 0,
+          "r128": {
+            "i": -7.68,
+            "tp": 1.86
+          },
+          "fade": {
+            "inStart": 0.2,
+            "inStop": 1.5,
+            "outStart": 234.3,
+            "outStop": 235.4
+          },
+          "previewDurationMs": 30000,
+          "artists": [
+            {
+              "id": 48163,
+              "name": "Fear Factory",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/38044/3a74473f.a.169926-1/%%",
+                "prefix": "3a74473f.a.169926-1"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "albums": [
+            {
+              "id": 1001795,
+              "title": "The Complete Roadrunner Collection 1992-2001",
+              "metaType": "music",
+              "contentWarning": "explicit",
+              "year": 2012,
+              "releaseDate": "2012-11-19T00:00:00+04:00",
+              "coverUri": "avatars.yandex.net/get-music-content/16154377/0929cabc.a.1001795-40/%%",
+              "cover": {
+                "uri": "avatars.yandex.net/get-music-content/16154377/0929cabc.a.1001795-40/%%"
+              },
+              "ogImage": "avatars.yandex.net/get-music-content/16154377/0929cabc.a.1001795-40/%%",
+              "genre": "industrial",
+              "trackCount": 66,
+              "likesCount": 934,
+              "recent": false,
+              "veryImportant": false,
+              "artists": [
+                {
+                  "id": 48163,
+                  "name": "Fear Factory",
+                  "various": false,
+                  "composer": false,
+                  "available": true,
+                  "cover": {
+                    "type": "from-album-cover",
+                    "uri": "avatars.yandex.net/get-music-content/38044/3a74473f.a.169926-1/%%",
+                    "prefix": "3a74473f.a.169926-1"
+                  },
+                  "genres": [],
+                  "disclaimers": []
+                }
+              ],
+              "labels": [
+                {
+                  "id": 445342,
+                  "name": "The All Blacks"
+                }
+              ],
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "availableForMobile": true,
+              "availablePartially": false,
+              "bests": [
+                369888,
+                169288,
+                498426
+              ],
+              "disclaimers": [
+                "explicit",
+                "exclamationIcon:671a23afcec5646906723a52",
+                "descriptionText:67370c8e13b92b0a60256675"
+              ],
+              "hasTrailer": false,
+              "trackPosition": {
+                "volume": 2,
+                "index": 4
+              }
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/16154377/0929cabc.a.1001795-40/%%",
+          "derivedColors": {
+            "average": "#382515",
+            "waveText": "#ffddc1",
+            "miniPlayer": "#d8b497",
+            "accent": "#c7956a"
+          },
+          "ogImage": "avatars.yandex.net/get-music-content/16154377/0929cabc.a.1001795-40/%%",
+          "lyricsAvailable": true,
+          "type": "music",
+          "rememberPosition": false,
+          "trackSharingFlag": "COVER_ONLY",
+          "lyricsInfo": {
+            "hasAvailableSyncLyrics": true,
+            "hasAvailableTextLyrics": true
+          },
+          "trackSource": "OWN",
+          "specialAudioResources": [
+            "smart_preview"
+          ]
+        },
+        "recent": false,
+        "originalShuffleIndex": 0
+      },
+      {
+        "id": 14371405,
+        "originalIndex": 1,
+        "timestamp": "2021-04-15T12:35:32+00:00",
+        "track": {
+          "id": "14371405",
+          "realId": "14371405",
+          "title": "Captain Cocktail",
+          "major": {
+            "id": 0,
+            "name": "-"
+          },
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableFullWithoutPermission": false,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "disclaimers": [],
+          "storageDir": "51327_109b74ca.36526310.1.609676",
+          "durationMs": 382190,
+          "fileSize": 0,
+          "r128": {
+            "i": -11.04,
+            "tp": 1.32
+          },
+          "fade": {
+            "inStart": 0.2,
+            "inStop": 1.5,
+            "outStart": 375.1,
+            "outStop": 377.6
+          },
+          "previewDurationMs": 30000,
+          "artists": [
+            {
+              "id": 251610,
+              "name": "Cirrus",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%",
+                "prefix": "622306d4.a.1567757-1"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "albums": [
+            {
+              "id": 1567757,
+              "title": "Back on a Mission",
+              "metaType": "music",
+              "year": 1998,
+              "releaseDate": "1998-01-01T00:00:00+03:00",
+              "coverUri": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%",
+              "cover": {
+                "uri": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%"
+              },
+              "ogImage": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%",
+              "genre": "breakbeatgenre",
+              "trackCount": 10,
+              "likesCount": 349,
+              "recent": false,
+              "veryImportant": false,
+              "artists": [
+                {
+                  "id": 251610,
+                  "name": "Cirrus",
+                  "various": false,
+                  "composer": false,
+                  "available": true,
+                  "cover": {
+                    "type": "from-album-cover",
+                    "uri": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%",
+                    "prefix": "622306d4.a.1567757-1"
+                  },
+                  "genres": [],
+                  "disclaimers": []
+                }
+              ],
+              "labels": [
+                {
+                  "id": 3934,
+                  "name": "Moonshine"
+                }
+              ],
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "availableForMobile": true,
+              "availablePartially": false,
+              "bests": [
+                14371402,
+                14371409
+              ],
+              "disclaimers": [],
+              "hasTrailer": false,
+              "trackPosition": {
+                "volume": 1,
+                "index": 6
+              }
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%",
+          "derivedColors": {
+            "average": "#565966",
+            "waveText": "#e0e0e0",
+            "miniPlayer": "#b1b3bd",
+            "accent": "#9093a1"
+          },
+          "ogImage": "avatars.yandex.net/get-music-content/49876/622306d4.a.1567757-1/%%",
+          "lyricsAvailable": false,
+          "type": "music",
+          "rememberPosition": false,
+          "trackSharingFlag": "COVER_ONLY",
+          "lyricsInfo": {
+            "hasAvailableSyncLyrics": false,
+            "hasAvailableTextLyrics": false
+          },
+          "trackSource": "OWN",
+          "specialAudioResources": [
+            "smart_preview"
+          ]
+        },
+        "recent": false,
+        "originalShuffleIndex": 1
+      },
+      {
+        "id": 1907168,
+        "originalIndex": 2,
+        "timestamp": "2021-04-15T12:34:25+00:00",
+        "track": {
+          "id": "1907168",
+          "realId": "1907168",
+          "title": "11:11",
+          "major": {
+            "id": 0,
+            "name": "-"
+          },
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableFullWithoutPermission": false,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "disclaimers": [],
+          "storageDir": "51327_109b74ca.36526310.1.609676",
+          "durationMs": 370660,
+          "fileSize": 0,
+          "r128": {
+            "i": -7.24,
+            "tp": 3.7
+          },
+          "fade": {
+            "inStart": 0.0,
+            "inStop": 5.0,
+            "outStart": 365.5,
+            "outStop": 370.5
+          },
+          "previewDurationMs": 30000,
+          "artists": [
+            {
+              "id": 396677,
+              "name": "Gearwhore",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%",
+                "prefix": "5858abde.a.188887-3"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "albums": [
+            {
+              "id": 188887,
+              "title": "Drive",
+              "metaType": "music",
+              "year": 2003,
+              "releaseDate": "2003-03-03T00:00:00+03:00",
+              "coverUri": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%",
+              "cover": {
+                "uri": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%"
+              },
+              "ogImage": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%",
+              "genre": "pop",
+              "trackCount": 11,
+              "likesCount": 12,
+              "recent": false,
+              "veryImportant": false,
+              "artists": [
+                {
+                  "id": 396677,
+                  "name": "Gearwhore",
+                  "various": false,
+                  "composer": false,
+                  "available": true,
+                  "cover": {
+                    "type": "from-album-cover",
+                    "uri": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%",
+                    "prefix": "5858abde.a.188887-3"
+                  },
+                  "genres": [],
+                  "disclaimers": []
+                }
+              ],
+              "labels": [
+                {
+                  "id": 20479,
+                  "name": "Caroline"
+                }
+              ],
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "availableForMobile": true,
+              "availablePartially": false,
+              "bests": [
+                1907167,
+                1907168
+              ],
+              "disclaimers": [],
+              "hasTrailer": false,
+              "trackPosition": {
+                "volume": 1,
+                "index": 4
+              }
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%",
+          "derivedColors": {
+            "average": "#6e7f4c",
+            "waveText": "#ebffc1",
+            "miniPlayer": "#bdc9a6",
+            "accent": "#a1b27f"
+          },
+          "ogImage": "avatars.yandex.net/get-music-content/21049049/5858abde.a.188887-3/%%",
+          "lyricsAvailable": false,
+          "type": "music",
+          "rememberPosition": false,
+          "trackSharingFlag": "COVER_ONLY",
+          "lyricsInfo": {
+            "hasAvailableSyncLyrics": false,
+            "hasAvailableTextLyrics": false
+          },
+          "trackSource": "OWN",
+          "specialAudioResources": [
+            "smart_preview"
+          ]
+        },
+        "recent": false,
+        "originalShuffleIndex": 2
+      }
+    ]
+  }
+}

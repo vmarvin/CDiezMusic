@@ -1,0 +1,1848 @@
+{
+  "_note": "Anonymous /feed: generic content (headline notification says not-logged-in-pretty); events include tracks/albums/notification; lists trimmed to 2 examples.",
+  "result": {
+    "canGetMoreEvents": false,
+    "pumpkin": true,
+    "isWizardPassed": false,
+    "generatedPlaylists": [],
+    "headlines": [
+      {
+        "type": "notification",
+        "id": "notification-not-logged-in-pretty",
+        "message": "not-logged-in-pretty"
+      }
+    ],
+    "today": "2026-12-27",
+    "days": [
+      {
+        "day": "2026-12-27",
+        "events": [
+          {
+            "id": "WXzELWmR",
+            "type": "tracks",
+            "typeForFrom": "genre-top",
+            "title": "Популярное здесь и сейчас",
+            "tracksCount": 10,
+            "tracks": [
+              {
+                "id": "159811486",
+                "realId": "159811486",
+                "title": "Нас укроет ночь",
+                "trackSource": "OWN",
+                "major": {
+                  "id": 701,
+                  "name": "PULSE"
+                },
+                "available": true,
+                "availableForPremiumUsers": true,
+                "availableFullWithoutPermission": false,
+                "disclaimers": [],
+                "availableForOptions": [
+                  "bookmate"
+                ],
+                "durationMs": 168750,
+                "storageDir": "51327_109b74ca.36526310.1.609676",
+                "fileSize": 0,
+                "r128": {
+                  "i": -7.85,
+                  "tp": -0.04
+                },
+                "fade": {
+                  "inStart": 0.0,
+                  "inStop": 1.5,
+                  "outStart": 159.0,
+                  "outStop": 164.0
+                },
+                "previewDurationMs": 30000,
+                "artists": [
+                  {
+                    "id": 3892062,
+                    "name": "MACAN",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "77471f61.p.3892062/",
+                      "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                    }
+                  },
+                  {
+                    "id": 22407304,
+                    "name": "Kiliana",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "4e12ccf8.p.22407304/",
+                      "uri": "avatars.yandex.net/get-music-content/17699177/4e12ccf8.p.22407304/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/18132539/1503e553.c.165570/%%"
+                    }
+                  }
+                ],
+                "albums": [
+                  {
+                    "id": 45533401,
+                    "title": "I AM 2",
+                    "metaType": "music",
+                    "contentWarning": "explicit",
+                    "year": 2026,
+                    "releaseDate": "2026-12-18T00:00:00+03:00",
+                    "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                    "genre": "rusrap",
+                    "listeningFinished": false,
+                    "trackCount": 24,
+                    "likesCount": 202147,
+                    "recent": true,
+                    "veryImportant": true,
+                    "artists": [
+                      {
+                        "id": 3892062,
+                        "name": "MACAN",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "77471f61.p.3892062/",
+                          "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": [],
+                        "cutoutCover": {
+                          "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                        }
+                      }
+                    ],
+                    "labels": [
+                      {
+                        "id": 6684874,
+                        "name": "GS18"
+                      }
+                    ],
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "disclaimers": [
+                      "explicit",
+                      "exclamationIcon:671a23afcec5646906723a52",
+                      "descriptionText:67370c8e13b92b0a60256675"
+                    ],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "availableForMobile": true,
+                    "availablePartially": false,
+                    "bests": [
+                      159811491,
+                      159811472,
+                      159811486
+                    ],
+                    "trackPosition": {
+                      "volume": 1,
+                      "index": 16
+                    }
+                  }
+                ],
+                "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                "lyricsAvailable": false,
+                "lyricsInfo": {
+                  "hasAvailableSyncLyrics": true,
+                  "hasAvailableTextLyrics": true
+                },
+                "derivedColors": {
+                  "average": "#999999",
+                  "waveText": "#e0e0e0",
+                  "miniPlayer": "#b7b7b7",
+                  "accent": "#999999"
+                },
+                "type": "music",
+                "rememberPosition": false,
+                "trackSharingFlag": "COVER_ONLY",
+                "chart": {
+                  "position": 1,
+                  "progress": "same",
+                  "listeners": 456552,
+                  "shift": 0
+                },
+                "specialAudioResources": [
+                  "smart_preview"
+                ]
+              },
+              {
+                "id": "155379339",
+                "realId": "155379339",
+                "title": "Земляк",
+                "trackSource": "OWN",
+                "major": {
+                  "id": 123,
+                  "name": "IRICOM"
+                },
+                "available": true,
+                "availableForPremiumUsers": true,
+                "availableFullWithoutPermission": false,
+                "disclaimers": [],
+                "availableForOptions": [
+                  "bookmate"
+                ],
+                "durationMs": 162930,
+                "storageDir": "51327_109b74ca.36526310.1.609676",
+                "fileSize": 0,
+                "r128": {
+                  "i": -7.74,
+                  "tp": 0.18
+                },
+                "fade": {
+                  "inStart": 0.0,
+                  "inStop": 1.5,
+                  "outStart": 161.3,
+                  "outStop": 162.3
+                },
+                "previewDurationMs": 30000,
+                "artists": [
+                  {
+                    "id": 13975526,
+                    "name": "Koss",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "701166ff.p.13975526/",
+                      "uri": "avatars.yandex.net/get-music-content/23335426/701166ff.p.13975526/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/20900757/46805edf.c.1110106/%%"
+                    }
+                  },
+                  {
+                    "id": 17698048,
+                    "name": "ПЛУТТО",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "10b5d5cf.p.17698048/",
+                      "uri": "avatars.yandex.net/get-music-content/19999910/10b5d5cf.p.17698048/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/16496077/a0fa3e89.c.955183/%%"
+                    }
+                  }
+                ],
+                "albums": [
+                  {
+                    "id": 43790697,
+                    "title": "Земляк",
+                    "type": "single",
+                    "metaType": "music",
+                    "year": 2026,
+                    "releaseDate": "2026-09-11T00:00:00+03:00",
+                    "coverUri": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                    "genre": "ruspop",
+                    "listeningFinished": false,
+                    "trackCount": 1,
+                    "likesCount": 50908,
+                    "recent": false,
+                    "veryImportant": false,
+                    "artists": [
+                      {
+                        "id": 13975526,
+                        "name": "Koss",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "701166ff.p.13975526/",
+                          "uri": "avatars.yandex.net/get-music-content/23335426/701166ff.p.13975526/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": [],
+                        "cutoutCover": {
+                          "uri": "avatars.yandex.net/get-music-content/20900757/46805edf.c.1110106/%%"
+                        }
+                      },
+                      {
+                        "id": 17698048,
+                        "name": "ПЛУТТО",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "10b5d5cf.p.17698048/",
+                          "uri": "avatars.yandex.net/get-music-content/19999910/10b5d5cf.p.17698048/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": [],
+                        "cutoutCover": {
+                          "uri": "avatars.yandex.net/get-music-content/16496077/a0fa3e89.c.955183/%%"
+                        }
+                      }
+                    ],
+                    "labels": [
+                      {
+                        "id": 636761,
+                        "name": "Gamma Music"
+                      }
+                    ],
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "availableForMobile": true,
+                    "availablePartially": false,
+                    "bests": [],
+                    "trackPosition": {
+                      "volume": 1,
+                      "index": 1
+                    }
+                  }
+                ],
+                "coverUri": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                "ogImage": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                "lyricsAvailable": false,
+                "lyricsInfo": {
+                  "hasAvailableSyncLyrics": true,
+                  "hasAvailableTextLyrics": true
+                },
+                "derivedColors": {
+                  "average": "#949494",
+                  "waveText": "#e0e0e0",
+                  "miniPlayer": "#b7b7b7",
+                  "accent": "#999999"
+                },
+                "type": "music",
+                "rememberPosition": false,
+                "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplvtaidj4ci5lughea5/outputs/0b9ea510c263451bc522814d122224.mp4",
+                "trackSharingFlag": "COVER_ONLY",
+                "playerId": "vplvtaidj4ci5lughea5",
+                "backgroundVideoId": "vplvtaidj4ci5lughea5",
+                "chart": {
+                  "position": 3,
+                  "progress": "up",
+                  "listeners": 294535,
+                  "shift": 1
+                },
+                "specialAudioResources": [
+                  "smart_preview"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "LycbABy3",
+            "type": "albums",
+            "typeForFrom": "new-albums-of-favorite-genre",
+            "title": "Новые поступления на Яндекс.Музыке",
+            "albumsCount": 8,
+            "albums": [
+              {
+                "album": {
+                  "id": 45680102,
+                  "title": "ФОП",
+                  "metaType": "music",
+                  "year": 2026,
+                  "releaseDate": "2026-12-25T00:00:00+03:00",
+                  "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                  "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                  "genre": "electronics",
+                  "listeningFinished": false,
+                  "trackCount": 5,
+                  "likesCount": 212,
+                  "recent": true,
+                  "veryImportant": true,
+                  "artists": [
+                    {
+                      "id": 17931232,
+                      "name": "полья",
+                      "available": true,
+                      "various": false,
+                      "composer": false,
+                      "cover": {
+                        "type": "from-artist-photos",
+                        "prefix": "78ffdc15.p.17931232/",
+                        "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                      },
+                      "genres": [],
+                      "disclaimers": []
+                    }
+                  ],
+                  "labels": [
+                    {
+                      "id": 452155,
+                      "name": "DNK Music"
+                    }
+                  ],
+                  "available": true,
+                  "availableForPremiumUsers": true,
+                  "disclaimers": [],
+                  "availableForOptions": [
+                    "bookmate"
+                  ],
+                  "availableForMobile": true,
+                  "availablePartially": false,
+                  "bests": []
+                },
+                "tracks": [
+                  {
+                    "id": "160173138",
+                    "realId": "160173138",
+                    "title": "Кость— 1",
+                    "trackSource": "OWN",
+                    "major": {
+                      "id": 701,
+                      "name": "PULSE"
+                    },
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "availableFullWithoutPermission": false,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "durationMs": 346150,
+                    "storageDir": "51327_109b74ca.36526310.1.609676",
+                    "fileSize": 0,
+                    "r128": {
+                      "i": -9.76,
+                      "tp": -0.26
+                    },
+                    "fade": {
+                      "inStart": 0.0,
+                      "inStop": 1.5,
+                      "outStart": 344.4,
+                      "outStop": 345.9
+                    },
+                    "previewDurationMs": 30000,
+                    "artists": [
+                      {
+                        "id": 17931232,
+                        "name": "полья",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "78ffdc15.p.17931232/",
+                          "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": []
+                      }
+                    ],
+                    "albums": [
+                      {
+                        "id": 45680102,
+                        "title": "ФОП",
+                        "metaType": "music",
+                        "year": 2026,
+                        "releaseDate": "2026-12-25T00:00:00+03:00",
+                        "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                        "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                        "genre": "electronics",
+                        "listeningFinished": false,
+                        "trackCount": 5,
+                        "likesCount": 212,
+                        "recent": true,
+                        "veryImportant": true,
+                        "artists": [
+                          {
+                            "id": 17931232,
+                            "name": "полья",
+                            "available": true,
+                            "various": false,
+                            "composer": false,
+                            "cover": {
+                              "type": "from-artist-photos",
+                              "prefix": "78ffdc15.p.17931232/",
+                              "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                            },
+                            "genres": [],
+                            "disclaimers": []
+                          }
+                        ],
+                        "labels": [
+                          {
+                            "id": 452155,
+                            "name": "DNK Music"
+                          }
+                        ],
+                        "available": true,
+                        "availableForPremiumUsers": true,
+                        "disclaimers": [],
+                        "availableForOptions": [
+                          "bookmate"
+                        ],
+                        "availableForMobile": true,
+                        "availablePartially": false,
+                        "bests": [],
+                        "trackPosition": {
+                          "volume": 1,
+                          "index": 1
+                        }
+                      }
+                    ],
+                    "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                    "lyricsAvailable": false,
+                    "lyricsInfo": {
+                      "hasAvailableSyncLyrics": false,
+                      "hasAvailableTextLyrics": false
+                    },
+                    "derivedColors": {
+                      "average": "#6db5c4",
+                      "waveText": "#c1f3ff",
+                      "miniPlayer": "#98cbd6",
+                      "accent": "#6db5c4"
+                    },
+                    "best": false,
+                    "type": "music",
+                    "rememberPosition": false,
+                    "trackSharingFlag": "COVER_ONLY",
+                    "specialAudioResources": [
+                      "smart_preview"
+                    ]
+                  },
+                  {
+                    "id": "160173139",
+                    "realId": "160173139",
+                    "title": "Большое 2",
+                    "trackSource": "OWN",
+                    "major": {
+                      "id": 701,
+                      "name": "PULSE"
+                    },
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "availableFullWithoutPermission": false,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "durationMs": 695350,
+                    "storageDir": "51327_109b74ca.36526310.1.609676",
+                    "fileSize": 0,
+                    "r128": {
+                      "i": -14.05,
+                      "tp": -0.1
+                    },
+                    "fade": {
+                      "inStart": 0.0,
+                      "inStop": 4.5,
+                      "outStart": 690.2,
+                      "outStop": 695.2
+                    },
+                    "previewDurationMs": 30000,
+                    "artists": [
+                      {
+                        "id": 17931232,
+                        "name": "полья",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "78ffdc15.p.17931232/",
+                          "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": []
+                      }
+                    ],
+                    "albums": [
+                      {
+                        "id": 45680102,
+                        "title": "ФОП",
+                        "metaType": "music",
+                        "year": 2026,
+                        "releaseDate": "2026-12-25T00:00:00+03:00",
+                        "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                        "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                        "genre": "electronics",
+                        "listeningFinished": false,
+                        "trackCount": 5,
+                        "likesCount": 212,
+                        "recent": true,
+                        "veryImportant": true,
+                        "artists": [
+                          {
+                            "id": 17931232,
+                            "name": "полья",
+                            "available": true,
+                            "various": false,
+                            "composer": false,
+                            "cover": {
+                              "type": "from-artist-photos",
+                              "prefix": "78ffdc15.p.17931232/",
+                              "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                            },
+                            "genres": [],
+                            "disclaimers": []
+                          }
+                        ],
+                        "labels": [
+                          {
+                            "id": 452155,
+                            "name": "DNK Music"
+                          }
+                        ],
+                        "available": true,
+                        "availableForPremiumUsers": true,
+                        "disclaimers": [],
+                        "availableForOptions": [
+                          "bookmate"
+                        ],
+                        "availableForMobile": true,
+                        "availablePartially": false,
+                        "bests": [],
+                        "trackPosition": {
+                          "volume": 1,
+                          "index": 2
+                        }
+                      }
+                    ],
+                    "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                    "lyricsAvailable": false,
+                    "lyricsInfo": {
+                      "hasAvailableSyncLyrics": false,
+                      "hasAvailableTextLyrics": false
+                    },
+                    "derivedColors": {
+                      "average": "#6db5c4",
+                      "waveText": "#c1f3ff",
+                      "miniPlayer": "#98cbd6",
+                      "accent": "#6db5c4"
+                    },
+                    "best": false,
+                    "type": "music",
+                    "rememberPosition": false,
+                    "trackSharingFlag": "COVER_ONLY",
+                    "specialAudioResources": []
+                  },
+                  {
+                    "id": "160173140",
+                    "realId": "160173140",
+                    "title": "и 3",
+                    "trackSource": "OWN",
+                    "major": {
+                      "id": 701,
+                      "name": "PULSE"
+                    },
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "availableFullWithoutPermission": false,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "durationMs": 413280,
+                    "storageDir": "51327_109b74ca.36526310.1.609676",
+                    "fileSize": 0,
+                    "r128": {
+                      "i": -14.69,
+                      "tp": -0.5
+                    },
+                    "fade": {
+                      "inStart": 0.0,
+                      "inStop": 3.8,
+                      "outStart": 404.9,
+                      "outStop": 409.9
+                    },
+                    "previewDurationMs": 30000,
+                    "artists": [
+                      {
+                        "id": 17931232,
+                        "name": "полья",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "78ffdc15.p.17931232/",
+                          "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": []
+                      }
+                    ],
+                    "albums": [
+                      {
+                        "id": 45680102,
+                        "title": "ФОП",
+                        "metaType": "music",
+                        "year": 2026,
+                        "releaseDate": "2026-12-25T00:00:00+03:00",
+                        "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                        "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                        "genre": "electronics",
+                        "listeningFinished": false,
+                        "trackCount": 5,
+                        "likesCount": 212,
+                        "recent": true,
+                        "veryImportant": true,
+                        "artists": [
+                          {
+                            "id": 17931232,
+                            "name": "полья",
+                            "available": true,
+                            "various": false,
+                            "composer": false,
+                            "cover": {
+                              "type": "from-artist-photos",
+                              "prefix": "78ffdc15.p.17931232/",
+                              "uri": "avatars.yandex.net/get-music-content/20974004/78ffdc15.p.17931232/%%"
+                            },
+                            "genres": [],
+                            "disclaimers": []
+                          }
+                        ],
+                        "labels": [
+                          {
+                            "id": 452155,
+                            "name": "DNK Music"
+                          }
+                        ],
+                        "available": true,
+                        "availableForPremiumUsers": true,
+                        "disclaimers": [],
+                        "availableForOptions": [
+                          "bookmate"
+                        ],
+                        "availableForMobile": true,
+                        "availablePartially": false,
+                        "bests": [],
+                        "trackPosition": {
+                          "volume": 1,
+                          "index": 3
+                        }
+                      }
+                    ],
+                    "coverUri": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/21498071/fefbe526.a.45680102-1/%%",
+                    "lyricsAvailable": false,
+                    "lyricsInfo": {
+                      "hasAvailableSyncLyrics": false,
+                      "hasAvailableTextLyrics": false
+                    },
+                    "derivedColors": {
+                      "average": "#6db5c4",
+                      "waveText": "#c1f3ff",
+                      "miniPlayer": "#98cbd6",
+                      "accent": "#6db5c4"
+                    },
+                    "best": false,
+                    "type": "music",
+                    "rememberPosition": false,
+                    "trackSharingFlag": "COVER_ONLY",
+                    "specialAudioResources": [
+                      "smart_preview"
+                    ]
+                  }
+                ]
+              },
+              {
+                "album": {
+                  "id": 45470246,
+                  "title": "Новое и лучшее",
+                  "metaType": "music",
+                  "year": 2026,
+                  "releaseDate": "2026-12-25T00:00:00+03:00",
+                  "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                  "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                  "genre": "rusestrada",
+                  "listeningFinished": false,
+                  "trackCount": 12,
+                  "likesCount": 28,
+                  "recent": true,
+                  "veryImportant": true,
+                  "artists": [
+                    {
+                      "id": 41074,
+                      "name": "140 ударов в минуту",
+                      "available": true,
+                      "various": false,
+                      "composer": false,
+                      "cover": {
+                        "type": "from-artist-photos",
+                        "prefix": "d718319b.p.41074/",
+                        "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                      },
+                      "genres": [],
+                      "disclaimers": []
+                    }
+                  ],
+                  "labels": [
+                    {
+                      "id": 76436,
+                      "name": "Creative Media"
+                    }
+                  ],
+                  "available": true,
+                  "availableForPremiumUsers": true,
+                  "disclaimers": [],
+                  "availableForOptions": [
+                    "bookmate"
+                  ],
+                  "availableForMobile": true,
+                  "availablePartially": false,
+                  "bests": []
+                },
+                "tracks": [
+                  {
+                    "id": "159629078",
+                    "realId": "159629078",
+                    "title": "Что же, что же",
+                    "trackSource": "OWN",
+                    "major": {
+                      "id": 87,
+                      "name": "BELIEVE_DIGITAL"
+                    },
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "availableFullWithoutPermission": false,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "durationMs": 179760,
+                    "storageDir": "51327_109b74ca.36526310.1.609676",
+                    "fileSize": 0,
+                    "r128": {
+                      "i": -6.3,
+                      "tp": -0.35
+                    },
+                    "fade": {
+                      "inStart": 0.2,
+                      "inStop": 1.5,
+                      "outStart": 176.2,
+                      "outStop": 178.7
+                    },
+                    "previewDurationMs": 30000,
+                    "artists": [
+                      {
+                        "id": 41074,
+                        "name": "140 ударов в минуту",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "d718319b.p.41074/",
+                          "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": []
+                      }
+                    ],
+                    "albums": [
+                      {
+                        "id": 45470246,
+                        "title": "Новое и лучшее",
+                        "metaType": "music",
+                        "year": 2026,
+                        "releaseDate": "2026-12-25T00:00:00+03:00",
+                        "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                        "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                        "genre": "rusestrada",
+                        "listeningFinished": false,
+                        "trackCount": 12,
+                        "likesCount": 28,
+                        "recent": true,
+                        "veryImportant": true,
+                        "artists": [
+                          {
+                            "id": 41074,
+                            "name": "140 ударов в минуту",
+                            "available": true,
+                            "various": false,
+                            "composer": false,
+                            "cover": {
+                              "type": "from-artist-photos",
+                              "prefix": "d718319b.p.41074/",
+                              "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                            },
+                            "genres": [],
+                            "disclaimers": []
+                          }
+                        ],
+                        "labels": [
+                          {
+                            "id": 76436,
+                            "name": "Creative Media"
+                          }
+                        ],
+                        "available": true,
+                        "availableForPremiumUsers": true,
+                        "disclaimers": [],
+                        "availableForOptions": [
+                          "bookmate"
+                        ],
+                        "availableForMobile": true,
+                        "availablePartially": false,
+                        "bests": [],
+                        "trackPosition": {
+                          "volume": 1,
+                          "index": 1
+                        }
+                      }
+                    ],
+                    "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                    "lyricsAvailable": false,
+                    "lyricsInfo": {
+                      "hasAvailableSyncLyrics": false,
+                      "hasAvailableTextLyrics": false
+                    },
+                    "derivedColors": {
+                      "average": "#999999",
+                      "waveText": "#e0e0e0",
+                      "miniPlayer": "#b7b7b7",
+                      "accent": "#999999"
+                    },
+                    "best": false,
+                    "type": "music",
+                    "rememberPosition": false,
+                    "trackSharingFlag": "COVER_ONLY",
+                    "specialAudioResources": [
+                      "smart_preview"
+                    ]
+                  },
+                  {
+                    "id": "159629080",
+                    "realId": "159629080",
+                    "title": "Тополя",
+                    "trackSource": "OWN",
+                    "major": {
+                      "id": 87,
+                      "name": "BELIEVE_DIGITAL"
+                    },
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "availableFullWithoutPermission": false,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "durationMs": 209100,
+                    "storageDir": "51327_109b74ca.36526310.1.609676",
+                    "fileSize": 0,
+                    "r128": {
+                      "i": -6.51,
+                      "tp": -0.09
+                    },
+                    "fade": {
+                      "inStart": 0.1,
+                      "inStop": 1.5,
+                      "outStart": 204.1,
+                      "outStop": 207.0
+                    },
+                    "previewDurationMs": 30000,
+                    "artists": [
+                      {
+                        "id": 41074,
+                        "name": "140 ударов в минуту",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "d718319b.p.41074/",
+                          "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": []
+                      }
+                    ],
+                    "albums": [
+                      {
+                        "id": 45470246,
+                        "title": "Новое и лучшее",
+                        "metaType": "music",
+                        "year": 2026,
+                        "releaseDate": "2026-12-25T00:00:00+03:00",
+                        "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                        "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                        "genre": "rusestrada",
+                        "listeningFinished": false,
+                        "trackCount": 12,
+                        "likesCount": 28,
+                        "recent": true,
+                        "veryImportant": true,
+                        "artists": [
+                          {
+                            "id": 41074,
+                            "name": "140 ударов в минуту",
+                            "available": true,
+                            "various": false,
+                            "composer": false,
+                            "cover": {
+                              "type": "from-artist-photos",
+                              "prefix": "d718319b.p.41074/",
+                              "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                            },
+                            "genres": [],
+                            "disclaimers": []
+                          }
+                        ],
+                        "labels": [
+                          {
+                            "id": 76436,
+                            "name": "Creative Media"
+                          }
+                        ],
+                        "available": true,
+                        "availableForPremiumUsers": true,
+                        "disclaimers": [],
+                        "availableForOptions": [
+                          "bookmate"
+                        ],
+                        "availableForMobile": true,
+                        "availablePartially": false,
+                        "bests": [],
+                        "trackPosition": {
+                          "volume": 1,
+                          "index": 2
+                        }
+                      }
+                    ],
+                    "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                    "lyricsAvailable": false,
+                    "lyricsInfo": {
+                      "hasAvailableSyncLyrics": false,
+                      "hasAvailableTextLyrics": false
+                    },
+                    "derivedColors": {
+                      "average": "#999999",
+                      "waveText": "#e0e0e0",
+                      "miniPlayer": "#b7b7b7",
+                      "accent": "#999999"
+                    },
+                    "best": false,
+                    "type": "music",
+                    "rememberPosition": false,
+                    "trackSharingFlag": "COVER_ONLY",
+                    "specialAudioResources": [
+                      "smart_preview"
+                    ]
+                  },
+                  {
+                    "id": "159629081",
+                    "realId": "159629081",
+                    "title": "Глупая девчонка",
+                    "trackSource": "OWN",
+                    "major": {
+                      "id": 87,
+                      "name": "BELIEVE_DIGITAL"
+                    },
+                    "available": true,
+                    "availableForPremiumUsers": true,
+                    "availableFullWithoutPermission": false,
+                    "disclaimers": [],
+                    "availableForOptions": [
+                      "bookmate"
+                    ],
+                    "durationMs": 200890,
+                    "storageDir": "51327_109b74ca.36526310.1.609676",
+                    "fileSize": 0,
+                    "r128": {
+                      "i": -6.96,
+                      "tp": -0.17
+                    },
+                    "fade": {
+                      "inStart": 0.0,
+                      "inStop": 1.5,
+                      "outStart": 199.3,
+                      "outStop": 200.7
+                    },
+                    "previewDurationMs": 30000,
+                    "artists": [
+                      {
+                        "id": 41074,
+                        "name": "140 ударов в минуту",
+                        "available": true,
+                        "various": false,
+                        "composer": false,
+                        "cover": {
+                          "type": "from-artist-photos",
+                          "prefix": "d718319b.p.41074/",
+                          "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                        },
+                        "genres": [],
+                        "disclaimers": []
+                      }
+                    ],
+                    "albums": [
+                      {
+                        "id": 45470246,
+                        "title": "Новое и лучшее",
+                        "metaType": "music",
+                        "year": 2026,
+                        "releaseDate": "2026-12-25T00:00:00+03:00",
+                        "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                        "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                        "genre": "rusestrada",
+                        "listeningFinished": false,
+                        "trackCount": 12,
+                        "likesCount": 28,
+                        "recent": true,
+                        "veryImportant": true,
+                        "artists": [
+                          {
+                            "id": 41074,
+                            "name": "140 ударов в минуту",
+                            "available": true,
+                            "various": false,
+                            "composer": false,
+                            "cover": {
+                              "type": "from-artist-photos",
+                              "prefix": "d718319b.p.41074/",
+                              "uri": "avatars.yandex.net/get-music-content/17655650/d718319b.p.41074/%%"
+                            },
+                            "genres": [],
+                            "disclaimers": []
+                          }
+                        ],
+                        "labels": [
+                          {
+                            "id": 76436,
+                            "name": "Creative Media"
+                          }
+                        ],
+                        "available": true,
+                        "availableForPremiumUsers": true,
+                        "disclaimers": [],
+                        "availableForOptions": [
+                          "bookmate"
+                        ],
+                        "availableForMobile": true,
+                        "availablePartially": false,
+                        "bests": [],
+                        "trackPosition": {
+                          "volume": 1,
+                          "index": 3
+                        }
+                      }
+                    ],
+                    "coverUri": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                    "ogImage": "avatars.yandex.net/get-music-content/20840698/f5f6d182.a.45470246-1/%%",
+                    "lyricsAvailable": false,
+                    "lyricsInfo": {
+                      "hasAvailableSyncLyrics": false,
+                      "hasAvailableTextLyrics": false
+                    },
+                    "derivedColors": {
+                      "average": "#999999",
+                      "waveText": "#e0e0e0",
+                      "miniPlayer": "#b7b7b7",
+                      "accent": "#999999"
+                    },
+                    "best": false,
+                    "type": "music",
+                    "rememberPosition": false,
+                    "trackSharingFlag": "COVER_ONLY",
+                    "specialAudioResources": [
+                      "smart_preview"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "notification-install-app",
+            "type": "notification",
+            "message": "install-app"
+          },
+          {
+            "id": "notification-not-logged-in",
+            "type": "notification",
+            "message": "not-logged-in"
+          }
+        ],
+        "tracksToPlayCount": 27,
+        "tracksToPlay": [
+          {
+            "id": "159811486",
+            "realId": "159811486",
+            "title": "Нас укроет ночь",
+            "trackSource": "OWN",
+            "major": {
+              "id": 701,
+              "name": "PULSE"
+            },
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableFullWithoutPermission": false,
+            "disclaimers": [],
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "durationMs": 168750,
+            "storageDir": "51327_109b74ca.36526310.1.609676",
+            "fileSize": 0,
+            "r128": {
+              "i": -7.85,
+              "tp": -0.04
+            },
+            "fade": {
+              "inStart": 0.0,
+              "inStop": 1.5,
+              "outStart": 159.0,
+              "outStop": 164.0
+            },
+            "previewDurationMs": 30000,
+            "artists": [
+              {
+                "id": 3892062,
+                "name": "MACAN",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "77471f61.p.3892062/",
+                  "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                }
+              },
+              {
+                "id": 22407304,
+                "name": "Kiliana",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "4e12ccf8.p.22407304/",
+                  "uri": "avatars.yandex.net/get-music-content/17699177/4e12ccf8.p.22407304/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/18132539/1503e553.c.165570/%%"
+                }
+              }
+            ],
+            "albums": [
+              {
+                "id": 45533401,
+                "title": "I AM 2",
+                "metaType": "music",
+                "contentWarning": "explicit",
+                "year": 2026,
+                "releaseDate": "2026-12-18T00:00:00+03:00",
+                "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                "genre": "rusrap",
+                "listeningFinished": false,
+                "trackCount": 24,
+                "likesCount": 202147,
+                "recent": true,
+                "veryImportant": true,
+                "artists": [
+                  {
+                    "id": 3892062,
+                    "name": "MACAN",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "77471f61.p.3892062/",
+                      "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                    }
+                  }
+                ],
+                "labels": [
+                  {
+                    "id": 6684874,
+                    "name": "GS18"
+                  }
+                ],
+                "available": true,
+                "availableForPremiumUsers": true,
+                "disclaimers": [
+                  "explicit",
+                  "exclamationIcon:671a23afcec5646906723a52",
+                  "descriptionText:67370c8e13b92b0a60256675"
+                ],
+                "availableForOptions": [
+                  "bookmate"
+                ],
+                "availableForMobile": true,
+                "availablePartially": false,
+                "bests": [
+                  159811491,
+                  159811472,
+                  159811486
+                ],
+                "trackPosition": {
+                  "volume": 1,
+                  "index": 16
+                }
+              }
+            ],
+            "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+            "lyricsAvailable": false,
+            "lyricsInfo": {
+              "hasAvailableSyncLyrics": true,
+              "hasAvailableTextLyrics": true
+            },
+            "derivedColors": {
+              "average": "#999999",
+              "waveText": "#e0e0e0",
+              "miniPlayer": "#b7b7b7",
+              "accent": "#999999"
+            },
+            "type": "music",
+            "rememberPosition": false,
+            "trackSharingFlag": "COVER_ONLY",
+            "chart": {
+              "position": 1,
+              "progress": "same",
+              "listeners": 456552,
+              "shift": 0
+            },
+            "specialAudioResources": [
+              "smart_preview"
+            ]
+          },
+          {
+            "id": "155379339",
+            "realId": "155379339",
+            "title": "Земляк",
+            "trackSource": "OWN",
+            "major": {
+              "id": 123,
+              "name": "IRICOM"
+            },
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableFullWithoutPermission": false,
+            "disclaimers": [],
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "durationMs": 162930,
+            "storageDir": "51327_109b74ca.36526310.1.609676",
+            "fileSize": 0,
+            "r128": {
+              "i": -7.74,
+              "tp": 0.18
+            },
+            "fade": {
+              "inStart": 0.0,
+              "inStop": 1.5,
+              "outStart": 161.3,
+              "outStop": 162.3
+            },
+            "previewDurationMs": 30000,
+            "artists": [
+              {
+                "id": 13975526,
+                "name": "Koss",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "701166ff.p.13975526/",
+                  "uri": "avatars.yandex.net/get-music-content/23335426/701166ff.p.13975526/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/20900757/46805edf.c.1110106/%%"
+                }
+              },
+              {
+                "id": 17698048,
+                "name": "ПЛУТТО",
+                "available": true,
+                "various": false,
+                "composer": false,
+                "cover": {
+                  "type": "from-artist-photos",
+                  "prefix": "10b5d5cf.p.17698048/",
+                  "uri": "avatars.yandex.net/get-music-content/19999910/10b5d5cf.p.17698048/%%"
+                },
+                "genres": [],
+                "disclaimers": [],
+                "cutoutCover": {
+                  "uri": "avatars.yandex.net/get-music-content/16496077/a0fa3e89.c.955183/%%"
+                }
+              }
+            ],
+            "albums": [
+              {
+                "id": 43790697,
+                "title": "Земляк",
+                "type": "single",
+                "metaType": "music",
+                "year": 2026,
+                "releaseDate": "2026-09-11T00:00:00+03:00",
+                "coverUri": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                "ogImage": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                "genre": "ruspop",
+                "listeningFinished": false,
+                "trackCount": 1,
+                "likesCount": 50908,
+                "recent": false,
+                "veryImportant": false,
+                "artists": [
+                  {
+                    "id": 13975526,
+                    "name": "Koss",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "701166ff.p.13975526/",
+                      "uri": "avatars.yandex.net/get-music-content/23335426/701166ff.p.13975526/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/20900757/46805edf.c.1110106/%%"
+                    }
+                  },
+                  {
+                    "id": 17698048,
+                    "name": "ПЛУТТО",
+                    "available": true,
+                    "various": false,
+                    "composer": false,
+                    "cover": {
+                      "type": "from-artist-photos",
+                      "prefix": "10b5d5cf.p.17698048/",
+                      "uri": "avatars.yandex.net/get-music-content/19999910/10b5d5cf.p.17698048/%%"
+                    },
+                    "genres": [],
+                    "disclaimers": [],
+                    "cutoutCover": {
+                      "uri": "avatars.yandex.net/get-music-content/16496077/a0fa3e89.c.955183/%%"
+                    }
+                  }
+                ],
+                "labels": [
+                  {
+                    "id": 636761,
+                    "name": "Gamma Music"
+                  }
+                ],
+                "available": true,
+                "availableForPremiumUsers": true,
+                "disclaimers": [],
+                "availableForOptions": [
+                  "bookmate"
+                ],
+                "availableForMobile": true,
+                "availablePartially": false,
+                "bests": [],
+                "trackPosition": {
+                  "volume": 1,
+                  "index": 1
+                }
+              }
+            ],
+            "coverUri": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+            "lyricsAvailable": false,
+            "lyricsInfo": {
+              "hasAvailableSyncLyrics": true,
+              "hasAvailableTextLyrics": true
+            },
+            "derivedColors": {
+              "average": "#949494",
+              "waveText": "#e0e0e0",
+              "miniPlayer": "#b7b7b7",
+              "accent": "#999999"
+            },
+            "type": "music",
+            "rememberPosition": false,
+            "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplvtaidj4ci5lughea5/outputs/0b9ea510c263451bc522814d122224.mp4",
+            "trackSharingFlag": "COVER_ONLY",
+            "playerId": "vplvtaidj4ci5lughea5",
+            "backgroundVideoId": "vplvtaidj4ci5lughea5",
+            "chart": {
+              "position": 3,
+              "progress": "up",
+              "listeners": 294535,
+              "shift": 1
+            },
+            "specialAudioResources": [
+              "smart_preview"
+            ]
+          }
+        ],
+        "tracksToPlayWithAdsCount": 27,
+        "tracksToPlayWithAds": [
+          {
+            "type": "track",
+            "track": {
+              "id": "159811486",
+              "realId": "159811486",
+              "title": "Нас укроет ночь",
+              "trackSource": "OWN",
+              "major": {
+                "id": 701,
+                "name": "PULSE"
+              },
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableFullWithoutPermission": false,
+              "disclaimers": [],
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "durationMs": 168750,
+              "storageDir": "51327_109b74ca.36526310.1.609676",
+              "fileSize": 0,
+              "r128": {
+                "i": -7.85,
+                "tp": -0.04
+              },
+              "fade": {
+                "inStart": 0.0,
+                "inStop": 1.5,
+                "outStart": 159.0,
+                "outStop": 164.0
+              },
+              "previewDurationMs": 30000,
+              "artists": [
+                {
+                  "id": 3892062,
+                  "name": "MACAN",
+                  "available": true,
+                  "various": false,
+                  "composer": false,
+                  "cover": {
+                    "type": "from-artist-photos",
+                    "prefix": "77471f61.p.3892062/",
+                    "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                  },
+                  "genres": [],
+                  "disclaimers": [],
+                  "cutoutCover": {
+                    "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                  }
+                },
+                {
+                  "id": 22407304,
+                  "name": "Kiliana",
+                  "available": true,
+                  "various": false,
+                  "composer": false,
+                  "cover": {
+                    "type": "from-artist-photos",
+                    "prefix": "4e12ccf8.p.22407304/",
+                    "uri": "avatars.yandex.net/get-music-content/17699177/4e12ccf8.p.22407304/%%"
+                  },
+                  "genres": [],
+                  "disclaimers": [],
+                  "cutoutCover": {
+                    "uri": "avatars.yandex.net/get-music-content/18132539/1503e553.c.165570/%%"
+                  }
+                }
+              ],
+              "albums": [
+                {
+                  "id": 45533401,
+                  "title": "I AM 2",
+                  "metaType": "music",
+                  "contentWarning": "explicit",
+                  "year": 2026,
+                  "releaseDate": "2026-12-18T00:00:00+03:00",
+                  "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                  "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+                  "genre": "rusrap",
+                  "listeningFinished": false,
+                  "trackCount": 24,
+                  "likesCount": 202147,
+                  "recent": true,
+                  "veryImportant": true,
+                  "artists": [
+                    {
+                      "id": 3892062,
+                      "name": "MACAN",
+                      "available": true,
+                      "various": false,
+                      "composer": false,
+                      "cover": {
+                        "type": "from-artist-photos",
+                        "prefix": "77471f61.p.3892062/",
+                        "uri": "avatars.yandex.net/get-music-content/14304155/77471f61.p.3892062/%%"
+                      },
+                      "genres": [],
+                      "disclaimers": [],
+                      "cutoutCover": {
+                        "uri": "avatars.yandex.net/get-music-content/19752797/ad5aa1bd.c.999562/%%"
+                      }
+                    }
+                  ],
+                  "labels": [
+                    {
+                      "id": 6684874,
+                      "name": "GS18"
+                    }
+                  ],
+                  "available": true,
+                  "availableForPremiumUsers": true,
+                  "disclaimers": [
+                    "explicit",
+                    "exclamationIcon:671a23afcec5646906723a52",
+                    "descriptionText:67370c8e13b92b0a60256675"
+                  ],
+                  "availableForOptions": [
+                    "bookmate"
+                  ],
+                  "availableForMobile": true,
+                  "availablePartially": false,
+                  "bests": [
+                    159811491,
+                    159811472,
+                    159811486
+                  ],
+                  "trackPosition": {
+                    "volume": 1,
+                    "index": 16
+                  }
+                }
+              ],
+              "coverUri": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+              "ogImage": "avatars.yandex.net/get-music-content/20622967/df81d626.a.45533401-1/%%",
+              "lyricsAvailable": false,
+              "lyricsInfo": {
+                "hasAvailableSyncLyrics": true,
+                "hasAvailableTextLyrics": true
+              },
+              "derivedColors": {
+                "average": "#999999",
+                "waveText": "#e0e0e0",
+                "miniPlayer": "#b7b7b7",
+                "accent": "#999999"
+              },
+              "type": "music",
+              "rememberPosition": false,
+              "trackSharingFlag": "COVER_ONLY",
+              "chart": {
+                "position": 1,
+                "progress": "same",
+                "listeners": 456552,
+                "shift": 0
+              },
+              "specialAudioResources": [
+                "smart_preview"
+              ]
+            }
+          },
+          {
+            "type": "track",
+            "track": {
+              "id": "155379339",
+              "realId": "155379339",
+              "title": "Земляк",
+              "trackSource": "OWN",
+              "major": {
+                "id": 123,
+                "name": "IRICOM"
+              },
+              "available": true,
+              "availableForPremiumUsers": true,
+              "availableFullWithoutPermission": false,
+              "disclaimers": [],
+              "availableForOptions": [
+                "bookmate"
+              ],
+              "durationMs": 162930,
+              "storageDir": "51327_109b74ca.36526310.1.609676",
+              "fileSize": 0,
+              "r128": {
+                "i": -7.74,
+                "tp": 0.18
+              },
+              "fade": {
+                "inStart": 0.0,
+                "inStop": 1.5,
+                "outStart": 161.3,
+                "outStop": 162.3
+              },
+              "previewDurationMs": 30000,
+              "artists": [
+                {
+                  "id": 13975526,
+                  "name": "Koss",
+                  "available": true,
+                  "various": false,
+                  "composer": false,
+                  "cover": {
+                    "type": "from-artist-photos",
+                    "prefix": "701166ff.p.13975526/",
+                    "uri": "avatars.yandex.net/get-music-content/23335426/701166ff.p.13975526/%%"
+                  },
+                  "genres": [],
+                  "disclaimers": [],
+                  "cutoutCover": {
+                    "uri": "avatars.yandex.net/get-music-content/20900757/46805edf.c.1110106/%%"
+                  }
+                },
+                {
+                  "id": 17698048,
+                  "name": "ПЛУТТО",
+                  "available": true,
+                  "various": false,
+                  "composer": false,
+                  "cover": {
+                    "type": "from-artist-photos",
+                    "prefix": "10b5d5cf.p.17698048/",
+                    "uri": "avatars.yandex.net/get-music-content/19999910/10b5d5cf.p.17698048/%%"
+                  },
+                  "genres": [],
+                  "disclaimers": [],
+                  "cutoutCover": {
+                    "uri": "avatars.yandex.net/get-music-content/16496077/a0fa3e89.c.955183/%%"
+                  }
+                }
+              ],
+              "albums": [
+                {
+                  "id": 43790697,
+                  "title": "Земляк",
+                  "type": "single",
+                  "metaType": "music",
+                  "year": 2026,
+                  "releaseDate": "2026-09-11T00:00:00+03:00",
+                  "coverUri": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                  "ogImage": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+                  "genre": "ruspop",
+                  "listeningFinished": false,
+                  "trackCount": 1,
+                  "likesCount": 50908,
+                  "recent": false,
+                  "veryImportant": false,
+                  "artists": [
+                    {
+                      "id": 13975526,
+                      "name": "Koss",
+                      "available": true,
+                      "various": false,
+                      "composer": false,
+                      "cover": {
+                        "type": "from-artist-photos",
+                        "prefix": "701166ff.p.13975526/",
+                        "uri": "avatars.yandex.net/get-music-content/23335426/701166ff.p.13975526/%%"
+                      },
+                      "genres": [],
+                      "disclaimers": [],
+                      "cutoutCover": {
+                        "uri": "avatars.yandex.net/get-music-content/20900757/46805edf.c.1110106/%%"
+                      }
+                    },
+                    {
+                      "id": 17698048,
+                      "name": "ПЛУТТО",
+                      "available": true,
+                      "various": false,
+                      "composer": false,
+                      "cover": {
+                        "type": "from-artist-photos",
+                        "prefix": "10b5d5cf.p.17698048/",
+                        "uri": "avatars.yandex.net/get-music-content/19999910/10b5d5cf.p.17698048/%%"
+                      },
+                      "genres": [],
+                      "disclaimers": [],
+                      "cutoutCover": {
+                        "uri": "avatars.yandex.net/get-music-content/16496077/a0fa3e89.c.955183/%%"
+                      }
+                    }
+                  ],
+                  "labels": [
+                    {
+                      "id": 636761,
+                      "name": "Gamma Music"
+                    }
+                  ],
+                  "available": true,
+                  "availableForPremiumUsers": true,
+                  "disclaimers": [],
+                  "availableForOptions": [
+                    "bookmate"
+                  ],
+                  "availableForMobile": true,
+                  "availablePartially": false,
+                  "bests": [],
+                  "trackPosition": {
+                    "volume": 1,
+                    "index": 1
+                  }
+                }
+              ],
+              "coverUri": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+              "ogImage": "avatars.yandex.net/get-music-content/21498071/cdd48c52.a.43790697-1/%%",
+              "lyricsAvailable": false,
+              "lyricsInfo": {
+                "hasAvailableSyncLyrics": true,
+                "hasAvailableTextLyrics": true
+              },
+              "derivedColors": {
+                "average": "#949494",
+                "waveText": "#e0e0e0",
+                "miniPlayer": "#b7b7b7",
+                "accent": "#999999"
+              },
+              "type": "music",
+              "rememberPosition": false,
+              "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplvtaidj4ci5lughea5/outputs/0b9ea510c263451bc522814d122224.mp4",
+              "trackSharingFlag": "COVER_ONLY",
+              "playerId": "vplvtaidj4ci5lughea5",
+              "backgroundVideoId": "vplvtaidj4ci5lughea5",
+              "chart": {
+                "position": 3,
+                "progress": "up",
+                "listeners": 294535,
+                "shift": 1
+              },
+              "specialAudioResources": [
+                "smart_preview"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

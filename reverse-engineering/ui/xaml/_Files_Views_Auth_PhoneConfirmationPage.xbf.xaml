@@ -1,0 +1,210 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.Auth.PhoneConfirmationPage"
+    HideApplicationFrame="True">
+    <MusicPageBase.DataContext>
+        <Binding Path="PhoneRegistration" Source="{StaticResource Locator}" />
+    </MusicPageBase.DataContext>
+    <MusicPageBase.Content>
+        <Grid x:Name="LayoutRoot" Background="#00FFFFFF">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="VerificationCodeTextBox.MaxWidth" Value="295" />
+                                <Setter Target="PhoneConfirmationSendButton.MaxWidth" Value="295" />
+                                <Setter Target="ErrorMessageGrid.MaxWidth" Value="295" />
+                                <Setter Target="ErrorMessageGrid.Margin" Value="14,31,14,0" />
+                                <Setter Target="ErrorMessageTitleTextBlock.TextAlignment" Value="Center" />
+                                <Setter Target="ErrorMessageTitleTextBlock.HorizontalAlignment" Value="Center" />
+                                <Setter Target="ErrorMessageTextBlock.TextAlignment" Value="Center" />
+                                <Setter Target="ErrorMessageTextBlock.HorizontalAlignment" Value="Center" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ContentGrid.Margin" Value="0,49,0,0" />
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource DesktopPageTitleStyle}" />
+                                <Setter Target="TitleTextBlock.HorizontalAlignment" Value="Center" />
+                                <Setter Target="TitleTextBlock.Margin" Value="0,-3,0,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid x:Name="ContentGrid">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="48" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <TextBlock x:Name="TitleTextBlock" Row="0" Style="{StaticResource PageTitleStyle}" Margin="13,0,0,0">
+                            <TextBlock.Text>
+                                <Binding Path="PhoneConfirmationPageTitle" Converter="{StaticResource UpperCaseConverter}" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                        <Grid Row="1">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <TextBox x:Name="VerificationCodeTextBox"
+                                    Row="0"
+                                    TextAlignment="Center"
+                                    InputScope="Number"
+                                    Style="{StaticResource PhoneConfirmationTextBoxStyle}"
+                                    Margin="14,24,14,0">
+                                    <TextBox.Text>
+                                        <Binding Path="VerificationCode" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged" />
+                                    </TextBox.Text>
+                                    <TextBox.Foreground>
+                                        <Binding Path="VerificationCodeForeground" />
+                                    </TextBox.Foreground>
+                                    <TextBox.IsEnabled>
+                                        <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                                    </TextBox.IsEnabled>
+                                </TextBox>
+                                <TextBlock
+                                    Row="0"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="Normal"
+                                    FontSize="16"
+                                    Foreground="#FFFF0000"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top"
+                                    Margin="0,4,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PhoneConfirmationInvalidCodeError" />
+                                    </TextBlock.Text>
+                                    <TextBlock.Visibility>
+                                        <Binding Path="IsInvalidVerificationCodeErrorVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                                    </TextBlock.Visibility>
+                                </TextBlock>
+                                <TextBlock
+                                    Row="1"
+                                    TextWrapping="Wrap"
+                                    TextAlignment="Center"
+                                    FontFamily="Segoe UI"
+                                    FontWeight="SemiLight"
+                                    FontSize="13"
+                                    Foreground="#FF8E8E8E"
+                                    LineHeight="20"
+                                    LineStackingStrategy="BlockLineHeight"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Top"
+                                    Margin="0,12,0,0">
+                                    <TextBlock.Text>
+                                        <Binding Path="PhoneConfirmationHelpMessage" />
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <Button Row="2" Style="{StaticResource SimpleButtonStyle}" HorizontalAlignment="Center" Margin="0,1,0,0">
+                                    <Button.Command>
+                                        <Binding Path="ResendVerificationCodeCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsResendButtonEnabled" />
+                                    </Button.IsEnabled>
+                                    <Button.Content>
+                                        <Grid Background="#00FFFFFF">
+                                            <Grid.Children>
+                                                <TextBlock
+                                                    TextAlignment="Center"
+                                                    FontFamily="Segoe UI"
+                                                    FontWeight="SemiLight"
+                                                    FontSize="13"
+                                                    Foreground="{StaticResource YandexBlueBrush}">
+                                                    <TextBlock.Text>
+                                                        <Binding Path="PhoneConfirmationResendButtonText" />
+                                                    </TextBlock.Text>
+                                                </TextBlock>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Button.Content>
+                                </Button>
+                                <Button x:Name="PhoneConfirmationSendButton" Row="3" Style="{StaticResource PhoneRegistrationButtonStyle}" Margin="14,17,14,0">
+                                    <Button.Content>
+                                        <Binding Path="PhoneConfirmationSendButtonText" />
+                                    </Button.Content>
+                                    <Button.Command>
+                                        <Binding Path="SubmitVerificationCodeCommand" />
+                                    </Button.Command>
+                                    <Button.IsEnabled>
+                                        <Binding Path="IsSendButtonEnabled" />
+                                    </Button.IsEnabled>
+                                </Button>
+                                <Grid x:Name="ErrorMessageGrid" Row="4" Margin="14,31,8,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="ErrorMessageVisibility" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="ErrorMessageTitleTextBlock"
+                                            Row="0"
+                                            TextWrapping="Wrap"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="SemiBold"
+                                            FontSize="13"
+                                            Foreground="#FFFF0000">
+                                            <TextBlock.Text>
+                                                <Binding Path="PhoneConfirmationErrorMessageTitle" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                        <TextBlock x:Name="ErrorMessageTextBlock"
+                                            Row="1"
+                                            TextWrapping="Wrap"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="13"
+                                            Foreground="#FFFF0000"
+                                            Margin="0,4,0,0">
+                                            <TextBlock.Text>
+                                                <Binding Path="ErrorMessage" />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

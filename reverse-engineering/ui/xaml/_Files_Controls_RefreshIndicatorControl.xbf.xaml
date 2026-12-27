@@ -1,0 +1,47 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Controls.RefreshIndicatorControl">
+    <UserControl.Resources>
+        <Storyboard x:Name="SpinnerStoryboard" x:Key="SpinnerStoryboard">
+            <Storyboard.Children>
+                <DoubleAnimation
+                    TargetName="SpinnerTransform"
+                    TargetProperty="Angle"
+                    From="0"
+                    To="360"
+                    Duration="00:00:00.5"
+                    FillBehavior="HoldEnd"
+                    RepeatBehavior="Forever" />
+            </Storyboard.Children>
+        </Storyboard>
+    </UserControl.Resources>
+    <UserControl.Content>
+        <Grid Height="100" Background="#00FFFFFF">
+            <Grid.Children>
+                <Border RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,24">
+                    <Border.RenderTransform>
+                        <RotateTransform x:Name="SpinnerTransform" Angle="0" />
+                    </Border.RenderTransform>
+                    <Border.Child>
+                        <Grid>
+                            <Grid.Children>
+                                <Ellipse x:Name="Ellipse" Stroke="#00FFFFFF" Fill="#FFFFFFFF" />
+                                <FontIcon
+                                    Glyph=""
+                                    FontFamily="Segoe MDL2 Assets"
+                                    FontSize="20"
+                                    Foreground="{StaticResource YandexAccentBrush}"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    Margin="6" />
+                            </Grid.Children>
+                        </Grid>
+                    </Border.Child>
+                </Border>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

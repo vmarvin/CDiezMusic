@@ -1,0 +1,83 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:viewModels="using:Y.Music.Controls.Dialogs.PlayerTutorial.ViewModels"
+    xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
+    xmlns:core="using:Microsoft.Xaml.Interactions.Core"
+    x:Class="Y.Music.Controls.Dialogs.PlayerTutorial.Controls.PlayerTutorialDialogControl">
+    <UserControl.Transitions>
+        <TransitionCollection>
+            <EntranceThemeTransition FromVerticalOffset="50" />
+        </TransitionCollection>
+    </UserControl.Transitions>
+    <UserControl.Content>
+        <Grid Background="#00FFFFFF">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ArrowImage.Margin" Value="0,21,181,0" />
+                                <Setter Target="TutorialTextBlock.Margin" Value="0,51,110,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Behaviors>
+                <EventTriggerBehavior EventName="Tapped">
+                    <EventTriggerBehavior.Actions>
+                        <InvokeCommandAction>
+                            <InvokeCommandAction.Command>
+                                <Binding Path="CancelCommand" />
+                            </InvokeCommandAction.Command>
+                        </InvokeCommandAction>
+                    </EventTriggerBehavior.Actions>
+                </EventTriggerBehavior>
+            </Grid.Behaviors>
+            <Grid.Children>
+                <Grid Background="#FF000000" Opacity="0.6" />
+                <Grid x:Name="ContentGrid">
+                    <Grid.Margin>
+                        <Binding Path="ContentGridMargin" />
+                    </Grid.Margin>
+                    <Grid.Children>
+                        <Image x:Name="ArrowImage"
+                            Source="/Assets/Tutorial/PlayerTutorialArrow.png"
+                            Width="79"
+                            Height="25"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Top"
+                            Margin="0,21,64,0" />
+                        <TextBlock x:Name="TutorialTextBlock"
+                            TextWrapping="Wrap"
+                            TextAlignment="Center"
+                            FontFamily="Segoe UI"
+                            FontWeight="Normal"
+                            FontSize="26"
+                            FontStyle="Italic"
+                            Foreground="#FFFFFFFF"
+                            Width="300"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Top"
+                            Margin="0,51,10,0">
+                            <TextBlock.Text>
+                                <Binding Path="PlayerTutorialText" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

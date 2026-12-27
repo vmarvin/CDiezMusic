@@ -1,0 +1,46 @@
+{
+  "_note": "Trimmed suggestions (best + first 4).",
+  "result": {
+    "best": {
+      "type": "artist",
+      "text": "lorien testard",
+      "result": {
+        "id": "24218334",
+        "name": "Lorien Testard",
+        "various": false,
+        "composer": false,
+        "cover": {
+          "type": "from-album-cover",
+          "prefix": "0b09d1cf.a.39571974-3",
+          "uri": "avatars.yandex.net/get-music-content/20712233/0b09d1cf.a.39571974-3/%%"
+        },
+        "ogImage": "avatars.yandex.net/get-music-content/20712233/0b09d1cf.a.39571974-3/%%",
+        "genres": [
+          "soundtrack"
+        ],
+        "counts": {
+          "tracks": 1,
+          "directAlbums": 1,
+          "alsoAlbums": 0,
+          "alsoTracks": 0
+        },
+        "available": true,
+        "ratings": {
+          "week": 13304,
+          "month": 13359,
+          "day": 12613
+        },
+        "disclaimers": [],
+        "links": [],
+        "ticketsAvailable": false
+      }
+    },
+    "total": 16,
+    "suggestions": [
+      "lorien testard",
+      "empathy test",
+      "testament",
+      "те100стерон - это не женщина"
+    ]
+  }
+}

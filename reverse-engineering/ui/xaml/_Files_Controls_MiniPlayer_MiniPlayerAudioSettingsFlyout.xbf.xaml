@@ -1,0 +1,117 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:miniplayer="using:Y.Music.Controls.MiniPlayer"
+    x:Class="Y.Music.Controls.MiniAudioSettingsFlyout"
+    XYFocusKeyboardNavigation="Enabled">
+    <UserControl.DataContext>
+        <Binding Path="CommonPlayer" Source="{StaticResource Locator}" />
+    </UserControl.DataContext>
+    <UserControl.Content>
+        <StackPanel
+            Orientation="Horizontal"
+            Background="{ThemeResource PopupsBackgroundBrush}"
+            HorizontalAlignment="Center"
+            Height="50"
+            Margin="0,0,5,5">
+            <StackPanel.Children>
+                <MiniPlayerToggleButton x:Name="EqualizerToggle"
+                    Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                    Width="50"
+                    Height="50"
+                    Margin="0,0,2,0"
+                    Padding="12">
+                    <MiniPlayerToggleButton.Visibility>
+                        <Binding Path="Equalizer.IsEqualizerAllowed" />
+                    </MiniPlayerToggleButton.Visibility>
+                    <MiniPlayerToggleButton.IsChecked>
+                        <Binding Path="Equalizer.IsOn" />
+                    </MiniPlayerToggleButton.IsChecked>
+                    <MiniPlayerToggleButton.AttachedFlyout>
+                        <Flyout>
+                            <Flyout.FlyoutPresenterStyle>
+                                <Style TargetType="FlyoutPresenter">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                    <Setter Property="VerticalContentAlignment" Value="Stretch" />
+                                    <Setter Property="VerticalAlignment" Value="Center" />
+                                    <Setter Property="IsTabStop" Value="False" />
+                                    <Setter Property="BorderThickness" Value="0" />
+                                    <Setter Property="Padding" Value="30,28,24,38" />
+                                    <Setter Property="Margin" Value="-8,-76" />
+                                    <Setter Property="Background">
+                                        <Setter.Value>
+                                            <Binding ElementName="EqualizerFlyout" Path="Background" />
+                                        </Setter.Value>
+                                    </Setter>
+                                    <Setter Property="HorizontalScrollMode" Value="Disabled" />
+                                    <Setter Property="HorizontalScrollBarVisibility" Value="Disabled" />
+                                    <Setter Property="VerticalScrollMode" Value="Disabled" />
+                                    <Setter Property="VerticalScrollBarVisibility" Value="Disabled" />
+                                    <Setter Property="ZoomMode" Value="Disabled" />
+                                </Style>
+                            </Flyout.FlyoutPresenterStyle>
+                            <Flyout.Content>
+                                <EqualizerFlyout x:Name="EqualizerFlyout" Background="{ThemeResource PopupsBackgroundBrush}">
+                                    <EqualizerFlyout.Vm>
+                                        <Binding Path="Equalizer" />
+                                    </EqualizerFlyout.Vm>
+                                </EqualizerFlyout>
+                            </Flyout.Content>
+                        </Flyout>
+                    </MiniPlayerToggleButton.AttachedFlyout>
+                    <MiniPlayerToggleButton.Content>
+                        <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <Viewbox.Child>
+                                <PathIcon
+                                    Width="24"
+                                    Height="24"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    Style="{StaticResource EqualizerIcon}" />
+                            </Viewbox.Child>
+                        </Viewbox>
+                    </MiniPlayerToggleButton.Content>
+                </MiniPlayerToggleButton>
+                <MiniPlayerToggleButton x:Name="HQButton"
+                    Column="7"
+                    Style="{StaticResource MiniPlayerToggleButtonStyle}"
+                    Width="50"
+                    Height="50"
+                    VerticalAlignment="Center"
+                    Margin="0,0,2,0">
+                    <MiniPlayerToggleButton.IsChecked>
+                        <Binding Path="Settings.HighSoundQuality" Mode="OneWay" Source="{StaticResource Locator}" />
+                    </MiniPlayerToggleButton.IsChecked>
+                    <MiniPlayerToggleButton.Command>
+                        <Binding Path="SwitchHqCommand" />
+                    </MiniPlayerToggleButton.Command>
+                    <MiniPlayerToggleButton.IsEnabled>
+                        <Binding Path="IsMediaControlsEnabled" />
+                    </MiniPlayerToggleButton.IsEnabled>
+                    <MiniPlayerToggleButton.Visibility>
+                        <Binding Path="IsHqButtonVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                    </MiniPlayerToggleButton.Visibility>
+                    <MiniPlayerToggleButton.Content>
+                        <PathIcon
+                            Width="36"
+                            Height="24"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource HqIcon}" />
+                    </MiniPlayerToggleButton.Content>
+                </MiniPlayerToggleButton>
+                <MiniPlayerVolumeControl x:Name="VolumeControl" Margin="0,0,-2,0">
+                    <MiniPlayerVolumeControl.Value>
+                        <Binding Path="Volume" Mode="TwoWay" Converter="{StaticResource VolumeConverter}" />
+                    </MiniPlayerVolumeControl.Value>
+                    <MiniPlayerVolumeControl.IsMuted>
+                        <Binding Path="IsMuted" />
+                    </MiniPlayerVolumeControl.IsMuted>
+                </MiniPlayerVolumeControl>
+            </StackPanel.Children>
+        </StackPanel>
+    </UserControl.Content>
+</UserControl>

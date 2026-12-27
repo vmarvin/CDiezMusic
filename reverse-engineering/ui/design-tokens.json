@@ -1,0 +1,613 @@
+{
+  "meta": {
+    "app": "Yandex.Music (UWP)",
+    "package": "A025C540.Yandex.Music_4.54.8517.0_x64__vfvw9svesycw6",
+    "version": "4.54.8517.0",
+    "framework": "UWP, Microsoft.UI.Xaml 2.5 (WinUI 2), .NET Native",
+    "uiLanguage": "English (resources.pri EN-US candidates); OS caption buttons Russian",
+    "observedAt": "2026-12-27T12:43-13:05+05:00",
+    "observedState": "Logged in; system proxy 127.0.0.1:10808; every page renders the global Connection problems error; only restored/cached player track 'Bone' by SCB and local queue data are available.",
+    "captureMethod": "CUA UIA trees (window accessibility) + XBF decompilation (XbfTools xbf2xaml) + resources.pri strings + installed Assets. Screenshots unavailable: every getScreenshot() attempt failed with WINDOW_CHANGED.",
+    "sourceFiles": [
+      "ui-spec.md",
+      "labels-en.json",
+      "icons.json",
+      "ref/uia-*.txt",
+      "xaml/_Files_Styles_Colors.Dark.xbf.xaml",
+      "xaml/_Files_Styles_Colors.Light.xbf.xaml",
+      "xaml/_Files_Styles_MusicApplicationFrameTemplate.xbf.xaml",
+      "xaml/_Files_Views_SettingsPage.xbf.xaml"
+    ],
+    "dpi": {
+      "appliedDpi": 120,
+      "scale": 1.25,
+      "note": "HKCU\\Control Panel\\Desktop\\WindowMetrics AppliedDPI=120; UIA bounds are physical px = DIP x 1.25. Effective window size 1204x950 px = 963.2x760 DIP."
+    }
+  },
+  "window": {
+    "outerWindowPx": [365, 0, 1206, 952],
+    "appContentPx": [366, 1, 1204, 950],
+    "effectiveDip": [963.2, 760],
+    "titlebarDpi": 32,
+    "titlebarPx": 40,
+    "titlebar": {
+      "custom": true,
+      "background": "transparent over ApplicationPageBackground; PART_TitlebarBackground #01000000",
+      "logo": {"source": "ms-appx:///Assets/VectorIcons/logo.svg", "dip": 20, "px": 25, "x": 20, "y": 7},
+      "titleText": {"text": "Yandex Music", "fontSize": 12, "marginLeft": 12, "pxBounds": [75, 10, 1129, 20]},
+      "captionButtons": {"system": true, "rightAreaPx": [971, 0, 233, 40], "eachPx": [57, 40], "labelsObserved": ["Свернуть", "Развернуть", "Закрыть"]},
+      "backButton": {"automationId": "PART_BackButton", "px": [0, 0, 60, 40], "glyph": "Segoe MDL2 Back (viewbox 11x11)", "visibleOn": "sub-pages/detail/queue (replaces hamburger in the titlebar row)"}
+    }
+  },
+  "shell": {
+    "rows": [
+      {"name": "TitleBarRow", "height": "Auto (32 DIP observed)"},
+      {"name": "search/command row", "height": 48},
+      {"name": "content", "height": "*"},
+      {"name": "player", "height": "Auto (58 DIP + 12 DIP seek overlay)"}
+    ],
+    "titlebarPx": 40,
+    "searchRowDpi": 48,
+    "playerBodyDpi": 58,
+    "playerSeekOverlayDpi": 12,
+    "contentPx": [60, 99, 1144, 778],
+    "contentDip": [48, 79.2, 915.2, 622.4],
+    "xaml": "Styles/MusicApplicationFrameTemplate.xaml"
+  },
+  "colors": {
+    "dark": {
+      "ApplicationPageBackgroundThemeColor": "#FF181818",
+      "SideBarBackgroundColor": "#FF141414",
+      "MiniPlayerBackgroundColor": "#FF222222",
+      "PopupsBackgroundColor": "#FF2B2B2B",
+      "PopupsAcrylicTintColor": "#FF1C1C1C",
+      "AlertBackgroundColor": "#FF313131",
+      "MainForegroundColor": "#FFFFFFFF",
+      "MainForegroundSemitransparentColor": "#7FFFFFFF",
+      "DefaultForegroundColor": "#CDFFFFFF",
+      "SubtitlesForegroundColor": "#99FFFFFF",
+      "SemitransparenttForegroundColor": "#4CFFFFFF",
+      "TrackHeaderForegroundColor": "#FF999999",
+      "TracksGrayColor": "#FF888888",
+      "SideBarForegroundColor": "#CDFFFFFF",
+      "SideBarSubtitleColor": "#FF777777",
+      "SideBarItemHoverColor": "#FF333333",
+      "SideBarItemPressedColor": "#FF777777",
+      "MiniPlayerForegroundColor": "#FFFFFFFF",
+      "MiniPlayerOverflowTrackLabelColor": "#FF777777",
+      "MiniPlayerPlayButtonEllipseColor": "#FF777777",
+      "MiniPlayerSliderBackgroundColor": "#14FFFFFF",
+      "MiniPlayerSliderStreamingForegroundColor": "#14FFFFFF",
+      "MiniPlayerToggleButtonCheckedBackgroundColor": "#12FFFFFF",
+      "MiniPlayerTimePopupForegroundColor": "#CDFFFFFF",
+      "MiniPlayerTimePopupBackgroundColor": "#4B222222",
+      "MiniPlayerRevalBackgroundHoverFallbackColor": "#12FFFFFF",
+      "TrackButtonsForegroundColor": "#CDFFFFFF",
+      "TrackButtonsHoverBackgroundColor": "#0AFFFFFF",
+      "TrackButtonsPressedBackgroundColor": "#0FFFFFFF",
+      "TrackNowplayingBackgroundColor": "#CC313131",
+      "TracksHoverColor": "#FF2B2B2B",
+      "MainSeparatorColor": "#4CFFFFFF",
+      "MainPageCarouselBackgroundColor": "#FF000000",
+      "MainPageCarouselShadowColor": "#FF999999",
+      "TitlebarForegroundColor": "#FFFFFFFF",
+      "TitlebarSeparatorColor": "#FF000000",
+      "TitleBarButtonForegroundColor": "#CDFFFFFF",
+      "CloseButtonBackgroundColor": "#0CFFFFFF",
+      "NotifyDotColor": "#FFFFDB4D",
+      "RoundButtonBorderColor": "#33E5E5E5",
+      "RoundButtonBorderHoverColor": "#82E5E5E5",
+      "RadioSettingsBackgroundColor": "#FF313131",
+      "RadioSettingsHoverBackgroundColor": "#FF4A4A4A",
+      "RadioSettingsForegroundColor": "#D9FFFFFF",
+      "RadioSettingsSelectedForegroundColor": "#FF222222",
+      "CoverPlaceholderGradient": ["#FF323232", "#FF272727"]
+    },
+    "light": {
+      "ApplicationPageBackgroundThemeColor": "#FFFFFFFF",
+      "SideBarBackgroundColor": "#FFF6F8F9",
+      "MiniPlayerBackgroundColor": "#FFF2F2F2",
+      "PopupsBackgroundColor": "#FFF2F2F2",
+      "PopupsAcrylicTintColor": "#FFFFFFFF",
+      "AlertBackgroundColor": "#FFFFFFFF",
+      "MainForegroundColor": "#FF222222",
+      "MainForegroundSemitransparentColor": "#7F222222",
+      "DefaultForegroundColor": "#FF222222",
+      "SubtitlesForegroundColor": "#FF777777",
+      "SemitransparenttForegroundColor": "#4C222222",
+      "TrackHeaderForegroundColor": "#FFA9A9A9",
+      "TracksGrayColor": "#FF888888",
+      "SideBarForegroundColor": "#FF222222",
+      "SideBarSubtitleColor": "#FF777777",
+      "SideBarItemHoverColor": "#14777777",
+      "SideBarItemPressedColor": "#24777777",
+      "MiniPlayerForegroundColor": "#FF222222",
+      "MiniPlayerOverflowTrackLabelColor": "#99777777",
+      "MiniPlayerPlayButtonEllipseColor": "#FFBDBDBD",
+      "MiniPlayerSliderBackgroundColor": "#14000000",
+      "MiniPlayerSliderStreamingForegroundColor": "#14222222",
+      "MiniPlayerToggleButtonCheckedBackgroundColor": "#224B4B4B",
+      "MiniPlayerTimePopupForegroundColor": "#FF222222",
+      "MiniPlayerTimePopupBackgroundColor": "#4BFFFFFF",
+      "TrackButtonsForegroundColor": "#FF222222",
+      "TrackButtonsHoverBackgroundColor": "#FFEEEEEE",
+      "TrackButtonsPressedBackgroundColor": "#FFE3E3E3",
+      "TrackNowplayingBackgroundColor": "#99EEEEEE",
+      "TracksHoverColor": "#82EEEEEE",
+      "MainSeparatorColor": "#FFE5E5E5",
+      "MainPageCarouselBackgroundColor": "#FFFFFFFF",
+      "MainPageCarouselShadowColor": "#FF000000",
+      "TitlebarForegroundColor": "#FF222222",
+      "TitlebarSeparatorColor": "#FFE5E5E5",
+      "TitleBarButtonForegroundColor": "#FF222222",
+      "CloseButtonBackgroundColor": "#0C000000",
+      "NotifyDotColor": "#FF0077CC",
+      "RoundButtonBorderColor": "#F6E5E5E5",
+      "RoundButtonBorderHoverColor": "#82E5E5E5",
+      "RadioSettingsBackgroundColor": "#FFE6E7E8",
+      "RadioSettingsHoverBackgroundColor": "#FFDCDCDC",
+      "RadioSettingsForegroundColor": "#FF222222",
+      "RadioSettingsSelectedForegroundColor": "#FF222222",
+      "CoverPlaceholderGradient": ["#FF323232", "#FF272727"]
+    },
+    "brand": {
+      "YandexAccentColor": "#FFFFCC00",
+      "YandexAccentBrush": "#FFFFCC00",
+      "YandexAccentButtonColor": "#FFFFDB4D",
+      "YandexAccentButtonHoverColor": "#FFFFD633",
+      "YandexAccentButtonPressedColor": "#FFFFCC00",
+      "YandexAccentColor50": "#80FFCC00",
+      "YandexBlue": "#FF177BC9",
+      "YandexPlusBrush": "#FF2E46E6",
+      "SubscriptionAlertUnderlineColor": "#FF7BCF51",
+      "iconYellowSampled": "#FCCA00",
+      "iconRedSampled": "#FC3F1D",
+      "tileAndSplashBackground": "#FF404040",
+      "note": "Two brush keys and their color pair were redacted by tooling in the Color dictionary output; values retained. See Colors.*.xaml for the full pairs."
+    },
+    "selectedNav": {
+      "note": "The app overrides the NavigationView item presenter but uses WinUI default brushes for Selected/PointerOverSelected/PressedSelected; exact colors live in WinUI 2.5 resources (not in app theme dictionaries). No left selection bar is drawn (SelectionIndicator Opacity=0)."
+    }
+  },
+  "typography": {
+    "fontFamilies": {"ui": "Segoe UI", "systemIcons": "Segoe MDL2 Assets"},
+    "styles": {
+      "pageTitleNarrow": {"fontSize": 28, "fontWeight": "Bold", "wrapping": "NoWrap", "trimming": "CharacterEllipsis"},
+      "pageTitleDesktop": {"fontSize": 58, "fontWeight": "Bold", "minWindowWidth": 640, "note": "used on Main, Settings, My files, collection pages, Account and detail heroes"},
+      "detailHeroTitle": {"fontSize": 58, "shrinkFontSize": 48, "fontWeight": "Bold"},
+      "detailMobileTitle": {"fontSize": 48, "shrinkFontSize": 28, "fontWeight": "Bold"},
+      "feedHeader": {"fontSize": 20, "fontWeight": "Bold", "lineHeight": 22, "margin": "0,24"},
+      "groupHeader": {"fontSize": 20, "fontWeight": "Bold", "lineHeight": 24, "margin": "0,32,0,24"},
+      "cardTitle": {"fontSize": 14, "fontWeight": "SemiBold", "lineHeight": 20, "maxLines": 2},
+      "cardMeta": {"fontSize": 14, "fontWeight": "Normal", "lineHeight": 16, "foregroundDark": "#FF888888", "foregroundLight": "#FF888888", "maxLines": 2},
+      "cardMetaSmall": {"fontSize": 12, "fontWeight": "Normal", "lineHeight": 16},
+      "trackRowTitle": {"fontSize": 14, "fontWeight": "Normal", "lineHeight": 14},
+      "trackRowTitleMobile": {"fontSize": 16, "fontWeight": "Normal", "lineHeight": 16},
+      "trackRowMeta": {"fontSize": 14, "fontWeight": "Normal", "lineHeight": 14},
+      "trackTableHeader": {"fontSize": 12, "characterSpacing": 100, "foregroundDark": "#FF999999", "foregroundLight": "#FFA9A9A9"},
+      "playerTitle": {"fontSize": 14, "fontWeight": "SemiBold", "lineHeight": 20},
+      "playerArtist": {"fontSize": 12, "fontWeight": "SemiBold", "lineHeight": 16},
+      "errorTitle": {"fontSize": 24, "fontWeight": "Normal", "textAlignment": "Center"},
+      "errorSubtitle": {"fontSize": 13, "fontWeight": "Normal", "foreground": "#FFA9A9A9", "textAlignment": "Center"},
+      "errorAction": {"fontSize": 16, "fontWeight": "Normal", "foreground": "#FF177BC9"},
+      "emptyTitle": {"fontSize": 28, "fontWeight": "SemiLight", "textAlignment": "Center"},
+      "emptySubtitle": {"fontSize": 13, "fontWeight": "Normal", "foreground": "#FFA9A9A9", "textAlignment": "Center"},
+      "offlineEmptyTitle": {"fontSize": 24, "fontWeight": "Normal", "textAlignment": "Center"},
+      "settingsHeading": {"fontSize": 19, "lineHeight": 24},
+      "settingsDescription": {"fontSize": 14, "lineHeight": 20, "foreground": "#FFA9A9A9"},
+      "settingsStorageNumber": {"fontSize": 44, "fontWeight": "Light", "lineHeight": 40},
+      "settingsStorageUnit": {"fontSize": 16},
+      "settingsButton": {"fontSize": 14, "fontWeight": "Normal"},
+      "aboutButton": {"fontSize": 16, "fontWeight": "Normal", "foreground": "#FF177BC9"},
+      "versionText": {"fontSize": 16, "characterSpacing": 30},
+      "versionDate": {"fontSize": 14, "lineHeight": 20, "foreground": "#FF777777", "characterSpacing": 30},
+      "accountUserName": {"fontSize": 18, "fontWeight": "Normal"},
+      "accountLogin": {"fontSize": 13, "fontWeight": "SemiLight", "foreground": "#FFA9A9A9"},
+      "accountInfoFirst": {"fontSize": 20, "fontWeight": "Normal"},
+      "accountInfoSecondary": {"fontSize": 13, "fontWeight": "SemiLight", "foreground": "#FFA9A9A9"},
+      "searchBox": {"fontSize": 14, "height": 48, "padding": "10,13,6,0"},
+      "searchHistoryHeader": {"fontSize": 12, "fontWeight": "SemiLight", "foreground": "#FF8E8E8E", "margin": "14,24,0,0"},
+      "searchResultHeader": {"fontSize": 20, "fontWeight": "Bold"},
+      "searchShowAll": {"fontSize": 17, "fontWeight": "SemiBold"},
+      "dialogTitle": {"fontSize": 20},
+      "dialogBody": {"fontSize": 13, "lineHeight": 19}
+    }
+  },
+  "breakpoints": {
+    "navigationView": {"compactModeThresholdWidth": 640, "expandedModeThresholdWidth": 1024, "paneDisplayMode": "Auto"},
+    "window": {"phone": 0, "narrowTablet": 480, "tablet": 640, "desktop": 1024},
+    "settings": {"tablet": 640, "desktopLayout": 960},
+    "myFiles": {"tablet": 640, "wide": 1024},
+    "fonotecaTracks": {"wide": 640, "desktopLayout": 1024},
+    "carousel": {"narrow": 0, "narrowThreeColumns": 500, "threeColumns": 640, "fourColumns": 800, "full": 1280},
+    "miniPlayer": {"narrow": 0, "tablet470": 470, "tablet600": 600, "tablet740": 740, "desktopLayout": 950},
+    "trackRows": {"narrow": 0, "tablet500": 500, "tablet": 640, "wide": 1024},
+    "search": {"wide": 640},
+    "observedWindowDip": 963.2
+  },
+  "navigation": {
+    "component": "NavigationView (Auto, IsSettingsVisible=False, IsPaneToggleButtonVisible=False, custom PART_MenuToggle in row 1)",
+    "automationIds": {
+      "container": "PART_AppNavigationView",
+      "paneRoot": "PaneRoot",
+      "menuScroll": "MenuItemsScrollViewer",
+      "menuHost": "MenuItemsHost",
+      "main": "MainMenuItem",
+      "stations": "RadioMenuItem",
+      "podcastsAndBooks": "NonMusicCatalogMenuItem",
+      "tracks": "TracksMenuItem",
+      "albums": "AlbumsMenuItem",
+      "artists": "ArtistMenuText",
+      "playlists": "PlaylistsMenuItem",
+      "myFiles": "FilesMenuItem",
+      "footerScroll": "FooterItemsScrollViewer",
+      "footerHost": "FooterMenuItemsHost",
+      "settings": "SettingsMenuItem",
+      "settingsLabel": "SettingsMenuItemLabel",
+      "account": "AccountMenuItem",
+      "menuToggle": "PART_MenuToggle"
+    },
+    "itemsTopToBottom": [
+      {"label": "Main", "tag": "main", "iconStyle": "MainIcon", "section": "main"},
+      {"label": "Stations", "tag": "radio", "iconStyle": "RadioIcon", "section": "main"},
+      {"label": "Podcasts and books", "tag": "nonmusicCatalog", "iconStyle": "PodcastsBooksIcon", "section": "main"},
+      {"label": "Tracks", "tag": "tracks", "iconStyle": "TracksIcon", "section": "myMusic"},
+      {"label": "Albums", "tag": "albums", "iconStyle": "AlbumsIcon", "section": "myMusic"},
+      {"label": "Artists", "tag": "artists", "iconStyle": "ArtistsIcon", "section": "myMusic"},
+      {"label": "Playlists", "tag": "playlists", "iconStyle": "PlaylistsIcon", "section": "myMusic"},
+      {"label": "My files", "tag": "files", "iconStyle": "FilesIcon", "section": "myMusic"},
+      {"label": "Settings", "tag": "settings", "iconStyle": "SettingsIcon", "section": "footer"},
+      {"label": "Account", "tag": "account", "iconStyle": "avatar ellipse 24", "section": "footer"}
+    ],
+    "myMusicHeader": {"xamlName": "MyMusicHeader", "textSource": "Menu.MyMusicMenuText = 'my music'", "marginTop": 40, "note": "Hidden in compact pane; produces a 60 DIP gap (75 px) between 'Podcasts and books' and 'Tracks' in the observed compact rail."},
+    "itemStyle": {"labelFontSize": 15, "labelMarginLeft": 12, "iconDip": 24, "minHeightDip": 48, "compactPaneLengthDip": 48, "openPaneLengthDip": 252},
+    "observedCompactGeometryPx": {
+      "pane": [0, 0, 60, 877],
+      "menuToggle": [0, 40, 60, 60],
+      "menuItemsScroll": [0, 115, 60, 555],
+      "main": [0, 115, 60, 60],
+      "stations": [0, 175, 60, 60],
+      "podcasts": [0, 235, 60, 60],
+      "tracks": [0, 370, 60, 60],
+      "albums": [0, 430, 60, 60],
+      "artists": [0, 490, 60, 60],
+      "playlists": [0, 550, 60, 60],
+      "myFiles": [0, 610, 60, 60],
+      "footerScroll": [0, 727, 60, 140],
+      "settings": [0, 727, 60, 60],
+      "account": [0, 787, 60, 60]
+    },
+    "accountRow": {
+      "avatar": {"dip": 24, "xamlName": "AccountIcon", "shape": "Ellipse, image brush profile picture"},
+      "nameBinding": "UserAuth.FriendlyName (observed full name; redacted here)",
+      "subtitleBinding": "UserAuth.AccountInfo.Subscriptions via SubscriptionsConverter (observed 'Not subscribed')",
+      "visibility": "UserNamePanel only in expanded/tablet pane; compact pane shows avatar only, but text remains in UIA tree without bounds"
+    },
+    "tooltip": "Each item binds its ToolTip to the same first-char-uppercased label; a PopupHost tooltip window appears on hover/selection in compact mode (observed 'Main', bounds 75x38 px)."
+  },
+  "search": {
+    "embeddedControl": "SearchUserControl (x:Name SearchControl on Main, Settings, Account, Radio, NonMusic*, MyFiles, Fonoteca*, etc.)",
+    "automationIds": {"textBox": "SearchTextBox", "clearButton": "DeleteButton"},
+    "observedBoundsPx": {"textBox": [100, 39, 1064, 60], "placeholderText": [152, 55, 52, 24], "clearButton": [1107, 39, 57, 58]},
+    "style": {"heightDip": 48, "fontSize": 14, "background": "#00FFFFFF", "border": "0,0,0,1", "borderBrush": "SemitransparenttForegroundColor (dark #4CFFFFFF / light #4C222222)", "padding": "10,13,6,0", "maxWidthDip": 1280, "rootOpacity": 0.8},
+    "desktopRoot": {"margin": "0,-32,0,0", "padding": "0,32,0,0", "note": "background extends up under titlebar while content keeps y=32 DIP"},
+    "wideLayout": ">=640 DIP: SearchTextBox visible; narrow <640: box collapsed and a 48x48 MobileSearch button (SearchIcon) shown at right",
+    "states": {
+      "empty": "placeholder 'Search' (SearchWatermark), no clear button",
+      "nonEmpty": "typed value; DeleteButton (X glyph) appears at right of the TextBox; observed after UIA SetValue('Bone')",
+      "wirelessError": "Search_NoConnectionLine1 'Connection problems' + Search_NoConnectionLine2 'Check your internet connection.' + retry",
+      "history": "Search_HistoryHeader 'Earlier searches' (12 SemiLight #8E8E8E), history rows font 18 (template HistoryItemTextBlock)",
+      "examples": "Search_ExamplesHeader 'Search examples'",
+      "results": "Pivot with tabs 'my music' / 'catalog' (SearchType_local/web), sections Artists, Albums, Tracks, Podcasts, Podcast episodes, Playlists with 'Show all' (SeeMoreButtonText) links; section headers 20 Bold; empty 'Nothing found' + 'Search for something else:' / 'Try re-phrasing your search request or search the catalog.'"
+    },
+    "liveNote": "SearchPage could not be reached live: UIA Value.SetValue updated the box and showed DeleteButton but did not trigger the app's TextChanged navigation, and simulated keyboard input is unsupported for UWP (AttachThreadInput unavailable). SearchPage layout comes from decompiled SearchPage.xaml + SearchResultsUserControl.xaml + resource strings."
+  },
+  "player": {
+    "component": "MiniPlayerControl (Y.Music.Controls.MiniPlayer), XAML Controls/MiniPlayer/MiniPlayerControl.xaml",
+    "observedByUia": {
+      "disabledPrevious": true,
+      "controlsOrder": ["PreviousButton", "PlayButton", "NextButton", "Repeat", "Shuffle", "Cover", "TitleButton", "ArtistButton", "LikeButton", "BlockButton", "MoreButton", "TracksListButton", "AudioSettingsToggle", "CompactOverlayButton", "FullScreenButton"]
+    },
+    "automationIds": {
+      "previous": "PreviousButton", "play": "PlayButton", "next": "NextButton", "repeat": "Repeat", "shuffle": "Shuffle",
+      "cover": "Cover", "title": "TitleButton", "artist": "ArtistButton", "like": "LikeButton", "block": "BlockButton",
+      "more": "MoreButton", "tracksList": "TracksListButton", "audioSettings": "AudioSettingsToggle",
+      "compactOverlay": "CompactOverlayButton", "fullScreen": "FullScreenButton",
+      "progress": "Slider", "elapsedTime": "Time", "durationTime": "Time"
+    },
+    "observedBoundsPx": {
+      "seekTrack": [0, 862, 1204, 15],
+      "previous": [20, 882, 63, 63],
+      "play": [86, 882, 63, 63],
+      "next": [151, 882, 63, 63],
+      "repeat": [216, 882, 63, 63],
+      "shuffle": [283, 882, 63, 63],
+      "cover": [366, 882, 65, 63],
+      "titleButton": [446, 885, 40, 27],
+      "artistButton": [446, 915, 40, 22],
+      "like": [506, 882, 63, 63],
+      "block": [573, 882, 63, 63],
+      "more": [639, 882, 63, 63],
+      "tracksList": [920, 882, 63, 63],
+      "audioSettings": [986, 882, 63, 63],
+      "compactOverlay": [1052, 882, 63, 63],
+      "fullScreen": [1118, 882, 63, 63],
+      "elapsedTimeTooltip": [8, 836, 33, 24],
+      "durationTooltip": [1163, 836, 33, 24]
+    },
+    "geometryDip": {
+      "totalHeight": 70,
+      "bodyHeight": 58,
+      "seekHeight": 12,
+      "seekOverlapsContent": true,
+      "buttonSize": 50,
+      "cover": 50,
+      "coverRadius": 4,
+      "trackInfoLeftMargin": 16,
+      "titleFontSize": 14,
+      "artistFontSize": 12,
+      "playerPadding": "16,4",
+      "rightClusterGapAfterMore": "flex (col 2 '*'); observed 218 px between MoreButton right edge and TracksListButton left edge"
+    },
+    "visibleAtObservedWidth": {
+      "left": ["Previous (disabled)", "Play", "Next", "Repeat", "Shuffle"],
+      "track": ["Cover", "Bone", "SCB"],
+      "actions": ["Like (filled; track in music library)", "Dislike", "More"],
+      "right": ["Queue", "Audio settings/volume", "Compact overlay", "Full screen"],
+      "hidden": ["Playback speed toggle (only when offering variable speed)", "Radio station settings (stations only)"]
+    },
+    "seekBar": {"height": 12, "trackThicknessDpi": 4, "visibleLine": "2-3 px translucent #14FFFFFF / #14000000", "timeLabels": "0:00 and 4:16 exist in UIA/tree at top ends but are Opacity=0 tooltip borders (shown on hover/drag only)", "sliderValue": 0},
+    "responsive": {
+      "below950": "CompactOverlayButton, FullScreenButton, BlockButton hide; equivalents move to More overflow; MoreButton hidden, MobileMoreButton shown",
+      "below740": "MoreButton replaced by MobileMoreButton",
+      "below600": "AudioSettingsToggle hidden",
+      "below470": "RepeatShuffle cluster, queue button, track grid hidden; centered title + mobile more"
+    },
+    "moreMenuObservedForBone": {
+      "popupBoundsPx": [534, 487, 273, 390],
+      "menuMinWidthDip": 160,
+      "itemHeightDip": 44,
+      "itemTextLeftPadPx": 50,
+      "items": [
+        {"text": "Download", "automationId": "DownloadButton", "icon": "DownloadIcon"},
+        {"text": "Station by track", "automationId": "TrackRadio", "icon": "RadioIcon"},
+        {"text": "Add to playlist", "icon": "PlusIcon"},
+        {"text": "Go to album", "icon": "AlbumsIcon"},
+        {"text": "Go to artist", "icon": "ArtistsIcon"},
+        {"text": "Share", "automationId": "ShareMenuItem", "type": "submenu", "submenu": [{"text": "Copy link", "icon": "SymbolIcon Link"}, {"text": "More...", "icon": "Share"}]},
+        {"text": "Remove from music library", "icon": "DeleteIcon"}
+      ],
+      "notShownForThisTrack": ["Like (already liked)", "Dislike (because in library?)", "Show lyrics", "Go to artists submenu", "Remove from playlist"]
+    },
+    "fullMenuFromXaml": ["Like / Unlike (per state)", "Download", "Remove from device", "Station by track", "Add to playlist", "Go to album", "Go to podcast", "Go to artist", "Go to artists (submenu)", "Show lyrics", "Share (submenu: Copy link, More...)", "Dislike", "Remove from music library", "Remove from playlist"],
+    "queueTray": {
+      "trigger": "TracksListButton Toggle (button value becomes true)",
+      "observed": "content replaced by PlayerTracksPage; pointer/back button PART_BackButton appears at [366,1,60,40]; list PlayerTracksListView [426,100,1144,778]; rows 75 px tall (60 DIP); first row top y=369 px",
+      "pageTitle": "Playback queue (via String_Queue; header not exposed in captured UIA tree)",
+      "observedTrackCount": 16,
+      "rowTemplate": {"coverPx": 60, "titlePx": [550, 395, 59, 24], "artistPx": [1132, 388, 211, 37], "durationPx": [1486, 394, 35, 25]},
+      "pageControls": ["Repeat", "Shuffle (36x36 buttons in header)", "queue list"],
+      "close": "Toggle TracksListButton again; returns to underlying page (selection observed reset to Main)"
+    },
+    "audioSettingsFlyout": {"content": ["EqualizerToggle (50x50, opens EqualizerFlyout with 10 bands, presets: Default, Custom settings, Amplify bass, Amplify treble, Full bass and treble, Full bass and treble names from resource keys, Laptop speakers, Large Hall, Concert, Club music, Classical music, Dance, Party, Pop, Reggae, Rock, Ska, Soft, Soft Rock, Techno)", "HQButton (36x24 HQ badge)", "MiniPlayerVolumeControl (volume slider, mute)"]},
+    "fullPlayer": "PlayerPage / OverlayPlayerPage / PlayerTracksPage exist; Cover or FullScreenButton opens the big player. Not opened live (screenshot unavailable, state risk)."
+  },
+  "pages": {
+    "common": {
+      "searchRow": 48,
+      "horizontalPaddingDpi": {"mainLanding": 40, "collections": 32, "settings": "14,0,16,0 / 32 wide", "account": "14,0,16,18 / 32 wide", "myFiles": 32},
+      "maxContentWidthDip": 1280,
+      "titleAreaPadding": "0,42,0,44 (Main, NonMusicCatalog) / 0,42,0,64 (subpages, settings, collections, account) / 0,42,0,0 (My files, FonotecaTracks, PlayerTracks)",
+      "scroll": "StickyHeaderListView with title/header sticky; scrollbar auto at right; pull-to-refresh with yellow LinearRefreshIndicator; LoadingItemsControl overlay with yellow spinner",
+      "navSelection": "SelectedMenuItem property per page (main, radio, nonmusicCatalog, tracks, albums, artists, playlists, files, settings, account)"
+    },
+    "main": {
+      "class": "Views/MainPage.xaml",
+      "title": "Page title bound (Header_Main = 'home' via CaseConverter title; observed tree never rendered it due to error). H1 style = ModernPageTitleStyle / ModernDesktopPageTitleStyle.",
+      "layout": ["SearchUserControl row 0 height 48", "StickyHeaderListView MainListView row 1, Padding 40,0,40,40, MaxWidth 1280, sticky header with TitleGrid padding 0,42,0,44 and a Refresh (SymbolIcon Refresh) button in TrackActionsButtonStyle at bottom-right", "LoadingItemsControl overlay", "error/empty overlay: centered StackPanel margin top 16: Title 24 Normal, Subtitle 13 #A9A9A9, optional action(s) 16 YandexBlue"],
+      "blocks": ["PersonalPlaylistsMainScreenBlock (avatar 28 + 'FeedHeaderStyle' title; GeneratedPlaylist cards)", "SimpleEntityMainScreenBlock (CarouselBlock of albums/artists/tracks/playlists; SeeMore 'Show all')", "PromotionsMainBlock", "ChartMainScreenBlock (chart top tracks; see more)", "PodcastsMainScreenBlock (carousel; more -> nonmusicCatalog)"],
+      "carousel": {"title": "FeedHeaderStyle 20 Bold; margin 0,24,0,20", "description": "14/18 #888", "itemSpacing": 20, "columns": "4 at ≥800 DIP (observed width), 3 at 640-799, 2-3 below 640, full at ≥1280", "arrows": "40x40 circular #000000/#FFFFFF with drop shadow, 10px chevron", "more": "SeeMoreButtonText 'Show all' right aligned 17 SemiBold; narrow variant full-width 16 SemiBold with chevron"},
+      "emptyState": "When no recommendations: 'There are no recommendations for you at the moment.' / 'Listen to more music, and your feed will fill up with great tracks and artists.' (Feed_* keys)"
+    },
+    "stations": {
+      "class": "Views/RadioPage.xaml",
+      "titleBinding": "PageTitle via UpperCaseConverter(titlecase) = 'Stations'",
+      "layout": ["Search row 48", "RadiostationsList GroupedStickyHeaderListView Padding 32,0,32,18; items 254-480 wide, 20 spacing", "Sticky header: title 58/28 + DashboardView ItemsControl of RadioStationSquareDataTemplate (adaptive wrap, min 162 max 254, spacing 20; at observed width 4 columns)", "group headers: 20 Bold, line 24, margin 0,32,0,24", "error overlay identical to Main with Repeat action"],
+      "stationCard": {"shape": "square 1:1, colored artwork/ellipse; name below 14 SemiBold line20, margin 0,12,0,24", "overlayOnHover": "50x50 play + round select arrow", "groupedListTemplate": "RadioStationDataTemplate (landscape row card 254-480)"},
+      "groups": "Dashboard 'stations' quick genres + grouped station collections; typical groups: Mood, Genres, Activity (resources: 'Mood', 'Genres', 'Activity')"
+    },
+    "podcastsAndBooks": {
+      "class": "Views/NonMusic/NonMusicCatalogPage.xaml (+ NonMusicCategoryPage, NonMusicCategoryItemsPage)",
+      "title": "NonMusicCatalogMenuText = 'Podcasts and books'",
+      "layout": "same landing structure as Main (Search row, StickyHeaderListView padding 40,0,40,40, max 1280, sticky title, Refresh, error overlay, landing blocks via LandingBlockTemplateSelector). Category pages wrap cards 162-254 spacing 20.",
+      "labels": ["Podcasts and books", "Podcasts", "Podcast episodes", "Books", "Audiobooks (Bookmate)"]
+    },
+    "tracks": {
+      "class": "Views/Fonoteca/FonotecaTracksPage.xaml",
+      "title": "TracksPageTitle (string 'My music' / 'Tracks' family; resource String_MyMusic='my music' and String_Tracks='tracks')",
+      "header": "Title 58/28; commands at right: Filter (Filter Icon; menu 'All tracks' / 'Downloaded tracks only' — shown when offline collection non-empty), Refresh; both 36x36 TrackActionsButtonStyle",
+      "tableHeader": {"visibleWhen": "collection non-empty", "columns": "48 | 2* | Artist * | Album * | Like 36 | More 40", "font": "12, CharacterSpacing 100, TrackHeaderForeground; padding 0,64,0,20; info icon 13x13 at right", "labels": ["Track", "Artist", "Album"]},
+      "rows": "FonotecaTrackDataTemplate -> TrackButton -> CommonTrackTemplate: 58 high desktop; cover 48 radius 4; title 14, artist 14, album 14 gray; explicit 'E' badge 11px; liked heart in col 4 (TracksGray); downloaded icon 14 top-right; hover row #0AFFFFFF; nowplaying #CC313131 + pulsing yellow dot 15px; play overlay circle 30 yellow (play_icon.svg 18)",
+      "empty": "centered: 'Nothing here yet' 28 SemiLight + 'Add your favorite tracks here' 13 #A9A9A9 (TracksPage_Empty1/2). Optional 'How do I get started' link with 'catalog' / 'recommendations' blue links when not logged in or no data.",
+      "padding": "32,0,32,8; SlideValue 170"
+    },
+    "albums": {
+      "class": "Views/Fonoteca/FonotecaAlbumsPage.xaml",
+      "title": "PageTitle (Albums)",
+      "layout": ["Search row 48", "AlbumsList GroupedStickyHeaderListView Padding 32,0; wrap cards min 162 max 254 spacing 20", "sticky header title 58/28; Sort (by name/date, MenuFlyout 3 items) + Refresh buttons; title area 0,42,0,64", "empty: 28 SemiLight + 13 #A9A9A9 (FonotecaAlbums_Empty1/2: 'Nothing here yet' / 'Tap the heart to add albums'; alt 'Here you'll find albums with tracks that you added to your playlists') + hidden 320-wide illustration fonoteca.likes.jpg/ fonoteca.empty.jpg", "offline empty: 24 Normal + 13 + 16 blue action"],
+      "sort": "By name / By date added (VM: SortByNameText/SortByDateText; menu item FontWeight toggled Normal/SemiBold)"
+    },
+    "artists": {
+      "class": "Views/Fonoteca/FonotecaArtistsPage.xaml",
+      "layout": "same as Albums; ArtistDataTemplate uses rounded (ellipse) covers and three centered text lines 14 SemiBold / 14 / 12; Sort by name / date; empty strings FonotecaArtists_Empty2 'Tap the heart to add artists', Empty3 'Here you'll find artists whose tracks you added to your playlists'."
+    },
+    "playlists": {
+      "class": "Views/Fonoteca/FonotecaPlaylistsPage.xaml",
+      "layout": "same collection page; PlaylistDataTemplate square cover radius 8; title + meta; Add button (plus icon) + Refresh; sort; empty strings; playlist cards show GIF covers (PauseGifInBackgroundBehavior)."
+    },
+    "myFiles": {
+      "class": "Views/MyFilesPage.xaml",
+      "title": "My files (Header_MyFiles = 'my files')",
+      "layout": ["Search row 48", "LocalTracksListView StickyHeaderListView Padding 32,0, SlideValue 90, pull-to-refresh", "sticky header: BreadCrumbs (30 high), Title 58/28 with scroll scale animation, AddFolder + Sort + Refresh (36x36 TrackActionsButtonStyle) right bottom", "table header grid columns 30 | 2* | Artist * | Album * | 40, buttons Title/Artists/Album with sort arrows, info icon; header font via MyFilesHeadersButtonStyle; padding 0,64,0,20", "rows LocalTrackDataTemplate / LocalFolderDataTemplate / LocalPlaylistDataTemplate; folder breadcrumb navigation", "footer: outline pill button 'Add music' (AddLocalMusic = 'Add music') height 48 CornerRadius 24, icon AddFolder 24 + text 15", "empty: 'Nothing here yet' + 'Add music from your device to keep it readily available.'"],
+      "headerTitles": ["Title", "Artists", "Album"],
+      "sortMenu": ["By folder and file name", "By title", "By artist", "By album", "separator", "Ascending order", "Descending order"],
+      "otherLabels": ["Please wait. Compiling a list of local tracks...", "There are no tracks in the folder", "No files to play in the folder."]
+    },
+    "settings": {
+      "class": "Views/SettingsPage.xaml (SettingsPageBase), bindings from SettingsViewModel",
+      "title": "Header_settings = 'settings' -> 'Settings' (title also has 'about the program' section heading: Header_About)",
+      "layout": "Row0 SearchUserControl 48; Row1 ScrollViewer padding 14,0,16,0 (32,0,32,0 at >=640) -> ContentGrid -> StackPanel MaxWidth 1280. Title margin 0,42,0,64; style 28 -> 58 at >=640. Blocks below.",
+      "breakpoints": "Narrow default; Tablet >=640: desktop title + 32 side padding; DesktopLayout >=960: two-column RelativePanels (observed width 963 triggers this).",
+      "blocks": [
+        {
+          "name": "NetworkModes",
+          "heading": "internet connection (Settings_ConnectionToInternet)",
+          "controls": "3 RadioButtons GroupName='NetworkMode', margin bottom 20; third margin bottom 50",
+          "labelsDesktop": ["Any network", "Wi-Fi only", "Offline mode"],
+          "labelsMobile": ["Wi-Fi and mobile network", "Wi-Fi only", "Offline mode"],
+          "note": "Resource keys: NetworkMode_Any='Wi-Fi and mobile network', NetworkMode_Any_Desktop='Any network', NetworkMode_WifiOnly='Wi-Fi only', NetworkMode_Offline='Offline mode'. VM property order is Any, WifiOnly, Offline (order inferred, not observed live)."
+        },
+        {
+          "name": "Theme",
+          "heading": "App theme (Settings_AppTheme)",
+          "controls": "3 RadioButtons GroupName='Theme'",
+          "labels": ["From system settings", "Light", "Dark"],
+          "note": "XAML declares 3 radios; labels from Settings_AppTheme_System/Light/Dark. Default 'From system settings'. Changing theme has an inline note: 'Changes will come into effect when you restart the app' (Settings_AppShouldBeReseted_Part1/PART2 + restart link)."
+        },
+        {
+          "name": "StartupTask",
+          "heading": "Launch app at system startup (StartupTask_SettingsToggleTitle)",
+          "controls": "1 ToggleSwitch (margin bottom 50)",
+          "note": "UWP StartupTask YandexMusicStartupId (AppxManifest startup task, Enabled=false). Manual-enable instruction string exists for disabled-by-user state."
+        },
+        {
+          "name": "Language",
+          "heading": "App language (Settings_ApplicationLanguage)",
+          "controls": "ComboBox FontSize 14, Width 270, margin bottom 50; options list (LanguagesList) includes OS default ('From OS settings') and EN/RU; below it a wrapping TextBlock about restarting the app with a link",
+          "visibleWhen": "language setting available"
+        },
+        {
+          "name": "PremiumSwitches",
+          "heading": "none (group of 4 toggle rows; 372 wide in desktop two-column)",
+          "groups": [
+            {"heading": "HQ sound (Settings_HighQuality)", "control": "ToggleSwitch", "desc": "none; turning on without subscription opens HQ alert ('Subscribe to play and save high bitrate music')"},
+            {"heading": "Sync across devices (Settings_SyncQueueToggleTitle)", "control": "ToggleSwitch", "desc": "Pick up where you left off on a different device (Settings_SyncQueueToggleDescription)"},
+            {"heading": "An infinite stream of music (StartupTask_EndlessMusicToggleTitle)", "control": "ToggleSwitch", "desc": "When your playlist ends, we'll turn on a station with similar songs (StartupTask_EndlessMusicToggleDescription)"},
+            {"heading": "Don't go to sleep during download (Settings_DoNotSleep)", "control": "ToggleSwitch", "desc": "none"}
+          ],
+          "note": "Order is inferred from XAML structure + VM property names; exact heading order was not observable live (global error)."
+        },
+        {
+          "name": "Cache (saved tracks)",
+          "heading": "saved tracks (Settings_Storage)",
+          "content": ["big number 44 Light/40 = downloaded size (DownloadedMusicFilesSize)", "unit 16: used / available capacity (GB/MB; String_GB/String_MB)", "Button ClearCacheButton: Label 'Delete tracks from device' (Settings_DeleteStoredMusic), height 40, padding 20,0,20,4, border #FFCCCCCC, HeaderActionsButtonStyle", "description 14/20 #A9A9A9: 'To remove a single track, tap and hold it. Then select \"Remove from device\".' or 'All tracks will remain in your Yandex Music collection and will be available online.'", "confirmation dialog: title 'Delete all tracks?', content 'Music will stop playing while the tracks are being deleted.', confirm 'Delete tracks from device' / cancel"],
+          "position": "below PremiumSwitches in narrow; right of PremiumSwitches at >=960"
+        },
+        {
+          "name": "About area (heading row 3 TextBlock 19/24 margin 0,16; likely 'about the program')",
+          "buttons": {"gridView": "ButtonsPanel, ItemsWrapGrid 2 columns, MaxWidth 400 (770 at desktop), 9 buttons width 372, SimpleButtonStyle, text 14, accent foreground; 6th button uses AboutTextButtonTextStyle (16, YandexBlue)", "labelsFromVmAndResources": ["rate the app", "Contact developers", "Connection speed", "other Yandex apps", "license agreement", "third-party components", "help", "hot keys", "Upload error logs (conditional: IsSendLogsButtonVisible)"], "orderNote": "order above follows VM property order and paired resource keys; the 6th (blue, 16) is the About/larger one; exact visual order not observed live."},
+          "versionBlock": "1.2 px separator (MainForeground, opacity 0.08, margin 0,20,0,10); logo 20x20; product text 16, CharacterSpacing 30; version/date right 14 #777777, CharacterSpacing 30; formats: 'Version {0}.{1}' / 'Version {0}.{1} {2:d MMMM yyyy}.'; 'Build {0}.{1}' exists",
+          "developSettingsControl": "DevelopSettingsControl (hidden unless developer mode) — error level, environment, passport environment, send logs etc."
+        }
+      ],
+      "liveState": "Settings page never rendered its content in the live app: selecting Settings (and every other nav item) showed only the global 'Connection problems' error overlay. No separate XAML island/window or delayed content appeared after waiting. Content above is from decompiled XAML + VM strings, not a live render."
+    },
+    "account": {
+      "class": "Views/AccountPage.xaml",
+      "title": "PageTitle via UpperCaseConverter => 'Profile' (ProfilePage_Header) / Account",
+      "layout": ["Search row 48", "ScrollViewer Row1, margin 14,0,16,18 (32,0,32,18 >=640); title 58/28 margin 0,42,0,64", "NarrowUserGrid: avatar 69.33 ellipse (82 col), name 18 Normal + optional Yandex Plus badge 16 high, login 13 SemiLight #A9A9A9; info lines 20 Normal / 13 SemiLight #A9A9A9", "subscription purchase block (row 5): YearSubscriptionButton + MonthSubscriptionButton, 17pt text, 11pt saving/trial text; Year/Month labels ('Yearly subscription', 'Monthly subscription'/'First month free')", "SubscriptionBenefitsGrid: heading 14 uppercase + 4 benefit rows (17, icons): 'Free access to all tracks', 'Offline mode', 'HQ sound', 'No ads'", "link buttons (SimpleButtonStyle, TextButtonTextStyle): 'Manage subscriptions', 'Manage your Yandex.Plus subscription', 'Manage family access', 'Enter gift code', 'Log out'"],
+      "liveState": "not rendered (global error overlay), content from XAML/resource keys."
+    },
+    "search": {
+      "class": "Views/SearchPage.xaml + Controls/SearchResultsUserControl.xaml",
+      "layout": "ContentGrid Row0 48 SearchTextBox (margin 50,0,14,0; SearchTextBoxStyle, border = Foreground), Row1 Auto, Row2 *: suggestions border (MaxWidth 1280, #FFDDDCDA border), history grid ('Earlier searches' 12 SemiLight #8E8E8E, history rows 18), or Pivot with result tabs.",
+      "suggestions": "best result control + ListView of suggestions (SuggestionItemTemplate) margin 0,7,0,0",
+      "results": "Pivot tabs 'my music' / 'catalog'; SearchResultsUserControl sections: Artists, Albums, Tracks, Podcasts, Podcast episodes, Playlists; headers 20 Bold; items 162-254 wrap; 'Show all' buttons when count > 5 (tracks > 6); error 'Connection problems' + retry; empty 'Nothing found' + 'Search for something else:' + 'Try re-phrasing your search request or search the catalog.'; offline search 'Nothing found' variant; web/local type switching"
+    },
+    "details": {
+      "album": "Views/Fonoteca/AlbumDetailsPage.xaml (+AlbumOfflinePage): header 304 high, cover 216x216 with drop shadow, title 58 (shrink 48), artist link, year/description; track list + track header; actions play/shuffle/like/more; ContentPadding 32,14,32,12.",
+      "playlist": "Views/Fonoteca/PlaylistDetailsPage.xaml (+PlaylistOfflinePage): same hero; avatar of author, title 58, description, play/shuffle/like/more; track list.",
+      "artist": "Views/Fonoteca/ArtistCatalogPage.xaml: header 348/314; circular artist image; name 58; sections 'Popular tracks', 'Popular albums', 'Official pages'; actions.",
+      "chart": "Views/MainSubPages/ChartPage.xaml: editorial hero with cover art background + cover, title 58, chart tracks list, sticky headers, header 304, slide animations.",
+      "note": "Opened live only via 'Go to album' on the cached track: AlbumDetailsPage rendered a completely blank content area with only PART_BackButton in the titlebar; no error/loading content was exposed (likely network call pending/failed). Back returned to Main with the error overlay."
+    }
+  },
+  "cards": {
+    "component": "ComponentsButton (Y.Music.Controls) with AspectRatioControl",
+    "squareCover": {"aspectRatio": "1:1", "cornerRadiusDip": 8, "placeholder": "CoverPlaceholderBackground gradient #323232->#272727 + icon (Tracks/Album/Playlist/Artist placeholders)", "shadow": "only detail hero; card covers flat"},
+    "hover": {"behavior": "pointer-over from 0.15s; overlay ellipse/rect #A6000000", "buttons": {"like": 40, "play": 50, "more": 40}, "textColor": "#FFFFFF"},
+    "text": {"title": "14 SemiBold line 20, max 2 lines", "meta": "14 line 16 gray #888", "third": "12 line 16 gray", "paddingBottom": 24, "minHeight": 70},
+    "artistCard": "round ellipse image, no radius-8 square; 3 centered lines (14 SemiBold / 14 / 12)",
+    "grid": {"minWidth": 162, "maxWidth": 254, "horizontalSpacing": 20, "itemsWrap": "AdaptiveWrapVirtualizingLayout"},
+    "radioStationSquare": {"aspect": "1:1", "icon": "centered artwork 40 margin / 200px image", "name": "14 SemiBold, line 20, margin top 12 bottom 24", "hover": "yellow-brown circular play 50x50 + genre arrow"}
+  },
+  "trackRows": {
+    "heightDip": {"desktop": 58, "narrow": 70},
+    "columnsDip": [48, "2*", "*", "*", 36, 40],
+    "cover": {"dip": 48, "radius": 4, "placeholder": "Assets/Placeholders/track_placeholder.svg 32x32"},
+    "states": {"hover": "TrackButtonsHoverBackground #0AFFFFFF dark / #EEEEEE light", "nowPlaying": "TrackNowplayingBackground #CC313131 dark / #99EEEEEE light; cover overlaid #CC222222 with pulsing 15px yellow ellipse", "explicit": "11x11 ExplicitIcon at title right (margin 8,2,0,0)", "downloading": "12px CircularProgressBar top-right", "downloaded": "14px downloaded_icon.svg top-right"},
+    "like": "24x24 heart in column 4 (36 wide), gray when outline; Liked uses LikeFilledIcon.",
+    "more": "column 5 (40 wide), SymbolIcon More via MoreButtonContentTemplate",
+    "queueRows": "PlayerTracksPage rows 60 DIP; cover 48; title 14; artist column; duration right (e.g. 4:16); first row top y=369 px in captured queue view"
+  },
+  "emptyAndErrorStates": {
+    "connectionError": {"title": "Connection problems", "subtitle": "Check your internet connection", "action": "Repeat", "fonts": "24 Normal / 13 Normal #A9A9A9 / 16 Normal #177BC9", "layout": "centered stack, +16 top margin, 14 horizontal margin; same on every page; observed on Main/Stations/Podcasts/Tracks/Albums/Artists/Playlists/My files/Settings/Account at 1206x952"},
+    "emptyCollection": {"title": "28 SemiLight centered", "subtitle": "13 Normal #A9A9A9 centered", "examples": [["Nothing here yet", "Add your favorite tracks here"], ["Nothing here yet", "Tap the heart to add albums"], ["Nothing here yet", "Tap the heart to add artists"], ["Your favorite tracks will appear here", "Tap the heart to add tracks to this playlist"], ["Your tracks will appear here", ""]]},
+    "offlineEmpty": {"title": "24 Normal centered", "subtitle": "13 #A9A9A9", "action": "16 #177BC9", "examples": ["No saved music / Save something first.", "You have no playlists with saved tracks", "You have no favorite playlists with saved tracks", "You have no favorite artists with saved tracks", "You have no favorite albums with saved tracks"]},
+    "noResults": {"title": "Nothing found", "subtitle": "Search for something else:", "secondary": "Try re-phrasing your search request or search the catalog.", "action": "Search again"},
+    "loading": {"spinner": "18.678x18.678 animated 360deg/1s arc, YandexAccent #FFCC00", "busyIndicator": "accent top progress line at top of content", "refresh": "accent horizontal indicator (LinearRefreshIndicarorControl)", "skeletons": "MainListView ShowsScrollingPlaceholders=True / LoadingItemsControl"},
+    "blankStateObserved": "AlbumDetailsPage after 'Go to album': content area is completely empty except PART_BackButton; no error/empty text (likely unresolved network load)."
+  },
+  "dialogsAndMenus": {
+    "trackContextMenu": {"minWidthDip": 160, "itemHeightDip": 44, "presenterMargin": "0,0,0,8", "items": ["Like/Unlike (heart, visibility by state)", "Download", "Remove from device", "Station by track", "Add to playlist", "Go to album", "Go to podcast", "Go to artist", "Go to artists (submenu)", "Show lyrics", "Share (submenu: Copy link, More...)", "Dislike", "Remove from music library", "Remove from playlist"], "narrowTemplate": "320x98 header (cover 74, 'NOW PLAYING' 12, title 16 SemiBold, artist 14 #777) + 2x2 action buttons (Like, Download, ...) height 36, font 12, CharacterSpacing 40"},
+    "localItemContextMenu": "LocalItemContextMenu (file/folder context)",
+    "dialogs": [
+      {"name": "CustomAlertDialogControl", "use": "generic subscription/alert options; rows 48 minWidth 240 maxWidth 286; title 16; subtitle 11"},
+      {"name": "SubscriptionDialogControl", "size": "MaxHeight 580, content MaxWidth 502; title 24; year/month buttons"},
+      {"name": "SubscriptionExpirationAlertDialogControl", "size": "MaxWidth 475; title 20 line 28; body 13/19; Year button + gray Month button"},
+      {"name": "ReviewDialogControl", "size": "MaxWidth 475 margin 24,0; title 20; body 13/19; rating control; primary button YandexButtonStyle; secondary YandexGrayButtonStyle; texts 'Rate Yandex Music', 'Thank you for using Yandex Music. Please rate the app. Help us improve!', 'Rate', 'Not now'"},
+      {"name": "WhatsNewDialogControl", "size": "MaxWidth 475; title 20; 72x72 icon; text 13; 'Rate the update', 'Got it' / Later"},
+      {"name": "CvnHelpDialogControl", "texts": "CVV/CVC2 code; Look for the three-digit code on the back of your card.; Yandex will not store this code.; Got it; close cross 17x17 margin 16"},
+      {"name": "TrackLyricsDialog", "size": "MinWidth 320, MaxHeight 600, MinHeight 430; header 98 (cover 74 + 'NOW PLAYING' 12 + title 16 SemiBold + artist 14), 'Is there a mistake in the lyrics?' link, lyrics body; 'WrongLyricsDialog'"},
+      {"name": "PlaylistSelectorDialog", "use": "Add to playlist; header cover 40, text 14/13; Add/Cancel; MinWidth 150 buttons"},
+      {"name": "NetworkDiagnosticsDialog", "use": "Connection speed; height 150, MaxWidth 500; buttons Check, Copy to clipboard, Cancel"},
+      {"name": "SendFeedbackDialog", "use": "Contact developers: Subject dropdown, message, email; 110px row; Send/Cancel"},
+      {"name": "SendErrorDialog", "use": "report-app-problem alternative"},
+      {"name": "LikeTutorialDialogControl / PlayerTutorialDialogControl", "use": "first-run coach marks pointing to sidebar heart/player; 'Your favorite tracks will appear here' / 'Your tracks will appear here'; 18 / 26px text; arrow assets Tutorial/LikeTutorialArrow.png, PlayerTutorialArrow.png"},
+      {"name": "GiftPage", "use": "Gift code / Enter code / Done / error messages"}
+    ]
+  },
+  "icons": {
+    "file": "icons.json (52 PathIcon names -> exact SVG path data extracted from Styles/Icons.xaml)",
+    "nav": ["MainIcon", "RadioIcon", "PodcastsBooksIcon", "TracksIcon", "AlbumsIcon", "ArtistsIcon", "PlaylistsIcon", "FilesIcon", "SettingsIcon"],
+    "player": ["PrevIcon", "PlayIcon", "PauseIcon", "NextIcon", "RepeatIcon", "RepeatOnceIcon", "ShuffleIcon", "LikeIcon", "LikeFilledIcon", "DislikeIcon", "DislikeIconFilled", "BlockIcon", "BlockIconRed", "MoreIcon", "TrackListIcon", "RadioSettingsIcon", "CompactOverlayIcon", "FullscreenIcon", "EqualizerIcon", "HqIcon", "DownloadIcon", "RemoveFromCacheIcon"],
+    "other": ["SearchIcon", "AddFolderIcon", "SortIcon", "PlusIcon", "DeleteIcon", "CheckmarkIcon", "CrossIcon", "LyricsIcon", "ExplicitIcon", "FeedIcon", "GlobeIcon", "MixIcon", "AlbumPlaceholderIcon", "ArtistPlaceholderIcon", "PlaylistPlaceholderIcon", "PodcastPlaceholderIcon"],
+    "systemGlyphs": "Segoe MDL2 Assets: hamburger U+E700, Refresh Symbol, Filter Symbol, More, Share, Link, Back, etc.",
+    "samplePngs": "ref/assets/player/*.png (white 108/77 px legacy player icons), ref/assets/logo.svg, text_logo*.svg"
+  },
+  "brandingAssets": {
+    "appIcon": "yellow broken ring + red-orange music note; sampled #FCCA00 ring, #FC3F1D note; source logo.svg fill #fc3f1d, 400x400 viewBox",
+    "textLogo": "VectorIcons/text_logo.language-{en,ru}.svg (black) and text_logo_dark.language-{en,ru}.svg (white); 160x52 viewBox; used for login/splash maybe",
+    "appTitle": "Yandex Music (window title 'Bone ‎- Yandex.Music' uses U+200E LRM before hyphen; resource DisplayName 'Yandex.Music')",
+    "tileBackground": "#404040 (AppxManifest VisualElements + SplashScreen)",
+    "storeLogos": "Square44x44 target 256 unplated, Square150, Square310, Wide310x150, SplashScreen 620x300, StoreLogo",
+    "illustrations": ["Assets/Common/fonoteca.likes.jpg (768x655 grey phone/heart wireframe)", "Assets/Common/fonoteca.empty.jpg (768x655 yellow note illustration)", "Assets/Common/imloving.jpg (220x220 black heart+arrow)", "Assets/Common/artistPlay.png, album100.png, track100.png, playlist100.png, artist100.png", "Assets/Radio/radioPlaceholder.png (122x113), Genre.png, Artist.png, NoGenreImage/NoArtistImage/NoHistoryImage", "Assets/Menu/no_avatar.png", "Assets/Tutorial/*Arrow.png"],
+    "tutorialArrows": "PlayerTutorialArrow.png (79x25), LikeTutorialArrow.png"
+  },
+  "privacyRelevantUiObserved": {
+    "accountIdentity": "Sidebar account row shows profile picture, user's full display name (observed; redacted in report) and subscription status 'Not subscribed' (UIA exposes text even in compact pane). Account page (not rendered) is bound to FriendlyName/LoginText/ProfilePictureUrl and subscription info.",
+    "networkIndicator": "Global error state 'Connection problems' / 'Check your internet connection' with 'Repeat' button on every page.",
+    "settingsPrivacy": "No telemetry/analytics/consent toggles observed in the settings XAML. Available settings: network mode (Wi-Fi only/Any/Offline), theme, app startup, language, HQ sound, sync queue, endless music, do-not-sleep, saved-tracks cache, dev settings, diagnostic links ('Connection speed'), 'Upload error logs' (conditional), contact/feedback.",
+    "networkObserved": "No packet capture / API inspection was performed in this UI task; see static-re and api-probe deliverables for network/privacy behavior.",
+    "noPiiInReport": "The user's real name is intentionally omitted from ui-spec.md/design-tokens.json and redacted in the UIA evidence files where possible; raw UIA dumps under ref/ may contain it (local artefact only)."
+  },
+  "gaps": [
+    "No screenshots: getScreenshot() failed with WINDOW_CHANGED for every page and after window.show(); window bounds stable at 1206x952. No visual pixel colors confirmed for selected-nav background or live theme.",
+    "All ten primary pages render the same global network error; page-specific content could not be observed live and is specified from decompiled XAML and resource strings.",
+    "Sidebar was compact (48 DIP) because 963 DIP effective width < 1024 expanded threshold; expanded 252 DIP pane was not directly observed (though its properties are in XAML).",
+    "Exact ordering of radio buttons and About buttons in Settings is inferred from VM property order / XAML order, not visually observed.",
+    "SearchPage could not be opened with UIA only; layout from XAML.",
+    "Audio settings flyout, equalizer and fullscreen player were not opened live (popup light-dismiss is not available via UIA for UWP and simulated keyboard is unsupported).",
+    "Theme at capture: Windows system dark (AppsUseLightTheme=0); app setting defaults to 'From system settings', so dark is assumed active, not pixel-verified."
+  ]
+}

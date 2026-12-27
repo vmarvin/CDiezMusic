@@ -1,0 +1,334 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:contract4Present="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:controls="using:Microsoft.Toolkit.Uwp.UI.Controls"
+    xmlns:muxc="using:Microsoft.UI.Xaml.Controls">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="ms-appx:///Microsoft.Toolkit.Uwp.UI.Controls.Core/TabbedCommandBar/TabbedCommandBarItem.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+    <Style x:Key="TabbedCommandBarAcrylicStyle" BasedOn="{StaticResource DefaultTabbedCommandBarStyle}" TargetType="TabbedCommandBar">
+        <Setter Property="Background" Value="{ThemeResource TabbedCommandBarAcrylicBackground}" />
+    </Style>
+    <SolidColorBrush x:Key="TabbedCommandBarAcrylicBackground" Color="{ThemeResource SystemControlChromeMediumLowAcrylicWindowMediumBrush}" />
+    <Style x:Key="DefaultTabbedCommandBarStyle" TargetType="TabbedCommandBar">
+        <Setter Property="MenuItemTemplateSelector" Value="{StaticResource DefaultTabbedCommandBarItemTemplateSelector}" />
+        <Setter Property="PaneDisplayMode" Value="Top" />
+        <Setter Property="PaneToggleButtonStyle" Value="{StaticResource PaneToggleButtonStyle}" />
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="IsBackButtonVisible" Value="Collapsed" />
+        <Setter Property="IsSettingsVisible" Value="False" />
+        <Setter Property="CompactPaneLength" Value="{ThemeResource NavigationViewCompactPaneLength}" />
+        <Setter Property="Background" Value="{ThemeResource SystemChromeMediumLowColor}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TabbedCommandBar">
+                    <ControlTemplate.Template>
+                        <Grid x:Name="RootGrid">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <Grid.VisualStateGroups>
+                                <VisualStateGroup x:Name="AutoSuggestGroup">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="AutoSuggestBoxVisible" />
+                                        <VisualState x:Name="AutoSuggestBoxCollapsed">
+                                            <VisualState.Setters>
+                                                <Setter Target="TopPaneAutoSuggestArea.Visibility" Value="Collapsed" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="BackButtonGroup">
+                                    <VisualStateGroup.States>
+                                        <VisualState x:Name="BackButtonVisible" />
+                                        <VisualState x:Name="BackButtonCollapsed">
+                                            <VisualState.Setters>
+                                                <Setter Target="BackButtonPlaceholderOnTopNav.Width" Value="0" />
+                                            </VisualState.Setters>
+                                        </VisualState>
+                                    </VisualStateGroup.States>
+                                </VisualStateGroup>
+                            </Grid.VisualStateGroups>
+                            <Grid.Children>
+                                <Grid x:Name="PaneToggleButtonGrid" HorizontalAlignment="Left" VerticalAlignment="Top" ZIndex="100">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <Grid x:Name="TogglePaneTopPadding">
+                                            <Grid.Height>
+                                                <Binding Path="TemplateSettings.TopPadding">
+                                                    <Binding.RelativeSource>
+                                                        <RelativeSource Mode="TemplatedParent" />
+                                                    </Binding.RelativeSource>
+                                                </Binding>
+                                            </Grid.Height>
+                                        </Grid>
+                                        <Grid x:Name="ButtonHolderGrid" Row="1" Margin="{ThemeResource NavigationViewButtonHolderGridMargin}">
+                                            <Grid.Children>
+                                                <Button x:Name="NavigationViewBackButton" VerticalAlignment="Top" Style="{StaticResource NavigationBackButtonNormalStyle}">
+                                                    <Button.Width>
+                                                        <Binding Path="TemplateSettings.SmallerPaneToggleButtonWidth">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </Button.Width>
+                                                    <Button.IsEnabled>
+                                                        <TemplateBinding Property="IsBackEnabled" />
+                                                    </Button.IsEnabled>
+                                                    <Button.Visibility>
+                                                        <Binding Path="TemplateSettings.BackButtonVisibility">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </Button.Visibility>
+                                                    <Button.ToolTip>
+                                                        <ToolTip x:Name="NavigationViewBackButtonToolTip" />
+                                                    </Button.ToolTip>
+                                                </Button>
+                                                <Button x:Name="NavigationViewCloseButton" VerticalAlignment="Top" Style="{StaticResource NavigationBackButtonNormalStyle}">
+                                                    <Button.ToolTip>
+                                                        <ToolTip x:Name="NavigationViewCloseButtonToolTip" />
+                                                    </Button.ToolTip>
+                                                </Button>
+                                                <Button x:Name="TogglePaneButton" HorizontalAlignment="Center" VerticalAlignment="Top" LandmarkType="Navigation" FocusVisualMargin="0">
+                                                    <Button.MinWidth>
+                                                        <Binding Path="TemplateSettings.SmallerPaneToggleButtonWidth">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </Button.MinWidth>
+                                                    <Button.Style>
+                                                        <TemplateBinding Property="PaneToggleButtonStyle" />
+                                                    </Button.Style>
+                                                    <Button.Visibility>
+                                                        <Binding Path="TemplateSettings.PaneToggleButtonVisibility">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </Button.Visibility>
+                                                    <Button.Content>
+                                                        <TextBlock x:Name="PaneTitleTextBlock"
+                                                            Column="0"
+                                                            Margin="0,-2,0,0"
+                                                            HorizontalAlignment="Left"
+                                                            VerticalAlignment="Center"
+                                                            Style="{StaticResource NavigationViewItemHeaderTextStyle}">
+                                                            <TextBlock.Text>
+                                                                <TemplateBinding Property="PaneTitle" />
+                                                            </TextBlock.Text>
+                                                        </TextBlock>
+                                                    </Button.Content>
+                                                </Button>
+                                                <Grid x:Name="PaneTitleHolder" Height="40" Visibility="Collapsed">
+                                                    <Grid.Children>
+                                                        <ContentControl x:Name="PaneTitlePresenter" Margin="{ThemeResource NavigationViewPaneTitlePresenterMargin}" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" IsTabStop="False" />
+                                                    </Grid.Children>
+                                                </Grid>
+                                            </Grid.Children>
+                                        </Grid>
+                                    </Grid.Children>
+                                </Grid>
+                                <StackPanel x:Name="TopNavArea"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Top"
+                                    XYFocusKeyboardNavigation="Enabled"
+                                    Background="{ThemeResource NavigationViewTopPaneBackground}"
+                                    ZIndex="1">
+                                    <StackPanel.Children>
+                                        <Grid x:Name="TopNavTopPadding">
+                                            <Grid.Height>
+                                                <Binding Path="TemplateSettings.TopPadding">
+                                                    <Binding.RelativeSource>
+                                                        <RelativeSource Mode="TemplatedParent" />
+                                                    </Binding.RelativeSource>
+                                                </Binding>
+                                            </Grid.Height>
+                                            <Grid.Visibility>
+                                                <Binding Path="TemplateSettings.TopPaneVisibility">
+                                                    <Binding.RelativeSource>
+                                                        <RelativeSource Mode="TemplatedParent" />
+                                                    </Binding.RelativeSource>
+                                                </Binding>
+                                            </Grid.Visibility>
+                                        </Grid>
+                                        <Grid x:Name="TopNavGrid" Height="{ThemeResource NavigationViewTopPaneHeight}" Margin="{ThemeResource TopNavigationViewTopNavGridMargin}" BorderBrush="{ThemeResource NavigationViewItemSeparatorForeground}">
+                                            <Grid.Visibility>
+                                                <Binding Path="TemplateSettings.TopPaneVisibility">
+                                                    <Binding.RelativeSource>
+                                                        <RelativeSource Mode="TemplatedParent" />
+                                                    </Binding.RelativeSource>
+                                                </Binding>
+                                            </Grid.Visibility>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition x:Name="BackButtonPlaceholderOnTopNav" Width="{ThemeResource NavigationBackButtonWidth}" />
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" MinWidth="{ThemeResource TopNavigationViewPaneCustomContentMinWidth}" />
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.Children>
+                                                <Grid x:Name="TopNavLeftPadding" Column="1" Width="0" />
+                                                <ContentControl x:Name="PaneHeaderOnTopPane" Column="2" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" IsTabStop="False" />
+                                                <ContentControl x:Name="PaneTitleOnTopPane"
+                                                    Column="2"
+                                                    Margin="{ThemeResource NavigationViewItemInnerHeaderMargin}"
+                                                    HorizontalContentAlignment="Stretch"
+                                                    VerticalContentAlignment="Stretch"
+                                                    IsTabStop="False" />
+                                                <ItemsRepeaterScrollHost Column="3">
+                                                    <ItemsRepeaterScrollHost.ScrollViewer>
+                                                        <ScrollViewer HorizontalScrollBarVisibility="Hidden" HorizontalScrollMode="Disabled" VerticalScrollBarVisibility="Hidden" VerticalScrollMode="Disabled">
+                                                            <ScrollViewer.Content>
+                                                                <ItemsRepeater x:Name="TopNavMenuItemsHost" AccessibilityView="Content" LandmarkType="Navigation" Name="{TemplateBinding Name}">
+                                                                    <ItemsRepeater.Layout>
+                                                                        <StackLayout Orientation="Horizontal" />
+                                                                    </ItemsRepeater.Layout>
+                                                                </ItemsRepeater>
+                                                            </ScrollViewer.Content>
+                                                        </ScrollViewer>
+                                                    </ItemsRepeaterScrollHost.ScrollViewer>
+                                                </ItemsRepeaterScrollHost>
+                                                <Button x:Name="TopNavOverflowButton" Column="4" Margin="{ThemeResource TopNavigationViewOverflowButtonMargin}" Content="More" Style="{StaticResource NavigationViewOverflowButtonStyleWhenPaneOnTop}">
+                                                    <Button.Visibility>
+                                                        <Binding Path="TemplateSettings.OverflowButtonVisibility">
+                                                            <Binding.RelativeSource>
+                                                                <RelativeSource Mode="TemplatedParent" />
+                                                            </Binding.RelativeSource>
+                                                        </Binding>
+                                                    </Button.Visibility>
+                                                    <Button.Flyout>
+                                                        <Flyout Placement="BottomEdgeAlignedRight">
+                                                            <Flyout.ElementSoundMode>
+                                                                <Binding Path="ElementSoundMode">
+                                                                    <Binding.RelativeSource>
+                                                                        <RelativeSource Mode="TemplatedParent" />
+                                                                    </Binding.RelativeSource>
+                                                                </Binding>
+                                                            </Flyout.ElementSoundMode>
+                                                            <Flyout.FlyoutPresenterStyle>
+                                                                <Style TargetType="FlyoutPresenter">
+                                                                    <Setter Property="Padding" Value="{ThemeResource TopNavigationViewOverflowMenuPadding}" />
+                                                                    <Setter Property="Margin" Value="0,-4,0,0" />
+                                                                    <Setter Property="HorizontalScrollMode" Value="Auto" />
+                                                                    <Setter Property="HorizontalScrollBarVisibility" Value="Auto" />
+                                                                    <Setter Property="VerticalScrollMode" Value="Auto" />
+                                                                    <Setter Property="VerticalScrollBarVisibility" Value="Auto" />
+                                                                    <Setter Property="ZoomMode" Value="Disabled" />
+                                                                    <Setter Property="CornerRadius" Value="{ThemeResource OverlayCornerRadius}" />
+                                                                    <Setter Property="Template">
+                                                                        <Setter.Value>
+                                                                            <ControlTemplate TargetType="FlyoutPresenter">
+                                                                                <ControlTemplate.Template>
+                                                                                    <ScrollViewer x:Name="ScrollViewer"
+                                                                                        AccessibilityView="Raw"
+                                                                                        HorizontalScrollBarVisibility="{TemplateBinding HorizontalScrollBarVisibility}"
+                                                                                        HorizontalScrollMode="{TemplateBinding HorizontalScrollMode}"
+                                                                                        VerticalScrollBarVisibility="{TemplateBinding VerticalScrollBarVisibility}"
+                                                                                        VerticalScrollMode="{TemplateBinding VerticalScrollMode}"
+                                                                                        ZoomMode="{TemplateBinding ZoomMode}">
+                                                                                        <ScrollViewer.Content>
+                                                                                            <ContentPresenter x:Name="ContentPresenter"
+                                                                                                Padding="{TemplateBinding Padding}"
+                                                                                                HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                                                                VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                                                                Background="{TemplateBinding Background}"
+                                                                                                BorderBrush="{TemplateBinding BorderBrush}"
+                                                                                                BorderThickness="{TemplateBinding BorderThickness}"
+                                                                                                Content="{TemplateBinding Content}"
+                                                                                                ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                                                                ContentTransitions="{TemplateBinding ContentTransitions}"
+                                                                                                CornerRadius="{TemplateBinding CornerRadius}" />
+                                                                                        </ScrollViewer.Content>
+                                                                                    </ScrollViewer>
+                                                                                </ControlTemplate.Template>
+                                                                            </ControlTemplate>
+                                                                        </Setter.Value>
+                                                                    </Setter>
+                                                                </Style>
+                                                            </Flyout.FlyoutPresenterStyle>
+                                                            <Flyout.Content>
+                                                                <ItemsRepeaterScrollHost>
+                                                                    <ItemsRepeaterScrollHost.ScrollViewer>
+                                                                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                                                            <ScrollViewer.Content>
+                                                                                <ItemsRepeater x:Name="TopNavMenuItemsOverflowHost" AccessibilityView="Content">
+                                                                                    <ItemsRepeater.Layout>
+                                                                                        <StackLayout />
+                                                                                    </ItemsRepeater.Layout>
+                                                                                </ItemsRepeater>
+                                                                            </ScrollViewer.Content>
+                                                                        </ScrollViewer>
+                                                                    </ItemsRepeaterScrollHost.ScrollViewer>
+                                                                </ItemsRepeaterScrollHost>
+                                                            </Flyout.Content>
+                                                        </Flyout>
+                                                    </Button.Flyout>
+                                                </Button>
+                                                <ContentControl x:Name="PaneCustomContentOnTopPane" Column="5" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" IsTabStop="False" />
+                                                <Grid x:Name="TopPaneAutoSuggestArea" Column="6" Height="{ThemeResource NavigationViewTopPaneHeight}">
+                                                    <Grid.Children>
+                                                        <ContentControl x:Name="TopPaneAutoSuggestBoxPresenter"
+                                                            MinWidth="216"
+                                                            Margin="{ThemeResource TopNavigationViewAutoSuggestBoxMargin}"
+                                                            HorizontalContentAlignment="Stretch"
+                                                            VerticalContentAlignment="Center"
+                                                            IsTabStop="False" />
+                                                    </Grid.Children>
+                                                </Grid>
+                                                <ContentControl x:Name="PaneFooterOnTopPane" Column="7" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" IsTabStop="False" />
+                                                <ItemsRepeater x:Name="TopFooterMenuItemsHost" Column="8" AccessibilityView="Content" LandmarkType="Navigation">
+                                                    <ItemsRepeater.Layout>
+                                                        <StackLayout Orientation="Horizontal" />
+                                                    </ItemsRepeater.Layout>
+                                                </ItemsRepeater>
+                                            </Grid.Children>
+                                        </Grid>
+                                        <Border x:Name="TopNavContentOverlayAreaGrid">
+                                            <Border.Child>
+                                                <TemplateBinding Property="ContentOverlay" />
+                                            </Border.Child>
+                                        </Border>
+                                    </StackPanel.Children>
+                                </StackPanel>
+                                <Border x:Name="PART_TabbedCommandBarContentBorder" Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                    <Border.Background>
+                                        <Binding ElementName="PART_TabbedCommandBarContent" Path="Content.Background" />
+                                    </Border.Background>
+                                    <Border.Child>
+                                        <ContentControl x:Name="PART_TabbedCommandBarContent" HorizontalContentAlignment="Stretch">
+                                            <ContentControl.Content>
+                                                <TemplateBinding Property="SelectedItem" />
+                                            </ContentControl.Content>
+                                            <ContentControl.Resources>
+                                                <Storyboard x:Name="TabChangedStoryboard" x:Key="TabChangedStoryboard">
+                                                    <Storyboard.Children>
+                                                        <PopInThemeAnimation TargetName="PART_TabbedCommandBarContent" />
+                                                    </Storyboard.Children>
+                                                </Storyboard>
+                                                <Style BasedOn="{StaticResource AppBarSplitButtonStyle}" TargetType="SplitButton" />
+                                                <Style BasedOn="{StaticResource TabbedCommandBarElementContainerStyle}" TargetType="AppBarElementContainer" />
+                                            </ContentControl.Resources>
+                                        </ContentControl>
+                                    </Border.Child>
+                                </Border>
+                            </Grid.Children>
+                        </Grid>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style BasedOn="{StaticResource DefaultTabbedCommandBarStyle}" TargetType="TabbedCommandBar" />
+</ResourceDictionary>

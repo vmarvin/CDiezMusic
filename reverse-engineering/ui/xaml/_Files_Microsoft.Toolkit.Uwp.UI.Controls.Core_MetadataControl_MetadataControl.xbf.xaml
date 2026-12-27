@@ -1,0 +1,17 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="using:Microsoft.Toolkit.Uwp.UI.Controls">
+    <Style TargetType="MetadataControl">
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="MetadataControl">
+                    <ControlTemplate.Template>
+                        <TextBlock x:Name="TextContainer">
+                            <TextBlock.Style>
+                                <TemplateBinding Property="TextBlockStyle" />
+                            </TextBlock.Style>
+                        </TextBlock>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

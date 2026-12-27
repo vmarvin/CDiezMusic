@@ -1,0 +1,68 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:controls="using:Y.Music.Controls"
+    x:Class="Y.Music.Views.HotKeysPage">
+    <MusicPageBase.DataContext>
+        <Binding Path="HotKeys" Source="{StaticResource Locator}" />
+    </MusicPageBase.DataContext>
+    <MusicPageBase.Content>
+        <Grid x:Name="RootGrid">
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Margin" Value="12 32 16 32" />
+                                <Setter Target="HotKeysListView.Margin" Value="14 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="TitleTextBlock.Style" Value="{StaticResource ModernDesktopPageTitleStyle}" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="48" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <TextBlock x:Name="TitleTextBlock" Row="1" Margin="32,42,32,64" Style="{StaticResource ModernPageTitleStyle}">
+                    <TextBlock.Text>
+                        <Binding Path="PageTitle" Converter="{StaticResource UpperCaseConverter}" ConverterParameter="titlecase" />
+                    </TextBlock.Text>
+                </TextBlock>
+                <ListView x:Name="HotKeysListView"
+                    Row="2"
+                    Margin="32,0"
+                    ItemTemplate="{StaticResource HotKeyDataTemplate}"
+                    ItemContainerStyle="{StaticResource ListViewItemStyle}"
+                    FooterTemplate="{StaticResource ListViewFooterTemplate}"
+                    Foreground="{ThemeResource MainForegroundBrush}"
+                    SelectionMode="None"
+                    IsItemClickEnabled="True"
+                    IsSwipeEnabled="False"
+                    HorizontalContentAlignment="Stretch"
+                    Background="#00FFFFFF">
+                    <ListView.ItemsSource>
+                        <Binding Path="HotKeys" />
+                    </ListView.ItemsSource>
+                </ListView>
+                <SearchUserControl />
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

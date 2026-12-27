@@ -1,0 +1,276 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:triggers="using:Y.Music.Logic.Triggers"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.Auth.UserAuthPage"
+    HideApplicationFrame="True">
+    <MusicPageBase.DataContext>
+        <Binding Path="UserAuth" Source="{StaticResource Locator}" />
+    </MusicPageBase.DataContext>
+    <MusicPageBase.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="Mobile">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Mobile" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="Desktop">
+                            <VisualState.StateTriggers>
+                                <DeviceFamilyStateTrigger DeviceFamily="Xbox" />
+                                <DeviceFamilyStateTrigger DeviceFamily="Desktop" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="LoginTextBox.MaxWidth" Value="295" />
+                                <Setter Target="LoginPasswordBox.MaxWidth" Value="295" />
+                                <Setter Target="CaptchaAnswerBox.MaxWidth" Value="295" />
+                                <Setter Target="LoginButton.MaxWidth" Value="295" />
+                                <Setter Target="SocialGrid.MaxWidth" Value="295" />
+                                <Setter Target="RegisterRestoreGrid.MaxWidth" Value="295" />
+                                <Setter Target="RegisterRestoreGrid.VerticalAlignment" Value="Top" />
+                                <Setter Target="RegisterRestoreGrid.Margin" Value="24,15,24,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="LogoImage.Margin" Value="0,8,0,0" />
+                                <Setter Target="LoginTextBox.Margin" Value="24,16,24,0" />
+                                <Setter Target="Avatar.Margin" Value="24,8,24,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="MiddleLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" MinWindowHeight="550" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" MinWindowHeight="600" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="LogoImage.Margin" Value="0,64,0,0" />
+                                <Setter Target="LoginTextBox.Margin" Value="24,58,24,0" />
+                                <Setter Target="Avatar.Margin" Value="24,46,24,0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Children>
+                <Image x:Name="LogoImage"
+                    Row="0"
+                    Source="/Assets/Logo.png"
+                    Height="72"
+                    Stretch="Uniform"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    Margin="0,15,0,0">
+                    <Image.Visibility>
+                        <Binding Path="IsSuggestedAccountVisible" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                    </Image.Visibility>
+                </Image>
+                <StackPanel x:Name="Avatar" Row="0" Margin="0,46,0,0">
+                    <StackPanel.Visibility>
+                        <Binding Path="IsSuggestedAccountVisible" Converter="{StaticResource BoolToVisibilityConverter}" />
+                    </StackPanel.Visibility>
+                    <StackPanel.Children>
+                        <Ellipse Width="80" Height="80" HorizontalAlignment="Center">
+                            <Ellipse.Visibility>
+                                <Binding Path="IsDefault" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                            </Ellipse.Visibility>
+                            <Ellipse.Fill>
+                                <ImageBrush Stretch="UniformToFill">
+                                    <ImageBrush.ImageSource>
+                                        <Binding Path="SuggestedAccount.Display.DefaultAvatarUrlString" />
+                                    </ImageBrush.ImageSource>
+                                </ImageBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                        <TextBlock Foreground="{ThemeResource TracksGrayBrush}" HorizontalAlignment="Center" TextAlignment="Center" Margin="0,12,0,0">
+                            <TextBlock.Text>
+                                <Binding Path="SuggestedAccount.Display.Name" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                    </StackPanel.Children>
+                </StackPanel>
+                <TextBox x:Name="LoginTextBox"
+                    Row="1"
+                    InputScope="EmailSmtpAddress"
+                    IsSpellCheckEnabled="False"
+                    Style="{StaticResource LoginTextBoxStyle}"
+                    Margin="24,26,24,0">
+                    <TextBox.Text>
+                        <Binding Path="Login" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged" />
+                    </TextBox.Text>
+                    <TextBox.PlaceholderText>
+                        <Binding Path="LoginWatermark" />
+                    </TextBox.PlaceholderText>
+                    <TextBox.IsEnabled>
+                        <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                    </TextBox.IsEnabled>
+                </TextBox>
+                <PasswordBox x:Name="LoginPasswordBox" Row="2" Style="{StaticResource LoginPasswordBoxStyle}" Margin="24,3,24,0">
+                    <PasswordBox.Password>
+                        <Binding Path="Password" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged" />
+                    </PasswordBox.Password>
+                    <PasswordBox.PlaceholderText>
+                        <Binding Path="PasswordWatermark" />
+                    </PasswordBox.PlaceholderText>
+                    <PasswordBox.IsEnabled>
+                        <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                    </PasswordBox.IsEnabled>
+                </PasswordBox>
+                <Image Row="3" MaxWidth="295" Margin="24,20,24,0">
+                    <Image.Source>
+                        <Binding Path="CaptchaUrl" />
+                    </Image.Source>
+                    <Image.Visibility>
+                        <Binding Path="CaptchaUrl" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                    </Image.Visibility>
+                </Image>
+                <TextBox x:Name="CaptchaAnswerBox"
+                    Row="4"
+                    InputScope="EmailSmtpAddress"
+                    IsSpellCheckEnabled="False"
+                    Style="{StaticResource LoginTextBoxStyle}"
+                    Margin="24,0">
+                    <TextBox.Visibility>
+                        <Binding Path="CaptchaUrl" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                    </TextBox.Visibility>
+                    <TextBox.Text>
+                        <Binding Path="CaptchaAnswer" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged" />
+                    </TextBox.Text>
+                    <TextBox.PlaceholderText>
+                        <Binding Path="CaptchaAnswerWatermark" />
+                    </TextBox.PlaceholderText>
+                    <TextBox.IsEnabled>
+                        <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                    </TextBox.IsEnabled>
+                </TextBox>
+                <Button x:Name="LoginButton" Row="5" Style="{StaticResource LoginButtonStyle}" Margin="24,13,24,0">
+                    <Button.Content>
+                        <Binding Path="LoginButtonText" />
+                    </Button.Content>
+                    <Button.IsEnabled>
+                        <Binding Path="IsLoginButtonEnabled" />
+                    </Button.IsEnabled>
+                    <Button.Command>
+                        <Binding Path="AuthenticateCommand" />
+                    </Button.Command>
+                </Button>
+                <Grid x:Name="SocialGrid" Row="6" VerticalAlignment="Top" Margin="24,40,24,0">
+                    <Grid.Visibility>
+                        <Binding Path="IsSuggestedAccountVisible" Converter="{StaticResource BoolToVisibilityConverter}" ConverterParameter="rev" />
+                    </Grid.Visibility>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <TextBlock
+                            Row="0"
+                            FontFamily="Segoe UI"
+                            FontWeight="Light"
+                            FontSize="13"
+                            HorizontalAlignment="Center"
+                            Margin="0,0,0,12">
+                            <TextBlock.Text>
+                                <Binding Path="SocialAuthorizationText" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                        <Button x:Name="VKLoginButton" Row="1" CommandParameter="vk" Style="{StaticResource VKButtonStyle}" Margin="0">
+                            <Button.Content>
+                                <Binding Path="VKButtonText" />
+                            </Button.Content>
+                            <Button.Command>
+                                <Binding Path="SocialAuthenticateCommand" />
+                            </Button.Command>
+                            <Button.IsEnabled>
+                                <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                            </Button.IsEnabled>
+                        </Button>
+                        <Button Row="2" CommandParameter="fb" Style="{StaticResource FBButtonStyle}" Margin="0,10,0,0">
+                            <Button.Content>
+                                <Binding Path="FBButtonText" />
+                            </Button.Content>
+                            <Button.Command>
+                                <Binding Path="SocialAuthenticateCommand" />
+                            </Button.Command>
+                            <Button.IsEnabled>
+                                <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                            </Button.IsEnabled>
+                        </Button>
+                        <Button Row="3" Style="{StaticResource OtherRegisterButtonStyle}" Margin="0,10,0,0">
+                            <Button.Content>
+                                <Binding Path="OtherButtonText" />
+                            </Button.Content>
+                            <Button.Command>
+                                <Binding Path="OtherAuthCommand" />
+                            </Button.Command>
+                            <Button.IsEnabled>
+                                <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                            </Button.IsEnabled>
+                        </Button>
+                    </Grid.Children>
+                </Grid>
+                <Grid x:Name="RegisterRestoreGrid" Row="7" VerticalAlignment="Bottom" Margin="24,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.Children>
+                        <Button Column="0" Style="{StaticResource AuthPageButtonStyle}" Margin="-11,0,0,0">
+                            <Button.Content>
+                                <Binding Path="RegisterButtonText" />
+                            </Button.Content>
+                            <Button.Command>
+                                <Binding Path="RegisterCommand" />
+                            </Button.Command>
+                            <Button.IsEnabled>
+                                <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                            </Button.IsEnabled>
+                        </Button>
+                        <Grid Column="1" />
+                        <Button Column="2" Style="{StaticResource AuthPageButtonStyle}" Margin="0,0,-11,0">
+                            <Button.Content>
+                                <Binding Path="RestoreButtonText" />
+                            </Button.Content>
+                            <Button.Command>
+                                <Binding Path="RestoreCommand" />
+                            </Button.Command>
+                            <Button.IsEnabled>
+                                <Binding Path="IsAuthenticationInProgress" Converter="{StaticResource InvertBoolConverter}" />
+                            </Button.IsEnabled>
+                        </Button>
+                    </Grid.Children>
+                </Grid>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

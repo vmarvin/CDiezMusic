@@ -1,0 +1,131 @@
+{
+  "_note": "Public user's liked albums/artists/playlists. albums => [{id,timestamp}]; artists => full Artist[]; playlists => [{playlist, timestamp}] (playlist trimmed).",
+  "albums": {
+    "count": 38,
+    "first3": [
+      {
+        "id": 44490258,
+        "timestamp": "2026-11-10T14:22:20+00:00"
+      },
+      {
+        "id": 39103358,
+        "timestamp": "2025-11-14T07:12:06+00:00"
+      },
+      {
+        "id": 38804253,
+        "timestamp": "2025-10-24T14:00:02+00:00"
+      }
+    ]
+  },
+  "artists": {
+    "count": 23,
+    "first": [
+      {
+        "id": "26203490",
+        "name": "Варя Пипко",
+        "various": false,
+        "composer": false,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17696724/a5876ab2.p.26203490/%%",
+          "prefix": "a5876ab2.p.26203490/"
+        },
+        "ogImage": "avatars.yandex.net/get-music-content/17696724/a5876ab2.p.26203490/%%",
+        "genres": [
+          "ruspop",
+          "pop"
+        ],
+        "counts": {
+          "tracks": 2,
+          "directAlbums": 2,
+          "alsoAlbums": 0,
+          "alsoTracks": 0
+        },
+        "available": true,
+        "disclaimers": [],
+        "ratings": {
+          "week": 20447,
+          "month": 20639,
+          "day": 18365
+        },
+        "links": [
+          {
+            "title": "@varyapipko",
+            "href": "http://tiktok.com/@varyapipko",
+            "type": "social",
+            "socialNetwork": "tiktok"
+          },
+          {
+            "title": "@varyapipko",
+            "href": "http://www.youtube.com/@varyapipko",
+            "type": "social",
+            "socialNetwork": "youtube"
+          },
+          {
+            "title": "varya_pipko",
+            "href": "http://vk.ru/varya_pipko",
+            "type": "social",
+            "socialNetwork": "vk"
+          },
+          {
+            "title": "varyapipka",
+            "href": "http://t.me/varyapipka",
+            "type": "social",
+            "socialNetwork": "telegram"
+          },
+          {
+            "title": "varyapipko",
+            "href": "https://band.link/varyapipko",
+            "type": "social",
+            "socialNetwork": "bandlink"
+          }
+        ],
+        "ticketsAvailable": false
+      }
+    ]
+  },
+  "playlists": {
+    "count": 59,
+    "first": [
+      {
+        "timestamp": "2026-08-20T07:31:22+00:00",
+        "playlist": {
+          "owner": {
+            "uid": 653503978,
+            "login": "<redacted-pii>",
+            "name": "<redacted-pii>",
+            "sex": "female",
+            "verified": true
+          },
+          "playlistUuid": "ed.47682a67-f986-1c1e-a153-42ce576ea862",
+          "available": true,
+          "uid": 653503978,
+          "kind": 1718,
+          "title": "Плейлист Артёма",
+          "description": "Новинки, которые Артём из редакции Яндекс Музыки добавил себе в Коллекцию",
+          "descriptionFormatted": "Новинки, которые Артём из редакции Яндекс Музыки добавил себе в Коллекцию",
+          "revision": 35,
+          "snapshot": 70,
+          "trackCount": 94,
+          "visibility": "public",
+          "collective": false,
+          "created": "2026-08-07T09:41:36+00:00",
+          "modified": "2026-12-21T10:52:38+00:00",
+          "isBanner": false,
+          "isPremiere": false,
+          "durationMs": 18401130,
+          "cover": {
+            "type": "pic",
+            "dir": "/get-music-user-playlist/10311229/653503978.1718.34976/",
+            "version": "1786445034976",
+            "uri": "avatars.yandex.net/get-music-user-playlist/10311229/653503978.1718.34976/%%?1786445034976",
+            "custom": true
+          },
+          "ogImage": "avatars.yandex.net/get-music-user-playlist/10311229/653503978.1718.34976/%%?1786445034976",
+          "tags": [],
+          "likesCount": 335
+        }
+      }
+    ]
+  }
+}

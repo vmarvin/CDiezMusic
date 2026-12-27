@@ -1,0 +1,93 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:controls="clr-namespace:CDiezMusic.Wpf.Controls">
+
+  <DataTemplate x:Key="AlbumCardTemplate">
+    <Button Style="{StaticResource CardButtonStyle}"
+            Command="{Binding OpenCommand}"
+            Width="250"
+            Margin="0,0,8,10"
+            ToolTip="{Binding Title}"
+            AutomationProperties.Name="{Binding Title}">
+      <Border x:Name="Surface" Background="Transparent" CornerRadius="15" Padding="9,9,9,12">
+        <Border.Style>
+          <Style TargetType="Border">
+            <Setter Property="Background" Value="Transparent" />
+            <Style.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="{DynamicResource CardHoverBrush}" />
+              </Trigger>
+            </Style.Triggers>
+          </Style>
+        </Border.Style>
+        <StackPanel>
+          <Grid Width="232" Height="232">
+            <controls:CoverImage Width="232" Height="232" CornerRadius="9" Url="{Binding CoverUrl}" />
+            <Border HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,10,10" Width="40" Height="40" CornerRadius="20" Background="{DynamicResource AccentBrush}" Visibility="Collapsed">
+              <Path Data="{StaticResource IconPlay}" Fill="{DynamicResource OnAccentBrush}" Stretch="Uniform" Width="16" Height="16" />
+            </Border>
+          </Grid>
+          <TextBlock Text="{Binding Title}" Style="{StaticResource CardTitleStyle}" Margin="2,12,2,0" />
+          <TextBlock Text="{Binding Subtitle}" Style="{StaticResource CardMetaStyle}" Margin="2,3,2,0" MaxHeight="20" TextWrapping="NoWrap" />
+          <TextBlock Text="{Binding Meta}" Style="{StaticResource CardMetaStyle}" Foreground="{DynamicResource MutedTextBrush}" FontSize="12" Margin="2,2,2,0" MaxHeight="18" TextWrapping="NoWrap" />
+        </StackPanel>
+      </Border>
+    </Button>
+  </DataTemplate>
+
+  <DataTemplate x:Key="ArtistCardTemplate">
+    <Button Style="{StaticResource CardButtonStyle}"
+            Command="{Binding OpenCommand}"
+            Width="200"
+            Margin="0,0,8,10"
+            ToolTip="{Binding Title}"
+            AutomationProperties.Name="{Binding Title}">
+      <Border CornerRadius="15" Padding="12,12,12,14">
+        <Border.Style>
+          <Style TargetType="Border">
+            <Setter Property="Background" Value="Transparent" />
+            <Style.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="{DynamicResource CardHoverBrush}" />
+              </Trigger>
+            </Style.Triggers>
+          </Style>
+        </Border.Style>
+        <StackPanel HorizontalAlignment="Center">
+          <controls:CoverImage Width="172" Height="172" CornerRadius="86" Url="{Binding CoverUrl}" />
+          <TextBlock Text="{Binding Title}" Style="{StaticResource CardTitleStyle}" TextAlignment="Center" Margin="2,12,2,0" MaxHeight="40" />
+          <TextBlock Text="{Binding Subtitle}" Style="{StaticResource CardMetaStyle}" TextAlignment="Center" Margin="2,3,2,0" />
+          <TextBlock Text="{Binding Meta}" Style="{StaticResource CardMetaStyle}" TextAlignment="Center" Foreground="{DynamicResource MutedTextBrush}" FontSize="12" Margin="2,1,2,0" />
+        </StackPanel>
+      </Border>
+    </Button>
+  </DataTemplate>
+
+  <DataTemplate x:Key="PlaylistCardTemplate">
+    <Button Style="{StaticResource CardButtonStyle}"
+            Command="{Binding OpenCommand}"
+            Width="250"
+            Margin="0,0,8,10"
+            ToolTip="{Binding Title}"
+            AutomationProperties.Name="{Binding Title}">
+      <Border CornerRadius="15" Padding="9,9,9,12">
+        <Border.Style>
+          <Style TargetType="Border">
+            <Setter Property="Background" Value="Transparent" />
+            <Style.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="{DynamicResource CardHoverBrush}" />
+              </Trigger>
+            </Style.Triggers>
+          </Style>
+        </Border.Style>
+        <StackPanel>
+          <controls:CoverImage Width="232" Height="232" CornerRadius="9" Url="{Binding CoverUrl}" />
+          <TextBlock Text="{Binding Title}" Style="{StaticResource CardTitleStyle}" Margin="2,12,2,0" />
+          <TextBlock Text="{Binding Subtitle}" Style="{StaticResource CardMetaStyle}" Margin="2,3,2,0" MaxHeight="20" TextWrapping="NoWrap" />
+          <TextBlock Text="{Binding Meta}" Style="{StaticResource CardMetaStyle}" Foreground="{DynamicResource MutedTextBrush}" FontSize="12" Margin="2,2,2,0" MaxHeight="18" TextWrapping="NoWrap" />
+        </StackPanel>
+      </Border>
+    </Button>
+  </DataTemplate>
+</ResourceDictionary>

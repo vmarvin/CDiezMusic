@@ -1,0 +1,77 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Y.Music.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:viewModels="using:Y.Music.ViewModels"
+    x:Class="Y.Music.Controls.DevelopSettingsControl">
+    <UserControl.Content>
+        <ScrollViewer x:Name="ContentScrollViewer"
+            HorizontalScrollMode="Disabled"
+            VerticalScrollMode="Enabled"
+            VerticalScrollBarVisibility="Auto"
+            ZoomMode="Disabled"
+            Margin="0">
+            <ScrollViewer.Content>
+                <Grid x:Name="StagingDebug" Margin="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.Children>
+                        <TextBlock
+                            Row="0"
+                            Text="Develop"
+                            FontSize="19"
+                            LineHeight="24"
+                            Margin="0,24,0,14" />
+                        <StackPanel x:Name="DebugStagingPanel" Row="4" Background="#55AAAAAA" Margin="0,14,0,0">
+                            <StackPanel.Children>
+                                <ComboBox Row="1" Header="Show toast for logged exceptions of level(and higher):" HorizontalAlignment="Stretch" Margin="14,7,14,0">
+                                    <ComboBox.ItemsSource>
+                                        <Binding Path="ErrorLevels" />
+                                    </ComboBox.ItemsSource>
+                                    <ComboBox.SelectedItem>
+                                        <Binding Path="SelectedErrorLevel" Mode="TwoWay" />
+                                    </ComboBox.SelectedItem>
+                                </ComboBox>
+                                <TextBlock Text="Environments" Margin="14,20,0,0" FontWeight="Bold" />
+                                <ComboBox Row="2" Header="Music environment:" HorizontalAlignment="Stretch" Margin="14,7,14,0">
+                                    <ComboBox.ItemsSource>
+                                        <Binding Path="Environments" />
+                                    </ComboBox.ItemsSource>
+                                    <ComboBox.SelectedItem>
+                                        <Binding Path="SelectedEnvironment" Mode="TwoWay" />
+                                    </ComboBox.SelectedItem>
+                                </ComboBox>
+                                <Button Row="3" Content="Change environment" HorizontalAlignment="Stretch" Margin="14,7,14,14">
+                                    <Button.Command>
+                                        <Binding Path="ChangeEnvironmentCommand" />
+                                    </Button.Command>
+                                </Button>
+                                <ComboBox Row="4" Header="Passport environment:" HorizontalAlignment="Stretch" Margin="14,7,14,0">
+                                    <ComboBox.ItemsSource>
+                                        <Binding Path="PassportEnvironments" />
+                                    </ComboBox.ItemsSource>
+                                    <ComboBox.SelectedItem>
+                                        <Binding Path="SelectedPassportEnvironment" Mode="TwoWay" />
+                                    </ComboBox.SelectedItem>
+                                </ComboBox>
+                                <Button Row="5" Content="Change passport environment" HorizontalAlignment="Stretch" Margin="14,7,14,14">
+                                    <Button.Command>
+                                        <Binding Path="ChangePassportEnvironmentCommand" />
+                                    </Button.Command>
+                                </Button>
+                            </StackPanel.Children>
+                        </StackPanel>
+                    </Grid.Children>
+                </Grid>
+            </ScrollViewer.Content>
+        </ScrollViewer>
+    </UserControl.Content>
+</UserControl>

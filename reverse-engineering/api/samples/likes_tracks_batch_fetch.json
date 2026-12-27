@@ -1,0 +1,265 @@
+{
+  "_note": "POST /tracks with ids taken from likes. `track-ids` can be repeated or comma-separated; JSON body is rejected (400); form-urlencoded required. First 2 tracks kept.",
+  "request": {
+    "method": "POST",
+    "path": "/tracks",
+    "content_type": "application/x-www-form-urlencoded",
+    "fields": {
+      "track-ids": [
+        "157154155",
+        "20935722",
+        "149972244"
+      ],
+      "with-positions": "true"
+    }
+  },
+  "returned": 3,
+  "tracks": [
+    {
+      "id": "157154155",
+      "realId": "157154155",
+      "title": "Барнаул",
+      "major": {
+        "id": 0,
+        "name": "-"
+      },
+      "available": true,
+      "availableForPremiumUsers": true,
+      "availableFullWithoutPermission": false,
+      "availableForOptions": [
+        "bookmate"
+      ],
+      "disclaimers": [],
+      "storageDir": "51327_109b74ca.36526310.1.609676",
+      "durationMs": 232740,
+      "fileSize": 0,
+      "r128": {
+        "i": -9.68,
+        "tp": 0.78
+      },
+      "fade": {
+        "inStart": 0.0,
+        "inStop": 1.5,
+        "outStart": 227.4,
+        "outStop": 232.3
+      },
+      "previewDurationMs": 30000,
+      "artists": [
+        {
+          "id": 16808486,
+          "name": "TETZET",
+          "various": false,
+          "composer": false,
+          "available": true,
+          "cover": {
+            "type": "from-album-cover",
+            "uri": "avatars.yandex.net/get-music-content/20608190/c87ff6d8.a.44490258-1/%%",
+            "prefix": "c87ff6d8.a.44490258-1"
+          },
+          "genres": [],
+          "disclaimers": []
+        }
+      ],
+      "albums": [
+        {
+          "id": 44490258,
+          "title": "Барнаул",
+          "type": "single",
+          "metaType": "music",
+          "year": 2026,
+          "releaseDate": "2026-10-23T00:00:00+03:00",
+          "coverUri": "avatars.yandex.net/get-music-content/20608190/c87ff6d8.a.44490258-1/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/20608190/c87ff6d8.a.44490258-1/%%",
+          "genre": "dance",
+          "trackCount": 1,
+          "likesCount": 460,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [
+            {
+              "id": 16808486,
+              "name": "TETZET",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-album-cover",
+                "uri": "avatars.yandex.net/get-music-content/20608190/c87ff6d8.a.44490258-1/%%",
+                "prefix": "c87ff6d8.a.44490258-1"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "labels": [
+            {
+              "id": 6723737,
+              "name": "Tetzet"
+            }
+          ],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [],
+          "disclaimers": [],
+          "listeningFinished": false,
+          "trackPosition": {
+            "volume": 1,
+            "index": 1
+          }
+        }
+      ],
+      "coverUri": "avatars.yandex.net/get-music-content/20608190/c87ff6d8.a.44490258-1/%%",
+      "derivedColors": {
+        "average": "#1e1e1e",
+        "waveText": "#e0e0e0",
+        "miniPlayer": "#b7b7b7",
+        "accent": "#999999"
+      },
+      "ogImage": "avatars.yandex.net/get-music-content/20608190/c87ff6d8.a.44490258-1/%%",
+      "lyricsAvailable": false,
+      "type": "music",
+      "rememberPosition": false,
+      "trackSharingFlag": "COVER_ONLY",
+      "lyricsInfo": {
+        "hasAvailableSyncLyrics": false,
+        "hasAvailableTextLyrics": false
+      },
+      "trackSource": "OWN",
+      "specialAudioResources": [
+        "smart_preview"
+      ]
+    },
+    {
+      "id": "20935722",
+      "realId": "20935722",
+      "title": "Falling",
+      "major": {
+        "id": 0,
+        "name": "-"
+      },
+      "available": true,
+      "availableForPremiumUsers": true,
+      "availableFullWithoutPermission": false,
+      "availableForOptions": [
+        "bookmate"
+      ],
+      "disclaimers": [],
+      "storageDir": "51327_109b74ca.36526310.1.609676",
+      "durationMs": 216500,
+      "fileSize": 0,
+      "r128": {
+        "i": -6.74,
+        "tp": 1.12
+      },
+      "fade": {
+        "inStart": 1.2,
+        "inStop": 1.6,
+        "outStart": 204.0,
+        "outStop": 209.0
+      },
+      "previewDurationMs": 30000,
+      "artists": [
+        {
+          "id": 532339,
+          "name": "Hospital",
+          "various": false,
+          "composer": false,
+          "available": true,
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/16496077/e6062dff.p.532339/%%",
+            "prefix": "e6062dff.p.532339/"
+          },
+          "genres": [],
+          "disclaimers": [],
+          "cutoutCover": {
+            "uri": "avatars.yandex.net/get-music-content/19999910/b88665c7.c.1018802/%%"
+          }
+        }
+      ],
+      "albums": [
+        {
+          "id": 8825951,
+          "title": "When the Trees Were Higher",
+          "metaType": "music",
+          "year": 2013,
+          "releaseDate": "2013-01-20T00:00:00+04:00",
+          "coverUri": "avatars.yandex.net/get-music-content/16485602/59867001.a.8825951-4/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/16485602/59867001.a.8825951-4/%%",
+          "genre": "local-indie",
+          "trackCount": 7,
+          "likesCount": 386,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [
+            {
+              "id": 532339,
+              "name": "Hospital",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/16496077/e6062dff.p.532339/%%",
+                "prefix": "e6062dff.p.532339/"
+              },
+              "genres": [],
+              "disclaimers": [],
+              "cutoutCover": {
+                "uri": "avatars.yandex.net/get-music-content/19999910/b88665c7.c.1018802/%%"
+              }
+            }
+          ],
+          "labels": [
+            {
+              "id": 540005,
+              "name": "wearehospital"
+            }
+          ],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [
+            20935722,
+            20935720
+          ],
+          "disclaimers": [],
+          "listeningFinished": false,
+          "trackPosition": {
+            "volume": 1,
+            "index": 4
+          }
+        }
+      ],
+      "coverUri": "avatars.yandex.net/get-music-content/16485602/59867001.a.8825951-4/%%",
+      "derivedColors": {
+        "average": "#999999",
+        "waveText": "#e0e0e0",
+        "miniPlayer": "#b7b7b7",
+        "accent": "#999999"
+      },
+      "ogImage": "avatars.yandex.net/get-music-content/16485602/59867001.a.8825951-4/%%",
+      "lyricsAvailable": true,
+      "type": "music",
+      "rememberPosition": false,
+      "trackSharingFlag": "COVER_ONLY",
+      "lyricsInfo": {
+        "hasAvailableSyncLyrics": true,
+        "hasAvailableTextLyrics": true
+      },
+      "trackSource": "OWN",
+      "specialAudioResources": [
+        "smart_preview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1317 @@
+{
+  "_note": "36 genres; first 2 shown in full.",
+  "total": 36,
+  "items": [
+    {
+      "id": "all",
+      "weight": 2,
+      "composerTop": false,
+      "title": "Микс",
+      "fullTitle": "Музыка всех жанров",
+      "titles": {
+        "kk": {
+          "title": "Микс",
+          "fullTitle": "Барлық жанрлар музыкасы"
+        },
+        "ru": {
+          "title": "Микс",
+          "fullTitle": "Музыка всех жанров"
+        },
+        "be": {
+          "title": "Музыка ўсіх жанраў",
+          "fullTitle": "Музыка ўсіх жанраў"
+        },
+        "uz": {
+          "title": "Miks",
+          "fullTitle": "Barcha janrlar musiqasi"
+        },
+        "en": {
+          "title": "Mix",
+          "fullTitle": "Music of all genres"
+        },
+        "hy": {
+          "title": "Միքս",
+          "fullTitle": "Բոլոր ժանրերի երաժշտություն"
+        },
+        "ar": {
+          "title": "جميع الأنواع",
+          "fullTitle": "موسيقى من جميع الأنواع"
+        },
+        "ka": {
+          "title": "ყველაფერი",
+          "fullTitle": "ყველა ჟანრის მუსიკა"
+        },
+        "uk": {
+          "title": "Мікс",
+          "fullTitle": "Музика всіх жанрів"
+        },
+        "az": {
+          "title": "Qarışıq",
+          "fullTitle": "Bütün janrlarda olan musiqi"
+        },
+        "ro": {
+          "title": "Toate genurile muzicale",
+          "fullTitle": "Toate genurile muzicale"
+        },
+        "he": {
+          "title": "מיקס",
+          "fullTitle": "כל הז'אנרים"
+        },
+        "tr": {
+          "title": "Karışık",
+          "fullTitle": "Tüm müzik tarzları"
+        }
+      },
+      "images": {},
+      "showInMenu": true
+    },
+    {
+      "id": "pop",
+      "weight": 1,
+      "composerTop": false,
+      "urlPart": "pop",
+      "title": "Поп",
+      "titles": {
+        "kk": {
+          "title": "Поп"
+        },
+        "ru": {
+          "title": "Поп"
+        },
+        "be": {
+          "title": "Поп"
+        },
+        "uz": {
+          "title": "Pop"
+        },
+        "en": {
+          "title": "Pop"
+        },
+        "hy": {
+          "title": "Փոփ"
+        },
+        "ar": {
+          "title": "بوب"
+        },
+        "ka": {
+          "title": "პოპი"
+        },
+        "uk": {
+          "title": "Поп"
+        },
+        "az": {
+          "title": "Pop"
+        },
+        "ro": {
+          "title": "Pop"
+        },
+        "he": {
+          "title": "פופ"
+        },
+        "tr": {
+          "title": "Pop"
+        }
+      },
+      "color": "#ff6665",
+      "images": {
+        "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+        "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+      },
+      "showInMenu": true,
+      "radioIcon": {
+        "backgroundColor": "#ff6665",
+        "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+      },
+      "subGenres": [
+        {
+          "id": "ruspop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "ruspop",
+          "title": "Русская поп-музыка",
+          "fullTitle": "Русская поп-музыка",
+          "titles": {
+            "kk": {
+              "title": "Орысша поп-музыка",
+              "fullTitle": "Орысша поп-музыка"
+            },
+            "ru": {
+              "title": "Русская поп-музыка",
+              "fullTitle": "Русская поп-музыка"
+            },
+            "be": {
+              "title": "Руская поп-музыка",
+              "fullTitle": "Руская поп-музыка"
+            },
+            "uz": {
+              "title": "Rus pop-musiqasi",
+              "fullTitle": "Rus pop-musiqasi"
+            },
+            "en": {
+              "title": "Russian Pop",
+              "fullTitle": "Russian Pop"
+            },
+            "hy": {
+              "title": "Ռուսական փոփ երաժշտություն",
+              "fullTitle": "Ռուսական փոփ երաժշտություն"
+            },
+            "ar": {
+              "title": "بوب روسي",
+              "fullTitle": "بوب روسي"
+            },
+            "ka": {
+              "title": "რუსული პოპ-მუსიკა",
+              "fullTitle": "რუსული პოპ-მუსიკა"
+            },
+            "uk": {
+              "title": "Російська поп-музика",
+              "fullTitle": "Російська поп-музика"
+            },
+            "az": {
+              "title": "Rus pop-musiqisi",
+              "fullTitle": "Rus pop-musiqisi"
+            },
+            "ro": {
+              "title": "Pop rusesc",
+              "fullTitle": "Pop rusesc"
+            },
+            "he": {
+              "title": "פופ רוסי",
+              "fullTitle": "פופ רוסי"
+            },
+            "tr": {
+              "title": "Rusça pop müziği",
+              "fullTitle": "Rusça pop müziği"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "https://img-fotki.yandex.ru/get/6839/103372440.16/0_c97c1_2cf8bbda_orig.jpg",
+            "300x300": "https://img-fotki.yandex.ru/get/6809/103372440.17/0_cada4_8d6a5085_orig.jpg"
+          },
+          "hideInRegions": [
+            181
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "disco",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "disco",
+          "title": "Диско",
+          "titles": {
+            "kk": {
+              "title": "Disco"
+            },
+            "ru": {
+              "title": "Диско"
+            },
+            "be": {
+              "title": "Дыска"
+            },
+            "uz": {
+              "title": "Disko"
+            },
+            "en": {
+              "title": "Disco"
+            },
+            "hy": {
+              "title": "Դիսկո"
+            },
+            "ar": {
+              "title": "ديسكو"
+            },
+            "ka": {
+              "title": "დისკო"
+            },
+            "uk": {
+              "title": "Диско"
+            },
+            "az": {
+              "title": "Disko"
+            },
+            "ro": {
+              "title": "Disco"
+            },
+            "he": {
+              "title": "דיסקו"
+            },
+            "tr": {
+              "title": "Disco"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "kpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "Kpop",
+          "title": "K-Pop",
+          "fullTitle": "K-Pop",
+          "titles": {
+            "kk": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "ru": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "be": {
+              "title": "K-pop",
+              "fullTitle": "K-pop"
+            },
+            "uz": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "en": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "hy": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "ar": {
+              "title": "بوب كوري",
+              "fullTitle": "بوب كوري"
+            },
+            "ka": {
+              "title": "K-პოპი",
+              "fullTitle": "K-პოპი"
+            },
+            "uk": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "az": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            },
+            "ro": {
+              "title": "K-pop",
+              "fullTitle": "K-pop"
+            },
+            "he": {
+              "title": "קיי-פופ",
+              "fullTitle": "קיי-פופ"
+            },
+            "tr": {
+              "title": "K-Pop",
+              "fullTitle": "K-Pop"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "turkishpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "turkishpop",
+          "title": "Турецкая поп-музыка",
+          "fullTitle": "Турецкая поп-музыка",
+          "titles": {
+            "kk": {
+              "title": "Түрік поп-музыкасы",
+              "fullTitle": "Түрік поп-музыкасы"
+            },
+            "ru": {
+              "title": "Турецкая поп-музыка",
+              "fullTitle": "Турецкая поп-музыка"
+            },
+            "be": {
+              "title": "Турэцкая поп-музыка",
+              "fullTitle": "Турэцкая поп-музыка"
+            },
+            "uz": {
+              "title": "Turkcha pop-musiqa",
+              "fullTitle": "Turkcha pop-musiqa"
+            },
+            "en": {
+              "title": "Turkish Pop",
+              "fullTitle": "Turkish Pop"
+            },
+            "hy": {
+              "title": "Թուրքական փոփ երաժշտություն",
+              "fullTitle": "Թուրքական փոփ երաժշտություն"
+            },
+            "ar": {
+              "title": "بوب تركي",
+              "fullTitle": "بوب تركي"
+            },
+            "ka": {
+              "title": "თურქული პოპ-მუსიკა",
+              "fullTitle": "თურქული პოპ-მუსიკა"
+            },
+            "uk": {
+              "title": "Турецька поп-музика",
+              "fullTitle": "Турецька поп-музика"
+            },
+            "az": {
+              "title": "Türk pop-musiqisi",
+              "fullTitle": "Türk pop-musiqisi"
+            },
+            "ro": {
+              "title": "Muzică pop turcească",
+              "fullTitle": "Muzică pop turcească"
+            },
+            "he": {
+              "title": "פופ טורקי",
+              "fullTitle": "פופ טורקי"
+            },
+            "tr": {
+              "title": "Türkçe pop müziği",
+              "fullTitle": "Türkçe pop müziği"
+            }
+          },
+          "color": "#ff6665",
+          "images": {},
+          "showInRegions": [
+            149,
+            159,
+            171,
+            187,
+            983,
+            225
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "uzbekpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "uzbekpop",
+          "title": "Узбекская поп-музыка",
+          "fullTitle": "Узбекская поп-музыка",
+          "titles": {
+            "kk": {
+              "title": "Өзбек поп-музыкасы",
+              "fullTitle": "Өзбек поп-музыкасы"
+            },
+            "ru": {
+              "title": "Узбекская поп-музыка",
+              "fullTitle": "Узбекская поп-музыка"
+            },
+            "be": {
+              "title": "Узбекская поп-музыка",
+              "fullTitle": "Узбекская поп-музыка"
+            },
+            "uz": {
+              "title": "O‘zbekcha pop-musiqa",
+              "fullTitle": "O‘zbekcha pop-musiqa"
+            },
+            "en": {
+              "title": "Uzbek Pop Music",
+              "fullTitle": "Uzbek Pop Music"
+            },
+            "hy": {
+              "title": "Ուզբեկական փոփ երաժշտություն",
+              "fullTitle": "Ուզբեկական փոփ երաժշտություն"
+            },
+            "ar": {
+              "title": "موسيقى بوب أوزبكية",
+              "fullTitle": "موسيقى بوب أوزبكية"
+            },
+            "ka": {
+              "title": "უზბეკური პოპ-მუსიკა",
+              "fullTitle": "უზბეკური პოპ-მუსიკა"
+            },
+            "uk": {
+              "title": "Узбецька поп-музика",
+              "fullTitle": "Узбецька поп-музика"
+            },
+            "az": {
+              "title": "Özbək pop-musiqisi",
+              "fullTitle": "Özbək pop-musiqisi"
+            },
+            "ro": {
+              "title": "Muzică pop uzbecă",
+              "fullTitle": "Muzică pop uzbecă"
+            },
+            "he": {
+              "title": "מוזיקת פופ מאוזבקיסטן",
+              "fullTitle": "מוזיקת פופ מאוזבקיסטן"
+            },
+            "tr": {
+              "title": "Özbekçe pop müziği",
+              "fullTitle": "Özbekçe pop müziği"
+            }
+          },
+          "color": "#FF6665",
+          "images": {},
+          "showInRegions": [
+            149,
+            159,
+            171,
+            187,
+            225
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "japanesepop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "japanesepop",
+          "title": "J-Pop",
+          "fullTitle": "J-Pop",
+          "titles": {
+            "kk": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "ru": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "be": {
+              "title": "J-pop",
+              "fullTitle": "J-pop"
+            },
+            "uz": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "en": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "hy": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "ar": {
+              "title": "بوب ياباني",
+              "fullTitle": "بوب ياباني"
+            },
+            "ka": {
+              "title": "ჯეი-პოპი",
+              "fullTitle": "ჯეი-პოპი"
+            },
+            "uk": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "az": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            },
+            "ro": {
+              "title": "J-pop",
+              "fullTitle": "J-pop"
+            },
+            "he": {
+              "title": "פופ יפני",
+              "fullTitle": "פופ יפני"
+            },
+            "tr": {
+              "title": "J-Pop",
+              "fullTitle": "J-Pop"
+            }
+          },
+          "color": "#FF6665",
+          "images": {},
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "israelipop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "Israelipop",
+          "title": "Израильская поп-музыка",
+          "fullTitle": "Израильская поп-музыка",
+          "titles": {
+            "kk": {
+              "title": "Израильдік поп-музыка",
+              "fullTitle": "Израильдік поп-музыка"
+            },
+            "ru": {
+              "title": "Израильская поп-музыка",
+              "fullTitle": "Израильская поп-музыка"
+            },
+            "uz": {
+              "title": "Isroil pop musiqasi",
+              "fullTitle": "Isroil pop musiqasi"
+            },
+            "en": {
+              "title": "Israeli Pop",
+              "fullTitle": "Israeli Pop"
+            },
+            "hy": {
+              "title": "Իսրայելական փոփ երաժշտություն",
+              "fullTitle": "Իսրայելական փոփ երաժշտություն"
+            },
+            "ar": {
+              "title": "بوب إسرائيلي",
+              "fullTitle": "بوب إسرائيلي"
+            },
+            "ka": {
+              "title": "ისრაელის პოპ-მუსიკა",
+              "fullTitle": "ისრაელის პოპ-მუსიკა"
+            },
+            "uk": {
+              "title": "Ізраїльська поп-музика",
+              "fullTitle": "Ізраїльська поп-музика"
+            },
+            "az": {
+              "title": "İsrail pop musiqisi",
+              "fullTitle": "İsrail pop musiqisi"
+            },
+            "ro": {
+              "title": "Pop israelian",
+              "fullTitle": "Pop israelian"
+            },
+            "he": {
+              "title": "פופ ישראלי",
+              "fullTitle": "פופ ישראלי"
+            },
+            "tr": {
+              "title": "İsrail pop müziği",
+              "fullTitle": "İsrail pop müziği"
+            }
+          },
+          "color": "#FF6665",
+          "images": {},
+          "showInRegions": [
+            149,
+            159,
+            181,
+            187,
+            225
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "azerbaijanpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "azerbaijanpop",
+          "title": "Азербайджанская поп-музыка",
+          "fullTitle": "Азербайджанская поп-музыка",
+          "titles": {
+            "kk": {
+              "title": "Әзірбайжан поп-музыкасы",
+              "fullTitle": "Әзірбайжан поп-музыкасы"
+            },
+            "hy": {
+              "title": "Ադրբեջանական փոփ երաժշտություն",
+              "fullTitle": "Ադրբեջանական փոփ երաժշտություն"
+            },
+            "ar": {
+              "title": "موسيقى بوب أذربيجانية",
+              "fullTitle": "موسيقى بوب أذربيجانية"
+            },
+            "ru": {
+              "title": "Азербайджанская поп-музыка",
+              "fullTitle": "Азербайджанская поп-музыка"
+            },
+            "uz": {
+              "title": "Ozarbayjon pop musiqasi",
+              "fullTitle": "Ozarbayjon pop musiqasi"
+            },
+            "uk": {
+              "title": "Азербайджанська поп-музика",
+              "fullTitle": "Азербайджанська поп-музика"
+            },
+            "az": {
+              "title": "Azərbaycan pop musiqisi",
+              "fullTitle": "Azərbaycan pop musiqisi"
+            },
+            "en": {
+              "title": "Azerbaijani Pop Music",
+              "fullTitle": "Azerbaijani Pop Music"
+            },
+            "ro": {
+              "title": "Muzică pop azeră",
+              "fullTitle": "Muzică pop azeră"
+            },
+            "he": {
+              "title": "מוזיקת פופ אזרית",
+              "fullTitle": "מוזיקת פופ אזרית"
+            },
+            "tr": {
+              "title": "Azerbaycan pop müziği",
+              "fullTitle": "Azerbaycan pop müziği"
+            }
+          },
+          "color": "#FF6665",
+          "images": {},
+          "showInRegions": [
+            149,
+            159,
+            167,
+            187,
+            225
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "hyperpopgenre",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "hyperpopgenre",
+          "title": "Гиперпоп",
+          "fullTitle": "Гиперпоп",
+          "titles": {
+            "kk": {
+              "title": "Гиперпоп",
+              "fullTitle": "Гиперпоп"
+            },
+            "hy": {
+              "title": "Հիպերփոփ",
+              "fullTitle": "Հիպերփոփ"
+            },
+            "ar": {
+              "title": "هايبر بوب",
+              "fullTitle": "هايبر بوب"
+            },
+            "ru": {
+              "title": "Гиперпоп",
+              "fullTitle": "Гиперпоп"
+            },
+            "uz": {
+              "title": "Giperpop",
+              "fullTitle": "Giperpop"
+            },
+            "uk": {
+              "title": "Гіперпоп",
+              "fullTitle": "Гіперпоп"
+            },
+            "az": {
+              "title": "Hiperpop",
+              "fullTitle": "Hiperpop"
+            },
+            "en": {
+              "title": "Hyperpop",
+              "fullTitle": "Hyperpop"
+            },
+            "he": {
+              "title": "היפר פופ",
+              "fullTitle": "היפר פופ"
+            },
+            "tr": {
+              "title": "Hiperpop",
+              "fullTitle": "Hiperpop"
+            }
+          },
+          "color": "#ff6665",
+          "images": {},
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "mizrahi",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "MIZRAHI",
+          "title": "Мизрахи",
+          "titles": {
+            "kk": {
+              "title": "Мизрахи"
+            },
+            "hy": {
+              "title": "Միզրահի"
+            },
+            "ar": {
+              "title": "موسيقى مزراحي"
+            },
+            "ru": {
+              "title": "Мизрахи"
+            },
+            "uz": {
+              "title": "Mizraxi"
+            },
+            "uk": {
+              "title": "Мізрахі"
+            },
+            "az": {
+              "title": "Mizrahi"
+            },
+            "en": {
+              "title": "Mizrahi Music"
+            },
+            "he": {
+              "title": "ים תיכוני"
+            },
+            "tr": {
+              "title": "Mizrahi müziği"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            181,
+            187,
+            225
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "arabicpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "ARABICPOP",
+          "title": "Арабский поп",
+          "titles": {
+            "kk": {
+              "title": "Араб попы"
+            },
+            "hy": {
+              "title": "Արաբական փոփ"
+            },
+            "ar": {
+              "title": "بوب عربي"
+            },
+            "ru": {
+              "title": "Арабский поп"
+            },
+            "uz": {
+              "title": "Arabcha pop"
+            },
+            "uk": {
+              "title": "Арабський поп"
+            },
+            "az": {
+              "title": "Ərəb popu"
+            },
+            "en": {
+              "title": "Arabic Pop"
+            },
+            "he": {
+              "title": "פופ ערבי"
+            },
+            "tr": {
+              "title": "Arapça pop"
+            }
+          },
+          "color": "#FF6665",
+          "images": {
+            "208x208": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21b89d3e51654e00525f3/orig",
+            "300x300": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21b89d3e51654e00525f4/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10020,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            187,
+            210,
+            21586,
+            20572,
+            225,
+            21486
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-arabic-pop-icon/%%"
+          }
+        },
+        {
+          "id": "egyptianpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "EGYPTIANPOP",
+          "title": "Египетский поп",
+          "titles": {
+            "kk": {
+              "title": "Eгипет попы"
+            },
+            "hy": {
+              "title": "Եգիպտական փոփ"
+            },
+            "ar": {
+              "title": "بوب مصري"
+            },
+            "ru": {
+              "title": "Египетский поп"
+            },
+            "uz": {
+              "title": "Misrcha pop"
+            },
+            "uk": {
+              "title": "Єгипетський поп"
+            },
+            "az": {
+              "title": "Misir popu"
+            },
+            "en": {
+              "title": "Egyptian Pop"
+            },
+            "he": {
+              "title": "פופ מצרי"
+            },
+            "tr": {
+              "title": "Mısır popu"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "https://avatars.mds.yandex.net/get-music-misc/70850/img.65b1104dd3e51654e00434e1/orig",
+            "300x300": "https://avatars.mds.yandex.net/get-music-misc/70850/img.65b1104dd3e51654e00434e2/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10020,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            187,
+            210,
+            21586,
+            20572,
+            225,
+            21486
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/69699/rotor-genre-egyptian-pop-icon/%%"
+          }
+        },
+        {
+          "id": "khaleejipop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "KHALEEJIPOP",
+          "title": "Халиджи",
+          "titles": {
+            "kk": {
+              "title": "Халиджи"
+            },
+            "hy": {
+              "title": "Հալիջի"
+            },
+            "ar": {
+              "title": "بوب خليجي"
+            },
+            "ru": {
+              "title": "Халиджи"
+            },
+            "uz": {
+              "title": "Xaliji"
+            },
+            "uk": {
+              "title": "Халіджі"
+            },
+            "az": {
+              "title": "Xalici"
+            },
+            "en": {
+              "title": "Khaleeji Pop"
+            },
+            "he": {
+              "title": "פופ ח'אליג'י"
+            },
+            "tr": {
+              "title": "Körfez Arap müziği"
+            }
+          },
+          "color": "#FF6665",
+          "images": {
+            "208x208": "https://avatars.mds.yandex.net/get-music-misc/70683/img.65b21f433b07a11785ca3f5e/orig",
+            "300x300": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21f433b07a11785ca3f5f/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            210,
+            21586,
+            20572,
+            225,
+            21486
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-khaleeji-icon/%%"
+          }
+        },
+        {
+          "id": "qazaqpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "qazaqpop",
+          "title": "Q-Pop",
+          "titles": {
+            "kk": {
+              "title": "Q-Pop"
+            },
+            "hy": {
+              "title": "Q-Pop"
+            },
+            "ru": {
+              "title": "Q-Pop"
+            },
+            "uz": {
+              "title": "Q-Pop"
+            },
+            "uk": {
+              "title": "Q-Pop"
+            },
+            "az": {
+              "title": "Q-Pop"
+            },
+            "en": {
+              "title": "Q-pop"
+            },
+            "he": {
+              "title": "קיי פופ"
+            },
+            "tr": {
+              "title": "Q-Pop"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "20x20": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig",
+            "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            171,
+            187,
+            225
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "levantpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "LEVANTPOP",
+          "title": "Левантийский поп",
+          "titles": {
+            "kk": {
+              "title": "Левантиялық поп"
+            },
+            "hy": {
+              "title": "Լևանտական ​​փոփ"
+            },
+            "ru": {
+              "title": "Левантийский поп"
+            },
+            "uz": {
+              "title": "Levantiya pop musiqasi"
+            },
+            "uk": {
+              "title": "Левантинський поп"
+            },
+            "az": {
+              "title": "Levant popu"
+            },
+            "en": {
+              "title": "Levant Pop"
+            },
+            "tr": {
+              "title": "Doğu Akdeniz popu"
+            }
+          },
+          "color": "#FF6665",
+          "images": {
+            "208x208": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21b89d3e51654e00525f3/orig",
+            "300x300": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21b89d3e51654e00525f4/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10020,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            187,
+            210,
+            21586,
+            20572,
+            225,
+            21486
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-arabic-pop-icon/%%"
+          }
+        },
+        {
+          "id": "iraqipop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "IRAQIPOP",
+          "title": "Иракский поп",
+          "titles": {
+            "kk": {
+              "title": "Ирак поп музыкасы"
+            },
+            "ru": {
+              "title": "Иракский поп"
+            },
+            "uz": {
+              "title": "Iroqcha pop"
+            },
+            "en": {
+              "title": "Iraqi Pop"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            10532,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            210,
+            21586,
+            20572,
+            225,
+            21486
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "moroccanpop",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "MOROCCANPOP",
+          "title": "Марокканский поп",
+          "titles": {
+            "kk": {
+              "title": "Марокколық поп"
+            },
+            "ar": {
+              "title": "بوب مغربي"
+            },
+            "ru": {
+              "title": "Марокканский поп"
+            },
+            "uz": {
+              "title": "Marokashcha pop"
+            },
+            "en": {
+              "title": "Moroccan pop"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "300x300": "http://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10020,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            210,
+            21586,
+            20572,
+            225,
+            21486
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        },
+        {
+          "id": "punjabipopgenre",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "punjabipopgenre",
+          "title": "Панджаби поп",
+          "titles": {
+            "kk": {
+              "title": "Панджаби поп"
+            },
+            "ru": {
+              "title": "Панджаби поп"
+            },
+            "uz": {
+              "title": "Panjob popi"
+            },
+            "en": {
+              "title": "Punjabi pop"
+            }
+          },
+          "color": "#FF6665",
+          "images": {
+            "208x208": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21b89d3e51654e00525f3/orig",
+            "300x300": "https://avatars.mds.yandex.net/get-music-misc/34161/img.65b21b89d3e51654e00525f4/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10020,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            210,
+            21586,
+            20572,
+            225,
+            21486,
+            10102
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#FF6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-arabic-pop-icon/%%"
+          }
+        },
+        {
+          "id": "urdupopgenre",
+          "weight": 1,
+          "composerTop": false,
+          "urlPart": "urdupopgenre",
+          "title": "Урду поп",
+          "titles": {
+            "kk": {
+              "title": "Урду поп"
+            },
+            "ru": {
+              "title": "Урду поп"
+            },
+            "uz": {
+              "title": "Urdu pop"
+            },
+            "en": {
+              "title": "Urdu Pop"
+            }
+          },
+          "color": "#ff6665",
+          "images": {
+            "208x208": "https://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x208/orig",
+            "300x300": "https://avatars.mds.yandex.net/get-music-misc/28052/metagenre-pop-x300/orig"
+          },
+          "showInRegions": [
+            149,
+            159,
+            1056,
+            10532,
+            10020,
+            10535,
+            10024,
+            10537,
+            171,
+            10540,
+            21586,
+            20572,
+            225,
+            21486,
+            10102
+          ],
+          "showInMenu": true,
+          "radioIcon": {
+            "backgroundColor": "#ff6665",
+            "imageUrl": "avatars.yandex.net/get-music-misc/34161/rotor-genre-pop-icon/%%"
+          }
+        }
+      ]
+    }
+  ]
+}

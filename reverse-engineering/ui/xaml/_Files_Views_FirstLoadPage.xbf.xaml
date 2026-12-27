@@ -1,0 +1,40 @@
+﻿<MusicPageBase
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:logic="using:Y.Music.Logic"
+    xmlns:local="using:Y.Music"
+    x:Class="Y.Music.Views.FirstLoadPage"
+    HideApplicationFrame="True">
+    <MusicPageBase.Content>
+        <Grid IsHitTestVisible="False">
+            <Grid.Children>
+                <StackPanel VerticalAlignment="Center" Margin="0,-24,0,0">
+                    <StackPanel.Children>
+                        <ProgressBar
+                            IsIndeterminate="False"
+                            Background="#FFFEFEFE"
+                            Foreground="{StaticResource YandexAccentBrush}"
+                            MaxWidth="600"
+                            Margin="14,8">
+                            <ProgressBar.Value>
+                                <Binding Path="FonotecaLoadingProgress" />
+                            </ProgressBar.Value>
+                        </ProgressBar>
+                        <TextBlock Style="{StaticResource FirstLoadLine1TextStyle}">
+                            <TextBlock.Text>
+                                <Binding Path="FirstLoadTextLine1" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                        <TextBlock Style="{StaticResource FirstLoadLine2TextStyle}" MaxWidth="320">
+                            <TextBlock.Text>
+                                <Binding Path="FirstLoadTextLine2" />
+                            </TextBlock.Text>
+                        </TextBlock>
+                    </StackPanel.Children>
+                </StackPanel>
+            </Grid.Children>
+        </Grid>
+    </MusicPageBase.Content>
+</MusicPageBase>

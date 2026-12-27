@@ -1,0 +1,471 @@
+0012f198 078486C3392F41EC2EF18222F0FA594C00D9DB37ADE9B0E0BE27BE3AD41C70A2
+0012f57f !XBF
+0012f5c4 A3C7089A56C300C796C27CDB3ABFCE75691EB6EB757CB3E0AD6D1B47524CC28AP
+00130533 +<Mr
+00130fd8 A40B42164A32CFF64427C57EE0C436AD68DEC54E5B6DD3A2F3C413203CB707FE
+00131430 0721E89B3FAACFD2748C574A48644C042ED0AD1C571A21B7635193631AC129D3
+00131994 pA$(
+00131b5a pA$(
+00131bc8 Callisto\themes\Generic.xbf
+00131be4 Assets\ya_ru_devices_qr.png
+00131c00 Assets\VectorIcons\play_icon.svg
+00131c24 Assets\VectorIcons\pause_icon.svg
+00131c48 Assets\VectorIcons\logo.svg
+00131c64 Assets\VectorIcons\downloaded_icon.svg
+00131c8c Assets\Tutorial\PlayerTutorialArrow.png
+00131cb4 Assets\Tutorial\LikeTutorialArrow.png
+00131cdc Assets\Social\youtube.png
+00131cf8 Assets\Social\web.png
+00131d10 Assets\Social\vk.png
+00131d28 Assets\Social\twitter.png
+00131d44 Assets\Social\instagram.png
+00131d60 Assets\Social\facebook.png
+00131d7c Assets\Settings\wifi-true.png
+00131d9c Assets\Settings\wifi-false.png
+00131dbc Assets\Settings\logo_about.png
+00131ddc Assets\Settings\device.png
+00131df8 Assets\Settings\cell-true.png
+00131e18 Assets\Settings\cell-false.png
+00131e38 Assets\Settings\airplane-true.png
+00131e5c Assets\Settings\airplane-false.png
+00131e80 Assets\Radio\radioPlaceholder.png
+00131ea4 Assets\Radio\NoHistoryImage.png
+00131ec4 Assets\Radio\NoGenreImage.png
+00131ee4 Assets\Radio\NoArtistImage.png
+00131f04 Assets\Radio\Genre.png
+00131f1c Assets\Radio\Artist.png
+00131f34 Assets\Radio\Add.png
+00131f4c Assets\Player\volumeZero.png
+00131f6c Assets\Player\volumeOff.png
+00131f88 Assets\Player\volumeMedium.png
+00131fa8 Assets\Player\volumeFull.png
+00131fc8 Assets\Player\soundZero_white.png
+00131fec Assets\Player\soundZero_pressed.png
+00132010 Assets\Player\soundZero_disabled.png
+00132038 Assets\Player\soundZero.png
+00132054 Assets\Player\soundOff_white.png
+00132078 Assets\Player\soundOff_pressed.png
+0013209c Assets\Player\soundOff_disabled.png
+001320c0 Assets\Player\soundOff.png
+001320dc Assets\Player\soundMedium_white.png
+00132100 Assets\Player\soundMedium_pressed.png
+00132128 Assets\Player\soundMedium_disabled.png
+00132150 Assets\Player\soundMedium.png
+00132170 Assets\Player\soundFull_white.png
+00132194 Assets\Player\soundFull_pressed.png
+001321b8 Assets\Player\soundFull_disabled.png
+001321e0 Assets\Player\soundFull.png
+001321fc Assets\Player\shuffle_white.png
+0013221c Assets\Player\shuffle_invert.png
+00132240 Assets\Player\shuffle.png
+0013225c Assets\Player\rewind_white.png
+0013227c Assets\Player\rewind_disabled_white.png
+001322a4 Assets\Player\rewind_disabled.png
+001322c8 Assets\Player\rewind.png
+001322e4 Assets\Player\repeat_white.png
+00132304 Assets\Player\repeat_one.png
+00132324 Assets\Player\repeat_all.png
+00132344 Assets\Player\repeat.png
+00132360 Assets\Player\radioLike_white.png
+00132384 Assets\Player\radioLike_pressed.png
+001323a8 Assets\Player\radioLike_disabled.png
+001323d0 Assets\Player\radioLike.png
+001323ec Assets\Player\radioDislike_white.png
+00132414 Assets\Player\radioDislike_pressed.png
+0013243c Assets\Player\radioDislike_disabled.png
+00132464 Assets\Player\radioDislike.png
+00132484 Assets\Player\play_white.png
+001324a4 Assets\Player\play_disabled_white.png
+001324cc Assets\Player\play_disabled.png
+001324ec Assets\Player\playerHQ_white.png
+00132510 Assets\Player\playerHQ_pressed.png
+00132534 Assets\Player\playerHQ_disabled.png
+00132558 Assets\Player\playerHQ.png
+00132574 Assets\Player\playerHeart_white.png
+00132598 Assets\Player\playerHeart_pressed.png
+001325c0 Assets\Player\playerHeart.png
+001325e0 Assets\Player\playerDownload_white.png
+00132608 Assets\Player\playerDownload_pressed.png
+00132634 Assets\Player\playerDownload_disabled.png
+00132660 Assets\Player\playerDownload.png
+00132684 Assets\Player\playerDislike_white.png
+001326ac Assets\Player\playerDislike_pressed.png
+001326d4 Assets\Player\playerDislike_disabled.png
+00132700 Assets\Player\playerDislike.png
+00132720 Assets\Player\play.png
+00132738 Assets\Player\pause_white.png
+00132758 Assets\Player\pause_disabled_white.png
+00132780 Assets\Player\pause_disabled.png
+001327a4 Assets\Player\pause.png
+001327bc Assets\Player\list_white.png
+001327dc Assets\Player\list_pressed.png
+001327fc Assets\Player\list.png
+00132814 Assets\Player\fastfw_white.png
+00132834 Assets\Player\fastfw_disabled_white.png
+0013285c Assets\Player\fastfw_disabled.png
+00132880 Assets\Player\fastfw.png
+0013289c Assets\Player\emptytrack.png
+001328bc Assets\Placeholders\track_placeholder.svg
+001328e8 Assets\Payment\ym.png
+00132900 Assets\Payment\store.png
+0013291c Assets\Payment\star.png
+00132934 Assets\Payment\right.png
+00132950 Assets\Payment\phone.png
+0013296c Assets\Payment\ok.png
+00132984 Assets\Payment\lock.png
+0013299c Assets\Payment\left.png
+001329b4 Assets\Payment\cvn.png
+001329cc Assets\Payment\credit_card.png
+001329ec Assets\NoiseAsset_256x256_PNG.png
+00132a10 Assets\Menu\no_avatar.png
+00132a2c Assets\Logo.png
+00132a3c Assets\Cover\cover_tint.png
+00132a58 Assets\Cover\cover_mask.png
+00132a74 Assets\Common\wizard-like.png
+00132a94 Assets\Common\unlike.png
+00132ab0 Assets\Common\track100.png
+00132acc Assets\Common\star.png
+00132ae4 Assets\Common\Radio.png
+00132afc Assets\Common\playlist100.png
+00132b1c Assets\Common\player.png
+00132b38 Assets\Common\peek.png
+00132b50 Assets\Common\new.png
+00132b68 Assets\Common\like.png
+00132b80 Assets\Common\like-light.png
+00132ba0 Assets\Common\imloving.png
+00132bbc Assets\Common\imloving.jpg
+00132bd8 Assets\Common\hq.png
+00132bf0 Assets\Common\fonoteca.likes.jpg
+00132c14 Assets\Common\fonoteca.empty.jpg
+00132c38 Assets\Common\fonoteca-add.png
+00132c58 Assets\Common\fonoteca-add-light.png
+00132c80 Assets\Common\emptyArtist-feed.png
+00132ca4 Assets\Common\download.png
+00132cc0 Assets\Common\download-light.png
+00132ce4 Assets\Common\dislikes.png
+00132d00 Assets\Common\cross.png
+00132d18 Assets\Common\cloud-download.png
+00132d3c Assets\Common\cloud-download-light.png
+00132d64 Assets\Common\catalogArtist.png
+00132d84 Assets\Common\artistPlay.png
+00132da4 Assets\Common\artist100.png
+00132dc0 Assets\Common\album100.png
+00132ddc Assets\Benefits\devices.png
+00132df8 Assets\Benefits\customalertback.png
+00132e60 A69C0DC91A1478B69018D05B85C038F4408E0B5A338EB4B227A9BF34F3671B34
+001335a8 [mrm_dataitem] 
+001335f4 Assets\Wide310x150Logo.scale-100.png
+0013361c Assets\StoreLogo.scale-100.png
+0013363c Assets\Square71x71Logo.scale-100.png
+00133664 Assets\Square44x44Logo.scale-100.png
+0013368c Assets\Square310x310Logo.scale-100.png
+001336b4 Assets\Square150x150Logo.scale-100.png
+001336dc Assets\SplashScreen.scale-100.png
+00133700 Assets\Common\lost.scale-100.png
+00133730 [mrm_dataitem] 
+00133760 Assets\Square44x44Logo.targetsize-16_altform-lightunplated.png
+001337a8 [mrm_dataitem] 
+001337d8 Assets\Square44x44Logo.targetsize-16_altform-unplated.png
+00133820 [mrm_dataitem] 
+00133850 Assets\Square44x44Logo.targetsize-24_altform-lightunplated.png
+00133898 [mrm_dataitem] 
+001338c8 Assets\Square44x44Logo.targetsize-24_altform-unplated.png
+00133910 [mrm_dataitem] 
+00133940 Assets\Square44x44Logo.targetsize-256_altform-lightunplated.png
+00133988 [mrm_dataitem] 
+001339b8 Assets\Square44x44Logo.targetsize-256_altform-unplated.png
+00133a00 [mrm_dataitem] 
+00133a30 Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png
+00133a78 [mrm_dataitem] 
+00133aa8 Assets\Square44x44Logo.targetsize-48_altform-unplated.png
+00133af0 [mrm_dataitem] 
+00133b20 Assets\Square150x150Logo.devicefamily-xbox_scale-100.png
+00133b68 [mrm_dataitem] 
+00133b98 Assets\Files\FileExtension.targetsize-16.png
+00133bd0 [mrm_dataitem] 
+00133c00 Assets\Files\FileExtension.targetsize-20.png
+00133c38 [mrm_dataitem] 
+00133c68 Assets\Files\FileExtension.targetsize-24.png
+00133ca0 [mrm_dataitem] 
+00133cd0 Assets\Files\FileExtension.targetsize-256.png
+00133d08 [mrm_dataitem] 
+00133d38 Assets\Files\FileExtension.targetsize-32.png
+00133d70 [mrm_dataitem] 
+00133da0 Assets\Files\FileExtension.targetsize-336.png
+00133dd8 [mrm_dataitem] 
+00133e08 Assets\Files\FileExtension.targetsize-40.png
+00133e40 [mrm_dataitem] 
+00133e70 Assets\Files\FileExtension.targetsize-48.png
+00133ea8 [mrm_dataitem] 
+00133ed8 Assets\Files\FileExtension.targetsize-64.png
+00133f10 [mrm_dataitem] 
+00133faf ed {0} t
+00133fc3 ed {0} sekundami
+00133fd7 ed {0} m
+00133feb ed {0} minutami
+00133fff ed {0} hodinami
+00134020 ZVOLTE 
+0013402e tvrtek
+00134040 sobota
+0013404b kendy
+00134054 pracovn
+0013405d  dny
+00134064 pouze jednou
+0013407b  den
+00134083 ed v
+00134089 ce ne
+00134090  rokem
+0013409c pond
+001340ab edchoz
+001340b3  {0}
+001340c0 hotovo
+001340c8 storno
+001340d0 ZVOLTE DATUM
+001340e0 OPAKOV
+001340eb  BUD
+001340f4 asi p
+001340fb ed t
+00134101 dnem
+00134108 asi p
+0013410f ed hodinou
+0013411c asi p
+00134123 ed m
+00134130 asi p
+00134137 ed minutou
+00134150 [mrm_dataitem] 
+001341e8 for {0} uger siden
+001341fc for {0} sekunder siden
+00134214 for {0} m
+0013421f neder siden
+0013422c for {0} minutter siden
+00134244 for {0} timer siden
+00134258 onsdag
+00134260 tirsdag
+0013426b LG ET KLOKKESL
+00134280 torsdag
+0013428b ndag
+00134293 rdag
+00134298 weekender
+001342a4 hverdage
+001342b0 kun 
+001342b6 n gang
+001342c0 hver dag
+001342cc for mere end et 
+001342de r siden
+001342e8 mandag
+001342f0 sidste {0}
+001342fc fredag
+0013430c annuller
+0013431b LG EN DATO
+00134328 ALARM GENTAGES
+00134338 for ca. en uge siden
+00134350 for ca. en time siden
+00134368 for ca. en m
+00134376 ned siden
+00134380 for et minut siden
+001343a0 [mrm_dataitem] 
+0013443c {0} 
+0013446b  {0} 
+0013448c {0} 
+001344b3  {0} 
+001344d3  {0} 
+001345dc - {0}
+00134606  {0}
+00134728 [mrm_dataitem] 
+001347c0 {0} viikkoa sitten
+001347d4 {0} sekuntia sitten
+001347e8 {0} kuukautta sitten
+00134800 {0} minuuttia sitten
+00134818 {0} tuntia sitten
+0013482c keskiviikko
+00134838 tiistai
+00134840 VALITSE KELLONAIKA
+00134854 torstai
+0013485c sunnuntai
+00134868 lauantai
+00134874 viikonloppuisin
+00134884 arkip
+0013488b ivisin
+00134894 vain kerran
+001348a0 joka p
+001348b0 yli vuosi sitten
+001348c4 maanantai
+001348d0 viime {0}
+001348dc perjantai
+001348e8 valmis
+001348f0 peruuta
+001348f8 VALITSE P
+00134913 LYTYKSEN TOISTO K
+00134930 noin viikko sitten
+00134944 noin tunti sitten
+00134958 noin kuukausi sitten
+00134970 noin minuutti sitten
+00134990 [mrm_dataitem] 
+00134a28 {0} hete
+00134a34 {0} m
+00134a3b sodperce
+00134a44 {0} h
+00134a4b napja
+00134a54 {0} perce
+00134a60 {0} 
+00134a6c szerda
+00134a74 kedd
+00134a80  MEGAD
+00134aa1 rnap
+00134aa8 szombat
+00134ac7 znapokon
+00134ad0 csak egyszer
+00134ae0 mindennap
+00134aec egy 
+00134afb gebben
+00134b0f lt {0}
+00134b1b ntek
+00134b33 TUM MEGAD
+00134b44 A RIASZT
+00134b4e S ISM
+00134b59 DIK:
+00134b66 lbel
+00134b6c l egy hete
+00134b7e lbel
+00134b84 l egy 
+00134b9a lbel
+00134ba0 l egy h
+00134ba9 napja
+00134bb6 lbel
+00134bbc l egy perce
+00134bd0 [mrm_dataitem] 
+00134cc0 Bf;R
+00134cf4 j0W0
+00134d57 0n0p~
+00134da0 [mrm_dataitem] 
+00134eea  {0}
+00134f70 [mrm_dataitem] 
+00134fdc {0} uker siden
+00134fec VELG KLOKKESLETT
+00135000 helger
+00135008 ukedager
+00135014 bare 
+0013501b n gang
+00135024 for over et 
+00135032 r siden
+0013503f  {0}
+00135044 forrige {0}
+00135050 fullf
+0013505c avbryt
+00135064 VELG DATO
+00135070 ALARM GJENTAS P
+00135084 for omtrent en uke siden
+001350a0 for omtrent en time siden
+001350bc for en m
+001350c6 ned siden
+001350d0 for omtrent ett minutt siden
+001350f8 [mrm_dataitem] 
+00135194 {0} weken geleden
+001351a8 {0} seconden geleden
+001351c0 {0} maanden geleden
+001351d4 {0} minuten geleden
+001351e8 {0} uur geleden
+001351f8 woensdag
+00135204 dinsdag
+0013520c TIJD KIEZEN
+00135218 donderdag
+00135224 zondag
+0013522c zaterdag
+00135238 weekend
+00135240 werkdagen
+00135250 n keer
+00135258 elke dag
+00135264 meer dan een jaar geleden
+00135280 op {0}
+00135288 maandag
+00135290 afgelopen {0}
+001352a0 vrijdag
+001352a8 gereed
+001352b0 annuleren
+001352bc DATUM KIEZEN
+001352cc ALARM HERHALEN OP
+001352e0 ong. een week geleden
+001352f8 ong. een uur geleden
+00135310 ong. een maand geleden
+00135328 ong. een minuut geleden
+00135348 [mrm_dataitem] 
+001353f0 {0} tygodnie temu
+00135404 {0} sekund temu
+00135414 {0} sekundy temu
+00135428 {0} miesi
+00135433 cy temu
+0013543c {0} miesi
+00135447 ce temu
+00135450 {0} minut temu
+00135460 {0} minuty temu
+00135470 {0} godzin temu
+00135480 {0} godziny temu
+00135496 roda
+0013549c wtorek
+001354a4 WYBIERZ GODZIN
+001354b8 czwartek
+001354c4 niedziela
+001354d0 weekendy
+001354dc dni robocze
+001354e8 tylko raz
+001354f4 codziennie
+00135500 ponad rok temu
+00135510 ({0})
+00135518 poniedzia
+00135528 ostatni(a) {0}
+00135540 gotowe
+00135548 anuluj
+00135550 WYBIERZ DAT
+00135560 ALARM JEST POWTARZANY W
+0013557d o tydzie
+00135587  temu
+00135595 o godzin
+0013559f  temu
+001355ad o miesi
+001355b6 c temu
+001355c5 o minut
+001355ce  temu
+001355e0 [mrm_dataitem] 
+00135667 r {0} veckor sedan
+0013567f r {0} sekunder sedan
+00135697 r {0} m
+001356a0 nader sedan
+001356af r {0} minuter sedan
+001356c7 r {0} timmar sedan
+001356dc tisdag
+001356e7 LJ TID
+001356f3 ndag
+001356fb rdag
+00135700 vardagar
+0013570c endast en g
+0013571c varje dag
+0013572f ver ett 
+00135739 r sedan
+00135747 ndag
+0013574f rra {0}en
+0013575c klart
+00135767 LJ DATUM
+00135770 ALARMET UPPREPAS P
+0013578b r en vecka sedan
+0013579f r cirka en timme sedan
+001357bb r en m
+001357c3 nad sedan
+001357d3 r cirka en minut sedan
+001357f8 [mrm_dataitem] 
+00135830 {0} months ago
+00135840 {0} minutes ago
+00135850 {0} hours ago
+00135868 [mrm_dataitem] 
+001358c4 Quarta-feira
+001358d9 a-feira
+001358e4 Quinta-feira
+001358f4 Domingo
+001358ff bado
+00135904 fins de semana
+00135914 dias da semana
+00135924 apenas uma vez
+00135934 Segunda-feira
+00135946 ltima(o) {0}
+00135954 Sexta-feira
+00135960 O ALARME REPETE 
+00135988 mrm_pri2

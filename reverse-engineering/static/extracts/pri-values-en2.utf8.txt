@@ -1,0 +1,669 @@
+0001a866  {0}
+0001ab60  {0}
+0001abee  {0}?
+0001acda  10000 
+0001b912  Windows.
+0001b9c4  Windows.
+0001beac  {0} 
+0001c13e  {0} 
+0001c187  {1}, 
+0001c19e  {2}.
+0001c1c2  {0} 
+0001c20b  {1}.
+0001c4f0  Wi-Fi
+0001c51c Wi-Fi 
+0001c809  Microsoft.
+0001c834  Microsoft
+0001cb44  Google Play, 
+0001cb83  Google Play:
+0001cbed  Google Play.
+0001cc3b  {0}
+0001cd70  App Store, 
+0001cdad  iTunes Store:
+0001ce15  App Store.
+0001ce77  {0}
+0001ce97 : ...,
+0001ceb6 : ...
+0001d195  {0:H:mm}
+0001da53  {0} 
+0001daa6 {0} 
+0001e000 (HResult 0xC00D36FA)
+0001e334  {0} 
+0001e344  {0} 
+0001e360  {0} 
+0001e384  {0} 
+0001e414 CVV/CVC2-
+0001e4fe  CVV/CVC2
+0001edb8  Windows 10
+0001edc4 http://m.legal.yandex.ru/music_mobile_agreement/?mode=raw-html&lang=ru
+0001ee4c  {0}
+0001ef58 Assets\VectorIcons\yandex_plus.language-ru.svg
+0001ef88 Assets\VectorIcons\text_logo_dark.language-ru.svg
+0001efbc Assets\VectorIcons\text_logo.language-ru.svg
+0001eff8 [mrm_dataitem] 
+0001f0a4 send
+0001f0ac Enter the code from the picture
+0001f0cc {0} weeks ago
+0001f0dc {0} seconds ago
+0001f0ec {0} months ago 
+0001f0fc {0} minutes ago 
+0001f110 {0} hours ago 
+0001f120 Wednesday
+0001f12c Enter some text...
+0001f140 Tuesday
+0001f148 CHOOSE TIME
+0001f154 Thursday
+0001f160 Sunday
+0001f168 Saturday
+0001f174 weekends
+0001f180 weekdays
+0001f18c only once
+0001f198 every day
+0001f1a4 over a year ago
+0001f1b4 on {0}
+0001f1bc Monday
+0001f1c4 last {0}
+0001f1d0 Invalid argument. The number of time units should be greater than 1.
+0001f218 Invalid argument. The number of months should be greater than 1 and less than 12.
+0001f26c Friday
+0001f274 done
+0001f27c CHOOSE DATE
+0001f288 ALARM REPEATS ON
+0001f29c about a week ago
+0001f2b0 about an hour ago
+0001f2c4 about a month ago
+0001f2d8 about a minute ago
+0001f2f8 [mrm_dataitem] 
+0001f3f8 {0} 
+0001f414 {0} 
+0001f430 {0} 
+0001f450 {0} 
+0001f470 {0} 
+0001f490 {0} 
+0001f4ac {0} 
+0001f4c8 {0} 
+0001f4e4 {0} 
+0001f500 {0} 
+0001f51c {0} 
+0001f534 {0} 
+0001f648  {0}
+0001f652  {0}
+0001f67d . {0}
+0001f760 [mrm_dataitem] 
+0001f7a9  Beta
+0001f7b8 [mrm_dataitem] 
+0001f810 [mrm_dataitem] 
+0001f8e4 Nur IBehavior-Typen werden in einer BehaviorCollection unterst
+0001f924 tzt.
+0001f92c Nur IAction-Typen werden in einer ActionCollection unterst
+0001f968 tzt.
+0001f970 Eine Instanz eines Verhaltens kann einer BehaviorCollection h
+0001f9af chstens einmal hinzugef
+0001f9c8 gt werden.
+0001f9d4 Eine Instanz eines Verhaltens kann nicht mehreren Objekten gleichzeitig angef
+0001fa23 gt werden.
+0001fa30 Die Werteigenschaft vom Typ {0} kann nicht mit dem Operator {1} verwendet werden.
+0001fa84 Die Bindungseigenschaft vom Typ {0} und die Werteigenschaft vom Typ {1} k
+0001facf nnen nicht mit dem Operator {2} verwendet werden.
+0001fb04 Die Bindungseigenschaft vom Typ {0} kann nicht mit dem Operator {1} verwendet werden.
+0001fb5c Das Ziel {0} definiert keine VisualStateGroups.
+0001fb8c Ereignis {0} ist nicht unterst
+0001fbac tzt. Erw
+0001fbb6 gen Sie die Implementierung eines benutzerdefinierten IBehavior, um auf dieses Ereignis zu reagieren.
+0001fc1c Die vom Typ {1} definierte Eigenschaft {0} gibt keine Methode zum Festlegen an und kann daher nicht ge
+0001fc84 ndert werden.
+0001fc94 Kann keinen Wert vom Typ {0} zu einer Eigenschaft {1} vom Typ {2} zuweisen. Die Eigenschaft {1} kann nur Werten vom Typ {2} zugewiesen werden.
+0001fd24 Keine Eigenschaft mit der Bezeichnung {0} auf Typ {1} gefunden.
+0001fd64 Kein Ereignis mit der Bezeichnung {0} auf Typ {1} gefunden.
+0001fda0 Keine Methode mit der Bezeichnung {0} im Objekt vom Typ {1} gefunden, die mit der erwarteten Signatur 
+0001fe08 bereinstimmt.
+0001fe18 Vor {0} Wochen
+0001fe28 vor {0} Sekunden
+0001fe3c Vor {0} Monaten
+0001fe4c vor {0} Minuten
+0001fe5c vor {0} Stunden
+0001fe6c Mittwoch
+0001fe78 Dienstag
+0001fe84 Uhrzeit w
+0001fe8f hlen
+0001fe94 Donnerstag
+0001fea0 Sonntag
+0001fea8 Samstag
+0001feb0 An Wochenenden
+0001fec0 Mo-Fr
+0001fec8 Nur einmal
+0001fed7 glich
+0001fee0 vor 
+0001fee6 ber einem Jahr
+0001fef8 am {0}
+0001ff00 Montag
+0001ff08 letzten {0}
+0001ff14 Freitag
+0001ff1c Fertig
+0001ff24 Abbrechen
+0001ff30 Datum w
+0001ff39 hlen
+0001ff40 WECKWIEDERHOLUNG
+0001ff54 vor etwa einer Woche
+0001ff6c vor etwa einer Stunde
+0001ff84 vor etwa einem Monat
+0001ff9c vor etwa einer Minute
+0001ffc0 [mrm_dataitem] 
+00020098 Only IBehavior types are supported in a BehaviorCollection.
+000200d4 Only IAction types are supported in an ActionCollection.
+00020110 AssociatedObject is of type {0} but should be of type {1}.
+0002014c Cannot add an instance of a behavior to a BehaviorCollection more than once.
+0002019c An instance of a behavior cannot be attached to more than one object at a time.
+000201ec Value property of type {0} cannot be used with operator {1}.
+0002022c Binding property of type {0} and Value property of type {1} cannot be used with operator {2}.
+0002028c Binding property of type {0} cannot be used with operator {1}.
+000202cc Target {0} does not define any VisualStateGroups.
+00020300 Event {0} is not supported. Consider implementing a custom IBehavior to respond to this event.
+00020360 Property {0} defined by type {1} does not expose a set method and therefore cannot be modified.
+000203c0 Cannot assign value of type {0} to property {1} of type {2}. The {1} property can be assigned only values of type {2}.
+00020438 Cannot find a property named {0} on type {1}.
+00020468 Cannot find an event named {0} on type {1}.
+00020494 Cannot find method named {0} on object of type {1} that matches the expected signature.
+000204ec Group
+000204f4 {0}:
+000204fc ({0} item)
+00020508 ({0} items)
+00020518 GridSplitter
+00020528 Expand Blade
+00020538 Collapse Blade
+00020548 Select All
+00020558 Underline
+00020564 Strikethrough
+00020574 Relative
+00020580 Quote
+00020588 Ordered List
+0002059c List
+000205a4 Link
+000205ac Link Invalid
+000205bc Label
+000205c4 Italics
+000205cc Header
+000205d4 Empty Text
+000205e0 Create Link
+000205ec Code
+000205f4 Bold
+000205fc Notification
+0002060c Dismiss
+00020620 [mrm_dataitem] 
+000206f4 Solo se admiten tipos IBehavior en BehaviorCollection.
+0002072c Solo se admiten tipos IAction en ActionCollection.
+00020760 No se puede agregar una instancia de Behavior a un BehaviorCollection m
+000207a9 s de una vez.
+000207b8 No se puede adjuntar una instancia de Behavior a m
+000207ec s de un objeto simult
+00020803 neamente.
+00020810 La propiedad Value del tipo {0} no se puede usar con el operador {1}.
+00020858 La propiedad Binding del tipo {0} y la propiedad Value del tipo {1} no se pueden usar con el operador {2}.
+000208c4 La propiedad Binding del tipo {0} no se puede usar con el operador {1}.
+0002090c El destino {0} no define ning
+0002092b n objeto VisualStateGroup.
+00020948 No se admite el evento {0}. Considere implementar un IBehavior personalizado para responder a este evento.
+000209b4 La propiedad {0} definida por el tipo {1} no expone un m
+000209ee todo establecido y, por lo tanto, no se puede modificar.
+00020a28 No se puede asignar un valor del tipo {0} a la propiedad {1} del tipo {2}. A la propiedad {1} solo se le pueden asignar valores del tipo {2}.
+00020ab8 No se puede encontrar una propiedad con el nombre {0} en el tipo {1}.
+00020b00 No se puede encontrar un evento con el nombre {0} en el tipo {1}.
+00020b44 No se puede encontrar el m
+00020b60 todo denominado {0} en el objeto de tipo {1} que coincida con la signatura esperada.
+00020bb8 hace {0} semanas
+00020bcc hace {0} segundos
+00020be0 hace {0} meses
+00020bf0 hace {0} minutos
+00020c04 hace {0} horas
+00020c18 rcoles
+00020c20 martes
+00020c28 ELIGE UNA HORA
+00020c38 jueves
+00020c40 domingo
+00020c4b bado
+00020c50 fines de semana
+00020c63 as laborables
+00020c74 solo una vez
+00020c84 todos los d
+00020c94 hace m
+00020c9c s de un a
+00020cac el {0}
+00020cb4 lunes
+00020cbc el {0} pasado
+00020ccc viernes
+00020cd4 listo
+00020cdc cancelar
+00020ce8 ELIGE UNA FECHA
+00020cf8 REPETIR ALARMA CADA
+00020d0c hace una semana aproximadamente
+00020d2c hace una hora aproximadamente
+00020d4c hace un mes aproximadamente
+00020d68 hace un minuto aproximadamente
+00020d90 [mrm_dataitem] 
+00020e60 Seuls les types IBehavior sont pris en charge dans une BehaviorCollection.
+00020eac Seuls les types IAction sont pris en charge dans une ActionCollection.
+00020ef4 Impossible d'ajouter 
+00020f0b  plusieurs reprises une instance de Behavior 
+00020f3a  une BehaviorCollection.
+00020f54 Une instance de Behavior ne peut pas 
+00020f7b tre attach
+00020f8b  plus d'un objet 
+00020f9e  la fois.
+00020fa8 La propri
+00020fb6  de valeur de type {0} ne peut pas 
+00020fdb tre utilis
+00020fe7 e avec l'op
+00020ff4 rateur {1}.
+00021000 La propri
+0002100e  de liaison de {0} la propri
+0002102f  de valeur de type {1} ne peuvent pas 
+00021057 tre utilis
+00021063 es avec l'op
+00021071 rateur {2}.
+00021080 La propri
+0002108e  de liaison de type {0} ne peut pas 
+000210b4 tre utilis
+000210c0 e avec l'op
+000210cd rateur {1}.
+000210dc La cible {0} ne d
+000210ef finit pas de VisualStateGroups.
+00021117 nement {0} n'est pas pris en charge. Si possible, impl
+0002114f mentez un type iBehavior personnalis
+00021175  pour r
+0002117e pondre 
+00021187  cet 
+00021191 nement.
+0002119c La propri
+000211aa  {0} d
+000211b2 finie par le type {1} n'expose pas une m
+000211dc thode set et ne peut, par cons
+000211fc quent, pas 
+00021209 tre modifi
+00021218 Impossible d'attribuer une valeur de type {0} 
+00021248  la propri
+00021257  {1} de type {2}. Seules des valeurs de type {2} peuvent 
+00021292 tre attribu
+000212a4  la propri
+000212b3  {1}.
+000212bc Impossible de trouver une propri
+000212e1  nomm
+000212e8 e {0} sur le type {1}.
+00021300 Impossible de trouver un 
+0002131e nement nomm
+0002132b  {0} sur le type {1}.
+00021344 Impossible de trouver la m
+00021360 thode nomm
+0002136c e {0} sur l'objet de type {1} qui correspond 
+0002139b  la signature attendue.
+000213b4 il y a {0} semaines
+000213c8 il y a {0} secondes
+000213dc il y a {0} mois
+000213ec il y a {0} minutes
+00021400 il y a {0} heures
+00021414 mercredi
+00021420 mardi
+00021428 CHOISIR L'HEURE
+00021438 jeudi
+00021440 dimanche
+0002144c samedi
+00021454 week-ends
+00021460 jours ouvrables
+00021470 une seule fois
+00021480 tous les jours
+00021490 il y a plus d'un an
+000214a4 lundi
+000214ac {0} dernier
+000214b8 vendredi
+000214c4 termin
+000214d0 annuler
+000214d8 CHOISIR LA DATE
+000214e8 ALARME R
+000214f8 E LE
+00021500 il y a environ une semaine
+0002151c il y a environ une heure
+00021538 il y a environ un mois
+00021550 il y a environ une minute
+00021578 [mrm_dataitem] 
+00021648 Solo i tipi IBehavior sono supportati in BehaviorCollection.
+00021688 Solo i tipi IAction sono supportati in ActionCollection.
+000216c4 Impossibile aggiungere l'istanza di un comportamento a BehaviorCollection pi
+00021712  di una volta.
+00021724 Impossibile associare l'istanza di un comportamento a pi
+0002175e  di un oggetto alla volta.
+0002177c Impossibile utilizzare la propriet
+000217a0  Value di tipo {0} con l'operatore {1}.
+000217c8 Impossibile utilizzare la propriet
+000217ec  Binding di tipo {0} e la propriet
+00021810  Value di tipo {1} con l'operatore {2}.
+00021838 Impossibile utilizzare la propriet
+0002185c  Binding di tipo {0} con l'operatore {1}.
+00021888 La destinazione {0} non definisce VisualStateGroups.
+000218c0 L'evento {0} non 
+000218d3  supportato. Implementare un elemento IBehavior personalizzato per rispondere a questo evento.
+00021934 La propriet
+00021941  {0} definita dal tipo {1} non espone un metodo set. Impossibile modificarla.
+00021990 Impossibile assegnare un valore di tipo {0} alla propriet
+000219cb  {1} di tipo {2}. Alla propriet
+000219ec  {1} possono essere assegnati solo valori di tipo {2}.
+00021a24 Impossibile trovare una propriet
+00021a46  denominata {0} nel tipo {1}.
+00021a64 Impossibile trovare un evento denominato {0} nel tipo {1}.
+00021aa0 Impossibile trovare il metodo denominato {0} in un oggetto di tipo {1} corrispondente alla firma prevista.
+00021b0c {0} settimane fa
+00021b20 {0} secondi fa
+00021b30 {0} mesi fa
+00021b3c {0} minuti fa
+00021b4c {0} ore fa
+00021b58 mercoled
+00021b64 marted
+00021b70 SCEGLI L'ORA
+00021b80 gioved
+00021b8c domenica
+00021b98 sabato
+00021ba0 fine settimana
+00021bb0 giorni feriali
+00021bc0 una volta
+00021bcc ogni giorno
+00021bdc  di un anno fa
+00021bec luned
+00021bf4 {0} scorso
+00021c00 venerd
+00021c0c fatto
+00021c14 annulla
+00021c1c SCEGLI LA DATA
+00021c2c RIPETI LA SVEGLIA
+00021c40 circa una settimana fa
+00021c58 circa un'ora fa
+00021c68 circa un mese fa
+00021c7c circa un minuto fa
+00021c98 [mrm_dataitem] 
+00021cfc BehaviorCollection 
+00021d15  IBehavior 
+00021d48 ActionCollection 
+00021d5f  IAction 
+00021de3 0S0h0o0g0M0~0[0
+00021e20 pen0
+00021e39 0S0h0o0g0M0~0[0
+00021e7d {P[ 
+00021e8a h0qQk0
+00021e91 O(ug0M0~0[0
+00021ea7  {0} 
+00021eaf  Binding 
+00021ecd  {1} 
+00021ed5  Value 
+00021efa  {2} 
+00021f55 {P[ 
+00021f62 h0qQk0
+00021f69 O(ug0M0~0[0
+00021f8b  {0} 
+00021f96 VisualStateGroups 
+00021fef 0f0D0~0[0
+00022020 W0f0
+00022025 0S0n0
+00022035 _T{Y0
+0002203b 0S0h0
+00022046 W0f0O0`0U0D0
+0002209b c:yW0f0D0j0D0_0
+000220af Ockg0M0~0[0
+000220cc n0$P
+000220f6 k0rR
+000220fb 0S_f0
+00022101 0S0h0L0g0M0~0[0
+00022136 n0$Pk0n0
+00022143 0S_f0
+00022149 0S0h0L0g0M0~0Y0
+0002215d TMRL0 
+0002218c d0K0
+00022191 0~0[0
+0002219d TMRL0 
+000221ca d0K0
+000221cf 0~0[0
+00022223 0k0B0
+00022229 0~0[0
+00022240 [mrm_dataitem] 
+000222a4 BehaviorCollection
+000222bc  IBehavior 
+000222e4 ActionCollection
+000222fa  IAction 
+00022340  BehaviorCollection
+000223d4 {0} 
+000223e1  Value 
+000223f1  {1} 
+00022428 {0} 
+00022435  Binding 
+00022447  {1} 
+00022455  Value 
+00022465  {2} 
+0002249c {0} 
+000224a9  Binding 
+000224bb  {1} 
+000224f6  {0}
+00022501 ) VisualStateGroups
+000227a0 [mrm_dataitem] 
+0002286c Somente tipos de IBehavior s
+0002288a o suportados em um BehaviorCollection.
+000228b4 Somente tipos de IAction s
+000228d0 o suportados em um ActionCollection.
+000228ff  poss
+00022906 vel adicionar uma inst
+0002291e ncia de um behavior 
+00022934  um BehaviorCollection mais de uma vez.
+0002295c Uma inst
+00022966 ncia de um behavior n
+0002297d o pode ser anexada a mais de um objeto simultaneamente.
+000229b8 A propriedade de valor do tipo {0} n
+000229de o pode ser usada com o operador {1}.
+00022a04 A propriedade Binding do tipo {0} e a propriedade Value do tipo {1} n
+00022a4b o podem ser usadas com o operador {2}.
+00022a74 A propriedade Binding do tipo {0} n
+00022a99 o pode ser usada com o operador {2}.
+00022ac0 O destino {0} n
+00022ad1 o define qualquer VisualStateGroups.
+00022af8 Evento {0} n
+00022b0a  suportado. Considere a implementa
+00022b30 o de um IBehavior personalizado para responder a este evento.
+00022b70 A propriedade {0} definido pelo tipo {1} n
+00022b9c o exp
+00022ba3 e um m
+00022bab todo set e, portanto, n
+00022bc4 o pode ser modificado.
+00022bdc Nao 
+00022be2  poss
+00022be9 vel atribuir um valor do tipo {0} 
+00022c0d  propriedade {1} de tipo {2}. A propriedade {1} pode receber somente valores do tipo {2}.
+00022c6f  poss
+00022c76 vel encontrar uma propriedade de nome {0} no tipo {1}.
+00022cb7  poss
+00022cbe vel encontrar um evento de nome {0} no tipo {1}.
+00022cf7  poss
+00022cfe vel anexar uma inst
+00022d13 ncia de Behavior a mais de um objeto simultaneamente.
+00022d53  poss
+00022d5a vel encontrar o m
+00022d6d todo de nome {0} no objeto de tipo {1} que corresponda a assinatura esperada.
+00022dbf  {0} semanas
+00022dcf  {0} segundos
+00022de3  {0} meses
+00022df3  {0} minutos
+00022e03  {0} horas
+00022e10 quarta-feira
+00022e25 a-feira
+00022e30 ESCOLHER HORA
+00022e40 quinta-feira
+00022e50 finais de semana
+00022e64 dias 
+00022e6b teis
+00022e70 somente uma vez
+00022e80 todos os dias
+00022e93  mais de um ano
+00022ea4 no(a) {0}
+00022eb0 segunda-feira
+00022ec2 ltimo(a) {0}
+00022ed0 sexta-feira
+00022edc conclu
+00022ee8 ESCOLHER DATA
+00022ef8 TOCAR ALARME
+00022f0b  cerca de uma semana
+00022f23  cerca de uma hora
+00022f3b  cerca de um m
+00022f53  cerca de um minuto
+00022f70 [mrm_dataitem] 
+00022fe9  BehaviorCollection 
+0002302f  IBehavior.
+00023051  ActionCollection 
+00023095  IAction.
+00023101  BehaviorCollection 
+000231f6  {0} 
+00023240  {1}.
+00023272  {0} 
+000232a4  {1} 
+000232ee  {2}.
+0002331e  {0} 
+00023368  {1}.
+0002338b  {0} 
+000233c3  VisualStateGroups.
+000233e6  {0} 
+000234aa  IBehavior.
+000234c8  {0}, 
+000234f1  {1}, 
+000235c1  {0} 
+000235d6  {1} 
+000235e3  {2}. 
+000235f9  {1} 
+00023642  {2}.
+00023688  {0} 
+00023698  {1}.
+000236de  {0} 
+000236ee  {1}.
+0002372e  {0} 
+0002374d  {1}, 
+000237b0 [mrm_dataitem] 
+00023827  BehaviorCollection 
+0002386b  Behavior.
+0002388b  ActionCollection 
+000238cd  Action.
+00023931  BehaviorCollection 
+00023a28  {0} 
+00023a76  {1}.
+00023aad  {0} 
+00023ae5  {1} 
+00023b33  {2}.
+00023b6d  {0} 
+00023bbb  {1}.
+00023be0  {0} 
+00023c10  VisualStateGroups.
+00023c2e  {0} 
+00023cec  IBehavior.
+00023d0e  {0}, 
+00023d3e  {1}, 
+00023de5  {0} 
+00023e00  {1} 
+00023e0d  {2}. 
+00023e29  {1} 
+00023e74  {2}.
+00023ebf  {0} 
+00023ecf  {1}.
+00023f0f  {0} 
+00023f1f  {1}.
+00023f5f  {0} 
+00023f7d  {1}, 
+00023fd8 [mrm_dataitem] 
+000240af  BehaviorCollection 
+000240cf  IBehavior 
+000240e7  ActionCollection 
+00024105  IAction 
+0002413f  BehaviorCollection
+00024167 N!kD
+0002417c {0} 
+00024189  Value 
+000241ab  {1}
+000241b4 {0} 
+000241c1  Binding 
+000241d6  {1} 
+000241e4  Value 
+00024206  {2}
+00024210 {0} 
+0002421d  Binding 
+00024241  {1}
+00024252  {0} 
+00024266  VisualStateGroups
+0002429d [IN 
+000242db v^\'` 
+000242ef c:y 
+00024329 v<PK
+0002433f v^\'` 
+00024356 ^\'`
+0002437c (W{|
+00024395 T:N 
+000243a3 v^\'`
+000243ac (W{|
+000243c5 T:N 
+000243f7 N0R&{
+000243fd Tcknx~{
+00024409 T:N 
+00024420 {0} 
+0002442c {0} 
+00024438 {0} 
+00024448 {0} 
+00024458 {0} 
+00024494 hTmQ
+0002449c hT+g
+000244bc pet^MR
+00024558 [mrm_dataitem] 
+00024614 BehaviorCollection 
+00024630  IBehavior 
+00024648 ActionCollection 
+00024662  IAction 
+0002469f  BehaviorCollection
+000246e6  {0} 
+000246ee  Value 
+00024710  {1} 
+0002472e  {0} 
+00024736  Binding 
+0002474e  {1} 
+00024756  Value 
+00024778  {2} 
+00024796  {0} 
+0002479e  Binding 
+000247c2  {1} 
+000247de  {0} 
+000247f2  VisualStateGroups
+00024869 vl\'` 
+00024878 *glQ
+0002488f Vdk!q
+000248b9 c>mf}^
+000248cd vl\'` 
+000248f7 c>mf} 
+00024906 l\'`
+00024939 vl\'`
+00024993 N0R&{
+000249c0 {0} 
+000249cc {0} 
+000249dc {0} 
+000249ec {0} 
+000249fc {0} 
+00024aa5 \BfMR
+00024ad8 [mrm_dataitem] 
+00024b41 $c'8L
+000254b8 YXAccountManager\YXAccountManager.xr.xml
+00025528 E8DCDA3EFAF59D90EAE4481758900BB05A89448EE161AD60B64C5F168B1FC386
+000258cc Y.Music.xr.xml
+000258dc Y.Music.Core\e_sqlite3.dll
+0002593c 5D56ED225D65C4AE6DC4B607C2B24BE9
+00025d5f !XBF
+00025da4 FC7CEF976B8BBE1E96D3455F613CF4EF
+00025dd4 31AC0EE79172B5FB
+00025faf !winsdkfb\Images\fb_blank_profile_portrait.png
+00026024 BB56899A4AE1AFB1D07D0642EDF9BB29
+0002637f !XBF
+000263c4 31AC0EE79172B5FB4DCFA7579392CF51
+000263f4 BB56899A4AE1AFB1
+000268c8 280D42B104A404D772B3E41FC7B6061C
+000268f8 5D56ED225D65C4AE'
+00027480 WinMetadata\Windows.winmd
+0002749c VK.WindowsPhone.SDK-XAML\VK.WindowsPhone.SDK-XAML.xr.xml
+000274d8 VK.WindowsPhone.SDK-XAML\Pages\VKLoginUserControl.xbf
+00027510 VK.WindowsPhone.SDK-XAML\Pages\VKCaptchaRequestUserControl.xbf
+00027594 642DED66EED6A5A3538138DF10EC63DA0B5FDE40F46DF8CCB848A841B89BF00E
+000279d0 A6AA3E940A79B249A3461C11230D5A26735A26B40CD65E5FB384E70472A9739F`
+00029c40 @4D!

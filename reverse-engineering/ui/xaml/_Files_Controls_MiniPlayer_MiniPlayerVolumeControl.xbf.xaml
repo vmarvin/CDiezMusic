@@ -1,0 +1,471 @@
+﻿<UserControl x:Name="VolumeControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Controls.MiniPlayerVolumeControl">
+    <UserControl.Resources>
+        <Style x:Key="VolumeSliderStyle" TargetType="Slider">
+            <Setter Property="Background" Value="{ThemeResource SliderTrackFill}" />
+            <Setter Property="BorderThickness" Value="{ThemeResource SliderBorderThemeThickness}" />
+            <Setter Property="Foreground" Value="{ThemeResource SliderTrackValueFill}" />
+            <Setter Property="FontFamily" Value="{ThemeResource ContentControlThemeFontFamily}" />
+            <Setter Property="FontSize" Value="{ThemeResource ControlContentThemeFontSize}" />
+            <Setter Property="ManipulationMode" Value="None" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualMargin" Value="-7,0" />
+            <Setter Property="IsFocusEngagementEnabled" Value="True" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Slider">
+                        <ControlTemplate.Template>
+                            <Grid x:Name="RootGrid" Margin="{TemplateBinding Padding}">
+                                <Grid.Resources>
+                                    <Style x:Key="SliderThumbStyle" TargetType="Thumb">
+                                        <Setter Property="BorderThickness" Value="0" />
+                                        <Setter Property="Background" Value="{ThemeResource SliderThumbBackground}" />
+                                        <Setter Property="Template">
+                                            <Setter.Value>
+                                                <ControlTemplate TargetType="Thumb">
+                                                    <ControlTemplate.Template>
+                                                        <Border BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Background="{TemplateBinding Background}" CornerRadius="5" />
+                                                    </ControlTemplate.Template>
+                                                </ControlTemplate>
+                                            </Setter.Value>
+                                        </Setter>
+                                    </Style>
+                                    <Storyboard x:Name="HorizontalThumbShowUpAnimation" x:Key="HorizontalThumbShowUpAnimation">
+                                        <Storyboard.Children>
+                                            <DoubleAnimationUsingKeyFrames TargetProperty="Height" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="10">
+                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                            <SineEase />
+                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                    </EasingDoubleKeyFrame>
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                            <DoubleAnimationUsingKeyFrames TargetProperty="Width" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="10">
+                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                            <SineEase />
+                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                    </EasingDoubleKeyFrame>
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                    <Storyboard x:Name="HorizontalThumbHideAnimation" x:Key="HorizontalThumbHideAnimation">
+                                        <Storyboard.Children>
+                                            <DoubleAnimationUsingKeyFrames TargetProperty="Height" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="2">
+                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                            <SineEase />
+                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                    </EasingDoubleKeyFrame>
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                            <DoubleAnimationUsingKeyFrames TargetProperty="Width" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="2">
+                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                            <SineEase />
+                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                    </EasingDoubleKeyFrame>
+                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                            </DoubleAnimationUsingKeyFrames>
+                                        </Storyboard.Children>
+                                    </Storyboard>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                </Grid.RowDefinitions>
+                                <Grid.VisualStateGroups>
+                                    <VisualStateGroup x:Name="CommonStates">
+                                        <VisualStateGroup.States>
+                                            <VisualState x:Name="Normal">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <DoubleAnimationUsingKeyFrames TargetProperty="Height" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="2">
+                                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                                            <SineEase />
+                                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                                    </EasingDoubleKeyFrame>
+                                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                            </DoubleAnimationUsingKeyFrames>
+                                                            <DoubleAnimationUsingKeyFrames TargetProperty="Width" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="2">
+                                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                                            <SineEase />
+                                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                                    </EasingDoubleKeyFrame>
+                                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                            </DoubleAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="Pressed">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Height" TargetName="HorizontalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="10" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Width" TargetName="HorizontalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="10" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="HorizontalTrackRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTrackFillPressed}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="VerticalTrackRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTrackFillPressed}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="BorderBrush" TargetName="HorizontalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource YandexAccentBrush}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="BorderBrush" TargetName="VerticalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource YandexAccentBrush}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="SliderContainer">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderContainerBackgroundPressed}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="HorizontalDecreaseRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource YandexAccentBrush}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="VerticalDecreaseRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource YandexAccentBrush}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="Disabled">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Foreground" TargetName="HeaderContentPresenter">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderHeaderForegroundDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="HorizontalDecreaseRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTrackValueFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="HorizontalTrackRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTrackFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="VerticalDecreaseRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTrackValueFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="VerticalTrackRect">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTrackFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="HorizontalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderThumbBackgroundDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="VerticalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderThumbBackgroundDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="TopTickBar">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTickBarFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="BottomTickBar">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTickBarFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="LeftTickBar">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTickBarFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Fill" TargetName="RightTickBar">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderTickBarFillDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="Background" TargetName="SliderContainer">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SliderContainerBackgroundDisabled}" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="PointerOver">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <DoubleAnimationUsingKeyFrames TargetProperty="Height" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="10">
+                                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                                            <SineEase />
+                                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                                    </EasingDoubleKeyFrame>
+                                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                            </DoubleAnimationUsingKeyFrames>
+                                                            <DoubleAnimationUsingKeyFrames TargetProperty="Width" TargetName="HorizontalThumb" EnableDependentAnimation="True">
+                                                                <DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                                    <EasingDoubleKeyFrame KeyTime="0.3" Value="10">
+                                                                        <EasingDoubleKeyFrame.EasingFunction>
+                                                                            <SineEase />
+                                                                        </EasingDoubleKeyFrame.EasingFunction>
+                                                                    </EasingDoubleKeyFrame>
+                                                                </DoubleAnimationUsingKeyFrames.KeyFrames>
+                                                            </DoubleAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                        </VisualStateGroup.States>
+                                    </VisualStateGroup>
+                                    <VisualStateGroup x:Name="FocusEngagementStates">
+                                        <VisualStateGroup.States>
+                                            <VisualState x:Name="FocusDisengaged" />
+                                            <VisualState x:Name="FocusEngagedHorizontal">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="(Control.IsTemplateFocusTarget)" TargetName="SliderContainer">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="False" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="(Control.IsTemplateFocusTarget)" TargetName="HorizontalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="True" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                            <VisualState x:Name="FocusEngagedVertical">
+                                                <VisualState.Storyboard>
+                                                    <Storyboard>
+                                                        <Storyboard.Children>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="(Control.IsTemplateFocusTarget)" TargetName="SliderContainer">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="False" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                            <ObjectAnimationUsingKeyFrames TargetProperty="(Control.IsTemplateFocusTarget)" TargetName="VerticalThumb">
+                                                                <ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="True" />
+                                                                </ObjectAnimationUsingKeyFrames.KeyFrames>
+                                                            </ObjectAnimationUsingKeyFrames>
+                                                        </Storyboard.Children>
+                                                    </Storyboard>
+                                                </VisualState.Storyboard>
+                                            </VisualState>
+                                        </VisualStateGroup.States>
+                                    </VisualStateGroup>
+                                </Grid.VisualStateGroups>
+                                <Grid.Children>
+                                    <DeferredElement>
+                                        <ContentPresenter x:Name="HeaderContentPresenter"
+                                            ContentTemplate="{TemplateBinding HeaderTemplate}"
+                                            Content="{TemplateBinding Header}"
+                                            Foreground="{ThemeResource SliderHeaderForeground}"
+                                            FontWeight="{ThemeResource SliderHeaderThemeFontWeight}"
+                                            Margin="{ThemeResource SliderHeaderThemeMargin}"
+                                            TextWrapping="Wrap"
+                                            Visibility="Collapsed" />
+                                    </DeferredElement>
+                                    <Grid x:Name="SliderContainer" Background="{ThemeResource SliderContainerBackground}" IsTemplateFocusTarget="True" Row="1">
+                                        <Grid.Children>
+                                            <Grid x:Name="HorizontalTemplate" VerticalAlignment="Center">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="Auto" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                    <ColumnDefinition Width="*" />
+                                                </Grid.ColumnDefinitions>
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="18" />
+                                                    <RowDefinition Height="Auto" />
+                                                    <RowDefinition Height="18" />
+                                                </Grid.RowDefinitions>
+                                                <Grid.Children>
+                                                    <Rectangle x:Name="HorizontalTrackRect" ColumnSpan="3" Fill="{TemplateBinding Background}" Height="{ThemeResource SliderTrackThemeHeight}" Row="1" />
+                                                    <Rectangle x:Name="HorizontalDecreaseRect" Fill="{TemplateBinding Foreground}" Row="1" />
+                                                    <TickBar x:Name="TopTickBar"
+                                                        ColumnSpan="3"
+                                                        Fill="{ThemeResource SliderTickBarFill}"
+                                                        Height="{ThemeResource SliderOutsideTickBarThemeHeight}"
+                                                        Margin="0,0,0,4"
+                                                        Visibility="Collapsed"
+                                                        VerticalAlignment="Bottom" />
+                                                    <TickBar x:Name="HorizontalInlineTickBar"
+                                                        ColumnSpan="3"
+                                                        Fill="{ThemeResource SliderInlineTickBarFill}"
+                                                        Height="{ThemeResource SliderTrackThemeHeight}"
+                                                        Row="1"
+                                                        Visibility="Collapsed" />
+                                                    <TickBar x:Name="BottomTickBar"
+                                                        ColumnSpan="3"
+                                                        Fill="{ThemeResource SliderTickBarFill}"
+                                                        Height="{ThemeResource SliderOutsideTickBarThemeHeight}"
+                                                        Margin="0,4,0,0"
+                                                        Row="2"
+                                                        Visibility="Collapsed"
+                                                        VerticalAlignment="Top" />
+                                                    <Thumb x:Name="HorizontalThumb"
+                                                        AccessibilityView="Raw"
+                                                        Column="1"
+                                                        DataContext="{TemplateBinding Value}"
+                                                        FocusVisualMargin="-14,-6"
+                                                        Height="2"
+                                                        Width="2"
+                                                        Row="0"
+                                                        RowSpan="3"
+                                                        Style="{StaticResource SliderThumbStyle}"
+                                                        BorderThickness="2"
+                                                        BorderBrush="{TemplateBinding Foreground}"
+                                                        Background="{ThemeResource MiniPlayerBackgroundBrush}" />
+                                                </Grid.Children>
+                                            </Grid>
+                                            <Grid x:Name="VerticalTemplate" MinWidth="44" Visibility="Collapsed">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="18" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                    <ColumnDefinition Width="18" />
+                                                </Grid.ColumnDefinitions>
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="*" />
+                                                    <RowDefinition Height="Auto" />
+                                                    <RowDefinition Height="Auto" />
+                                                </Grid.RowDefinitions>
+                                                <Grid.Children>
+                                                    <Rectangle x:Name="VerticalTrackRect" Column="1" Fill="{TemplateBinding Background}" RowSpan="3" Width="{ThemeResource SliderTrackThemeHeight}" />
+                                                    <Rectangle x:Name="VerticalDecreaseRect" Column="1" Fill="{TemplateBinding Foreground}" Row="2" />
+                                                    <TickBar x:Name="LeftTickBar"
+                                                        Fill="{ThemeResource SliderTickBarFill}"
+                                                        HorizontalAlignment="Right"
+                                                        Margin="0,0,4,0"
+                                                        RowSpan="3"
+                                                        Visibility="Collapsed"
+                                                        Width="{ThemeResource SliderOutsideTickBarThemeHeight}" />
+                                                    <TickBar x:Name="VerticalInlineTickBar"
+                                                        Column="1"
+                                                        Fill="{ThemeResource SliderInlineTickBarFill}"
+                                                        RowSpan="3"
+                                                        Visibility="Collapsed"
+                                                        Width="{ThemeResource SliderTrackThemeHeight}" />
+                                                    <TickBar x:Name="RightTickBar"
+                                                        Column="2"
+                                                        Fill="{ThemeResource SliderTickBarFill}"
+                                                        HorizontalAlignment="Left"
+                                                        Margin="4,0,0,0"
+                                                        RowSpan="3"
+                                                        Visibility="Collapsed"
+                                                        Width="{ThemeResource SliderOutsideTickBarThemeHeight}" />
+                                                    <Thumb x:Name="VerticalThumb"
+                                                        AccessibilityView="Raw"
+                                                        ColumnSpan="3"
+                                                        Column="0"
+                                                        DataContext="{TemplateBinding Value}"
+                                                        FocusVisualMargin="-6,-14"
+                                                        Height="8"
+                                                        Row="1"
+                                                        Style="{StaticResource SliderThumbStyle}"
+                                                        Width="24" />
+                                                </Grid.Children>
+                                            </Grid>
+                                        </Grid.Children>
+                                    </Grid>
+                                </Grid.Children>
+                            </Grid>
+                        </ControlTemplate.Template>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+    <UserControl.Content>
+        <Grid Margin="0,0,16,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.Children>
+                <Button
+                    Style="{StaticResource MiniPlayerButtonStyle}"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    Width="50"
+                    Height="50"
+                    Margin="0,0,4,0">
+                    <Button.Command>
+                        <Binding Path="ChangeIsMutedCommand" />
+                    </Button.Command>
+                    <Button.Content>
+                        <VolumeIcon x:Name="VolumeIcon">
+                            <VolumeIcon.Value>
+                                <Binding Path="Value" ElementName="VolumeControl" />
+                            </VolumeIcon.Value>
+                            <VolumeIcon.IsMuted>
+                                <Binding Path="IsMuted" ElementName="VolumeControl" />
+                            </VolumeIcon.IsMuted>
+                        </VolumeIcon>
+                    </Button.Content>
+                </Button>
+                <Slider x:Name="Slider"
+                    VerticalAlignment="Stretch"
+                    Column="1"
+                    Width="80"
+                    Minimum="0"
+                    Maximum="100"
+                    SmallChange="2"
+                    Style="{StaticResource VolumeSliderStyle}"
+                    Foreground="{ThemeResource MiniPlayerForegroundBrush}">
+                    <Slider.Value>
+                        <Binding Path="Value" ElementName="VolumeControl" Mode="TwoWay" />
+                    </Slider.Value>
+                </Slider>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

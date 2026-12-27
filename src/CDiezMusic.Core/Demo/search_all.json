@@ -1,0 +1,6523 @@
+{
+ "invocationInfo": {
+  "hostname": "hostname",
+  "req-id": "1798364149704229-6930542822369578887",
+  "exec-duration-millis": "279"
+ },
+ "result": {
+  "misspellCorrected": false,
+  "nocorrect": false,
+  "searchRequestId": "music-web-default-production-music-82.doz.yp-c.yandex.net-1798364149704229-6930542822369578887-1798364149719",
+  "text": "test",
+  "best": {
+   "type": "track",
+   "result": {
+    "id": 18743864,
+    "realId": "18743864",
+    "title": "Test & Recognise",
+    "version": "Flume Edit",
+    "major": {
+     "id": 0,
+     "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+     "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 304070,
+    "fileSize": 0,
+    "r128": {
+     "i": -9.52,
+     "tp": -0.17
+    },
+    "fade": {
+     "inStart": 0.0,
+     "inStop": 5.0,
+     "outStart": 296.3,
+     "outStop": 299.9
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+     {
+      "id": 2385856,
+      "name": "Seekae",
+      "various": false,
+      "composer": false,
+      "available": true,
+      "cover": {
+       "type": "from-album-cover",
+       "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+       "prefix": "731fdff3.a.9282967-1"
+      },
+      "genres": [],
+      "disclaimers": []
+     },
+     {
+      "id": 1085059,
+      "name": "Flume",
+      "various": false,
+      "composer": false,
+      "available": true,
+      "cover": {
+       "type": "from-artist-photos",
+       "uri": "avatars.yandex.net/get-music-content/118603/e64bfc7d.p.1085059/%%",
+       "prefix": "e64bfc7d.p.1085059/"
+      },
+      "genres": [],
+      "disclaimers": [],
+      "cutoutCover": {
+       "uri": "avatars.yandex.net/get-music-content/16450533/2843b3c4.c.117766/%%"
+      }
+     }
+    ],
+    "albums": [
+     {
+      "id": 9282967,
+      "title": "Test & Recognise",
+      "type": "single",
+      "metaType": "music",
+      "version": "Remixes",
+      "year": 2014,
+      "releaseDate": "2014-08-14T00:00:00+04:00",
+      "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+      "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+      "genre": "electronics",
+      "trackCount": 4,
+      "likesCount": 1086,
+      "recent": false,
+      "veryImportant": false,
+      "artists": [
+       {
+        "id": 2385856,
+        "name": "Seekae",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+         "type": "from-album-cover",
+         "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+         "prefix": "731fdff3.a.9282967-1"
+        },
+        "genres": [],
+        "disclaimers": []
+       }
+      ],
+      "available": true,
+      "availableForPremiumUsers": true,
+      "availableForOptions": [
+       "bookmate"
+      ],
+      "availableForMobile": true,
+      "availablePartially": false,
+      "bests": [
+       18743864
+      ],
+      "disclaimers": [],
+      "listeningFinished": false,
+      "labels": [
+       "Future Classic"
+      ],
+      "storageDir": "731fdff3.a.9282967-1",
+      "trackPosition": {
+       "volume": 1,
+       "index": 2
+      },
+      "regions": [
+       "RUSSIA",
+       "RUSSIA_PREMIUM"
+      ],
+      "availableRegions": []
+     }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+    "derivedColors": {
+     "average": "#999999",
+     "waveText": "#e0e0e0",
+     "miniPlayer": "#b7b7b7",
+     "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+     "hasAvailableSyncLyrics": true,
+     "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+     "smart_preview"
+    ],
+    "availableAsRbt": true,
+    "explicit": false,
+    "regions": [
+     "RUSSIA",
+     "RUSSIA_PREMIUM"
+    ]
+   }
+  },
+  "albums": {
+   "total": 3377,
+   "perPage": 10,
+   "order": 3,
+   "results": [
+    {
+     "id": 33398702,
+     "title": "TESTOSTERONE",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2024,
+     "releaseDate": "2024-09-27T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/13911897/684065dd.a.33398702-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/13911897/684065dd.a.33398702-1/%%",
+     "genre": "electronics",
+     "trackCount": 4,
+     "likesCount": 26,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 13900632,
+       "name": "DRXSN",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14247687/3b240c2e.p.13900632/%%",
+        "prefix": "3b240c2e.p.13900632/"
+       },
+       "genres": [],
+       "disclaimers": []
+      },
+      {
+       "id": 22605010,
+       "name": "whitenessis",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/13911897/684065dd.a.33398702-1/%%",
+        "prefix": "684065dd.a.33398702-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      131393509
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false,
+     "labels": [
+      "DRXSN"
+     ],
+     "storageDir": "684065dd.a.33398702-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "pk",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 41576952,
+     "title": "TEST",
+     "type": "single",
+     "metaType": "music",
+     "version": "Soundtrack from TARUNG UNFORGIVEN",
+     "year": 2026,
+     "releaseDate": "2026-04-12T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/20189877/03ac954d.a.41576952-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/20189877/03ac954d.a.41576952-1/%%",
+     "genre": "rap",
+     "trackCount": 1,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 942502,
+       "name": "Distorted",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/32236/35b43089.a.545748-1/%%",
+        "prefix": "35b43089.a.545748-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "03ac954d.a.41576952-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 6415673,
+     "title": "Test",
+     "metaType": "music",
+     "version": "Original Motion Picture Soundtrack",
+     "year": 2014,
+     "releaseDate": "2014-06-03T00:00:00+04:00",
+     "coverUri": "avatars.yandex.net/get-music-content/2266607/7305ee47.a.6415673-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2266607/7305ee47.a.6415673-2/%%",
+     "genre": "soundtrack",
+     "trackCount": 16,
+     "likesCount": 5,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 124560,
+       "name": "Ceiri Torjussen",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/17699177/cc82beb0.a.42638903-1/%%",
+        "prefix": "cc82beb0.a.42638903-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Wenallt"
+     ],
+     "storageDir": "7305ee47.a.6415673-2",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "pk",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 9282967,
+     "title": "Test & Recognise",
+     "type": "single",
+     "metaType": "music",
+     "version": "Remixes",
+     "year": 2014,
+     "releaseDate": "2014-08-14T00:00:00+04:00",
+     "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+     "genre": "electronics",
+     "trackCount": 4,
+     "likesCount": 1086,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 2385856,
+       "name": "Seekae",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "prefix": "731fdff3.a.9282967-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      18743864
+     ],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Future Classic"
+     ],
+     "storageDir": "731fdff3.a.9282967-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "tj",
+      "ru",
+      "by",
+      "kg",
+      "md",
+      "am",
+      "uz",
+      "ge",
+      "ua",
+      "kz",
+      "az",
+      "tm"
+     ]
+    },
+    {
+     "id": 22124497,
+     "title": "Subwoofer Test",
+     "type": "single",
+     "metaType": "music",
+     "year": 2022,
+     "releaseDate": "2022-03-19T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/6021799/70df0210.a.22124497-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/6021799/70df0210.a.22124497-1/%%",
+     "genre": "soundtrack",
+     "trackCount": 1,
+     "likesCount": 46,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 11814373,
+       "name": "SG Production",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/6021799/70df0210.a.22124497-1/%%",
+        "prefix": "70df0210.a.22124497-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Sg"
+     ],
+     "storageDir": "70df0210.a.22124497-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "pk",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 28297735,
+     "title": "TESTOSTERON",
+     "type": "single",
+     "metaType": "music",
+     "year": 2023,
+     "releaseDate": "2023-12-15T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/10139807/8565b4ae.a.28297735-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/10139807/8565b4ae.a.28297735-1/%%",
+     "genre": "phonkgenre",
+     "trackCount": 1,
+     "likesCount": 176,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 16329632,
+       "name": "Dahako",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/10139807/8565b4ae.a.28297735-1/%%",
+        "prefix": "8565b4ae.a.28297735-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Street Phonk'"
+     ],
+     "storageDir": "8565b4ae.a.28297735-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "pk",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 36761966,
+     "title": "Test",
+     "metaType": "music",
+     "year": 2025,
+     "releaseDate": "2025-06-13T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/15018579/cd6a993f.a.36761966-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/15018579/cd6a993f.a.36761966-1/%%",
+     "genre": "trance",
+     "trackCount": 3,
+     "likesCount": 39,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 7658783,
+       "name": "Legroni",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/2397565/79af9b70.a.13225653-1/%%",
+        "prefix": "79af9b70.a.13225653-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      139463403
+     ],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Levan Merabishvili"
+     ],
+     "storageDir": "cd6a993f.a.36761966-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "pk",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 913064,
+     "title": "Test",
+     "type": "compilation",
+     "metaType": "music",
+     "year": 2012,
+     "releaseDate": "2012-05-05T00:00:00+04:00",
+     "coverUri": "avatars.yandex.net/get-music-content/28589/bc365e27.a.913064-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/28589/bc365e27.a.913064-1/%%",
+     "genre": "house",
+     "trackCount": 10,
+     "likesCount": 1,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 171,
+       "name": "сборник",
+       "various": true,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/5457712/7bb2a265.a.18731878-1/%%",
+        "prefix": "7bb2a265.a.18731878-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Stranamente"
+     ],
+     "storageDir": "bc365e27.a.913064-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "tj",
+      "by",
+      "ru",
+      "kg",
+      "md",
+      "am",
+      "uz",
+      "ge",
+      "ua",
+      "kz",
+      "az",
+      "tm"
+     ]
+    },
+    {
+     "id": 39192099,
+     "title": "Test",
+     "metaType": "music",
+     "contentWarning": "explicit",
+     "year": 2022,
+     "releaseDate": "2022-09-25T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/17730916/41a1d8bb.a.39192099-2/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/17730916/41a1d8bb.a.39192099-2/%%",
+     "genre": "rap",
+     "trackCount": 4,
+     "likesCount": 93,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 7214924,
+       "name": "CODE10",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/20608190/a89825b7.a.44846534-1/%%",
+        "prefix": "a89825b7.a.44846534-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      145168247
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false,
+     "labels": [
+      "CODE10"
+     ],
+     "storageDir": "41a1d8bb.a.39192099-2",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "pk",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    },
+    {
+     "id": 17669739,
+     "title": "Test",
+     "type": "single",
+     "metaType": "music",
+     "version": "Bonus Tracks",
+     "year": 2021,
+     "releaseDate": "2021-08-26T00:00:00+03:00",
+     "coverUri": "avatars.yandex.net/get-music-content/5280749/82e473d0.a.17669739-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/5280749/82e473d0.a.17669739-1/%%",
+     "genre": "lounge",
+     "trackCount": 4,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [
+      {
+       "id": 9821092,
+       "name": "D&L",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/6300975/dd599013.a.22635924-1/%%",
+        "prefix": "dd599013.a.22635924-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Loic Villemure"
+     ],
+     "storageDir": "82e473d0.a.17669739-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": [
+      "om",
+      "tj",
+      "bh",
+      "il",
+      "ae",
+      "by",
+      "ru",
+      "uz",
+      "jo",
+      "ge",
+      "sa",
+      "kz",
+      "eg",
+      "qa",
+      "az",
+      "kw",
+      "ua",
+      "iq",
+      "kg",
+      "md",
+      "am",
+      "tm"
+     ]
+    }
+   ]
+  },
+  "podcasts": {
+   "total": 179,
+   "perPage": 10,
+   "order": 4,
+   "results": [
+    {
+     "id": 25124067,
+     "title": "Test",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/8096180/4c8ee3cf.a.25124067-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/8096180/4c8ee3cf.a.25124067-1/%%",
+     "genre": "podcasts",
+     "trackCount": 1,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "4c8ee3cf.a.25124067-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 33830279,
+     "title": "Тест на беременность",
+     "type": "podcast",
+     "metaType": "podcast",
+     "contentWarning": "explicit",
+     "coverUri": "avatars.yandex.net/get-music-content/14715139/6feb109d.a.33830279-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/14715139/6feb109d.a.33830279-1/%%",
+     "genre": "podcasts",
+     "trackCount": 14,
+     "likesCount": 2022,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      132468496,
+      135154025
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "6feb109d.a.33830279-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 41781595,
+     "title": "ТЕСТ.",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/20031403/a1a17867.a.41781595-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/20031403/a1a17867.a.41781595-1/%%",
+     "genre": "podcasts",
+     "trackCount": 1,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "a1a17867.a.41781595-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 25443152,
+     "title": "Тест",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/7852894/1e5e9438.a.25443152-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/7852894/1e5e9438.a.25443152-1/%%",
+     "genre": "podcasts",
+     "trackCount": 1,
+     "likesCount": 3,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "1e5e9438.a.25443152-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 24704815,
+     "title": "тест",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/8871869/1d59b6f6.a.24704815-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/8871869/1d59b6f6.a.24704815-1/%%",
+     "genre": "podcasts",
+     "trackCount": 1,
+     "likesCount": 2,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "1d59b6f6.a.24704815-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 29797647,
+     "title": "test bugbounty",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/10641165/ab2e02b1.a.29797647-1/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/10641165/ab2e02b1.a.29797647-1/%%",
+     "genre": "podcasts",
+     "trackCount": 1,
+     "likesCount": 1,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "ab2e02b1.a.29797647-1",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 9286142,
+     "title": "IELTS Speaking for Success",
+     "type": "podcast",
+     "metaType": "podcast",
+     "contentWarning": "explicit",
+     "coverUri": "avatars.yandex.net/get-music-content/17730916/9f8bf820.a.9286142-17/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/17730916/9f8bf820.a.9286142-17/%%",
+     "genre": "podcasts",
+     "trackCount": 368,
+     "likesCount": 64051,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      159401192,
+      158734781,
+      159061782
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "9f8bf820.a.9286142-17",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 11827793,
+     "title": "My IELTS Classroom Podcast",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+     "trackCount": 155,
+     "likesCount": 3181,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      134861547
+     ],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [],
+     "storageDir": "dc504cc5.a.11827793-3",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 10131901,
+     "title": "Две полоски",
+     "type": "podcast",
+     "metaType": "podcast",
+     "contentWarning": "explicit",
+     "coverUri": "avatars.yandex.net/get-music-content/4404215/9a168820.a.10131901-3/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/4404215/9a168820.a.10131901-3/%%",
+     "trackCount": 18,
+     "likesCount": 2913,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [
+      63605401,
+      73361797,
+      73946901
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "listeningFinished": false,
+     "labels": [
+      "Терменвокс"
+     ],
+     "storageDir": "9a168820.a.10131901-3",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    },
+    {
+     "id": 7098562,
+     "title": "Тест-драйв",
+     "type": "podcast",
+     "metaType": "podcast",
+     "coverUri": "avatars.yandex.net/get-music-content/2442093/c5f28ed1.a.7098562-6/%%",
+     "ogImage": "avatars.yandex.net/get-music-content/2442093/c5f28ed1.a.7098562-6/%%",
+     "trackCount": 74,
+     "likesCount": 184,
+     "recent": false,
+     "veryImportant": false,
+     "artists": [],
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "availableForMobile": true,
+     "availablePartially": false,
+     "bests": [],
+     "disclaimers": [],
+     "listeningFinished": false,
+     "labels": [
+      "Радио «Комсомольская Правда»"
+     ],
+     "storageDir": "c5f28ed1.a.7098562-6",
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ],
+     "availableRegions": []
+    }
+   ]
+  },
+  "artists": {
+   "total": 237,
+   "perPage": 10,
+   "order": 2,
+   "results": [
+    {
+     "name": "TEST",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-album-cover",
+      "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+      "prefix": "8eba16b2.a.43772545-1"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+     "genres": [
+      "rap",
+      "foreignrap",
+      "alternative"
+     ],
+     "counts": {
+      "tracks": 122,
+      "directAlbums": 32,
+      "alsoAlbums": 32,
+      "alsoTracks": 36
+     },
+     "available": true,
+     "disclaimers": [],
+     "ratings": {
+      "month": 372091
+     },
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 640570,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Test@",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-album-cover",
+      "uri": "avatars.yandex.net/get-music-content/34131/4d781ad2.a.1407922-1/%%",
+      "prefix": "4d781ad2.a.1407922-1"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/34131/4d781ad2.a.1407922-1/%%",
+     "genres": [
+      "trance"
+     ],
+     "counts": {
+      "tracks": 2,
+      "directAlbums": 1,
+      "alsoAlbums": 0,
+      "alsoTracks": 0
+     },
+     "available": true,
+     "disclaimers": [],
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 2153296,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Те100стерон",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-artist-photos",
+      "uri": "avatars.yandex.net/get-music-content/20974004/c149f3e4.p.3049830/%%",
+      "prefix": "c149f3e4.p.3049830/"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20974004/c149f3e4.p.3049830/%%",
+     "genres": [
+      "ruspop"
+     ],
+     "counts": {
+      "tracks": 102,
+      "directAlbums": 64,
+      "alsoAlbums": 1,
+      "alsoTracks": 1
+     },
+     "available": true,
+     "disclaimers": [],
+     "ratings": {
+      "week": 958,
+      "month": 893,
+      "day": 1026
+     },
+     "links": [
+      {
+       "title": "channel/UCj3xQGsHH1_52qGZgHcya1A",
+       "href": "https://www.youtube.com/channel/UCj3xQGsHH1_52qGZgHcya1A",
+       "type": "social",
+       "socialNetwork": "youtube"
+      },
+      {
+       "title": "te100steron_",
+       "href": "https://twitter.com/te100steron_",
+       "type": "social",
+       "socialNetwork": "twitter"
+      },
+      {
+       "title": "te100steron_official",
+       "href": "https://vk.ru/te100steron_official",
+       "type": "social",
+       "socialNetwork": "vk"
+      },
+      {
+       "title": "te100sterone_official",
+       "href": "https://t.me/te100sterone_official",
+       "type": "social",
+       "socialNetwork": "telegram"
+      }
+     ],
+     "ticketsAvailable": false,
+     "id": 3049830,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Test Press",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-album-cover",
+      "uri": "avatars.yandex.net/get-music-content/15042045/09b5ed79.a.37815350-1/%%",
+      "prefix": "09b5ed79.a.37815350-1"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/15042045/09b5ed79.a.37815350-1/%%",
+     "genres": [
+      "techno",
+      "folkgenre",
+      "rock"
+     ],
+     "counts": {
+      "tracks": 25,
+      "directAlbums": 8,
+      "alsoAlbums": 0,
+      "alsoTracks": 0
+     },
+     "available": true,
+     "disclaimers": [],
+     "ratings": {
+      "week": 106699,
+      "month": 102408,
+      "day": 119565
+     },
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 18589068,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "test test",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-album-cover",
+      "uri": "avatars.yandex.net/get-music-content/17696724/2deef6ec.a.42911710-1/%%",
+      "prefix": "2deef6ec.a.42911710-1"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/17696724/2deef6ec.a.42911710-1/%%",
+     "genres": [
+      "alternative"
+     ],
+     "counts": {
+      "tracks": 1,
+      "directAlbums": 1,
+      "alsoAlbums": 0,
+      "alsoTracks": 0
+     },
+     "available": true,
+     "disclaimers": [],
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 7245935,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Test Tone",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-album-cover",
+      "uri": "avatars.yandex.net/get-music-content/97284/08941f18.a.9272061-1/%%",
+      "prefix": "08941f18.a.9272061-1"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/97284/08941f18.a.9272061-1/%%",
+     "genres": [
+      "techno",
+      "house"
+     ],
+     "counts": {
+      "tracks": 5,
+      "directAlbums": 2,
+      "alsoAlbums": 1,
+      "alsoTracks": 1
+     },
+     "available": true,
+     "disclaimers": [],
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 6171768,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Test Dept.",
+     "various": false,
+     "composer": false,
+     "cover": {
+      "type": "from-album-cover",
+      "uri": "avatars.yandex.net/get-music-content/139444/19693ffc.a.4227386-1/%%",
+      "prefix": "19693ffc.a.4227386-1"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/139444/19693ffc.a.4227386-1/%%",
+     "genres": [
+      "alternative",
+      "electronics",
+      "experimental"
+     ],
+     "counts": {
+      "tracks": 149,
+      "directAlbums": 25,
+      "alsoAlbums": 7,
+      "alsoTracks": 7
+     },
+     "available": true,
+     "disclaimers": [],
+     "ratings": {
+      "week": 184128,
+      "month": 191175
+     },
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 289070,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Test Pressing",
+     "various": false,
+     "composer": false,
+     "ogImage": "",
+     "genres": [],
+     "counts": {
+      "tracks": 4,
+      "directAlbums": 0,
+      "alsoAlbums": 1,
+      "alsoTracks": 4
+     },
+     "available": true,
+     "disclaimers": [],
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 1389973,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "Test Mode",
+     "various": false,
+     "composer": false,
+     "ogImage": "",
+     "genres": [],
+     "counts": {
+      "tracks": 4,
+      "directAlbums": 0,
+      "alsoAlbums": 4,
+      "alsoTracks": 4
+     },
+     "available": true,
+     "disclaimers": [],
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 10947567,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "name": "тест",
+     "various": true,
+     "composer": false,
+     "cover": {
+      "type": "from-artist-photos",
+      "uri": "avatars.yandex.net/get-music-content/19999910/759a37f6.p.16998135/%%",
+      "prefix": "759a37f6.p.16998135/"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/19999910/759a37f6.p.16998135/%%",
+     "genres": [],
+     "counts": {
+      "tracks": 14,
+      "directAlbums": 5,
+      "alsoAlbums": 0,
+      "alsoTracks": 0
+     },
+     "available": true,
+     "disclaimers": [
+      "foreignAgent:6475b9c41ee7dd46847bed88",
+      "foreignAgent"
+     ],
+     "ratings": {
+      "week": 125866,
+      "month": 119743
+     },
+     "links": [],
+     "ticketsAvailable": false,
+     "id": 16998135,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    }
+   ]
+  },
+  "tracks": {
+   "total": 189019,
+   "perPage": 20,
+   "order": 0,
+   "results": [
+    {
+     "id": 18743864,
+     "realId": "18743864",
+     "title": "Test & Recognise",
+     "version": "Flume Edit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 304070,
+     "fileSize": 0,
+     "r128": {
+      "i": -9.52,
+      "tp": -0.17
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 296.3,
+      "outStop": 299.9
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 2385856,
+       "name": "Seekae",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "prefix": "731fdff3.a.9282967-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      },
+      {
+       "id": 1085059,
+       "name": "Flume",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/118603/e64bfc7d.p.1085059/%%",
+        "prefix": "e64bfc7d.p.1085059/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16450533/2843b3c4.c.117766/%%"
+       }
+      }
+     ],
+     "albums": [
+      {
+       "id": 9282967,
+       "title": "Test & Recognise",
+       "type": "single",
+       "metaType": "music",
+       "version": "Remixes",
+       "year": 2014,
+       "releaseDate": "2014-08-14T00:00:00+04:00",
+       "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+       "genre": "electronics",
+       "trackCount": 4,
+       "likesCount": 1086,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 2385856,
+         "name": "Seekae",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+          "prefix": "731fdff3.a.9282967-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        18743864
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "Future Classic"
+       ],
+       "storageDir": "731fdff3.a.9282967-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 2
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+     "lyricsAvailable": true,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 26413511,
+     "realId": "26413511",
+     "title": "Test Drive",
+     "version": "From How To Train Your Dragon Music From The Motion Picture",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 156300,
+     "fileSize": 0,
+     "r128": {
+      "i": -11.32,
+      "tp": 0.09
+     },
+     "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 145.6,
+      "outStop": 149.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 27155,
+       "name": "John Powell",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/49707/4dbc8e2d.a.3259224-1/%%",
+        "prefix": "4dbc8e2d.a.3259224-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 14273848,
+       "title": "Epic Gaming",
+       "type": "compilation",
+       "metaType": "music",
+       "year": 2021,
+       "releaseDate": "2021-03-12T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+       "genre": "soundtrack",
+       "trackCount": 44,
+       "likesCount": 381,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 171,
+         "name": "сборник",
+         "various": true,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/5457712/7bb2a265.a.18731878-1/%%",
+          "prefix": "7bb2a265.a.18731878-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        33893444,
+        47763,
+        15751961
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "universal music publishing"
+       ],
+       "storageDir": "912d1941.a.14273848-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 9
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/4399644/912d1941.a.14273848-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 139463402,
+     "realId": "139463402",
+     "title": "Test",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 232590,
+     "fileSize": 0,
+     "r128": {
+      "i": -8.96,
+      "tp": -0.11
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 4.1,
+      "outStart": 227.5,
+      "outStop": 232.4
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 7658783,
+       "name": "Legroni",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/2397565/79af9b70.a.13225653-1/%%",
+        "prefix": "79af9b70.a.13225653-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 36761966,
+       "title": "Test",
+       "metaType": "music",
+       "year": 2025,
+       "releaseDate": "2025-06-13T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/15018579/cd6a993f.a.36761966-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/15018579/cd6a993f.a.36761966-1/%%",
+       "genre": "trance",
+       "trackCount": 3,
+       "likesCount": 39,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 7658783,
+         "name": "Legroni",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/2397565/79af9b70.a.13225653-1/%%",
+          "prefix": "79af9b70.a.13225653-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        139463403
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "Levan Merabishvili"
+       ],
+       "storageDir": "cd6a993f.a.36761966-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/15018579/cd6a993f.a.36761966-1/%%",
+     "derivedColors": {
+      "average": "#1b2528",
+      "waveText": "#c1efff",
+      "miniPlayer": "#abbdc4",
+      "accent": "#87a2ab"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/15018579/cd6a993f.a.36761966-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 152841656,
+     "realId": "152841656",
+     "title": "Test",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 157610,
+     "fileSize": 0,
+     "r128": {
+      "i": -7.26,
+      "tp": -0.51
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 154.2,
+      "outStop": 155.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 5548599,
+       "name": "BA2",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/20712233/8a1c8120.a.42718920-1/%%",
+        "prefix": "8a1c8120.a.42718920-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 42718920,
+       "title": "Test",
+       "type": "single",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2026,
+       "releaseDate": "2026-06-26T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/20712233/8a1c8120.a.42718920-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/20712233/8a1c8120.a.42718920-1/%%",
+       "genre": "rap",
+       "trackCount": 1,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 5548599,
+         "name": "BA2",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/20712233/8a1c8120.a.42718920-1/%%",
+          "prefix": "8a1c8120.a.42718920-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "BA2"
+       ],
+       "storageDir": "8a1c8120.a.42718920-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/20712233/8a1c8120.a.42718920-1/%%",
+     "derivedColors": {
+      "average": "#281d15",
+      "waveText": "#ffdcc1",
+      "miniPlayer": "#cdb4a1",
+      "accent": "#b89579"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20712233/8a1c8120.a.42718920-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 134026175,
+     "realId": "134026175",
+     "title": "Test",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 89070,
+     "fileSize": 0,
+     "r128": {
+      "i": -8.33,
+      "tp": 0.74
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 87.5,
+      "outStop": 88.9
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 23428095,
+       "name": "63Deltizzle",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/19999910/12a06bea.a.43721159-1/%%",
+        "prefix": "12a06bea.a.43721159-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 34449695,
+       "title": "Test",
+       "type": "single",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2025,
+       "releaseDate": "2025-01-01T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/14728505/3370e2e5.a.34449695-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/14728505/3370e2e5.a.34449695-1/%%",
+       "genre": "rap",
+       "trackCount": 1,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 23428095,
+         "name": "63Deltizzle",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/19999910/12a06bea.a.43721159-1/%%",
+          "prefix": "12a06bea.a.43721159-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "63Deltizzle"
+       ],
+       "storageDir": "3370e2e5.a.34449695-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/14728505/3370e2e5.a.34449695-1/%%",
+     "derivedColors": {
+      "average": "#2d2150",
+      "waveText": "#d1c1ff",
+      "miniPlayer": "#a999d5",
+      "accent": "#846ec3"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/14728505/3370e2e5.a.34449695-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 147713856,
+     "realId": "147713856",
+     "title": "TEST ME",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 175020,
+     "fileSize": 0,
+     "r128": {
+      "i": -9.3,
+      "tp": -0.85
+     },
+     "fade": {
+      "inStart": 0.3,
+      "inStop": 1.5,
+      "outStart": 170.0,
+      "outStop": 172.2
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 13826616,
+       "name": "riguruma",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/20189877/95032f11.a.43861221-1/%%",
+        "prefix": "95032f11.a.43861221-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 40443223,
+       "title": "TEST ME",
+       "type": "single",
+       "metaType": "music",
+       "year": 2026,
+       "releaseDate": "2026-02-06T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/16616584/782faef1.a.40443223-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/16616584/782faef1.a.40443223-1/%%",
+       "genre": "ruspop",
+       "trackCount": 1,
+       "likesCount": 91,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 13826616,
+         "name": "riguruma",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/20189877/95032f11.a.43861221-1/%%",
+          "prefix": "95032f11.a.43861221-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "CEPHALON"
+       ],
+       "storageDir": "782faef1.a.40443223-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/16616584/782faef1.a.40443223-1/%%",
+     "derivedColors": {
+      "average": "#140c30",
+      "waveText": "#cfc1ff",
+      "miniPlayer": "#9e8be3",
+      "accent": "#7559d8"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/16616584/782faef1.a.40443223-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 108462802,
+     "realId": "108462802",
+     "title": "TEST",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 215060,
+     "fileSize": 0,
+     "r128": {
+      "i": -6.58,
+      "tp": 2.66
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 4.3,
+      "outStart": 210.0,
+      "outStop": 214.9
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 8339791,
+       "name": "QUATTROTEQUE",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/19999910/5dcc431a.p.8339791/%%",
+        "prefix": "5dcc431a.p.8339791/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17659805/0f9f1893.c.1026528/%%"
+       }
+      }
+     ],
+     "albums": [
+      {
+       "id": 23928017,
+       "title": "TEST",
+       "type": "single",
+       "metaType": "music",
+       "year": 2022,
+       "releaseDate": "2022-11-18T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/6058982/138a0f65.a.23928017-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/6058982/138a0f65.a.23928017-1/%%",
+       "genre": "dance",
+       "trackCount": 1,
+       "likesCount": 17,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 8339791,
+         "name": "QUATTROTEQUE",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/19999910/5dcc431a.p.8339791/%%",
+          "prefix": "5dcc431a.p.8339791/"
+         },
+         "genres": [],
+         "disclaimers": [],
+         "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/17659805/0f9f1893.c.1026528/%%"
+         }
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "Green Groove"
+       ],
+       "storageDir": "138a0f65.a.23928017-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/6058982/138a0f65.a.23928017-1/%%",
+     "derivedColors": {
+      "average": "#434343",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/6058982/138a0f65.a.23928017-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 152029384,
+     "realId": "152029384",
+     "title": "TEST",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 111530,
+     "fileSize": 0,
+     "r128": {
+      "i": -7.24,
+      "tp": -0.14
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 110.0,
+      "outStop": 110.8
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 10937209,
+       "name": "Cochise",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/4304260/3b9468fb.p.10937209/%%",
+        "prefix": "3b9468fb.p.10937209/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/17696724/c41c2fe5.c.1009141/%%"
+       }
+      },
+      {
+       "id": 13147140,
+       "name": "Pradabagshawty",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/17770778/a783b90c.a.43497978-1/%%",
+        "prefix": "a783b90c.a.43497978-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 42361739,
+       "title": "TRENCH TOWN",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2026,
+       "releaseDate": "2026-06-19T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/19999910/7d7805c0.a.42361739-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/19999910/7d7805c0.a.42361739-1/%%",
+       "genre": "rap",
+       "trackCount": 16,
+       "likesCount": 253,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 10937209,
+         "name": "Cochise",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/4304260/3b9468fb.p.10937209/%%",
+          "prefix": "3b9468fb.p.10937209/"
+         },
+         "genres": [],
+         "disclaimers": [],
+         "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/17696724/c41c2fe5.c.1009141/%%"
+         }
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        152029391,
+        152029388,
+        145332995
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "Warriors Com"
+       ],
+       "storageDir": "7d7805c0.a.42361739-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 5
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/19999910/7d7805c0.a.42361739-1/%%",
+     "derivedColors": {
+      "average": "#544034",
+      "waveText": "#ffd8c1",
+      "miniPlayer": "#c8b3a6",
+      "accent": "#b19381"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/19999910/7d7805c0.a.42361739-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 43503888,
+     "realId": "43503888",
+     "title": "Тесть",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 114490,
+     "fileSize": 0,
+     "r128": {
+      "i": -11.34,
+      "tp": -2.14
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 112.3,
+      "outStop": 112.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 4097111,
+       "name": "ДЕТИ RAVE",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/17681324/c36a5d5b.p.4097111/%%",
+        "prefix": "c36a5d5b.p.4097111/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/20608190/2650644a.c.1033269/%%"
+       }
+      }
+     ],
+     "albums": [
+      {
+       "id": 43904862,
+       "title": "ТУРБО ПУШКА",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2018,
+       "releaseDate": "2018-09-27T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/20189877/fa45b54d.a.43904862-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/20189877/fa45b54d.a.43904862-1/%%",
+       "genre": "edmgenre",
+       "trackCount": 10,
+       "likesCount": 155,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 4097111,
+         "name": "ДЕТИ RAVE",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17681324/c36a5d5b.p.4097111/%%",
+          "prefix": "c36a5d5b.p.4097111/"
+         },
+         "genres": [],
+         "disclaimers": [],
+         "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20608190/2650644a.c.1033269/%%"
+         }
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        43503867,
+        43503864
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "SAVAGE$TATION"
+       ],
+       "storageDir": "fa45b54d.a.43904862-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 10
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/20189877/fa45b54d.a.43904862-1/%%",
+     "derivedColors": {
+      "average": "#7c1f71",
+      "waveText": "#ffc1f7",
+      "miniPlayer": "#f777e8",
+      "accent": "#f43dde"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20189877/fa45b54d.a.43904862-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 148155631,
+     "realId": "148155631",
+     "title": "Test Me",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 156100,
+     "fileSize": 0,
+     "r128": {
+      "i": -10.23,
+      "tp": 1.57
+     },
+     "fade": {
+      "inStart": 0.1,
+      "inStop": 1.5,
+      "outStart": 154.6,
+      "outStop": 155.7
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 24962642,
+       "name": "AriaSound",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/16508792/9770afa2.a.40634341-1/%%",
+        "prefix": "9770afa2.a.40634341-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 40634341,
+       "title": "Test Me",
+       "type": "single",
+       "metaType": "music",
+       "year": 2026,
+       "releaseDate": "2026-02-10T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/16508792/9770afa2.a.40634341-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/16508792/9770afa2.a.40634341-1/%%",
+       "genre": "pop",
+       "trackCount": 1,
+       "likesCount": 3,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 24962642,
+         "name": "AriaSound",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/16508792/9770afa2.a.40634341-1/%%",
+          "prefix": "9770afa2.a.40634341-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "MyMusicFreedom"
+       ],
+       "storageDir": "9770afa2.a.40634341-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/16508792/9770afa2.a.40634341-1/%%",
+     "derivedColors": {
+      "average": "#73a6be",
+      "waveText": "#c1ebff",
+      "miniPlayer": "#9dc1d2",
+      "accent": "#73a6be"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/16508792/9770afa2.a.40634341-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 138072738,
+     "realId": "138072738",
+     "title": "TEST",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 110110,
+     "fileSize": 0,
+     "r128": {
+      "i": -7.16,
+      "tp": -0.09
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 2.8,
+      "outStart": 108.5,
+      "outStop": 110.1
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 13959628,
+       "name": "Рачатка",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/14728505/68bd052c.p.13959628/%%",
+        "prefix": "68bd052c.p.13959628/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16464214/6437cb5b.c.240136/%%"
+       }
+      }
+     ],
+     "albums": [
+      {
+       "id": 36171430,
+       "title": "TEST",
+       "type": "single",
+       "metaType": "music",
+       "year": 2025,
+       "releaseDate": "2025-05-23T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/15142616/b6c779e2.a.36171430-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/15142616/b6c779e2.a.36171430-1/%%",
+       "genre": "rap",
+       "trackCount": 1,
+       "likesCount": 5,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 13959628,
+         "name": "Рачатка",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/14728505/68bd052c.p.13959628/%%",
+          "prefix": "68bd052c.p.13959628/"
+         },
+         "genres": [],
+         "disclaimers": [],
+         "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16464214/6437cb5b.c.240136/%%"
+         }
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "CITRON"
+       ],
+       "storageDir": "b6c779e2.a.36171430-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/15142616/b6c779e2.a.36171430-1/%%",
+     "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/15142616/b6c779e2.a.36171430-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 132736274,
+     "realId": "132736274",
+     "title": "Test & Recognise (Flume Re-work)",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 303660,
+     "fileSize": 0,
+     "r128": {
+      "i": -9.52,
+      "tp": -0.17
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 296.3,
+      "outStop": 299.9
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 2385856,
+       "name": "Seekae",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "prefix": "731fdff3.a.9282967-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      },
+      {
+       "id": 1085059,
+       "name": "Flume",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/118603/e64bfc7d.p.1085059/%%",
+        "prefix": "e64bfc7d.p.1085059/"
+       },
+       "genres": [],
+       "disclaimers": [],
+       "cutoutCover": {
+        "uri": "avatars.yandex.net/get-music-content/16450533/2843b3c4.c.117766/%%"
+       }
+      }
+     ],
+     "albums": [
+      {
+       "id": 35531408,
+       "title": "Test & Recognise",
+       "metaType": "music",
+       "version": "Remixes",
+       "year": 2014,
+       "releaseDate": "2014-08-14T00:00:00+04:00",
+       "coverUri": "avatars.yandex.net/get-music-content/14854709/1694c15d.a.35531408-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/14854709/1694c15d.a.35531408-1/%%",
+       "genre": "electronics",
+       "trackCount": 4,
+       "likesCount": 10,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 2385856,
+         "name": "Seekae",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+          "prefix": "731fdff3.a.9282967-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        132736274
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "1694c15d.a.35531408-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 2
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/14854709/1694c15d.a.35531408-1/%%",
+     "derivedColors": {
+      "average": "#241818",
+      "waveText": "#ffc1c1",
+      "miniPlayer": "#c5a9a9",
+      "accent": "#ad8484"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/14854709/1694c15d.a.35531408-1/%%",
+     "lyricsAvailable": true,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 20485025,
+     "realId": "20485025",
+     "title": "Subwoofer Test",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 242680,
+     "fileSize": 0,
+     "r128": {
+      "i": -8.05,
+      "tp": 0.51
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 237.5,
+      "outStop": 242.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 3280299,
+       "name": "Ear Software",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/34131/bb748148.a.2331684-1/%%",
+        "prefix": "bb748148.a.2331684-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 2331684,
+       "title": "Bass Tests",
+       "metaType": "music",
+       "year": 2014,
+       "releaseDate": "2014-04-27T00:00:00+04:00",
+       "coverUri": "avatars.yandex.net/get-music-content/34131/bb748148.a.2331684-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/34131/bb748148.a.2331684-1/%%",
+       "genre": "electronics",
+       "trackCount": 61,
+       "likesCount": 1663,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 3280299,
+         "name": "Ear Software",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/34131/bb748148.a.2331684-1/%%",
+          "prefix": "bb748148.a.2331684-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        20485018,
+        20484974,
+        20485025
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "bb748148.a.2331684-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/34131/bb748148.a.2331684-1/%%",
+     "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/34131/bb748148.a.2331684-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 31420434,
+     "realId": "31420434",
+     "title": "Test",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 268040,
+     "fileSize": 0,
+     "r128": {
+      "i": -10.74,
+      "tp": 1.14
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 263.0,
+      "outStop": 268.0
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 32545,
+       "name": "Little Dragon",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/139444/bc6207cb.p.32545/%%",
+        "prefix": "bc6207cb.p.32545/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 14785032,
+       "title": "Best Of",
+       "metaType": "music",
+       "year": 2014,
+       "releaseDate": "2014-05-19T00:00:00+04:00",
+       "coverUri": "avatars.yandex.net/get-music-content/4076749/6a5facb4.a.14785032-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4076749/6a5facb4.a.14785032-1/%%",
+       "genre": "electronics",
+       "trackCount": 14,
+       "likesCount": 89,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 32545,
+         "name": "Little Dragon",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/139444/bc6207cb.p.32545/%%",
+          "prefix": "bc6207cb.p.32545/"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        31420426,
+        31420440,
+        31420502
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "Peacefrog Holdings"
+       ],
+       "storageDir": "6a5facb4.a.14785032-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 3
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/4076749/6a5facb4.a.14785032-1/%%",
+     "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/4076749/6a5facb4.a.14785032-1/%%",
+     "lyricsAvailable": true,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 65264109,
+     "realId": "65264109",
+     "title": "Test",
+     "version": "Bonus Track",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 173060,
+     "fileSize": 0,
+     "r128": {
+      "i": -7.81,
+      "tp": 0.69
+     },
+     "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 163.4,
+      "outStop": 167.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 6003745,
+       "name": "Aced",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/5579153/3f1472e9.a.20655458-1/%%",
+        "prefix": "3f1472e9.a.20655458-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 10549064,
+       "title": "Test",
+       "type": "single",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2020,
+       "releaseDate": "2020-05-15T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/2355477/6b881392.a.10549064-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/2355477/6b881392.a.10549064-1/%%",
+       "genre": "rap",
+       "trackCount": 1,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 6003745,
+         "name": "Aced",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/5579153/3f1472e9.a.20655458-1/%%",
+          "prefix": "3f1472e9.a.20655458-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "Aced"
+       ],
+       "storageDir": "6b881392.a.10549064-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/2355477/6b881392.a.10549064-1/%%",
+     "derivedColors": {
+      "average": "#a48d8d",
+      "waveText": "#ffc1c1",
+      "miniPlayer": "#bfafaf",
+      "accent": "#a48d8d"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/2355477/6b881392.a.10549064-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 32941966,
+     "realId": "32941966",
+     "title": "Test Me",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 235820,
+     "fileSize": 0,
+     "r128": {
+      "i": -12.69,
+      "tp": -0.31
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 221.7,
+      "outStop": 224.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 150811,
+       "name": "The xx",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-artist-photos",
+        "uri": "avatars.yandex.net/get-music-content/5099136/047c6fd9.p.150811/%%",
+        "prefix": "047c6fd9.p.150811/"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 4468573,
+       "title": "I See You",
+       "metaType": "music",
+       "version": "Deluxe",
+       "year": 2017,
+       "releaseDate": "2017-06-23T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/8123381/ca9ab0e0.a.4468573-4/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/8123381/ca9ab0e0.a.4468573-4/%%",
+       "genre": "indie",
+       "trackCount": 13,
+       "likesCount": 9083,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 150811,
+         "name": "The xx",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/5099136/047c6fd9.p.150811/%%",
+          "prefix": "047c6fd9.p.150811/"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        32223539,
+        32941965,
+        32941960
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "Young"
+       ],
+       "storageDir": "ca9ab0e0.a.4468573-4",
+       "trackPosition": {
+        "volume": 1,
+        "index": 10
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/8123381/ca9ab0e0.a.4468573-4/%%",
+     "derivedColors": {
+      "average": "#494344",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#bab4b5",
+      "accent": "#9d9496"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/8123381/ca9ab0e0.a.4468573-4/%%",
+     "lyricsAvailable": true,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 140840219,
+     "realId": "140840219",
+     "title": "Test",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 138580,
+     "fileSize": 0,
+     "r128": {
+      "i": -9.69,
+      "tp": 0.62
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 137.0,
+      "outStop": 138.4
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 19091384,
+       "name": "Sewe Beatz",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/20189877/db10c0ea.a.45023159-1/%%",
+        "prefix": "db10c0ea.a.45023159-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      },
+      {
+       "id": 24432000,
+       "name": "Sergejevitsj",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 37378183,
+       "title": "Test",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2025,
+       "releaseDate": "2025-07-16T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/16469857/84d4faf2.a.37378183-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/16469857/84d4faf2.a.37378183-1/%%",
+       "genre": "rap",
+       "trackCount": 4,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 19091384,
+         "name": "Sewe Beatz",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/20189877/db10c0ea.a.45023159-1/%%",
+          "prefix": "db10c0ea.a.45023159-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "Sewe Beatz"
+       ],
+       "storageDir": "84d4faf2.a.37378183-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/16469857/84d4faf2.a.37378183-1/%%",
+     "derivedColors": {
+      "average": "#384840",
+      "waveText": "#c1ffe0",
+      "miniPlayer": "#aec0b7",
+      "accent": "#8ca599"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/16469857/84d4faf2.a.37378183-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 1125309,
+     "realId": "1125309",
+     "title": "Test",
+     "version": "Trance Mix",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 479600,
+     "fileSize": 0,
+     "r128": {
+      "i": -8.76,
+      "tp": 1.42
+     },
+     "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 475.3,
+      "outStop": 479.1
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 302087,
+       "name": "DJ Dready 2",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/38044/9fef0837.a.866107-1/%%",
+        "prefix": "9fef0837.a.866107-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 866107,
+       "title": "Test",
+       "metaType": "music",
+       "year": 2007,
+       "releaseDate": "2007-11-21T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/38044/9fef0837.a.866107-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/38044/9fef0837.a.866107-1/%%",
+       "genre": "dance",
+       "trackCount": 3,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 302087,
+         "name": "DJ Dready 2",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/38044/9fef0837.a.866107-1/%%",
+          "prefix": "9fef0837.a.866107-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        1125309
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [
+        "Sigma Trance"
+       ],
+       "storageDir": "9fef0837.a.866107-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 3
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/38044/9fef0837.a.866107-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/38044/9fef0837.a.866107-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 102183948,
+     "realId": "102183948",
+     "title": "Test",
+     "version": "feat. Dusik21",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 160020,
+     "fileSize": 0,
+     "r128": {
+      "i": -11.24,
+      "tp": 0.72
+     },
+     "fade": {
+      "inStart": 0.2,
+      "inStop": 4.3,
+      "outStart": 158.2,
+      "outStop": 159.8
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 7736523,
+       "name": "Max Official",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/4477012/bbb7609d.a.21656013-1/%%",
+        "prefix": "bbb7609d.a.21656013-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      },
+      {
+       "id": 12131008,
+       "name": "Dusik21",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 21656013,
+       "title": "Test",
+       "metaType": "music",
+       "contentWarning": "explicit",
+       "year": 2022,
+       "releaseDate": "2022-02-22T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/4477012/bbb7609d.a.21656013-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4477012/bbb7609d.a.21656013-1/%%",
+       "genre": "rap",
+       "trackCount": 6,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 7736523,
+         "name": "Max Official",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/4477012/bbb7609d.a.21656013-1/%%",
+          "prefix": "bbb7609d.a.21656013-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "2475338 Records DK"
+       ],
+       "storageDir": "bbb7609d.a.21656013-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 3
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/4477012/bbb7609d.a.21656013-1/%%",
+     "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/4477012/bbb7609d.a.21656013-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 154982070,
+     "realId": "154982070",
+     "title": "TEST",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": false,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 161250,
+     "fileSize": 0,
+     "r128": {
+      "i": -10.44,
+      "tp": -1.2
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 157.2,
+      "outStop": 160.2
+     },
+     "previewDurationMs": 30000,
+     "artists": [
+      {
+       "id": 15641936,
+       "name": "YENVI",
+       "various": false,
+       "composer": false,
+       "available": true,
+       "cover": {
+        "type": "from-album-cover",
+        "uri": "avatars.yandex.net/get-music-content/21498071/a8e0cb24.a.44242956-1/%%",
+        "prefix": "a8e0cb24.a.44242956-1"
+       },
+       "genres": [],
+       "disclaimers": []
+      }
+     ],
+     "albums": [
+      {
+       "id": 44242956,
+       "title": "VORWORT [forward] EP",
+       "type": "single",
+       "metaType": "music",
+       "year": 2026,
+       "releaseDate": "2026-10-02T00:00:00+03:00",
+       "coverUri": "avatars.yandex.net/get-music-content/21498071/a8e0cb24.a.44242956-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/21498071/a8e0cb24.a.44242956-1/%%",
+       "genre": "rnb",
+       "trackCount": 8,
+       "likesCount": 23,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [
+        {
+         "id": 15641936,
+         "name": "YENVI",
+         "various": false,
+         "composer": false,
+         "available": true,
+         "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/21498071/a8e0cb24.a.44242956-1/%%",
+          "prefix": "a8e0cb24.a.44242956-1"
+         },
+         "genres": [],
+         "disclaimers": []
+        }
+       ],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        156490939,
+        154982070
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "a8e0cb24.a.44242956-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 3
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/21498071/a8e0cb24.a.44242956-1/%%",
+     "derivedColors": {
+      "average": "#a58ca5",
+      "waveText": "#fec1ff",
+      "miniPlayer": "#c0afc0",
+      "accent": "#a58ca5"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/21498071/a8e0cb24.a.44242956-1/%%",
+     "lyricsAvailable": false,
+     "type": "music",
+     "rememberPosition": false,
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+     },
+     "trackSource": "OWN",
+     "specialAudioResources": [
+      "smart_preview"
+     ],
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    }
+   ]
+  },
+  "playlists": {
+   "total": 94,
+   "perPage": 4,
+   "order": 1,
+   "results": [
+    {
+     "owner": {
+      "uid": 103372440,
+      "login": "music-blog",
+      "name": "Яндекс Музыка",
+      "sex": "male",
+      "verified": true
+     },
+     "playlistUuid": "ed.fa77498c-4011-0aa6-b953-966cd63a42d4",
+     "available": true,
+     "uid": 103372440,
+     "kind": 2533,
+     "title": "Test Drive 6",
+     "description": "Музыка из шестой части автомобильного симулятора Test Drive.",
+     "descriptionFormatted": "Музыка из шестой части автомобильного симулятора Test Drive.",
+     "revision": 38,
+     "snapshot": 93,
+     "trackCount": 9,
+     "visibility": "public",
+     "collective": false,
+     "created": "2021-04-09T12:11:49+00:00",
+     "modified": "2021-04-27T08:25:00+00:00",
+     "backgroundColor": "",
+     "textColor": "#000000",
+     "image": "",
+     "isBanner": false,
+     "isPremiere": false,
+     "durationMs": 2794100,
+     "cover": {
+      "type": "pic",
+      "dir": "/get-music-user-playlist/11423738/103372440.2533.362/",
+      "version": "1712594600362",
+      "uri": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+      "custom": true
+     },
+     "ogImage": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+     "tags": [
+      {
+       "id": "5eb58c251259080d9b4e8687",
+       "value": "video game music"
+      },
+      {
+       "id": "5c6e440ae63896007e00598c",
+       "value": "games"
+      },
+      {
+       "id": "57b454bb2d321384e9b87770",
+       "value": "cinema"
+      }
+     ],
+     "customWave": {
+      "title": "Test Drive 6",
+      "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+      "position": "default",
+      "header": "Моя волна по плейлисту",
+      "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%"
+     },
+     "regions": [
+      "RUSSIA"
+     ]
+    },
+    {
+     "owner": {
+      "uid": 764515431,
+      "login": "music-uzbekistan",
+      "name": "Яндекс Музыка",
+      "sex": "female",
+      "verified": true
+     },
+     "playlistUuid": "ed.0fb5f72b-5ea8-1607-be9f-722fb56eae0c",
+     "available": true,
+     "uid": 764515431,
+     "kind": 1158,
+     "title": "тест",
+     "revision": 4,
+     "snapshot": 47,
+     "trackCount": 3,
+     "visibility": "public",
+     "collective": false,
+     "created": "2025-07-14T07:23:35+00:00",
+     "modified": "2025-07-14T07:29:13+00:00",
+     "isBanner": false,
+     "isPremiere": false,
+     "durationMs": 417420,
+     "cover": {
+      "type": "mosaic",
+      "itemsUri": [
+       "avatars.yandex.net/get-music-content/15317937/8b07ad04.a.35975998-1/%%",
+       "avatars.yandex.net/get-music-content/16334817/fd121d05.a.37278369-1/%%",
+       "avatars.yandex.net/get-music-content/14304155/bc8673f8.a.37307305-1/%%"
+      ],
+      "custom": false
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/15317937/8b07ad04.a.35975998-1/%%",
+     "tags": [],
+     "customWave": {
+      "title": "тест",
+      "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+      "position": "default",
+      "header": "Моя волна по плейлисту",
+      "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%"
+     },
+     "regions": [
+      "RUSSIA"
+     ]
+    },
+    {
+     "owner": {
+      "uid": 457553308,
+      "login": "yamusic-bestsongs",
+      "name": "Яндекс Музыка",
+      "sex": "unknown",
+      "verified": true
+     },
+     "playlistUuid": "ar.5d318b82-c034-4c32-bc9f-65327e16b7f3",
+     "available": true,
+     "uid": 457553308,
+     "kind": 640570,
+     "title": "Лучшее: TEST",
+     "description": "TEST: самые популярные треки",
+     "descriptionFormatted": "TEST: самые популярные треки",
+     "revision": 0,
+     "snapshot": 1,
+     "trackCount": 20,
+     "visibility": "public",
+     "collective": false,
+     "created": "2018-09-10T10:52:52+00:00",
+     "modified": "2026-12-08T12:33:40+00:00",
+     "isBanner": false,
+     "isPremiere": false,
+     "idForFrom": "artist_top",
+     "durationMs": 4306670,
+     "cover": {
+      "type": "pic",
+      "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+      "custom": false
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+     "tags": [],
+     "customWave": {
+      "title": "Лучшее: TEST",
+      "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+      "position": "default",
+      "header": "Моя волна по плейлисту",
+      "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%"
+     },
+     "regions": [
+      "RUSSIA"
+     ]
+    },
+    {
+     "owner": {
+      "uid": 457553308,
+      "login": "yamusic-bestsongs",
+      "name": "Яндекс Музыка",
+      "sex": "unknown",
+      "verified": true
+     },
+     "playlistUuid": "ar.8e244c45-43a2-4ceb-9b99-7151e3fa48e4",
+     "available": true,
+     "uid": 457553308,
+     "kind": 12021739,
+     "title": "Лучшее: Bass Test",
+     "description": "Bass Test: самые популярные треки",
+     "descriptionFormatted": "Bass Test: самые популярные треки",
+     "revision": 0,
+     "snapshot": 1,
+     "trackCount": 20,
+     "visibility": "public",
+     "collective": false,
+     "created": "2023-03-27T15:29:14+00:00",
+     "modified": "2026-12-27T04:52:30+00:00",
+     "isBanner": false,
+     "isPremiere": false,
+     "idForFrom": "artist_top",
+     "durationMs": 2275450,
+     "cover": {
+      "type": "pic",
+      "uri": "avatars.yandex.net/get-music-content/16450533/503157b2.a.31368363-2/%%",
+      "custom": false
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/16450533/503157b2.a.31368363-2/%%",
+     "tags": [],
+     "customWave": {
+      "title": "Лучшее: Bass Test",
+      "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+      "position": "default",
+      "header": "Моя волна по плейлисту",
+      "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%"
+     },
+     "regions": [
+      "RUSSIA"
+     ]
+    }
+   ]
+  },
+  "podcast_episodes": {
+   "total": 14603,
+   "perPage": 20,
+   "order": 5,
+   "results": [
+    {
+     "id": 115922538,
+     "realId": "115922538",
+     "title": "Тестирование: инструменты, качества тестировщика, виды тестирования и карьера",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 3571630,
+     "fileSize": 0,
+     "r128": {
+      "i": -17.18,
+      "tp": -5.35
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 3570.1,
+      "outStop": 3571.6
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 20602720,
+       "title": "Люди и код",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/5708920/5fbef442.a.20602720-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/5708920/5fbef442.a.20602720-1/%%",
+       "genre": "podcasts",
+       "trackCount": 140,
+       "likesCount": 8170,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        140928934,
+        118707652,
+        117553151
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "5fbef442.a.20602720-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 78
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/5708920/5fbef442.a.20602720-1/%%",
+     "derivedColors": {
+      "average": "#4ba2d1",
+      "waveText": "#c1e9ff",
+      "miniPlayer": "#7cc9f2",
+      "accent": "#45b1ec"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/5708920/5fbef442.a.20602720-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Гость. Сергей Шайкин, Modules Digital QA Engineer, компания Electrolux. Телеграм: https://t.me/shaikin. LinkedIn: https://www.linkedin.com/in/sergei-shaikin.\n\n\nСодержание выпуска\n\n— Переход в тестирование в 39 лет без опыта в IT. \n\n— Почему про тестировщиков так много пренебрежительных шуток в IT-сообществе, а сама профессия нередко воспринимается",
+     "podcastEpisodeType": "full",
+     "pubDate": "2023-07-28",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 78953516,
+     "realId": "78953516",
+     "title": "Chevrolet Tahoe",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 821960,
+     "fileSize": 0,
+     "r128": {
+      "i": -22.06,
+      "tp": -13.585
+     },
+     "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 819.7,
+      "outStop": 821.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 14268721,
+       "title": "Большой тест-драйв",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/4446014/4944f325.a.14268721-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4446014/4944f325.a.14268721-1/%%",
+       "genre": "podcasts",
+       "trackCount": 787,
+       "likesCount": 390,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        78954020,
+        78953516,
+        78953870
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "Радио «Маяк»"
+       ],
+       "storageDir": "4944f325.a.14268721-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 279
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/9707577/58e501d9.t.78953516-1/%%",
+     "derivedColors": {
+      "average": "#262128",
+      "waveText": "#efc1ff",
+      "miniPlayer": "#bbafbf",
+      "accent": "#9e8da4"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/9707577/58e501d9.t.78953516-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Под капотом у нас – мотор совершенно неприличного объема. 6,2 литра и восемь цилиндров, 409 сил мощности и 609 ньютонов на метр момента. Звук мотора, конечно же, бесподобен, причем на всех оборотах. Злобный бубнеж на 1,5 тысячах переходит в тигриный рык на 2-3, а потом – в разъяренный вопль. Правда, за все надо платить, причем в прямом смысле.",
+     "pubDate": "2016-02-20",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 92913376,
+     "realId": "92913376",
+     "title": "аааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааануашоакаканазваниеааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааа",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 2966980,
+     "fileSize": 0,
+     "r128": {
+      "i": -21.76,
+      "tp": -10.95
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 2965.4,
+      "outStop": 2966.9
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 13618605,
+       "title": "ОДУУМ",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/6386858/c0ae50e6.a.13618605-7/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/6386858/c0ae50e6.a.13618605-7/%%",
+       "genre": "podcasts",
+       "trackCount": 95,
+       "likesCount": 107,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        92913376
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "c0ae50e6.a.13618605-7",
+       "trackPosition": {
+        "volume": 3,
+        "index": 2
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/10874616/1d3aeb80.t.92913376-1/%%",
+     "derivedColors": {
+      "average": "#6c6c5f",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#bbbbb3",
+      "accent": "#9f9f92"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/10874616/1d3aeb80.t.92913376-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Что в выпуске?\n- Рассказали, куда пропали\n- Обсудили русский ремейк популярного сейчас сериала \"Игра в Кальмара\"\n- Коронавирус как тест на депрессию\n\nПолезные ссылки:\n\nНаш инстаграм:\n\nhttps://www.instagram.com/oduum_podcast/\n\nНаш телеграмм канал:\n\nhttps://t.me/oduumshow\n\nНаш паблик в VK:\n\nhttps://vk.com/oduumpod\n\nПодкасты \"ОДУУМ\" на всех-всех-всех",
+     "podcastEpisodeType": "full",
+     "pubDate": "2021-10-11",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 150720540,
+     "realId": "150720540",
+     "title": "ТЕСТ.",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 1926000,
+     "fileSize": 0,
+     "r128": {
+      "i": -19.21,
+      "tp": -10.45
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 1924.5,
+      "outStop": 1926.0
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 41781595,
+       "title": "ТЕСТ.",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/20031403/a1a17867.a.41781595-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/20031403/a1a17867.a.41781595-1/%%",
+       "genre": "podcasts",
+       "trackCount": 1,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "a1a17867.a.41781595-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/20031403/a1a17867.a.41781595-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20031403/a1a17867.a.41781595-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "тест",
+     "podcastEpisodeType": "full",
+     "pubDate": "2026-03-31",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 87161223,
+     "realId": "87161223",
+     "title": "A/B тестирование сайтов, приложений, игр: С чего начать? Часть 1",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 1305540,
+     "fileSize": 0,
+     "r128": {
+      "i": -19.52,
+      "tp": -9.75
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 1304.0,
+      "outStop": 1305.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 14353489,
+       "title": "Как делать игры - MolokiMobile",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/4304260/8b542716.a.14353489-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4304260/8b542716.a.14353489-1/%%",
+       "genre": "podcasts",
+       "trackCount": 30,
+       "likesCount": 389,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "8b542716.a.14353489-1",
+       "trackPosition": {
+        "volume": 2,
+        "index": 7
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/4304260/8b542716.a.14353489-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/4304260/8b542716.a.14353489-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "НАВИГАЦИЯ:\n\n0:00 - Начало\n\n1:00 - Что такое A/B тестирование\n\n2:34 - Зачем нужны а/б тесты?\n\n3:11 - Почему в а/б тесты выгоднее вкладывать чем людей?\n\n4:09 - Кому нужно делать а/б тестирование\n\n6:23 - Как это работает, в чем логика работы\n\n9:28 - Какие виды а-б тестов бывают\n\n12:49 - Что можно тестировать и какие задачи решать с помощью а/б",
+     "podcastEpisodeType": "full",
+     "pubDate": "2021-07-13",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 49981835,
+     "realId": "49981835",
+     "title": "Выпуск 60. Автоматизация тестирования. UI-тестирование",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 7175370,
+     "fileSize": 0,
+     "r128": {
+      "i": -16.36,
+      "tp": -7.895
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 7173.8,
+      "outStop": 7175.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 6880291,
+       "title": "Android Dev подкаст",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/99892/0202b8b2.a.6880291-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/99892/0202b8b2.a.6880291-1/%%",
+       "trackCount": 112,
+       "likesCount": 1317,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "0202b8b2.a.6880291-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 57
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/10139807/6498145a.t.49981835-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/10139807/6498145a.t.49981835-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Вторая из, как оказалось, трех частей. Про то, кто пишет UI тесты, как организовано тестирование в Agoda, Avito, Juno, Lyft, Сбербанк-технологии, Spotify.",
+     "pubDate": "2018-04-02",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 117443888,
+     "realId": "117443888",
+     "title": "О тестировании в процессе разработки",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 1468940,
+     "fileSize": 0,
+     "r128": {
+      "i": -17.69,
+      "tp": -9.29
+     },
+     "fade": {
+      "inStart": 1.3,
+      "inStop": 1.5,
+      "outStart": 1467.4,
+      "outStop": 1468.5
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 26457081,
+       "title": "О IT !",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/18172800/2d02d428.a.26457081-2/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/18172800/2d02d428.a.26457081-2/%%",
+       "genre": "podcasts",
+       "trackCount": 12,
+       "likesCount": 386,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "2d02d428.a.26457081-2",
+       "trackPosition": {
+        "volume": 1,
+        "index": 4
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/18172800/cf6efd28.t.117443888-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/18172800/cf6efd28.t.117443888-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Сегодня у меня в гостях Евгений Неупокоев и мы поговорим о том кто такой тестировщик, чем он занимается,какие инструменты использует и как стать тестировщиком.\n\nТаймлайн:\n\n00:30 - Евгений о себе\n\n02:00 - Что такое тестирование\n\n02:55 - Кто такой тестировщик\n\n05:00 - Насколько просто стать тестировщиков\n\n06:20 - Инструменты тестировщика\n\n09:00",
+     "podcastEpisodeType": "full",
+     "pubDate": "2023-09-16",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 130146011,
+     "realId": "130146011",
+     "title": "QA Engineer From Scratch (FULL AUDIO COURSE)",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 38477760,
+     "fileSize": 0,
+     "r128": {
+      "i": -16.97,
+      "tp": -8.47
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 38476.2,
+      "outStop": 38477.7
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 20688092,
+       "title": "подQAст",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/5587254/70800d3c.a.20688092-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/5587254/70800d3c.a.20688092-1/%%",
+       "genre": "podcasts",
+       "trackCount": 20,
+       "likesCount": 1471,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "70800d3c.a.20688092-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 12
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/5587254/70800d3c.a.20688092-1/%%",
+     "derivedColors": {
+      "average": "#2f86c0",
+      "waveText": "#c1e6ff",
+      "miniPlayer": "#70c5ff",
+      "accent": "#33adff"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/5587254/70800d3c.a.20688092-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "QA Engineer From Scratch (FULL AUDIO COURSE)\n\nIf you want to see all videos from this course, please follow the link https://www.youtube.com/playlist?list=PLKbJd47Kcbjs0MsaWIBkrKqb_Gy9uvqdk\n\n\n00:00 – About This Course20:06 – First steps. How to become a QA Engineer?38:29 – 7 Software Testing Principles45:41 – Testing, QC and QA. Verification",
+     "podcastEpisodeType": "full",
+     "pubDate": "2024-08-18",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 112398057,
+     "realId": "112398057",
+     "title": "Депрессия",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 1238600,
+     "fileSize": 0,
+     "r128": {
+      "i": -15.63,
+      "tp": -7.83
+     },
+     "fade": {
+      "inStart": 0.3,
+      "inStop": 1.5,
+      "outStart": 1237.1,
+      "outStop": 1238.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 17777582,
+       "title": "Психология для жизни",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/4388221/12fc67fa.a.17777582-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4388221/12fc67fa.a.17777582-1/%%",
+       "genre": "podcasts",
+       "trackCount": 69,
+       "likesCount": 4543,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        115771422,
+        119805021,
+        119584446
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "12fc67fa.a.17777582-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 59
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/4388221/12fc67fa.a.17777582-1/%%",
+     "derivedColors": {
+      "average": "#726256",
+      "waveText": "#ffdcc1",
+      "miniPlayer": "#c1b6ad",
+      "accent": "#a7968a"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/4388221/12fc67fa.a.17777582-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Что такое депрессия с психологической точки зрения. Признаки депрессии. Почему женщины больше предрасположены к депрессии. Почему депрессии чаще всего случаются весной или осенью. Вредные привычки и экстремальный спорт как способ уйти от депрессии. Причины возникновения депрессии. Особенности поведения дипрессанта. Как распознать приближающуюся",
+     "podcastEpisodeType": "full",
+     "pubDate": "2023-03-19",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 115294803,
+     "realId": "115294803",
+     "title": "Как работает нагрузочное тестирование?",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 6396140,
+     "fileSize": 0,
+     "r128": {
+      "i": -17.4,
+      "tp": -8.695
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 6394.6,
+      "outStop": 6396.1
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 13732143,
+       "title": "КОДА КОДА",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/15406468/476338dd.a.13732143-9/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/15406468/476338dd.a.13732143-9/%%",
+       "genre": "podcasts",
+       "trackCount": 99,
+       "likesCount": 4646,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        157466570,
+        155608330,
+        159536559
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "476338dd.a.13732143-9",
+       "trackPosition": {
+        "volume": 5,
+        "index": 9
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/17655650/6314e0a5.t.115294803-3/%%",
+     "derivedColors": {
+      "average": "#4f4040",
+      "waveText": "#ffc1c1",
+      "miniPlayer": "#bfafaf",
+      "accent": "#a48d8d"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/17655650/6314e0a5.t.115294803-3/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Как проверить, что ваш сайт или другой программный продукт действительно готов к росту аудитории? Часто бизнес по умолчанию считает, что раз оно работает, то главное не сломать. Но это только до первого падения от рекламной акции или подзабытого уже хабраэффекта. Сегодня мы поговорим об одном из самых сложных типов тестирования — нагрузочном.",
+     "podcastEpisodeType": "full",
+     "pubDate": "2023-07-05",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 70152931,
+     "realId": "70152931",
+     "title": "IELTS Listening Part 1",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 4098740,
+     "fileSize": 0,
+     "r128": {
+      "i": -23.08,
+      "tp": -11.715
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 4097.2,
+      "outStop": 4098.7
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 11827793,
+       "title": "My IELTS Classroom Podcast",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+       "trackCount": 155,
+       "likesCount": 3181,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        134861547
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "dc504cc5.a.11827793-3",
+       "trackPosition": {
+        "volume": 1,
+        "index": 10
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+     "derivedColors": {
+      "average": "#1a1e22",
+      "waveText": "#c1e0ff",
+      "miniPlayer": "#adb7c1",
+      "accent": "#8a99a7"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Most students think that IELTS Listening Part 1 is the easiest part of the test, but I disagree! I have seen many high-level student lose marks here, which can be a complete disaster if you are aiming for the highest band scores, like an 8.0  for CLB9. You can read more about today's episode at:  http://blog.myieltsclassroom.com/ielts-listening-part-1/ ",
+     "podcastEpisodeType": "full",
+     "pubDate": "2020-07-28",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 130569041,
+     "realId": "130569041",
+     "title": "Test",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 1680,
+     "fileSize": 0,
+     "r128": {
+      "i": -18.69,
+      "tp": -10.39
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 0.1,
+      "outStop": 1.1
+     },
+     "previewDurationMs": 1680,
+     "artists": [],
+     "albums": [
+      {
+       "id": 21944696,
+       "title": "«Новая Жизнь» Минск | New Life Church Minsk",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/5966316/2e51ba29.a.21944696-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/5966316/2e51ba29.a.21944696-1/%%",
+       "genre": "podcasts",
+       "trackCount": 184,
+       "likesCount": 46,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "2e51ba29.a.21944696-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 184
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/5966316/2e51ba29.a.21944696-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/5966316/2e51ba29.a.21944696-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "123",
+     "podcastEpisodeType": "full",
+     "pubDate": "2024-08-30",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 74218133,
+     "realId": "74218133",
+     "title": "#03 — Fiori vs GUI, Тестирование",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 5520000,
+     "fileSize": 0,
+     "r128": {
+      "i": -20.28,
+      "tp": -10.295
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 5518.5,
+      "outStop": 5520.0
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 12115451,
+       "title": "ПроUI5",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/3316841/6bb5ac65.a.12115451-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/3316841/6bb5ac65.a.12115451-1/%%",
+       "trackCount": 7,
+       "likesCount": 41,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "6bb5ac65.a.12115451-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 3
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/9707577/dabeec33.t.74218133-1/%%",
+     "derivedColors": {
+      "average": "#1c4173",
+      "waveText": "#c1dcff",
+      "miniPlayer": "#80afef",
+      "accent": "#498de8"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/9707577/dabeec33.t.74218133-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Содержание:\n\n01:57 Новости: Webcast oт SAP: UI5ers live\n\n05:29 Fiori vs SAP GUI\n\n40:16 UI5 и тестирование\n\n58:30 Тестировщики не нужны\n\n01:07:33 Инструменты захвата mock-данных\n\n01:09:21 CAP-in-the-middle всем поможет\n\n01:13:23 Тесты самой UI5 как источник примеров использования\n\n01:14:01 UI5 Тest Suit > UI5 Explored\n\n01:14:38 Фреймворки тестирования: QUnit, OPA5, Selenium, uiveri5",
+     "pubDate": "2020-11-29",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 106395385,
+     "realId": "106395385",
+     "title": "Web Pentesters. How to get into pentest?",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 280760,
+     "fileSize": 0,
+     "r128": {
+      "i": -17.32,
+      "tp": -8.865
+     },
+     "fade": {
+      "inStart": 0.3,
+      "inStop": 1.5,
+      "outStart": 279.2,
+      "outStop": 280.6
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 22746447,
+       "title": "infosec.tinc.kz",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/6201394/0f772f61.a.22746447-6/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/6201394/0f772f61.a.22746447-6/%%",
+       "genre": "podcasts",
+       "trackCount": 9,
+       "likesCount": 9,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "0f772f61.a.22746447-6",
+       "trackPosition": {
+        "volume": 1,
+        "index": 5
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/6201394/0f772f61.a.22746447-6/%%",
+     "derivedColors": {
+      "average": "#173858",
+      "waveText": "#c1e0ff",
+      "miniPlayer": "#8eb7e0",
+      "accent": "#5e99d3"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/6201394/0f772f61.a.22746447-6/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Who is Web Pentester?\nWeb Pentester is an information security specialist who conducts an assessment of web applications or websites by simulating hackers’ attacks. Most people who want to become ethical hackers start from the web. I think there are two main reasons why you should start from the web. First, a lot of learning materials are",
+     "pubDate": "2022-08-07",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 78953273,
+     "realId": "78953273",
+     "title": "Skoda Octavia",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 1415990,
+     "fileSize": 0,
+     "r128": {
+      "i": -17.52,
+      "tp": -8.955
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 1414.4,
+      "outStop": 1415.8
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 14268721,
+       "title": "Большой тест-драйв",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/4446014/4944f325.a.14268721-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/4446014/4944f325.a.14268721-1/%%",
+       "genre": "podcasts",
+       "trackCount": 787,
+       "likesCount": 390,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        78954020,
+        78953516,
+        78953870
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [
+        "Радио «Маяк»"
+       ],
+       "storageDir": "4944f325.a.14268721-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 95
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/4446014/4944f325.a.14268721-1/%%",
+     "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/4446014/4944f325.a.14268721-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "&quot;Большой тест-драйв&quot;",
+     "pubDate": "2013-03-18",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 66783713,
+     "realId": "66783713",
+     "title": "Самооценка",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 3367350,
+     "fileSize": 0,
+     "r128": {
+      "i": -24.36,
+      "tp": -12.23
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 3365.8,
+      "outStop": 3367.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 10289343,
+       "title": "Зелёный Таракан",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/2386207/2e37b5e6.a.10289343-3/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/2386207/2e37b5e6.a.10289343-3/%%",
+       "genre": "podcasts",
+       "trackCount": 54,
+       "likesCount": 2723,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        75733600,
+        77339610,
+        97904060
+       ],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "2e37b5e6.a.10289343-3",
+       "trackPosition": {
+        "volume": 1,
+        "index": 10
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/9737237/692dcfa5.t.66783713-1/%%",
+     "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/9737237/692dcfa5.t.66783713-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "10-й выпуск подкаста посвятили животрепещущему для многих вопросу самооценки. Обсудили, каким образом окружение с самого детства формирует самооценку, как связаны самооценка и самоценность, какой из множества тестов на самооценку наиболее оптимальный и достоверный, чем нам грозит заниженная самооценка и как с ней работать.\n\n\nКнига, которую",
+     "pubDate": "2020-05-31",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 135617736,
+     "realId": "135617736",
+     "title": "Вопросы по тестированию + API",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 555320,
+     "fileSize": 0,
+     "r128": {
+      "i": -17.0,
+      "tp": -8.18
+     },
+     "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 553.8,
+      "outStop": 555.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 29734737,
+       "title": "BarQA",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/10139807/b05bbe74.a.29734737-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/10139807/b05bbe74.a.29734737-1/%%",
+       "genre": "podcasts",
+       "trackCount": 20,
+       "likesCount": 120,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "b05bbe74.a.29734737-1",
+       "trackPosition": {
+        "volume": 3,
+        "index": 2
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/10139807/b05bbe74.a.29734737-1/%%",
+     "derivedColors": {
+      "average": "#5bc8d6",
+      "waveText": "#c1f8ff",
+      "miniPlayer": "#7be6f3",
+      "accent": "#43dbee"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/10139807/b05bbe74.a.29734737-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "В этом выпуске мы рассмотрим пачку вопросов по техникам тест-дизайна, а также зацепим API (gRPC)🏋🏻💻🔄",
+     "podcastEpisodeType": "full",
+     "pubDate": "2025-01-28",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 76186880,
+     "realId": "76186880",
+     "title": "IELTS or TOEFL - which is the best exam for you?",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 4552350,
+     "fileSize": 0,
+     "r128": {
+      "i": -22.55,
+      "tp": -11.175
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 4550.8,
+      "outStop": 4552.3
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 11827793,
+       "title": "My IELTS Classroom Podcast",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+       "trackCount": 155,
+       "likesCount": 3181,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [
+        134861547
+       ],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "dc504cc5.a.11827793-3",
+       "trackPosition": {
+        "volume": 1,
+        "index": 27
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+     "derivedColors": {
+      "average": "#1a1e22",
+      "waveText": "#c1e0ff",
+      "miniPlayer": "#adb7c1",
+      "accent": "#8a99a7"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/20608190/dc504cc5.a.11827793-3/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Hey! Are you considering taking the TOEFL test instead of IELTS? Then today's podcast is perfect for you as we go through the TOEFL test to explain how it is similar and different to IELTS. In fact, even if you are already on the IELTS path, you should find this lesson interesting as it shows a totally different approach to testing (and teaching)",
+     "podcastEpisodeType": "full",
+     "pubDate": "2021-01-12",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 139791032,
+     "realId": "139791032",
+     "title": "психодиагностика",
+     "contentWarning": "explicit",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+     ],
+     "storageDir": "",
+     "durationMs": 2498470,
+     "fileSize": 0,
+     "r128": {
+      "i": -23.28,
+      "tp": -13.92
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 2496.9,
+      "outStop": 2498.4
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 36139781,
+       "title": "Просто Говорить",
+       "type": "podcast",
+       "metaType": "podcast",
+       "contentWarning": "explicit",
+       "coverUri": "avatars.yandex.net/get-music-content/14439424/d32e87fd.a.36139781-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/14439424/d32e87fd.a.36139781-1/%%",
+       "genre": "podcasts",
+       "trackCount": 15,
+       "likesCount": 6,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+       ],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "d32e87fd.a.36139781-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 12
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/14439424/d32e87fd.a.36139781-1/%%",
+     "derivedColors": {
+      "average": "#174858",
+      "waveText": "#c1efff",
+      "miniPlayer": "#8ecce0",
+      "accent": "#5eb6d3"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/14439424/d32e87fd.a.36139781-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "В этом выпуске говорим про психодиагностику — ту самую загадочную область, где тесты вроде шкалы Бека встречаются с личностными опросниками, а кое-где до сих пор используют зашкварные методики из 90-х.\n\n\n⠀\n\n🔍 Обсудили:\n\n— что такое психодиагностика и на чём вообще базируется интерпретация тестов;\n\n— какие тесты считаем нормальными, а какие",
+     "podcastEpisodeType": "full",
+     "pubDate": "2025-05-30",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": true,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    },
+    {
+     "id": 96701262,
+     "realId": "96701262",
+     "title": "Тестовый подкаст",
+     "major": {
+      "id": 0,
+      "name": "-"
+     },
+     "available": true,
+     "availableForPremiumUsers": true,
+     "availableFullWithoutPermission": true,
+     "availableForOptions": [
+      "bookmate"
+     ],
+     "disclaimers": [],
+     "storageDir": "",
+     "durationMs": 5317610,
+     "fileSize": 0,
+     "r128": {
+      "i": -21.16,
+      "tp": -10.19
+     },
+     "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 5316.1,
+      "outStop": 5317.6
+     },
+     "previewDurationMs": 30000,
+     "artists": [],
+     "albums": [
+      {
+       "id": 19837125,
+       "title": "Тестовый",
+       "type": "podcast",
+       "metaType": "podcast",
+       "coverUri": "avatars.yandex.net/get-music-content/5576540/06b8e957.a.19837125-1/%%",
+       "ogImage": "avatars.yandex.net/get-music-content/5576540/06b8e957.a.19837125-1/%%",
+       "genre": "podcasts",
+       "trackCount": 1,
+       "likesCount": 1,
+       "recent": false,
+       "veryImportant": false,
+       "artists": [],
+       "available": true,
+       "availableForPremiumUsers": true,
+       "availableForOptions": [
+        "bookmate"
+       ],
+       "availableForMobile": true,
+       "availablePartially": false,
+       "bests": [],
+       "disclaimers": [],
+       "listeningFinished": false,
+       "labels": [],
+       "storageDir": "06b8e957.a.19837125-1",
+       "trackPosition": {
+        "volume": 1,
+        "index": 1
+       },
+       "regions": [
+        "RUSSIA",
+        "RUSSIA_PREMIUM"
+       ],
+       "availableRegions": []
+      }
+     ],
+     "coverUri": "avatars.yandex.net/get-music-content/9784575/fffc197a.t.96701262-1/%%",
+     "derivedColors": {
+      "average": "#8f5bd6",
+      "waveText": "#dbc1ff",
+      "miniPlayer": "#ad76f8",
+      "accent": "#8a3bf6"
+     },
+     "ogImage": "avatars.yandex.net/get-music-content/9784575/fffc197a.t.96701262-1/%%",
+     "lyricsAvailable": false,
+     "type": "podcast-episode",
+     "rememberPosition": true,
+     "shortDescription": "Тест тест",
+     "podcastEpisodeType": "full",
+     "pubDate": "2021-12-06",
+     "trackSharingFlag": "COVER_ONLY",
+     "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+     },
+     "trackSource": "OWN",
+     "availableAsRbt": true,
+     "explicit": false,
+     "regions": [
+      "RUSSIA",
+      "RUSSIA_PREMIUM"
+     ]
+    }
+   ]
+  }
+ }
+}

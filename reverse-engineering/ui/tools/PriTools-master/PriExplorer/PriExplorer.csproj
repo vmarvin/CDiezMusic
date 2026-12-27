@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PriFormat\PriFormat.csproj" />
+    <ProjectReference Include="..\XbfTools\XbfFormat\XbfFormat.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\blue-document-code.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\folder.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\blue-document-binary.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\blue-document-attribute-s.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\blue-document.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\folder-horizontal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\blue-document-attribute-x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\blue-document-xaml.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\document.png" />
+  </ItemGroup>
+</Project>

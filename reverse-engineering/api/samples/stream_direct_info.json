@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-27T07:53:56Z",
+  "track": {
+    "id": "18743864",
+    "title": "Test & Recognise",
+    "durationMs": 304070,
+    "previewDurationMs": 30000,
+    "available": true,
+    "availableForPremiumUsers": true
+  },
+  "download_info": {
+    "status": 200,
+    "ms": 203,
+    "items": [
+      {
+        "codec": "mp3",
+        "gain": false,
+        "preview": true,
+        "downloadInfoUrl": "<download-info URL>",
+        "direct": false,
+        "bitrateInKbps": 128
+      }
+    ]
+  },
+  "download_info_xml": {
+    "status": 200,
+    "ms": 155,
+    "bytes": 1193,
+    "tags": [
+      "host",
+      "path",
+      "ts",
+      "s"
+    ],
+    "host": "api.music.yandex.net",
+    "path_len": 1027,
+    "ts_len": 11,
+    "s_len": 43
+  },
+  "direct_link_derivation": {
+    "formula": "md5('XGRlBW9FXlekgbPrRHuSiA' + path[1:] + s); url = https://{host}/get-mp3/{md5}/{ts}{path}",
+    "md5_len": 32,
+    "url_len": 1108
+  },
+  "direct_get": {
+    "status": 206,
+    "ms": 351,
+    "content_type": "audio/mpeg",
+    "content_length_header": "2048",
+    "content_range": "bytes 0-2047/481115",
+    "accept_ranges": null,
+    "body_bytes": 2048,
+    "first16_hex": "49443304000000000023545353450000",
+    "looks_like_id3": true,
+    "final_host": "strm-mar-237.strm.yandex.net",
+    "final_route_prefix": "/music-v2/raw/",
+    "redirected": true
+  },
+  "observations": {
+    "preview_flag": true,
+    "codec": "mp3",
+    "bitrateInKbps": 128,
+    "total_bytes": 481115,
+    "approx_seconds_at_bitrate": 30.07,
+    "track_durationMs": 304070,
+    "anonymous_download_info_all_preview": true,
+    "note": "Anonymous download-info gave preview:true mp3 128 kbps, ~30 s (481115 bytes) in this probe; a full track was NOT available without auth. Direct links are tokenized; do not log or persist them. Per reference docstring they expire after about one minute (not re-tested here)."
+  }
+}

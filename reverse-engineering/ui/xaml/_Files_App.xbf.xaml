@@ -1,0 +1,33 @@
+﻿<Application
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:viewModels="using:Y.Music.ViewModels"
+    xmlns:local="using:Y.Music"
+    xmlns:styles="using:Y.Music.Styles"
+    x:Class="Y.Music.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+                <ResourceDictionary Source="ms-appx:///Styles/Icons.xaml" />
+                <ResourceDictionary Source="ms-appx:///Styles/Styles.xaml" />
+                <ResourceDictionary Source="ms-appx:///Styles/BasicStyles.xaml" />
+                <ResourceDictionary Source="ms-appx:///Styles/MusicApplicationFrameTemplate.xaml" />
+                <ResourceDictionary Source="ms-appx:///Styles/AdaptiveTextBlockTemplate.xaml" />
+                <ResourceDictionary Source="ms-appx:///Styles/MiniPlayerStyles.xaml" />
+                <Tracks />
+                <Components />
+                <LandingsStyles />
+                <ResourceDictionary Source="ms-appx:///Styles/HeadersStyles.xaml" />
+                <ResourceDictionary>
+                    <Double x:Key="TeachingTipMinWidth" Value="280" />
+                    <Locator x:Key="Locator" />
+                </ResourceDictionary>
+            </ResourceDictionary.MergedDictionaries>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light" Source="ms-appx:///Styles/Colors.Light.xaml" />
+                <ResourceDictionary x:Key="Dark" Source="ms-appx:///Styles/Colors.Dark.xaml" />
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

@@ -1,0 +1,1272 @@
+{
+  "generated_at": "2026-12-27T07:56:22Z",
+  "base_url": "https://api.music.yandex.net",
+  "proxy": "http://127.0.0.1:10808",
+  "token_attached": false,
+  "example_ids": {
+    "track": "18743864",
+    "track2": "10994738",
+    "album": "9282967",
+    "album2": "33398702",
+    "artist": "640570",
+    "artist2": "2385856",
+    "public_uid": "103372440",
+    "public_kind": "2533",
+    "station": "genre:allrock"
+  },
+  "default_headers": {
+    "User-Agent": "Yandex-Music-API",
+    "X-Yandex-Music-Client": "YandexMusicAndroid/24023621"
+  },
+  "summary": {
+    "total": 63,
+    "http_200": 50,
+    "http_401": 10,
+    "http_400": 2,
+    "http_403": 0,
+    "http_405": 1,
+    "http_other": 0,
+    "latency_ms_200": {
+      "min": 156,
+      "median": 217.0,
+      "max": 3942
+    }
+  },
+  "endpoints": [
+    {
+      "id": "account.status",
+      "method": "GET",
+      "path": "/account/status",
+      "status": 200,
+      "ms": 165,
+      "bytes": 527,
+      "note": "Anonymous status works; account.uid absent => not logged in. With X-Yandex-Music-Client an extra `advertisement` field appears.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "account",
+        "advertisement",
+        "permissions"
+      ]
+    },
+    {
+      "id": "account.about",
+      "method": "GET",
+      "path": "/account/about",
+      "status": 200,
+      "ms": 171,
+      "bytes": 300,
+      "note": "Anonymous geo / subscription flags.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "geoRegionIso",
+        "hasMusicSubscription",
+        "hasPlus",
+        "isChild",
+        "options",
+        "serviceAvailable",
+        "userSessionRegionIso"
+      ]
+    },
+    {
+      "id": "account.settings",
+      "method": "GET",
+      "path": "/account/settings",
+      "status": 401,
+      "ms": 176,
+      "bytes": 165,
+      "note": "Requires own account (401 anon).",
+      "error": "not-authenticated:",
+      "verdict": "auth-required"
+    },
+    {
+      "id": "account.experiments",
+      "method": "GET",
+      "path": "/account/experiments",
+      "status": 200,
+      "ms": 214,
+      "bytes": 31174,
+      "note": "Available anonymously but NOT recommended for a privacy-minimized client (AB experiments, 31 KB).",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "ABTestIds",
+        "Action",
+        "AndroidAutoLikeFix_Dev",
+        "AndroidAutoPlayWithFadeExperiment",
+        "AndroidAutoPlayWithFadeExperiment_Dev",
+        "AndroidAutoRestoreOnAppStart",
+        "AndroidAutoSlowNetwork_dev",
+        "AndroidBatteryRestrictionsInformer",
+        "AndroidBatteryRestrictionsIntent",
+        "AndroidBlurToGradient",
+        "AndroidBottomSheetsRefactoring3_Dev",
+        "AndroidBottomSheetsRefactoring4_Dev",
+        "AndroidBullfinch",
+        "AndroidCastOnboarding"
+      ]
+    },
+    {
+      "id": "settings",
+      "method": "GET",
+      "path": "/settings",
+      "status": 200,
+      "ms": 205,
+      "bytes": 4526,
+      "note": "Anonymous billing/product settings; not needed by a minimal client.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "inAppProducts",
+        "nativeProducts",
+        "offersBatchId",
+        "promoCodesEnabled",
+        "webPaymentUrl"
+      ]
+    },
+    {
+      "id": "permission-alerts",
+      "method": "GET",
+      "path": "/permission-alerts",
+      "status": 200,
+      "ms": 165,
+      "bytes": 139,
+      "note": "Anonymous; alerts array is empty in probe.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "alerts"
+      ]
+    },
+    {
+      "id": "rotor.account.status",
+      "method": "GET",
+      "path": "/rotor/account/status",
+      "status": 200,
+      "ms": 164,
+      "bytes": 428,
+      "note": "Anonymous variant with skips/plus fields.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "account",
+        "permissions",
+        "plus",
+        "skipsPerHour",
+        "stationExists",
+        "subscription"
+      ]
+    },
+    {
+      "id": "search.all",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "ms": 775,
+      "bytes": 162198,
+      "note": "Largest composite search response; `best` is {type,result}.",
+      "params": {
+        "text": "test",
+        "type": "all",
+        "page": 0
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "albums",
+        "artists",
+        "best",
+        "misspellCorrected",
+        "nocorrect",
+        "playlists",
+        "podcast_episodes",
+        "podcasts",
+        "searchRequestId",
+        "text",
+        "tracks"
+      ]
+    },
+    {
+      "id": "search.track",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "ms": 384,
+      "bytes": 69702,
+      "note": "Type-specific shape has no `best`.",
+      "params": {
+        "text": "test",
+        "type": "track",
+        "page": 0
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "page",
+        "perPage",
+        "searchRequestId",
+        "text",
+        "tracks",
+        "type"
+      ]
+    },
+    {
+      "id": "search.album",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "ms": 294,
+      "bytes": 11532,
+      "note": "",
+      "params": {
+        "text": "test",
+        "type": "album",
+        "page": 0
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "albums",
+        "page",
+        "perPage",
+        "searchRequestId",
+        "text",
+        "type"
+      ]
+    },
+    {
+      "id": "search.artist",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "ms": 398,
+      "bytes": 5693,
+      "note": "",
+      "params": {
+        "text": "test",
+        "type": "artist",
+        "page": 0
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "artists",
+        "page",
+        "perPage",
+        "searchRequestId",
+        "text",
+        "type"
+      ]
+    },
+    {
+      "id": "search.playlist",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "ms": 311,
+      "bytes": 14670,
+      "note": "",
+      "params": {
+        "text": "test",
+        "type": "playlist",
+        "page": 0
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "page",
+        "perPage",
+        "playlists",
+        "searchRequestId",
+        "text",
+        "type"
+      ]
+    },
+    {
+      "id": "search.user",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "ms": 254,
+      "bytes": 305,
+      "note": "No `users` block returned in probe; only meta.",
+      "params": {
+        "text": "test",
+        "type": "user",
+        "page": 0
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "page",
+        "perPage",
+        "searchRequestId",
+        "text",
+        "type"
+      ]
+    },
+    {
+      "id": "search.suggest",
+      "method": "GET",
+      "path": "/search/suggest",
+      "status": 200,
+      "ms": 316,
+      "bytes": 1490,
+      "note": "",
+      "params": {
+        "part": "test"
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "best",
+        "suggestions"
+      ]
+    },
+    {
+      "id": "search.instant-mixed",
+      "method": "GET",
+      "path": "/search/instant/mixed",
+      "status": 200,
+      "ms": 391,
+      "bytes": 10094,
+      "note": "Current API expects `type` (repeatable), not `types`.",
+      "params": [
+        [
+          "text",
+          "test"
+        ],
+        [
+          "type",
+          "track"
+        ],
+        [
+          "type",
+          "album"
+        ],
+        [
+          "page-size",
+          5
+        ]
+      ],
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "filters",
+        "lastPage",
+        "misspellCorrected",
+        "perPage",
+        "responseType",
+        "results",
+        "searchRequestId",
+        "text"
+      ]
+    },
+    {
+      "id": "feed",
+      "method": "GET",
+      "path": "/feed",
+      "status": 200,
+      "ms": 475,
+      "bytes": 233526,
+      "note": "Anonymous feed returns generic events + tracksToPlay; headline says not-logged-in-pretty.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "canGetMoreEvents",
+        "days",
+        "generatedPlaylists",
+        "headlines",
+        "isWizardPassed",
+        "pumpkin",
+        "today"
+      ]
+    },
+    {
+      "id": "feed.wizard.is-passed",
+      "method": "GET",
+      "path": "/feed/wizard/is-passed",
+      "status": 401,
+      "ms": 161,
+      "bytes": 279,
+      "note": "Auth only.",
+      "error": "unauthorized: No blackbox user was found",
+      "verdict": "auth-required"
+    },
+    {
+      "id": "landing3",
+      "method": "GET",
+      "path": "/landing3",
+      "status": 400,
+      "ms": 166,
+      "bytes": 252,
+      "note": "Anon => 400 validate (eitherUserId custom binder). Effectively needs auth; use /feed + /landing3/chart instead.",
+      "params": {
+        "blocks": "chart"
+      },
+      "error": "validate: Parameters requirements are not met. Errors: [eitherUserId: Parameter with custom binder is not bound]; ErrorMessages: []",
+      "verdict": "needs-params-or-auth-binding"
+    },
+    {
+      "id": "landing3.chart",
+      "method": "GET",
+      "path": "/landing3/chart",
+      "status": 200,
+      "ms": 420,
+      "bytes": 307251,
+      "note": "Anonymous chart with 100 tracks.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "chart",
+        "chartDescription",
+        "id",
+        "menu",
+        "title",
+        "type",
+        "typeForFrom"
+      ]
+    },
+    {
+      "id": "landing3.metatags",
+      "method": "GET",
+      "path": "/landing3/metatags",
+      "status": 200,
+      "ms": 198,
+      "bytes": 13582,
+      "note": "",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "trees"
+      ]
+    },
+    {
+      "id": "chart.albums",
+      "method": "GET",
+      "path": "/chart/albums",
+      "status": 200,
+      "ms": 367,
+      "bytes": 101832,
+      "note": "Album chart positions.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "backgroundImageUrl",
+        "backgroundVideoId",
+        "backgroundVideoUrl",
+        "chartPositions",
+        "chartType",
+        "description",
+        "title",
+        "typeForFrom"
+      ]
+    },
+    {
+      "id": "genres",
+      "method": "GET",
+      "path": "/genres",
+      "status": 200,
+      "ms": 332,
+      "bytes": 214156,
+      "note": "",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 36
+    },
+    {
+      "id": "album.with-tracks",
+      "method": "GET",
+      "path": "/albums/9282967/with-tracks",
+      "status": 200,
+      "ms": 174,
+      "bytes": 13629,
+      "note": "Full album with volumes[][] of tracks.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "artists",
+        "available",
+        "availableForMobile",
+        "availableForOptions",
+        "availableForPremiumUsers",
+        "availablePartially",
+        "bests",
+        "cover",
+        "coverUri",
+        "customWave",
+        "derivedColors",
+        "disclaimers",
+        "duplicates",
+        "genre"
+      ]
+    },
+    {
+      "id": "artist.brief-info",
+      "method": "GET",
+      "path": "/artists/640570/brief-info",
+      "status": 200,
+      "ms": 367,
+      "bytes": 56678,
+      "note": "Everything the artist page needs.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "albums",
+        "allCovers",
+        "alsoAlbums",
+        "artist",
+        "bandlinkScannerLink",
+        "clips",
+        "concerts",
+        "customWave",
+        "extraActions",
+        "hasPromotions",
+        "hasTrailer",
+        "lastReleaseIds",
+        "lastReleases",
+        "playlistIds"
+      ]
+    },
+    {
+      "id": "artist.info",
+      "method": "GET",
+      "path": "/artists/640570/info",
+      "status": 200,
+      "ms": 194,
+      "bytes": 587,
+      "note": "Bare object (no result/invocationInfo envelope).",
+      "ok": true,
+      "top_keys": [
+        "artist",
+        "artistType",
+        "covers",
+        "likesCount",
+        "stats",
+        "trailer"
+      ],
+      "result_type": "bare"
+    },
+    {
+      "id": "artist.tracks",
+      "method": "GET",
+      "path": "/artists/640570/tracks",
+      "status": 200,
+      "ms": 251,
+      "bytes": 28735,
+      "note": "",
+      "params": {
+        "page": 0,
+        "page-size": 10
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "pager",
+        "tracks"
+      ]
+    },
+    {
+      "id": "artist.direct-albums",
+      "method": "GET",
+      "path": "/artists/640570/direct-albums",
+      "status": 200,
+      "ms": 180,
+      "bytes": 12885,
+      "note": "",
+      "params": {
+        "page": 0,
+        "page-size": 10
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "albums",
+        "pager"
+      ]
+    },
+    {
+      "id": "track.get",
+      "method": "GET",
+      "path": "/tracks/18743864",
+      "status": 200,
+      "ms": 184,
+      "bytes": 2666,
+      "note": "Returns a list with one Track.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1
+    },
+    {
+      "id": "track.full-info",
+      "method": "GET",
+      "path": "/tracks/18743864/full-info",
+      "status": 200,
+      "ms": 241,
+      "bytes": 22363,
+      "note": "",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "aliases",
+        "artists",
+        "otherVersions",
+        "similarTracks",
+        "track"
+      ]
+    },
+    {
+      "id": "track.similar",
+      "method": "GET",
+      "path": "/tracks/18743864/similar",
+      "status": 200,
+      "ms": 218,
+      "bytes": 42689,
+      "note": "",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "similarTracks",
+        "track"
+      ]
+    },
+    {
+      "id": "track.supplement",
+      "method": "GET",
+      "path": "/tracks/18743864/supplement",
+      "status": 200,
+      "ms": 176,
+      "bytes": 1884,
+      "note": "Contains lyric metadata + maybe text.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "id",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "track.download-info",
+      "method": "GET",
+      "path": "/tracks/18743864/download-info",
+      "status": 200,
+      "ms": 181,
+      "bytes": 1348,
+      "note": "Anonymous => mp3 128 kbps preview:true.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1
+    },
+    {
+      "id": "availability.tracks",
+      "method": "GET",
+      "path": "/availability/tracks",
+      "status": 200,
+      "ms": 182,
+      "bytes": 185,
+      "note": "",
+      "params": {
+        "track-ids": "18743864"
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "availabilities"
+      ]
+    },
+    {
+      "id": "tracks.batch-post",
+      "method": "POST",
+      "path": "/tracks",
+      "status": 200,
+      "ms": 201,
+      "bytes": 4797,
+      "note": "Form-urlencoded; repeated ids or comma-separated both work.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 2
+    },
+    {
+      "id": "tracks.batch-get",
+      "method": "GET",
+      "path": "/tracks",
+      "status": 200,
+      "ms": 170,
+      "bytes": 4796,
+      "note": "GET batch also works.",
+      "params": {
+        "track-ids": "18743864,10994738",
+        "with-positions": "true"
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 2
+    },
+    {
+      "id": "albums.batch-post",
+      "method": "POST",
+      "path": "/albums",
+      "status": 200,
+      "ms": 156,
+      "bytes": 2476,
+      "note": "",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 2
+    },
+    {
+      "id": "artists.batch-post",
+      "method": "POST",
+      "path": "/artists",
+      "status": 200,
+      "ms": 183,
+      "bytes": 1158,
+      "note": "",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 2
+    },
+    {
+      "id": "user.playlists.kind",
+      "method": "GET",
+      "path": "/users/103372440/playlists/2533",
+      "status": 200,
+      "ms": 370,
+      "bytes": 52693,
+      "note": "Public playlist detail with tracks. For own playlists with token.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "available",
+        "backgroundColor",
+        "collective",
+        "cover",
+        "created",
+        "customWave",
+        "derivedColors",
+        "description",
+        "descriptionFormatted",
+        "durationMs",
+        "hasTrailer",
+        "image",
+        "isBanner",
+        "isPremiere"
+      ]
+    },
+    {
+      "id": "user.playlists.list",
+      "method": "GET",
+      "path": "/users/103372440/playlists/list",
+      "status": 200,
+      "ms": 3942,
+      "bytes": 1981191,
+      "note": "No paging; heavy public example (1063 playlists / ~2 MB / ~5 s).",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1063
+    },
+    {
+      "id": "user.playlists.kinds-get",
+      "method": "GET",
+      "path": "/users/103372440/playlists",
+      "status": 200,
+      "ms": 181,
+      "bytes": 2522,
+      "note": "",
+      "params": {
+        "kinds": "2533"
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1
+    },
+    {
+      "id": "user.playlists.kinds-post",
+      "method": "POST",
+      "path": "/users/103372440/playlists",
+      "status": 200,
+      "ms": 228,
+      "bytes": 2521,
+      "note": "Reference uses POST for a list of kinds.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1
+    },
+    {
+      "id": "playlists.get",
+      "method": "GET",
+      "path": "/playlists",
+      "status": 200,
+      "ms": 190,
+      "bytes": 1712,
+      "note": "Shape: {playlists:[...]}.",
+      "params": {
+        "playlistIds": "103372440:2533"
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "playlists"
+      ]
+    },
+    {
+      "id": "playlist.uuid",
+      "method": "GET",
+      "path": "/playlist/ed.fa77498c-4011-0aa6-b953-966cd63a42d4",
+      "status": 200,
+      "ms": 463,
+      "bytes": 53115,
+      "note": "Playlist by playlistUuid; works anonymously for public playlists; same shape as /users/{uid}/playlists/{kind}.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "available",
+        "backgroundColor",
+        "collective",
+        "cover",
+        "created",
+        "customWave",
+        "derivedColors",
+        "description",
+        "descriptionFormatted",
+        "durationMs",
+        "hasTrailer",
+        "image",
+        "isBanner",
+        "isPremiere"
+      ]
+    },
+    {
+      "id": "playlists.list-post",
+      "method": "POST",
+      "path": "/playlists/list",
+      "status": 200,
+      "ms": 216,
+      "bytes": 1698,
+      "note": "Shape: result is a list.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1
+    },
+    {
+      "id": "likes.tracks",
+      "method": "GET",
+      "path": "/users/103372440/likes/tracks",
+      "status": 200,
+      "ms": 203,
+      "bytes": 16728,
+      "note": "Public likes readable by uid; own likes need token. Returns track refs {id,albumId,timestamp}.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "library"
+      ]
+    },
+    {
+      "id": "likes.albums",
+      "method": "GET",
+      "path": "/users/103372440/likes/albums",
+      "status": 200,
+      "ms": 208,
+      "bytes": 2240,
+      "note": "Public likes => [{id,timestamp}].",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 38
+    },
+    {
+      "id": "likes.artists",
+      "method": "GET",
+      "path": "/users/103372440/likes/artists",
+      "status": 200,
+      "ms": 222,
+      "bytes": 16040,
+      "note": "Public likes => full Artist objects.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 23
+    },
+    {
+      "id": "likes.playlists",
+      "method": "GET",
+      "path": "/users/103372440/likes/playlists",
+      "status": 200,
+      "ms": 455,
+      "bytes": 110206,
+      "note": "Public likes => [{playlist,timestamp}].",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "pager",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 59
+    },
+    {
+      "id": "library.all-ids",
+      "method": "GET",
+      "path": "/library/all-ids",
+      "status": 401,
+      "ms": 178,
+      "bytes": 202,
+      "note": "Auth only.",
+      "error": "ownerOtherwiseUserBindingError: User should be authenticated or ownerUid defined",
+      "verdict": "auth-required"
+    },
+    {
+      "id": "collection.sync",
+      "method": "GET",
+      "path": "/collection/sync",
+      "status": 405,
+      "ms": 171,
+      "bytes": 169,
+      "note": "GET is 405; POST would be auth-only (not probed).",
+      "error": "method-not-allowed: GET is not allowed ([POST])",
+      "verdict": "method-not-allowed"
+    },
+    {
+      "id": "pins",
+      "method": "GET",
+      "path": "/pins",
+      "status": 401,
+      "ms": 152,
+      "bytes": 178,
+      "note": "Auth only.",
+      "error": "passport uid is empty or zero:",
+      "verdict": "auth-required"
+    },
+    {
+      "id": "queues",
+      "method": "GET",
+      "path": "/queues",
+      "status": 401,
+      "ms": 158,
+      "bytes": 280,
+      "note": "Auth only.",
+      "error": "unauthorized: authorization is required",
+      "verdict": "auth-required"
+    },
+    {
+      "id": "rotor.stations.list",
+      "method": "GET",
+      "path": "/rotor/stations/list",
+      "status": 200,
+      "ms": 542,
+      "bytes": 2367862,
+      "note": "681 stations, ~2.37 MB; cache it.",
+      "params": {
+        "language": "ru"
+      },
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 681
+    },
+    {
+      "id": "rotor.stations.dashboard",
+      "method": "GET",
+      "path": "/rotor/stations/dashboard",
+      "status": 200,
+      "ms": 192,
+      "bytes": 14286,
+      "note": "Recommended stations; works anon.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "dict",
+      "result_keys": [
+        "dashboardId",
+        "pumpkin",
+        "stations"
+      ]
+    },
+    {
+      "id": "rotor.station.info",
+      "method": "GET",
+      "path": "/rotor/station/genre:allrock/info",
+      "status": 200,
+      "ms": 177,
+      "bytes": 4185,
+      "note": "Works anon.",
+      "ok": true,
+      "top_keys": [
+        "invocationInfo",
+        "result"
+      ],
+      "result_type": "list",
+      "result_count": 1
+    },
+    {
+      "id": "rotor.station.tracks",
+      "method": "GET",
+      "path": "/rotor/station/genre:allrock/tracks",
+      "status": 400,
+      "ms": 177,
+      "bytes": 183,
+      "note": "Anon => 400 validate 'Cannot build either user id'; needs token.",
+      "error": "validate: Cannot build either user id",
+      "verdict": "needs-params-or-auth-binding"
+    },
+    {
+      "id": "rotor.session.new",
+      "method": "GET",
+      "path": "/rotor/session/new",
+      "status": 401,
+      "ms": 210,
+      "bytes": 271,
+      "note": "Session creation is auth-only; check observed error.",
+      "params": {
+        "includeWaveModel": "false"
+      },
+      "error": "unauthorized: EitherUserId is null",
+      "verdict": "auth-required"
+    },
+    {
+      "id": "get-file-info",
+      "method": "GET",
+      "path": "/get-file-info",
+      "status": 200,
+      "ms": 221,
+      "bytes": 1439,
+      "note": "Signed desktop request; anonymous => quality 'preview' mp3 128. Real quality/lossless needs subscription + token.",
+      "downloadInfo": {
+        "trackId": "18743864",
+        "quality": "preview",
+        "codec": "mp3",
+        "bitrate": 128,
+        "transport": "raw",
+        "gain": false,
+        "urls": "<urls>",
+        "url": "<signed-url>"
+      }
+    },
+    {
+      "id": "track.lyrics",
+      "method": "GET",
+      "path": "/tracks/18743864/lyrics",
+      "status": 401,
+      "ms": 155,
+      "bytes": 166,
+      "note": "Valid HMAC timestamp+sign sent; anon => 401 not-authenticated. Lyrics need token.",
+      "error": "not-authenticated:"
+    },
+    {
+      "id": "invalid-token.account-status",
+      "method": "GET",
+      "path": "/account/status",
+      "status": 401,
+      "ms": 182,
+      "bytes": 172,
+      "note": "Deliberately invalid OAuth token.",
+      "error": "Unauthorized:"
+    },
+    {
+      "id": "invalid-token.feed",
+      "method": "GET",
+      "path": "/feed",
+      "status": 401,
+      "ms": 181,
+      "bytes": 163,
+      "note": "Deliberately invalid OAuth token.",
+      "error": "Unauthorized:"
+    },
+    {
+      "id": "invalid-token.account-settings",
+      "method": "GET",
+      "path": "/account/settings",
+      "status": 401,
+      "ms": 180,
+      "bytes": 175,
+      "note": "Deliberately invalid OAuth token.",
+      "error": "Unauthorized:"
+    },
+    {
+      "id": "malformed-bearer.account-status",
+      "method": "GET",
+      "path": "/account/status",
+      "status": 200,
+      "ms": 249,
+      "bytes": 528,
+      "note": "Authorization: Bearer ... is ignored; behaves as anonymous (200)."
+    }
+  ]
+}

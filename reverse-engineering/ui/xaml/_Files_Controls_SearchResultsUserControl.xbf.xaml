@@ -1,0 +1,464 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Y.Music.Controls"
+    xmlns:model="using:Y.Music.Core.Model"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:viewmodels="using:Y.Music.ViewModels"
+    x:Class="Y.Music.Controls.SearchResultsUserControl">
+    <UserControl.Resources>
+        <DataTemplate x:Key="SearchTrackDataTemplate">
+            <DataTemplate.Template>
+                <TrackButton Context="Search" />
+            </DataTemplate.Template>
+        </DataTemplate>
+        <DataTemplate x:Key="SearchExampleTemplate">
+            <DataTemplate.Template>
+                <Button HorizontalAlignment="Stretch">
+                    <Button.Template>
+                        <ControlTemplate>
+                            <ControlTemplate.Template>
+                                <Grid Background="#00FFFFFF" Margin="14,9">
+                                    <Grid.Children>
+                                        <TextBlock
+                                            TextWrapping="NoWrap"
+                                            TextTrimming="CharacterEllipsis"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="SemiLight"
+                                            FontSize="18"
+                                            HorizontalAlignment="Center">
+                                            <TextBlock.Text>
+                                                <Binding />
+                                            </TextBlock.Text>
+                                        </TextBlock>
+                                    </Grid.Children>
+                                </Grid>
+                            </ControlTemplate.Template>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+            </DataTemplate.Template>
+        </DataTemplate>
+    </UserControl.Resources>
+    <UserControl.Content>
+        <Grid>
+            <Grid.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualStateGroup.States>
+                        <VisualState x:Name="NarrowLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="0" />
+                            </VisualState.StateTriggers>
+                        </VisualState>
+                        <VisualState x:Name="WideLayout">
+                            <VisualState.StateTriggers>
+                                <AdaptiveTrigger MinWindowWidth="640" />
+                            </VisualState.StateTriggers>
+                            <VisualState.Setters>
+                                <Setter Target="ArtistsHeaderTextBlock.Margin" Value="0 12" />
+                                <Setter Target="AlbumsHeaderTextBlock.Margin" Value="0 12" />
+                                <Setter Target="PodcastsHeaderTextBlock.Margin" Value="0 12" />
+                                <Setter Target="TracksHeaderTextBlock.Margin" Value="0 12" />
+                                <Setter Target="PodcastEpisodesHeaderTextBlock.Margin" Value="0 12" />
+                                <Setter Target="PlaylistsHeaderTextBlock.Margin" Value="0 12" />
+                                <Setter Target="TracksResults.Margin" Value="0 7 0 0" />
+                                <Setter Target="PodcastEpisodesResults.Margin" Value="0 7 0 0" />
+                                <Setter Target="ScrollViewer.Padding" Value="16 0 16 0" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup.States>
+                </VisualStateGroup>
+            </Grid.VisualStateGroups>
+            <Grid.Children>
+                <Grid>
+                    <Grid.Visibility>
+                        <Binding Path="loading" Converter="{StaticResource BoolToVisibilityConverter}" />
+                    </Grid.Visibility>
+                    <Grid.Children>
+                        <LoadingItemsControl VerticalAlignment="Center" />
+                    </Grid.Children>
+                </Grid>
+                <ScrollViewer x:Name="ScrollViewer"
+                    HorizontalScrollMode="Disabled"
+                    VerticalScrollMode="Enabled"
+                    VerticalScrollBarVisibility="Auto"
+                    ZoomMode="Disabled"
+                    Padding="0,10,0,0">
+                    <ScrollViewer.Content>
+                        <Grid Margin="0,6,0,32" VerticalAlignment="Stretch" XYFocusKeyboardNavigation="Enabled">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <Grid.Children>
+                                <Grid RowSpan="7" MaxWidth="1280" Margin="0,14,0,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="failReason" ConverterParameter="noconnection" Converter="{StaticResource FailReasonEqualityToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock
+                                            Row="0"
+                                            TextWrapping="Wrap"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="24"
+                                            HorizontalAlignment="Center"
+                                            Margin="14,0" />
+                                        <TextBlock
+                                            Row="1"
+                                            TextWrapping="Wrap"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="13"
+                                            Foreground="#FFA9A9A9"
+                                            HorizontalAlignment="Center"
+                                            Margin="14,1,14,0" />
+                                        <Button Row="2" HorizontalAlignment="Center" Style="{StaticResource SimpleButtonStyle}" Margin="14,14,14,0">
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="Normal" FontSize="16" Foreground="{StaticResource YandexBlueBrush}" />
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid RowSpan="7" MaxWidth="1280" VerticalAlignment="Center" Margin="0,14,0,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="failReason" ConverterParameter="nothingfound" Converter="{StaticResource FailReasonEqualityToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock
+                                            Row="0"
+                                            TextWrapping="Wrap"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="24"
+                                            HorizontalAlignment="Center"
+                                            Margin="14,0" />
+                                        <TextBlock
+                                            Row="1"
+                                            TextWrapping="Wrap"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="13"
+                                            Foreground="#FFA9A9A9"
+                                            HorizontalAlignment="Center"
+                                            Margin="14,1,14,0">
+                                            <TextBlock.Visibility>
+                                                <Binding Path="searchType" ConverterParameter="web" Converter="{StaticResource EqualsToVisibilityConverter}" />
+                                            </TextBlock.Visibility>
+                                        </TextBlock>
+                                        <TextBlock
+                                            Row="1"
+                                            TextWrapping="Wrap"
+                                            TextAlignment="Center"
+                                            FontFamily="Segoe UI"
+                                            FontWeight="Normal"
+                                            FontSize="13"
+                                            Foreground="#FFA9A9A9"
+                                            HorizontalAlignment="Center"
+                                            Margin="14,1,14,0">
+                                            <TextBlock.Visibility>
+                                                <Binding Path="searchType" ConverterParameter="local" Converter="{StaticResource EqualsToVisibilityConverter}" />
+                                            </TextBlock.Visibility>
+                                        </TextBlock>
+                                        <ListView
+                                            Row="2"
+                                            ItemTemplate="{StaticResource SearchExampleTemplate}"
+                                            FooterTemplate="{StaticResource ListViewFooterTemplate}"
+                                            ItemContainerStyle="{StaticResource ListViewItemStyleWithTilt}"
+                                            IsItemClickEnabled="True"
+                                            IsSwipeEnabled="False"
+                                            HorizontalContentAlignment="Stretch"
+                                            Background="#00FFFFFF"
+                                            MinHeight="200"
+                                            VerticalScrollMode="Disabled"
+                                            VerticalScrollBarVisibility="Disabled"
+                                            HorizontalScrollMode="Disabled"
+                                            HorizontalScrollBarVisibility="Disabled"
+                                            Margin="0,16,0,0">
+                                            <ListView.Visibility>
+                                                <Binding Path="searchType" ConverterParameter="web" Converter="{StaticResource EqualsToVisibilityConverter}" />
+                                            </ListView.Visibility>
+                                        </ListView>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="Artists" MaxWidth="1280" Margin="14,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="artists" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="50" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="ArtistsHeaderTextBlock"
+                                            Row="0"
+                                            Foreground="{ThemeResource MainForegroundBrush}"
+                                            FontWeight="Bold"
+                                            FontSize="20"
+                                            LineHeight="24"
+                                            Margin="0,12,0,0" />
+                                        <ItemsControl x:Name="ArtistsList" Row="1" ItemTemplate="{StaticResource ArtistDataTemplate}" Style="{StaticResource AdaptiveWrapPanelItemsControlStyle}" Margin="0,7,0,0">
+                                            <ItemsControl.ItemsSource>
+                                                <Binding Path="artists.results" />
+                                            </ItemsControl.ItemsSource>
+                                            <ItemsControl.Visibility>
+                                                <Binding Path="searchType" Converter="{StaticResource EqualsToVisibilityConverter}" ConverterParameter="web" />
+                                            </ItemsControl.Visibility>
+                                        </ItemsControl>
+                                        <Button x:Name="AllArtistsButton" Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,-12,0,0">
+                                            <Button.CommandParameter>
+                                                <Binding Path="searchType" />
+                                            </Button.CommandParameter>
+                                            <Button.Visibility>
+                                                <Binding Path="artists.total" ConverterParameter="5" Converter="{StaticResource IntegerIsGreaterToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="SemiBold" FontSize="17">
+                                                    <TextBlock.Inlines>
+                                                        <Run />
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="Albums" Row="1" MaxWidth="1280" Margin="14,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="albums" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="50" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="AlbumsHeaderTextBlock"
+                                            Row="0"
+                                            Foreground="{ThemeResource MainForegroundBrush}"
+                                            FontWeight="Bold"
+                                            FontSize="20"
+                                            LineHeight="24"
+                                            Margin="0,12,0,0" />
+                                        <ItemsControl x:Name="AlbumsList" Row="1" ItemTemplate="{StaticResource AlbumDataTemplate}" Style="{StaticResource AdaptiveWrapPanelItemsControlStyle}" Margin="0,7,0,0">
+                                            <ItemsControl.ItemsSource>
+                                                <Binding Path="albums.results" />
+                                            </ItemsControl.ItemsSource>
+                                            <ItemsControl.Visibility>
+                                                <Binding Path="searchType" ConverterParameter="web" Converter="{StaticResource EqualsToVisibilityConverter}" />
+                                            </ItemsControl.Visibility>
+                                        </ItemsControl>
+                                        <Button x:Name="AllAlbumsButton" Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,-12,0,0">
+                                            <Button.CommandParameter>
+                                                <Binding Path="searchType" />
+                                            </Button.CommandParameter>
+                                            <Button.Visibility>
+                                                <Binding Path="albums.total" ConverterParameter="5" Converter="{StaticResource IntegerIsGreaterToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="SemiBold" FontSize="17">
+                                                    <TextBlock.Inlines>
+                                                        <Run />
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="Tracks" Row="2" MaxWidth="1280" Margin="14,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="tracks" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="50" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="TracksHeaderTextBlock"
+                                            Row="0"
+                                            Foreground="{ThemeResource MainForegroundBrush}"
+                                            FontWeight="Bold"
+                                            FontSize="20"
+                                            LineHeight="24"
+                                            Margin="0,12,0,0" />
+                                        <ItemsControl x:Name="TracksResults" IsTabStop="False" Row="1" ItemTemplate="{StaticResource SearchTrackDataTemplate}" Margin="-14,7,-14,0">
+                                            <ItemsControl.ItemsSource>
+                                                <Binding Path="tracks.results" />
+                                            </ItemsControl.ItemsSource>
+                                        </ItemsControl>
+                                        <Button x:Name="AllTracksButton" Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,12,0,0">
+                                            <Button.CommandParameter>
+                                                <Binding Path="searchType" />
+                                            </Button.CommandParameter>
+                                            <Button.Visibility>
+                                                <Binding Path="tracks.total" ConverterParameter="6" Converter="{StaticResource IntegerIsGreaterToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="SemiBold" FontSize="17">
+                                                    <TextBlock.Inlines>
+                                                        <Run />
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="Podcasts" Row="3" MaxWidth="1280" Margin="14,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="podcasts" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="50" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="PodcastsHeaderTextBlock"
+                                            Row="0"
+                                            Foreground="{ThemeResource MainForegroundBrush}"
+                                            FontWeight="Bold"
+                                            FontSize="20"
+                                            LineHeight="24"
+                                            Margin="0,12,0,0" />
+                                        <ItemsControl x:Name="PodcastsList" Row="1" ItemTemplate="{StaticResource AlbumDataTemplate}" Style="{StaticResource AdaptiveWrapPanelItemsControlStyle}" Margin="0,7,0,0">
+                                            <ItemsControl.ItemsSource>
+                                                <Binding Path="podcasts.results" />
+                                            </ItemsControl.ItemsSource>
+                                            <ItemsControl.Visibility>
+                                                <Binding Path="searchType" ConverterParameter="web" Converter="{StaticResource EqualsToVisibilityConverter}" />
+                                            </ItemsControl.Visibility>
+                                        </ItemsControl>
+                                        <Button x:Name="AllPodcastsButton" Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,-12,0,0">
+                                            <Button.CommandParameter>
+                                                <Binding Path="searchType" />
+                                            </Button.CommandParameter>
+                                            <Button.Visibility>
+                                                <Binding Path="podcasts.total" ConverterParameter="5" Converter="{StaticResource IntegerIsGreaterToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="SemiBold" FontSize="17">
+                                                    <TextBlock.Inlines>
+                                                        <Run />
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="PodcastEpisodes" Row="4" MaxWidth="1280" Margin="14,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="podcastEpisodes" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="50" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="PodcastEpisodesHeaderTextBlock"
+                                            Row="0"
+                                            Foreground="{ThemeResource MainForegroundBrush}"
+                                            FontWeight="Bold"
+                                            FontSize="20"
+                                            LineHeight="24"
+                                            Margin="0,12,0,0" />
+                                        <ItemsControl x:Name="PodcastEpisodesResults" IsTabStop="False" Row="1" ItemTemplate="{StaticResource SearchTrackDataTemplate}" Margin="-14,7,-14,0">
+                                            <ItemsControl.ItemsSource>
+                                                <Binding Path="podcastEpisodes.results" />
+                                            </ItemsControl.ItemsSource>
+                                        </ItemsControl>
+                                        <Button x:Name="PodcastEpisodesTracksButton" Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,12,0,0">
+                                            <Button.CommandParameter>
+                                                <Binding Path="searchType" />
+                                            </Button.CommandParameter>
+                                            <Button.Visibility>
+                                                <Binding Path="podcastEpisodes.total" ConverterParameter="6" Converter="{StaticResource IntegerIsGreaterToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="SemiBold" FontSize="17">
+                                                    <TextBlock.Inlines>
+                                                        <Run />
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                                <Grid x:Name="Playlists" Row="5" MaxWidth="1280" Margin="14,0">
+                                    <Grid.Visibility>
+                                        <Binding Path="playlists" Converter="{StaticResource NotNullToVisibilityConverter}" />
+                                    </Grid.Visibility>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="50" />
+                                    </Grid.RowDefinitions>
+                                    <Grid.Children>
+                                        <TextBlock x:Name="PlaylistsHeaderTextBlock"
+                                            Row="0"
+                                            Foreground="{ThemeResource MainForegroundBrush}"
+                                            FontWeight="Bold"
+                                            FontSize="20"
+                                            LineHeight="24"
+                                            Margin="0,12,0,0" />
+                                        <ItemsControl x:Name="PlaylistsWebResults" Row="1" ItemTemplate="{StaticResource PlaylistDataTemplate}" Style="{StaticResource AdaptiveWrapPanelItemsControlStyle}" Margin="0,7,0,0">
+                                            <ItemsControl.ItemsSource>
+                                                <Binding Path="playlists.results" />
+                                            </ItemsControl.ItemsSource>
+                                            <ItemsControl.Visibility>
+                                                <Binding Path="searchType" Converter="{StaticResource EqualsToVisibilityConverter}" ConverterParameter="web" />
+                                            </ItemsControl.Visibility>
+                                        </ItemsControl>
+                                        <Button x:Name="AllPlaylistsButton" Row="2" Style="{StaticResource SimpleButtonStyle}" Margin="0,-12,0,0">
+                                            <Button.CommandParameter>
+                                                <Binding Path="searchType" />
+                                            </Button.CommandParameter>
+                                            <Button.Visibility>
+                                                <Binding Path="playlists.total" ConverterParameter="5" Converter="{StaticResource IntegerIsGreaterToVisibilityConverter}" />
+                                            </Button.Visibility>
+                                            <Button.Content>
+                                                <TextBlock FontFamily="Segoe UI" FontWeight="SemiBold" FontSize="17">
+                                                    <TextBlock.Inlines>
+                                                        <Run />
+                                                    </TextBlock.Inlines>
+                                                </TextBlock>
+                                            </Button.Content>
+                                        </Button>
+                                    </Grid.Children>
+                                </Grid>
+                            </Grid.Children>
+                        </Grid>
+                    </ScrollViewer.Content>
+                </ScrollViewer>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

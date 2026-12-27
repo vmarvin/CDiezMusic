@@ -1,0 +1,68 @@
+{
+  "_note": "GET /playlists?playlistIds=uid:kind -> {playlists:[...]}. POST /playlists/list returns a bare list instead (verified 200).",
+  "resultKeys": [
+    "playlists"
+  ],
+  "count": 1,
+  "first": [
+    {
+      "owner": {
+        "uid": 103372440,
+        "login": "<redacted-pii>",
+        "name": "<redacted-pii>",
+        "sex": "male",
+        "verified": true
+      },
+      "playlistUuid": "ed.fa77498c-4011-0aa6-b953-966cd63a42d4",
+      "available": true,
+      "uid": 103372440,
+      "kind": 2533,
+      "title": "Test Drive 6",
+      "description": "Музыка из шестой части автомобильного симулятора Test Drive.",
+      "descriptionFormatted": "Музыка из шестой части автомобильного симулятора Test Drive.",
+      "revision": 38,
+      "snapshot": 93,
+      "trackCount": 9,
+      "visibility": "public",
+      "collective": false,
+      "created": "2021-04-09T12:11:49+00:00",
+      "modified": "2021-04-27T08:25:00+00:00",
+      "backgroundColor": "",
+      "textColor": "#000000",
+      "image": "",
+      "isBanner": false,
+      "isPremiere": false,
+      "durationMs": 2794100,
+      "cover": {
+        "type": "pic",
+        "dir": "/get-music-user-playlist/11423738/103372440.2533.362/",
+        "version": "1712594600362",
+        "uri": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+        "custom": true
+      },
+      "ogImage": "avatars.yandex.net/get-music-user-playlist/11423738/103372440.2533.362/%%?1712594600362",
+      "tags": [
+        {
+          "id": "5eb58c251259080d9b4e8687",
+          "value": "video game music"
+        },
+        {
+          "id": "5c6e440ae63896007e00598c",
+          "value": "games"
+        },
+        {
+          "id": "57b454bb2d321384e9b87770",
+          "value": "cinema"
+        }
+      ],
+      "likesCount": 416,
+      "customWave": {
+        "title": "Test Drive 6",
+        "animationUrl": "https://music-custom-wave-media.s3.yandex.net/base.json",
+        "position": "default",
+        "header": "Моя волна по плейлисту",
+        "backgroundImageUrl": "avatars.mds.yandex.net/get-music-misc/28052/custom-wave-default-playlist-background.image/%%"
+      }
+    }
+  ]
+}

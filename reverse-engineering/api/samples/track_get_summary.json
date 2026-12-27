@@ -1,0 +1,144 @@
+{
+  "_note": "GET /tracks/{id} returns a list with one full Track (artists[], albums[], coverUri, lyricsInfo, availability flags).",
+  "resultCount": 1,
+  "track": {
+    "id": "18743864",
+    "realId": "18743864",
+    "title": "Test & Recognise",
+    "version": "Flume Edit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "51327_109b74ca.36526310.1.609676",
+    "durationMs": 304070,
+    "fileSize": 0,
+    "r128": {
+      "i": -9.52,
+      "tp": -0.17
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 296.3,
+      "outStop": 299.9
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 2385856,
+        "name": "Seekae",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+          "prefix": "731fdff3.a.9282967-1"
+        },
+        "genres": [],
+        "disclaimers": []
+      },
+      {
+        "id": 1085059,
+        "name": "Flume",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/118603/e64bfc7d.p.1085059/%%",
+          "prefix": "e64bfc7d.p.1085059/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16450533/2843b3c4.c.117766/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 9282967,
+        "title": "Test & Recognise",
+        "type": "single",
+        "metaType": "music",
+        "version": "Remixes",
+        "year": 2014,
+        "releaseDate": "2014-08-14T00:00:00+04:00",
+        "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+        "genre": "electronics",
+        "trackCount": 4,
+        "likesCount": 1085,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 2385856,
+            "name": "Seekae",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+              "prefix": "731fdff3.a.9282967-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 17057,
+            "name": "Future Classic"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          18743864
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 2
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+    "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/1880735/731fdff3.a.9282967-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  }
+}

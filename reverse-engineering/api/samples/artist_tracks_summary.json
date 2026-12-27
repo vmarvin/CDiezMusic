@@ -1,0 +1,356 @@
+{
+  "_note": "Paged artist tracks; tracks trimmed to 2.",
+  "result": {
+    "pager": {
+      "page": 0,
+      "perPage": 10,
+      "total": 120
+    },
+    "tracksCount": 10,
+    "tracks": [
+      {
+        "id": "62190544",
+        "realId": "62190544",
+        "title": "Kalimba",
+        "version": "Petko Turner Edit",
+        "major": {
+          "id": 0,
+          "name": "-"
+        },
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableFullWithoutPermission": false,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "disclaimers": [],
+        "storageDir": "51327_109b74ca.36526310.1.609676",
+        "durationMs": 473000,
+        "fileSize": 0,
+        "r128": {
+          "i": -10.27,
+          "tp": 1.2
+        },
+        "fade": {
+          "inStart": 1.0,
+          "inStop": 1.5,
+          "outStart": 464.5,
+          "outStop": 467.4
+        },
+        "previewDurationMs": 30000,
+        "artists": [
+          {
+            "id": 344520,
+            "name": "Mr. Scruff",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/117546/22adccd1.a.6093936-1/%%",
+              "prefix": "22adccd1.a.6093936-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 640570,
+            "name": "TEST",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+              "prefix": "8eba16b2.a.43772545-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 7690369,
+            "name": "Petko Turner",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/17740720/cf48625b.a.39756713-2/%%",
+              "prefix": "cf48625b.a.39756713-2"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "albums": [
+          {
+            "id": 9778090,
+            "title": "Kalimba",
+            "type": "single",
+            "metaType": "music",
+            "version": "Petko Turner Edit",
+            "year": 2018,
+            "releaseDate": "2018-01-10T00:00:00+03:00",
+            "coverUri": "avatars.yandex.net/get-music-content/2383988/30f14342.a.9778090-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/2383988/30f14342.a.9778090-1/%%",
+            "genre": "electronics",
+            "trackCount": 1,
+            "likesCount": 8,
+            "recent": false,
+            "veryImportant": false,
+            "artists": [
+              {
+                "id": 344520,
+                "name": "Mr. Scruff",
+                "various": false,
+                "composer": false,
+                "available": true,
+                "cover": {
+                  "type": "from-album-cover",
+                  "uri": "avatars.yandex.net/get-music-content/117546/22adccd1.a.6093936-1/%%",
+                  "prefix": "22adccd1.a.6093936-1"
+                },
+                "genres": [],
+                "disclaimers": []
+              }
+            ],
+            "labels": [
+              {
+                "id": 447329,
+                "name": "Ninja Tune"
+              }
+            ],
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "availableForMobile": true,
+            "availablePartially": false,
+            "bests": [],
+            "disclaimers": [],
+            "listeningFinished": false,
+            "trackPosition": {
+              "volume": 1,
+              "index": 1
+            }
+          }
+        ],
+        "coverUri": "avatars.yandex.net/get-music-content/2383988/30f14342.a.9778090-1/%%",
+        "derivedColors": {
+          "average": "#999999",
+          "waveText": "#e0e0e0",
+          "miniPlayer": "#b7b7b7",
+          "accent": "#999999"
+        },
+        "ogImage": "avatars.yandex.net/get-music-content/2383988/30f14342.a.9778090-1/%%",
+        "lyricsAvailable": false,
+        "type": "music",
+        "rememberPosition": false,
+        "trackSharingFlag": "COVER_ONLY",
+        "lyricsInfo": {
+          "hasAvailableSyncLyrics": false,
+          "hasAvailableTextLyrics": false
+        },
+        "trackSource": "OWN",
+        "specialAudioResources": [
+          "smart_preview"
+        ]
+      },
+      {
+        "id": "88603715",
+        "realId": "88603715",
+        "title": "Discotheque",
+        "version": "feat. Templar; Discotheque Remix",
+        "contentWarning": "explicit",
+        "major": {
+          "id": 0,
+          "name": "-"
+        },
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableFullWithoutPermission": false,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "storageDir": "51327_109b74ca.36526310.1.609676",
+        "durationMs": 354060,
+        "fileSize": 0,
+        "r128": {
+          "i": -9.52,
+          "tp": 0.37
+        },
+        "fade": {
+          "inStart": 0.2,
+          "inStop": 1.5,
+          "outStart": 349.8,
+          "outStop": 352.0
+        },
+        "previewDurationMs": 30000,
+        "artists": [
+          {
+            "id": 917799,
+            "name": "Templar",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/21618906/3ab4fdd9.a.44913274-1/%%",
+              "prefix": "3ab4fdd9.a.44913274-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 681232,
+            "name": "Specta",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/20855185/657cb985.a.45103817-1/%%",
+              "prefix": "657cb985.a.45103817-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 1087476,
+            "name": "Fik's Niavo",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/16450533/4d243e0f.a.41469748-1/%%",
+              "prefix": "4d243e0f.a.41469748-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 640570,
+            "name": "TEST",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/20322863/8eba16b2.a.43772545-1/%%",
+              "prefix": "8eba16b2.a.43772545-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 11336048,
+            "name": "A.T.K.",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "genres": [],
+            "disclaimers": []
+          },
+          {
+            "id": 818749,
+            "name": "Sear lui-même",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/5878680/51635797.a.23906000-2/%%",
+              "prefix": "51635797.a.23906000-2"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "albums": [
+          {
+            "id": 17265750,
+            "title": "HORS FORMAT VOL 2",
+            "metaType": "music",
+            "contentWarning": "explicit",
+            "year": 2021,
+            "releaseDate": "2021-09-08T00:00:00+03:00",
+            "coverUri": "avatars.yandex.net/get-music-content/4785246/9ee4d115.a.17265750-1/%%",
+            "ogImage": "avatars.yandex.net/get-music-content/4785246/9ee4d115.a.17265750-1/%%",
+            "genre": "rap",
+            "trackCount": 15,
+            "likesCount": 1,
+            "recent": false,
+            "veryImportant": false,
+            "artists": [
+              {
+                "id": 12752131,
+                "name": "Hors Format vol 2",
+                "various": false,
+                "composer": false,
+                "available": true,
+                "cover": {
+                  "type": "from-album-cover",
+                  "uri": "avatars.yandex.net/get-music-content/4785246/9ee4d115.a.17265750-1/%%",
+                  "prefix": "9ee4d115.a.17265750-1"
+                },
+                "genres": [],
+                "disclaimers": []
+              }
+            ],
+            "labels": [
+              {
+                "id": 3582875,
+                "name": "MUSIC EVOLUTIONS EDITIONS"
+              }
+            ],
+            "available": true,
+            "availableForPremiumUsers": true,
+            "availableForOptions": [
+              "bookmate"
+            ],
+            "availableForMobile": true,
+            "availablePartially": false,
+            "bests": [],
+            "disclaimers": [
+              "explicit",
+              "exclamationIcon:671a23afcec5646906723a52",
+              "descriptionText:67370c8e13b92b0a60256675"
+            ],
+            "listeningFinished": false,
+            "trackPosition": {
+              "volume": 1,
+              "index": 10
+            }
+          }
+        ],
+        "coverUri": "avatars.yandex.net/get-music-content/4785246/9ee4d115.a.17265750-1/%%",
+        "derivedColors": {
+          "average": "#1a2126",
+          "waveText": "#c1e5ff",
+          "miniPlayer": "#aab9c4",
+          "accent": "#859cac"
+        },
+        "ogImage": "avatars.yandex.net/get-music-content/4785246/9ee4d115.a.17265750-1/%%",
+        "lyricsAvailable": false,
+        "type": "music",
+        "rememberPosition": false,
+        "trackSharingFlag": "COVER_ONLY",
+        "lyricsInfo": {
+          "hasAvailableSyncLyrics": false,
+          "hasAvailableTextLyrics": false
+        },
+        "trackSource": "OWN",
+        "specialAudioResources": [
+          "smart_preview"
+        ]
+      }
+    ]
+  }
+}

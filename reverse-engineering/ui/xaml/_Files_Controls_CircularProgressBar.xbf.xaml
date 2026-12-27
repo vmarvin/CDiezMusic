@@ -1,0 +1,36 @@
+﻿<UserControl x:Name="UserControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Controls.CircularProgressBar">
+    <UserControl.Content>
+        <Grid>
+            <Grid.Children>
+                <Path x:Name="PathRoot" HorizontalAlignment="Left" VerticalAlignment="Top">
+                    <Path.Stroke>
+                        <Binding Path="SegmentColor" ElementName="UserControl" />
+                    </Path.Stroke>
+                    <Path.StrokeThickness>
+                        <Binding Path="StrokeThickness" ElementName="UserControl" />
+                    </Path.StrokeThickness>
+                    <Path.Data>
+                        <PathGeometry>
+                            <PathGeometry.Figures>
+                                <PathFigureCollection>
+                                    <PathFigure x:Name="PathFigure">
+                                        <PathFigure.Segments>
+                                            <PathSegmentCollection>
+                                                <ArcSegment x:Name="ArcSegment" SweepDirection="Clockwise" />
+                                            </PathSegmentCollection>
+                                        </PathFigure.Segments>
+                                    </PathFigure>
+                                </PathFigureCollection>
+                            </PathGeometry.Figures>
+                        </PathGeometry>
+                    </Path.Data>
+                </Path>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>

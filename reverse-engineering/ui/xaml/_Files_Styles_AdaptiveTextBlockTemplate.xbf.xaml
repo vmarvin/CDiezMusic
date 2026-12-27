@@ -1,0 +1,30 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="using:Y.Music.Controls">
+    <Style TargetType="AdaptiveTextBlock">
+        <Setter Property="IsTabStop" Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="AdaptiveTextBlock">
+                    <ControlTemplate.Template>
+                        <TextBlock x:Name="PART_InnerTextBlock" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" FontStyle="{TemplateBinding FontStyle}" FontWeight="{TemplateBinding FontWeight}">
+                            <TextBlock.Text>
+                                <TemplateBinding Property="Text" />
+                            </TextBlock.Text>
+                            <TextBlock.TextAlignment>
+                                <TemplateBinding Property="TextAlignment" />
+                            </TextBlock.TextAlignment>
+                            <TextBlock.TextWrapping>
+                                <TemplateBinding Property="TextWrapping" />
+                            </TextBlock.TextWrapping>
+                            <TextBlock.TextTrimming>
+                                <TemplateBinding Property="TextTrimming" />
+                            </TextBlock.TextTrimming>
+                            <TextBlock.LineHeight>
+                                <TemplateBinding Property="LineHeight" />
+                            </TextBlock.LineHeight>
+                        </TextBlock>
+                    </ControlTemplate.Template>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

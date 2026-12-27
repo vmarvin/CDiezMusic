@@ -1,0 +1,62 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Class="Y.Music.Controls.LoadingIndicatorControl">
+    <UserControl.Content>
+        <Grid Width="21.33" Height="21.33">
+            <Grid.Resources>
+                <Storyboard x:Name="AnimationStoryboard" x:Key="AnimationStoryboard" RepeatBehavior="Forever">
+                    <Storyboard.Children>
+                        <DoubleAnimation Duration="0:0:1" To="360" TargetProperty="Angle" TargetName="RootRotate" />
+                    </Storyboard.Children>
+                </Storyboard>
+            </Grid.Resources>
+            <Grid.Children>
+                <Ellipse
+                    Stroke="{StaticResource YandexAccentBrush}"
+                    Fill="#00FFFFFF"
+                    Opacity="0.2"
+                    Width="21.33"
+                    Height="21.33"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Top" />
+                <Canvas Height="14.66" Width="14.66" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <RotateTransform x:Name="RootRotate" />
+                    </Canvas.RenderTransform>
+                    <Canvas.Children>
+                        <Path
+                            Data="M21,11C21,16.523,16.523,21,11,21C5.477,21,1,16.523,1,11C1,5.477,5.477,1,11,1C16.523,1,21,5.477,21,11z"
+                            Height="14.66"
+                            Opacity="0.199997"
+                            StrokeStartLineCap="Flat"
+                            Stretch="Fill"
+                            StrokeEndLineCap="Flat"
+                            Stroke="{StaticResource YandexAccentBrush}"
+                            StrokeThickness="1.33"
+                            StrokeMiterLimit="10"
+                            StrokeLineJoin="Miter"
+                            Width="14.66" />
+                        <Path
+                            Data="M21,11C21,16.523,16.523,21,11,21C5.477,21,1,16.523,1,11C1,5.477,5.477,1,11,1C16.523,1,21,5.477,21,11z"
+                            Height="14.66"
+                            StrokeStartLineCap="Flat"
+                            Stretch="Fill"
+                            StrokeEndLineCap="Flat"
+                            Stroke="{StaticResource YandexAccentBrush}"
+                            StrokeThickness="1.33"
+                            StrokeMiterLimit="10"
+                            StrokeLineJoin="Miter"
+                            Width="14.66">
+                            <Path.Clip>
+                                <RectangleGeometry Rect="0,0,14.66,13" />
+                            </Path.Clip>
+                        </Path>
+                    </Canvas.Children>
+                </Canvas>
+            </Grid.Children>
+        </Grid>
+    </UserControl.Content>
+</UserControl>
