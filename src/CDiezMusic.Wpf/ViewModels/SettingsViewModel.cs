@@ -133,7 +133,7 @@ public sealed class SettingsViewModel : ObservableObject, IDisposable
     public string CacheSizeText { get => _cacheSizeText; private set => SetProperty(ref _cacheSizeText, value); }
     public string CacheDetailsText { get => _cacheDetailsText; private set => SetProperty(ref _cacheDetailsText, value); }
     public string DataDirectory => UiPaths.DataDirectory;
-    public string VersionText => "Version 3.2.1";
+    public string VersionText => "Version 3.2.2";
     public string BuildText => "Independent C# client for Yandex Music — rebuilt from the 4.54.8517.0 package";
     public string PrivacyRequestsText
     {

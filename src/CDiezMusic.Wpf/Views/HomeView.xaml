@@ -99,9 +99,10 @@
                     <Path Data="{StaticResource IconChevronRight}" Stroke="White" StrokeThickness="1.7" Stretch="Uniform" Width="9" Height="11" Margin="7,0,0,0" VerticalAlignment="Center" />
                   </StackPanel>
                 </Button>
-                <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ShuffleHeroCommand}" Height="42" Width="42" Padding="0" Margin="8,0,0,0" BorderBrush="#66FFFFFF" ToolTip="Shuffle chart">
-                  <Path Data="{StaticResource IconShuffle}" Fill="White" Stretch="Uniform" Width="18" Height="18" />
-                </Button>
+                <controls:ShuffleButton Style="{StaticResource ShuffleHeroButtonStyle}" Command="{Binding ShuffleHeroCommand}" Margin="8,0,0,0" ToolTip="Shuffle chart"
+                                        IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
+                  <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="18" Height="18" />
+                </controls:ShuffleButton>
               </StackPanel>
             </StackPanel>
           </Grid>
@@ -167,9 +168,10 @@
               <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding PlayPopularCommand}" ToolTip="Play all popular tracks">
                 <Path Data="{StaticResource IconPlay}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="15" Height="15" />
               </Button>
-              <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding ShufflePopularCommand}" ToolTip="Shuffle popular tracks">
+              <controls:ShuffleButton Style="{StaticResource ShuffleIconButtonStyle}" Command="{Binding ShufflePopularCommand}" ToolTip="Shuffle popular tracks"
+                                      IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
                 <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" />
-              </Button>
+              </controls:ShuffleButton>
             </StackPanel>
           </Grid>
           <ItemsControl ItemsSource="{Binding PopularTracks}">
@@ -222,9 +224,10 @@
               <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding PlayChartCommand}" ToolTip="Play chart">
                 <Path Data="{StaticResource IconPlay}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="15" Height="15" />
               </Button>
-              <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding ShuffleChartCommand}" ToolTip="Shuffle chart">
+              <controls:ShuffleButton Style="{StaticResource ShuffleIconButtonStyle}" Command="{Binding ShuffleChartCommand}" ToolTip="Shuffle chart"
+                                      IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
                 <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" />
-              </Button>
+              </controls:ShuffleButton>
             </StackPanel>
           </Grid>
           <ItemsControl ItemsSource="{Binding ChartTracks}">

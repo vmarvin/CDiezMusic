@@ -37,9 +37,11 @@
               <TextBlock Text="Play from start" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontSize="13" FontWeight="SemiBold" Margin="7,0,0,0" VerticalAlignment="Center" />
             </StackPanel>
           </Button>
-          <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ShuffleCommand}" Height="38" Padding="14,0" Margin="8,0,0,0">
+          <controls:ShuffleButton Style="{StaticResource ShufflePillButtonStyle}" Command="{Binding ShuffleCommand}"
+                                  IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}"
+                                  Height="38" Padding="14,0" Margin="8,0,0,0" ToolTip="Shuffle queue">
             <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" />
-          </Button>
+          </controls:ShuffleButton>
         </StackPanel>
       </Grid>
 

@@ -32,9 +32,10 @@
               <TextBlock Text="Play all" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontSize="13" FontWeight="SemiBold" Margin="7,0,0,0" VerticalAlignment="Center" />
             </StackPanel>
           </Button>
-          <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding ShuffleCommand}" ToolTip="Shuffle local files" Margin="6,0,0,0" Visibility="{Binding HasFiles, Converter={StaticResource BoolToVis}}">
+          <controls:ShuffleButton Style="{StaticResource ShuffleIconButtonStyle}" Command="{Binding ShuffleCommand}" ToolTip="Shuffle local files" Margin="6,0,0,0" Visibility="{Binding HasFiles, Converter={StaticResource BoolToVis}}"
+                                  IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
             <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="17" Height="17" />
-          </Button>
+          </controls:ShuffleButton>
         </StackPanel>
       </Grid>
 

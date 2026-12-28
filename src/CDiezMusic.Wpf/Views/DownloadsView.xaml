@@ -29,12 +29,14 @@
                   <TextBlock Text="Play all" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13.5" Margin="7,0,0,0" VerticalAlignment="Center" />
                 </StackPanel>
               </Button>
-              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ShuffleCommand}" Height="40" Padding="15,0" Margin="8,0,0,0">
+              <controls:ShuffleButton Style="{StaticResource ShufflePillButtonStyle}" Command="{Binding ShuffleCommand}"
+                                      IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}"
+                                      Height="40" Padding="15,0" Margin="8,0,0,0">
                 <StackPanel Orientation="Horizontal">
                   <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" VerticalAlignment="Center" />
                   <TextBlock Text="Shuffle" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13" Margin="6,0,0,0" VerticalAlignment="Center" />
                 </StackPanel>
-              </Button>
+              </controls:ShuffleButton>
             </StackPanel>
           </Grid>
 

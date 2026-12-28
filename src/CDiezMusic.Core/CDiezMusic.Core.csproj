@@ -7,7 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>CDiezMusic.Core</AssemblyName>
     <RootNamespace>CDiezMusic.Core</RootNamespace>
-    <Version>3.2.1</Version>
+    <Version>3.2.2</Version>
     <Product>C-Diez Music — Core (Music in C#)</Product>
     <Description>C-Diez Music: independent, privacy-minimized C# client core for Yandex Music — tolerant API models, explicit-proxy transport, endpoint policy + audit, local library, DPAPI token store, OAuth device flow and offline demo data.</Description>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>

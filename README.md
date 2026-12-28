@@ -14,7 +14,9 @@
 обращаться к телеметрии, рекламе и отчётности оригинала. C-Diez Music — неофициальный клиент, не связанный
 с Yandex и не одобренный Yandex.
 
-**Версия 3.2.1 — значок дискеты для экспорта.** Кнопка экспорта в строке трека теперь показывает контурную дискету (`IconSave` в `Styles/Icons.xaml`) вместо стрелки вниз; действие, подсказка «Export track to folder…» и текстовые кнопки **Export all** / **Export** в шапках не изменились. Скриншот `export-tracks.webp` переснят на v3.2.1.
+**Версия 3.2.2 — иконки групповых действий и подсветка Shuffle.** Групповые кнопки экспорта и загрузки получили иконки: **Export** / **Export all** — дискета, **Download** / **Download all** — стрелка загрузки; **Play** / **Shuffle** / **Save** и раньше были с иконками. Все групповые Shuffle-кнопки (My Tracks, Playlist, Album, Artist, Downloads, Queue, My files, Home и Search) теперь подсвечиваются, пока у плеера включён флаг shuffle: акцентная рамка, мягкая акцентная заливка, акцентные иконка и текст. Подсветка синхронизирована с флагом `Player.IsShuffleOn` — включается после Shuffle, снимается после Play all / нового контекста и следует за переключателем в нижнем плеере; логика перемешивания и команды не менялись. Скриншоты: `shuffle-active.webp` и обновлённый `export-tracks.webp`.
+
+**Версия 3.2.1 — значок дискеты для экспорта.** Кнопка экспорта в строке трека теперь показывает контурную дискету (`IconSave` в `Styles/Icons.xaml`) вместо стрелки вниз; действие, подсказка «Export track to folder…» и текстовые на тот момент кнопки **Export all** / **Export** в шапках не изменились (иконки на них добавились в v3.2.2). Скриншот `export-tracks.webp` переснят на v3.2.1.
 
 **Версия 3.2.0 — массовое скачивание для offline.** Новый раздел сайдбара **Downloads**: полные треки хранятся в `%LocalAppData%\CDiezMusic\offline` (отдельно от evictable-кэша), регистрируются как локальный источник плеера и играют без сети. **Download all** в My Tracks, **Download** в Playlist и кнопка загрузки (иконка ↓ в строке) ставят треки в очередь; повторное нажатие на скачанный трек (✓) предлагает удалить offline-копию. Полные треки доступны только при входе в аккаунт с правом на полное воспроизведение; превью не сохраняются как offline (для превью/любой папки остаётся Export). Очередь последовательная, прогресс — тостами; итог `Offline: saved N, already M, failed K of T`. Занятое место и папка показаны на странице Downloads.
 
@@ -119,8 +121,9 @@ Storage & cache и список «Good to know» в Settings.
 >
 > **v3.0.0:** скриншоты в таблицах сняты до переименования и показывают в title bar прежнее «C-Diez»;
 > новый заголовок «C-Diez Music» — в [my-tracks-migrated.webp](docs/screenshots/my-tracks-migrated.webp)
-> и в собранном приложении. `export-tracks.webp` добавлен в v3.1.0 и переснят в v3.2.1:
-> анонимный запуск с двумя треками, на месте стрелки — значок дискеты, в сайдбаре уже есть Downloads.
+> и в собранном приложении. `export-tracks.webp` добавлен в v3.1.0 и переснят в v3.2.1 и v3.2.2
+> (иконки на групповых Export all/Download all и дискета в строках); `shuffle-active.webp` добавлен в
+> v3.2.2 — активная подсветка Shuffle на My Tracks.
 
 | Главная (тёмная тема) | Privacy & network |
 |---|---|
@@ -206,9 +209,9 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 - `DebugType=embedded` в WPF и Core — отдельных PDB рядом нет; в папке публикации остаётся
   **ровно один файл** `CDiezMusic.exe`.
 
-Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 635 465
-байт (~63.5 МБ)**, в папке больше ничего нет. Архив
-[CDiezMusic-singlefile-3.2.1-win-x64.zip](dist/CDiezMusic-singlefile-3.2.1-win-x64.zip)
+Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 637 066
+байт (~63.6 МБ)**, в папке больше ничего нет. Архив
+[CDiezMusic-singlefile-3.2.2-win-x64.zip](dist/CDiezMusic-singlefile-3.2.2-win-x64.zip)
 содержит только этот EXE (~58 МБ). Запуск:
 
 ```powershell
@@ -219,7 +222,7 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 Проверка: single-file EXE запускался с `DOTNET_ROOT`, указывающим на несуществующий каталог, и отдельным
 `YM_DATA_DIR`; окно WPF появилось, Home загрузился (30 кэшированных обложек), нативные WPF DLL
 загрузились из `%TEMP%\.net\CDiezMusic\…`, процесс отвечал и закрылся штатно. Framework-dependent
-пакет и single-file остаются двумя вариантами поставки; оба имеют одну и ту же версию 3.2.1.
+пакет и single-file остаются двумя вариантами поставки; оба имеют одну и ту же версию 3.2.2.
 Для локального запуска используйте `Run-SingleFile.cmd`: он стартует EXE напрямую через `start`
 (CreateProcess, без ShellExecute-пути SmartScreen и без удержания консоли). Обычный двойной клик по EXE
 из локальной папки также должен работать, если на файле нет MOTW. `scripts\run.ps1 -SingleFile` —
@@ -257,7 +260,8 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
   права доступа (проверено на существующей сессии владельца; OAuth Device Flow до получения нового токена
   не доводился). Очередь, следующий/
   предыдущий, shuffle, repeat off/all/one, seek, громкость/mute, автопереход, Now Playing, страница
-  очереди. Аудио скачивается через тот же proxy/allowlist в локальный кэш и проигрывается с диска;
+  очереди. Shuffle-кнопки групповых действий подсвечиваются, пока включён флаг shuffle у плеера
+  (`IsShuffleOn`). Аудио скачивается через тот же proxy/allowlist в локальный кэш и проигрывается с диска;
   подписанные URL не логируются и не сохраняются. Последняя очередь, трек, позиция и shuffle/repeat
   восстанавливаются после перезапуска на паузе (см. раздел ниже).
 - **My Music**: по умолчанию локальные избранные треки, сохранённые альбомы, артисты и плейлисты в
@@ -477,7 +481,7 @@ dashboard, [README](README.md) и [VERIFICATION.md](docs/VERIFICATION.md); из�
 | данные `%LocalAppData%\CDiez` | `%LocalAppData%\CDiezMusic` |
 | title bar/окно «C-Diez» | «C-Diez Music» |
 | `User-Agent` / OAuth `device_name`: `CDiez/2.0` / `CDiez` | `CDiezMusic/3.0` / `CDiezMusic` |
-| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.1-win-x64.zip`, `CDiezMusic-singlefile-3.2.1-win-x64.zip` |
+| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.2-win-x64.zip`, `CDiezMusic-singlefile-3.2.2-win-x64.zip` |
 
 **Данные.** При первом запуске создаётся `%LocalAppData%\CDiezMusic`. Источник — `%LocalAppData%\CDiez`
 (v2.x), а если его нет — `%LocalAppData%\YandexMusicWpf`. Копируются `settings.json`, `library.json`,
@@ -536,6 +540,24 @@ Yandex Music, а не имя приложения. C-Diez Music — незави
 bar — новый логотип, **C-Diez Music** и бейдж **C#**; Settings показывает `C-Diez Music`, `Version 2.0.1`,
 `Music in C# · Си-Диез`. Старый каталог не изменялся. Тесты: **37 passed, 0 failed, 0 skipped**
 (28 offline + 9 live); сборка — 0 warnings / 0 errors.
+
+## Иконки групповых действий и подсветка Shuffle (v3.2.2)
+
+![Shuffle подсвечен на My Tracks](docs/screenshots/shuffle-active.webp)
+
+- **Иконки:** **Export** / **Export all** получили дискету, **Download** / **Download all** — стрелку
+  загрузки; это те же кнопки, что и раньше (шапки My Tracks, Playlist, Album, Downloads и др.), с прежними
+  командами и подсказками. **Play all** / **Play album** / **Play playlist**, **Shuffle** и **Save** уже
+  имели иконки; строки треков не менялись.
+- **Подсветка Shuffle:** активный флаг плеера (`Player.IsShuffleOn`) включает у групповых Shuffle-кнопок
+  акцентную рамку, мягкую акцентную заливку и акцентные иконку с текстом. Это видно на My Tracks, в
+  Playlist, Album, Artist, Downloads, Queue, My files, Home (hero и секции) и Search. Отдельного
+  «включённого» состояния у кнопки нет: она только отражает флаг и по-прежнему запускает перемешанный
+  контекст; **Play all** / **Play** / запуск нового контекста сбрасывают shuffle, как и раньше.
+- **Синхронизация:** подсветка следует за тем же `_shuffle`, что и нижний плеер/Now Playing; после
+  перезапуска она восстанавливается вместе с сохранённым `state.json` (`Playback.Shuffle`). В
+  `Controls/ShuffleButton.cs` добавлен `ShuffleButton.IsActive`, а в `Styles/Controls.xaml` —
+  `ShufflePillButtonStyle`, `ShuffleIconButtonStyle` и `ShuffleHeroButtonStyle`.
 
 ## Офлайн-загрузки (v3.2.0)
 
@@ -852,6 +874,11 @@ dist/CDiezMusic/        готовый Release-пакет
 ## Проверка
 
 - `dotnet build CDiezMusic.sln -c Release` → **0 warnings, 0 errors**.
+- v3.2.2 (UI, изолированная анонимная копия `CDiez`, 431 трек + свой плейлист, sync OFF, окно 1420×800):
+  в My Tracks у групповых Export all/Download all появились дискета и стрелка загрузки; Shuffle →
+  `Shuffle on` + акцентная подсветка, Play all → `Shuffle off` и подсветка снята; в Playlist и Home
+  подсветка сохраняется при переходе с включённым флагом, Export/Download в Playlist с иконками;
+  `error.log` отсутствует. Подробности и скриншоты — в [VERIFICATION.md](docs/VERIFICATION.md).
 - `dotnet run --project tests\CDiezMusic.Core.Tests -c Release` → **37 passed, 0 failed, 0 skipped**
   (28 offline + 9 live-проверок через системный прокси). Покрыты allowlist/запреты, proxy-парсинг,
   fail-closed и отсутствие fallback при недоступном прокси, парсинг моделей, MD5-цепочка потока,

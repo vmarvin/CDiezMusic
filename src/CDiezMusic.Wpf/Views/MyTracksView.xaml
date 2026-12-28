@@ -29,14 +29,26 @@
                   <TextBlock Text="Play all" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13.5" Margin="7,0,0,0" VerticalAlignment="Center" />
                 </StackPanel>
               </Button>
-              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ShuffleCommand}" Height="40" Padding="15,0" Margin="8,0,0,0">
+              <controls:ShuffleButton Style="{StaticResource ShufflePillButtonStyle}" Command="{Binding ShuffleCommand}"
+                                      IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}"
+                                      Height="40" Padding="15,0" Margin="8,0,0,0">
                 <StackPanel Orientation="Horizontal">
                   <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" VerticalAlignment="Center" />
                   <TextBlock Text="Shuffle" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13" Margin="6,0,0,0" VerticalAlignment="Center" />
                 </StackPanel>
+              </controls:ShuffleButton>
+              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ExportAllCommand}" Height="40" Padding="15,0" Margin="8,0,0,0" ToolTip="Export every track in My Tracks to a folder you choose (full or preview audio, as available)">
+                <StackPanel Orientation="Horizontal">
+                  <Path Data="{StaticResource IconSave}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" Stretch="Uniform" Width="16" Height="16" VerticalAlignment="Center" />
+                  <TextBlock Text="Export all" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13" Margin="6,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
               </Button>
-              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding ExportAllCommand}" Height="40" Padding="15,0" Margin="8,0,0,0" Content="Export all" ToolTip="Export every track in My Tracks to a folder you choose (full or preview audio, as available)" />
-              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding DownloadAllCommand}" Height="40" Padding="15,0" Margin="8,0,0,0" Content="Download all" ToolTip="Download every track for offline playback (needs full-track access; stored in the app's offline folder)" />
+              <Button Style="{StaticResource OutlinePillButtonStyle}" Command="{Binding DownloadAllCommand}" Height="40" Padding="15,0" Margin="8,0,0,0" ToolTip="Download every track for offline playback (needs full-track access; stored in the app's offline folder)">
+                <StackPanel Orientation="Horizontal">
+                  <Path Data="{StaticResource IconDownload}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" VerticalAlignment="Center" />
+                  <TextBlock Text="Download all" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" FontWeight="SemiBold" FontSize="13" Margin="6,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
+              </Button>
             </StackPanel>
           </Grid>
 

@@ -364,6 +364,39 @@ layout/первый рендер; не включает UI Automation). UIA-вр
 **37 passed, 0 failed, 0 skipped** (28 offline + 9 live). Временные копии удалены; реальные
 `library.json`/`state.json`/кэш не изменялись.
 
+### Иконки групповых действий и подсветка Shuffle (v3.2.2)
+
+**Что добавлено.** Групповые кнопки экспорта/загрузки получили иконки: **Export** / **Export all** —
+дискета `IconSave`, **Download** / **Download all** — `IconDownload` (те же `OutlinePillButtonStyle`,
+команды и подсказки). Иконки Play/Shuffle/Save уже были. Для подсветки добавлен
+`Controls/ShuffleButton.cs` (`Button` с `IsActive` DP) и стили `ShufflePillButtonStyle`,
+`ShuffleIconButtonStyle`, `ShuffleHeroButtonStyle`; все групповые Shuffle-кнопки в `MyTracksView`,
+`DownloadsView`, `PlaylistView`, `AlbumView`, `ArtistView`, `QueueView`, `MyFilesView`, `HomeView`
+(hero + popular + chart) и `SearchView` заменены на `ShuffleButton`, а `IsActive` привязан к
+`Window.DataContext.Player.IsShuffleOn` (one-way). Сами Shuffle-команды, случайный выбор и порядок
+очереди не менялись. В активном состоянии — `AccentSoftBrush` + `AccentBrush` для рамки и
+иконки/текста; портретные `ToggleButton` в `PlayerControl`/`NowPlayingView` остались прежними.
+
+**Проверка.** Сборка — 0 warnings / 0 errors; тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
+UI-прогон: изолированная анонимная копия `CDiez` (`YM_DATA_DIR`, `session.dat` удалён, sync/recs/listening
+OFF, 431 трек и 1 свой плейлист), обычное окно 1420×800 DIP (не maximized; скриншоты 1708×962):
+
+- **My Tracks:** в шапке Play all, Shuffle, Export all (дискета), Download all (стрелка загрузки). Групповой
+  **Shuffle** (UIA Invoke) → плеер `Shuffle on`, кнопка получила акцентную рамку/текст/заливку, заиграл
+  preview; затем **Play all** → `Shuffle off`, подсветка снята и у групповой кнопки, и у transport-переключателя.
+- **Playlist «Публичный»:** Shuffle, Export (дискета), Download (стрелка), Save (сердце) — все с иконками;
+  при переходе на плейлист с включённым shuffle его Shuffle-кнопка сразу подсвечена; запуск Shuffle в
+  плейлисте → `Shuffle on`, заиграл preview из плейлиста. `Rename`/`Delete` не менялись и при sync OFF скрыты.
+- **Home:** при возврате с включённым флагом hero-кнопка Shuffle подсвечена; **Play chart** → `Shuffle off`,
+  подсветка hero и transport снята. Inactive-состояние hero-кнопки совпадает с прежним (белая иконка).
+- `error.log` не создан; реальные каталоги данных не изменялись. Скриншоты: [shuffle-active.webp](screenshots/shuffle-active.webp)
+  (активное состояние) и обновлённый [export-tracks.webp](screenshots/export-tracks.webp).
+
+Прямой клик по transport-переключателю в этом прогоне не выполнялся (CUA `TogglePattern` у `ToggleButton`
+меняет только `IsChecked` и не вызывает `Command`); переходы флага проверены через групповой Shuffle
+(true) и Play all / Play chart (false). Подсветка привязана к тому же `IsShuffleOn`, на который уже
+опираются `PlayerControl` и `NowPlayingView`.
+
 ### Значок дискеты для экспорта (v3.2.1)
 
 **Что изменено.** В `Controls/TrackRow.xaml` нарисованная стрелка вниз заменена на ресурс `IconSave`
@@ -666,11 +699,19 @@ Restricted execution policy). Профиль: `SelfContained=true`, `RuntimeIden
 
 | Что | Значение |
 |---|---|
-| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 635 465 байт (~63.5 МБ), **единственный файл** в папке |
-| `dist\CDiezMusic-singlefile-3.2.1-win-x64.zip` | 61 057 966 байт (~58.2 МБ), содержит только `CDiezMusic.exe` |
-| SHA-256 single-file zip | `3905713c22fce50742c85b768f5ce0dc36acd5c5475f663a47cd38c7d9d33b0c` |
-| `dist\CDiezMusic-3.2.1-win-x64.zip` | 853 758 байт (~834 КБ), 7 файлов внутри `CDiezMusic\` |
-| SHA-256 framework-dependent zip | `9ab4a74dfcf6fed5c4ee36d2f5de2844a2662d2cfad27d0f28512fad5ccdb2cd` |
+| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 637 066 байт (~63.6 МБ), **единственный файл** в папке |
+| `dist\CDiezMusic-singlefile-3.2.2-win-x64.zip` | 61 059 831 байт (~58.2 МБ), содержит только `CDiezMusic.exe` |
+| SHA-256 single-file zip | `7c6bbf46314f63c87b5acd054485fa1b6df230f59716a6ba6b7c7e12bfda2e23` |
+| `dist\CDiezMusic-3.2.2-win-x64.zip` | 855 843 байт (~836 КБ), 7 файлов внутри `CDiezMusic\` |
+| SHA-256 framework-dependent zip | `66212269653bbaf068a013fa88e5aa955c158a11277b69f9b18f3020911fd55e` |
+
+**Пересборка v3.2.2 (иконки и подсветка Shuffle).** Framework-dependent пакет пересобран и проверен
+через CUA: см. раздел v3.2.2 выше (My Tracks, Playlist, Home, `Version 3.2.2` в Settings). Single-file
+собран из того же исходника и запущен напрямую с `DOTNET_ROOT=C:\nonexistent-dotnet` и
+`DOTNET_MULTILEVEL_LOOKUP=0` на отдельной копии изолированных данных: процесс `CDiezMusic` ответил,
+окно `Нас укроет ночь — C-Diez Music` появилось, `error.log` не создан, `CloseMainWindow` завершил
+процесс штатно. CUA-доступ к single-file не запрашивался (внешний вид проверен на framework-сборке).
+`dist\SHA256SUMS.txt` содержит актуальные хеши всех шести архивов в `dist` (3.2.0, 3.2.1 и 3.2.2).
 
 **Пересборка v3.2.1 (значок дискеты).** Framework-dependent пакет пересобран и проверен через CUA:
 окно с двумя треками (анонимная изолированная копия), в строках — дискета, нажатие на неё экспортирует
@@ -679,7 +720,7 @@ preview (см. раздел v3.2.1 выше). Single-file пересобран �
 процесс `CDiezMusic` ответил, окно `C-Diez Music — Music in C#` появилось, `error.log` не создан,
 `CloseMainWindow` завершил процесс штатно. CUA-доступ к single-file процессу не выдался (таймаут
 одобрения), поэтому его внешний вид отдельно не снимался; иконка проверена в framework-dependent
-сборке. `dist\SHA256SUMS.txt` содержит актуальные хеши всех четырёх архивов в `dist` (3.2.0 и 3.2.1).
+сборке. `dist\SHA256SUMS.txt` содержал хеши архивов 3.2.0 и 3.2.1 в `dist` (текущий список — выше).
 
 Проверки предыдущих версий (история): `CDiezMusic.exe` запущен напрямую (CreateProcess) с `YM_DATA_DIR` во временном
 каталоге и `DOTNET_ROOT=C:\nonexistent-dotnet-runtime`, `DOTNET_MULTILEVEL_LOOKUP=0` — то есть без

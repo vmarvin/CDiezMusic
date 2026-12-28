@@ -122,9 +122,10 @@
               <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding PlayTracksCommand}" ToolTip="Play tracks">
                 <Path Data="{StaticResource IconPlay}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="15" Height="15" />
               </Button>
-              <Button Style="{StaticResource SmallIconButtonStyle}" Command="{Binding ShuffleTracksCommand}" ToolTip="Shuffle tracks">
+              <controls:ShuffleButton Style="{StaticResource ShuffleIconButtonStyle}" Command="{Binding ShuffleTracksCommand}" ToolTip="Shuffle tracks"
+                                      IsActive="{Binding DataContext.Player.IsShuffleOn, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
                 <Path Data="{StaticResource IconShuffle}" Fill="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Width="16" Height="16" />
-              </Button>
+              </controls:ShuffleButton>
             </StackPanel>
           </Grid>
           <ItemsControl ItemsSource="{Binding Tracks}">
