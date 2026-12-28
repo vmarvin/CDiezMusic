@@ -14,10 +14,12 @@
 обращаться к телеметрии, рекламе и отчётности оригинала. C-Diez Music — неофициальный клиент, не связанный
 с Yandex и не одобренный Yandex.
 
+**Версия 3.2.1 — значок дискеты для экспорта.** Кнопка экспорта в строке трека теперь показывает контурную дискету (`IconSave` в `Styles/Icons.xaml`) вместо стрелки вниз; действие, подсказка «Export track to folder…» и текстовые кнопки **Export all** / **Export** в шапках не изменились. Скриншот `export-tracks.webp` переснят на v3.2.1.
+
 **Версия 3.2.0 — массовое скачивание для offline.** Новый раздел сайдбара **Downloads**: полные треки хранятся в `%LocalAppData%\CDiezMusic\offline` (отдельно от evictable-кэша), регистрируются как локальный источник плеера и играют без сети. **Download all** в My Tracks, **Download** в Playlist и кнопка загрузки (иконка ↓ в строке) ставят треки в очередь; повторное нажатие на скачанный трек (✓) предлагает удалить offline-копию. Полные треки доступны только при входе в аккаунт с правом на полное воспроизведение; превью не сохраняются как offline (для превью/любой папки остаётся Export). Очередь последовательная, прогресс — тостами; итог `Offline: saved N, already M, failed K of T`. Занятое место и папка показаны на странице Downloads.
 
 **Версия 3.1.0 — экспорт музыки в выбранную папку.** На каждой строке трека появилась кнопка
-экспорта (стрелка вниз); в шапке My Tracks — **Export all**, в шапке плейлиста — **Export**.
+экспорта (в 3.1.0–3.2.0 — стрелка вниз, с 3.2.1 — значок дискеты); в шапке My Tracks — **Export all**, в шапке плейлиста — **Export**.
 Приложение открывает выбор папки (последняя запоминается в `settings.json` → `ExportDirectory`),
 затем копирует доступное аудио: полный трек, если аккаунт может его играть (вход/Plus), иначе
 30-секундный превью — с честным уведомлением «preview». Файлы называются
@@ -117,7 +119,8 @@ Storage & cache и список «Good to know» в Settings.
 >
 > **v3.0.0:** скриншоты в таблицах сняты до переименования и показывают в title bar прежнее «C-Diez»;
 > новый заголовок «C-Diez Music» — в [my-tracks-migrated.webp](docs/screenshots/my-tracks-migrated.webp)
-> и в собранном приложении. `export-tracks.webp` добавлен в v3.1.0.
+> и в собранном приложении. `export-tracks.webp` добавлен в v3.1.0 и переснят в v3.2.1:
+> анонимный запуск с двумя треками, на месте стрелки — значок дискеты, в сайдбаре уже есть Downloads.
 
 | Главная (тёмная тема) | Privacy & network |
 |---|---|
@@ -203,9 +206,9 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 - `DebugType=embedded` в WPF и Core — отдельных PDB рядом нет; в папке публикации остаётся
   **ровно один файл** `CDiezMusic.exe`.
 
-Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 635 363
+Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 635 465
 байт (~63.5 МБ)**, в папке больше ничего нет. Архив
-[CDiezMusic-singlefile-3.2.0-win-x64.zip](dist/CDiezMusic-singlefile-3.2.0-win-x64.zip)
+[CDiezMusic-singlefile-3.2.1-win-x64.zip](dist/CDiezMusic-singlefile-3.2.1-win-x64.zip)
 содержит только этот EXE (~58 МБ). Запуск:
 
 ```powershell
@@ -216,7 +219,7 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 Проверка: single-file EXE запускался с `DOTNET_ROOT`, указывающим на несуществующий каталог, и отдельным
 `YM_DATA_DIR`; окно WPF появилось, Home загрузился (30 кэшированных обложек), нативные WPF DLL
 загрузились из `%TEMP%\.net\CDiezMusic\…`, процесс отвечал и закрылся штатно. Framework-dependent
-пакет и single-file остаются двумя вариантами поставки; оба имеют одну и ту же версию 1.6.0.
+пакет и single-file остаются двумя вариантами поставки; оба имеют одну и ту же версию 3.2.1.
 Для локального запуска используйте `Run-SingleFile.cmd`: он стартует EXE напрямую через `start`
 (CreateProcess, без ShellExecute-пути SmartScreen и без удержания консоли). Обычный двойной клик по EXE
 из локальной папки также должен работать, если на файле нет MOTW. `scripts\run.ps1 -SingleFile` —
@@ -474,7 +477,7 @@ dashboard, [README](README.md) и [VERIFICATION.md](docs/VERIFICATION.md); из�
 | данные `%LocalAppData%\CDiez` | `%LocalAppData%\CDiezMusic` |
 | title bar/окно «C-Diez» | «C-Diez Music» |
 | `User-Agent` / OAuth `device_name`: `CDiez/2.0` / `CDiez` | `CDiezMusic/3.0` / `CDiezMusic` |
-| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.0-win-x64.zip`, `CDiezMusic-singlefile-3.2.0-win-x64.zip` |
+| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.1-win-x64.zip`, `CDiezMusic-singlefile-3.2.1-win-x64.zip` |
 
 **Данные.** При первом запуске создаётся `%LocalAppData%\CDiezMusic`. Источник — `%LocalAppData%\CDiez`
 (v2.x), а если его нет — `%LocalAppData%\YandexMusicWpf`. Копируются `settings.json`, `library.json`,
@@ -544,11 +547,11 @@ bar — новый логотип, **C-Diez Music** и бейдж **C#**; Settin
 - **Страница Downloads:** список, `N tracks · X MB · available offline`, путь хранения, Play all/Shuffle; используется тот же виртуализированный список и строки с ✓/удалением.
 - **Ограничения:** массовая загрузка последовательная, без паузы/отмены и без прогресса по байтам; качество — то, что отдаёт полный поток; нет автоматической синхронизации между устройствами; удаление файла может быть отклонено, пока он проигрывается. Требуется сеть при первичной загрузке; после — воспроизведение и список доступны без сети.
 
-## Экспорт музыки в выбранную папку (v3.1.0)
+## Экспорт музыки в выбранную папку (v3.1.0; с v3.2.1 — значок дискеты)
 
 ![Экспорт на My Tracks](docs/screenshots/export-tracks.webp)
 
-- **Один трек:** кнопка со стрелкой вниз в строке (рядом с «+» и сердцем) — на My Tracks, в плейлистах,
+- **Один трек:** кнопка со значком дискеты в строке (рядом с «+» и сердцем; в v3.1.0–3.2.0 была стрелка вниз) — на My Tracks, в плейлистах,
   альбомах, поиске, очереди и т.д. (все списки на `TrackRow`).
 - **Много треков:** **Export all** в шапке My Tracks и **Export** в шапке плейлиста/альбома. Экспорт
   последовательный; прогресс показывается тостами, итог — «Exported N of M tracks to …».

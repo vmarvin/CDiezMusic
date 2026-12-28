@@ -1,6 +1,6 @@
 # Проверка: сборка, тесты, UI и сетевые сценарии
 
-Дата проверки: 27.12.2026, Windows 10 x64 (19045), DPI 125%, рабочий стол 1920×1080, .NET SDK
+Дата проверки: 28.12.2026, Windows 10 x64 (19045), DPI 125%, рабочий стол 1920×1080, .NET SDK
 11.0.101, runtime .NET 8.0.30. Системный прокси на момент проверки: WinINET
 `127.0.0.1:10808`, WinHTTP — Direct.
 
@@ -364,6 +364,25 @@ layout/первый рендер; не включает UI Automation). UIA-вр
 **37 passed, 0 failed, 0 skipped** (28 offline + 9 live). Временные копии удалены; реальные
 `library.json`/`state.json`/кэш не изменялись.
 
+### Значок дискеты для экспорта (v3.2.1)
+
+**Что изменено.** В `Controls/TrackRow.xaml` нарисованная стрелка вниз заменена на ресурс `IconSave`
+из `Styles/Icons.xaml` — контурную дискету (корпус со срезанным верхним углом, шторка и нижняя этикетка).
+Размер 17×17, `StrokeThickness=1.8`, скруглённые концы/стыки; кисть по-прежнему берётся из `Foreground`
+кнопки. Обработчик `OnExportClick`, подсказка «Export track to folder…» и текстовые кнопки **Export all** /
+**Export** в шапках не менялись. Версия поднята до 3.2.1.
+
+**Проверка.** Сборка — 0 warnings / 0 errors; тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
+UI-прогон на изолированной анонимной копии `CDiez` (`YM_DATA_DIR`, `library.json` сокращён до двух треков
+Parallax/Bone, `session.dat` удалён, sync/recs/listening OFF): на экране 1792×961 обе строки показывают
+дискету вместо стрелки, `error.log` не создан. Скриншот
+[export-tracks.webp](screenshots/export-tracks.webp) переснят. Нажатие на дискету Parallax (UIA Invoke,
+`YM_EXPORT_DIR` вместо диалога) дало тост `Exported preview → Nite Fleit, False Persona - Parallax.mp3` и
+файл `Nite Fleit, False Persona - Parallax.mp3` (480 653 байт); то есть изменилась только иконка, экспорт
+работает как раньше. Повторное нажатие на финальной сборке 3.2.1 создало `Nite Fleit, False Persona -
+Parallax (2).mp3` (480 653 байт) — существующий файл не перезаписан; Settings показывает `Version 3.2.1`.
+Реальные каталоги данных не изменялись; временные копии удалены.
+
 ### Массовое скачивание для offline (v3.2.0)
 
 **Что добавлено.** App-managed offline-хранилище `%LocalAppData%\CDiezMusic\offline` (`index.json` +
@@ -647,12 +666,22 @@ Restricted execution policy). Профиль: `SelfContained=true`, `RuntimeIden
 
 | Что | Значение |
 |---|---|
-| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 635 363 байт (~63.5 МБ), **единственный файл** в папке |
-| `dist\CDiezMusic-singlefile-3.2.0-win-x64.zip` | 61 057 828 байт (~58 МБ), содержит только `CDiezMusic.exe` |
-| SHA-256 single-file zip | `d55fc63a1c06550c3e1c516c4a71a29cf9dc3bc63b6dbb9958e237c4569fcf6d` |
-| SHA-256 framework-dependent zip | `f88bcc07ee4950ed05db20dce495918e5d90779015dd3c5f411afc45fdafffe5` |
+| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 635 465 байт (~63.5 МБ), **единственный файл** в папке |
+| `dist\CDiezMusic-singlefile-3.2.1-win-x64.zip` | 61 057 966 байт (~58.2 МБ), содержит только `CDiezMusic.exe` |
+| SHA-256 single-file zip | `3905713c22fce50742c85b768f5ce0dc36acd5c5475f663a47cd38c7d9d33b0c` |
+| `dist\CDiezMusic-3.2.1-win-x64.zip` | 853 758 байт (~834 КБ), 7 файлов внутри `CDiezMusic\` |
+| SHA-256 framework-dependent zip | `9ab4a74dfcf6fed5c4ee36d2f5de2844a2662d2cfad27d0f28512fad5ccdb2cd` |
 
-Проверка запуска: `CDiezMusic.exe` запущен напрямую (CreateProcess) с `YM_DATA_DIR` во временном
+**Пересборка v3.2.1 (значок дискеты).** Framework-dependent пакет пересобран и проверен через CUA:
+окно с двумя треками (анонимная изолированная копия), в строках — дискета, нажатие на неё экспортирует
+preview (см. раздел v3.2.1 выше). Single-file пересобран из того же исходника и запущен напрямую с
+`DOTNET_ROOT=C:\nonexistent-dotnet` и `DOTNET_MULTILEVEL_LOOKUP=0` на отдельной копии тех же данных:
+процесс `CDiezMusic` ответил, окно `C-Diez Music — Music in C#` появилось, `error.log` не создан,
+`CloseMainWindow` завершил процесс штатно. CUA-доступ к single-file процессу не выдался (таймаут
+одобрения), поэтому его внешний вид отдельно не снимался; иконка проверена в framework-dependent
+сборке. `dist\SHA256SUMS.txt` содержит актуальные хеши всех четырёх архивов в `dist` (3.2.0 и 3.2.1).
+
+Проверки предыдущих версий (история): `CDiezMusic.exe` запущен напрямую (CreateProcess) с `YM_DATA_DIR` во временном
 каталоге и `DOTNET_ROOT=C:\nonexistent-dotnet-runtime`, `DOTNET_MULTILEVEL_LOOKUP=0` — то есть без
 использования установленного .NET. Процесс `YandexMusic` ответил, окно
 `Yandex Music — Privacy-first WPF reconstruction` появилось, Home загрузился (`cache\images` — 30

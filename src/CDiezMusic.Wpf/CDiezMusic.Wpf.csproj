@@ -9,7 +9,7 @@
     <RootNamespace>CDiezMusic.Wpf</RootNamespace>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>3.2.0</Version>
+    <Version>3.2.1</Version>
     <Product>C-Diez Music — Music in C#</Product>
     <Company>Independent reverse-engineering reconstruction</Company>
     <Copyright>Independent C# client for Yandex Music. Not affiliated with or endorsed by Yandex; Yandex Music is a trademark of Yandex LLC.</Copyright>
