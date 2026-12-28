@@ -12,7 +12,8 @@
   </UserControl.Resources>
 
   <Grid>
-    <controls:VirtualizingTrackList ItemsSource="{Binding Tracks}" Header="{Binding}" ContentMargin="34,0,30,34" Visibility="{Binding ShowContent, Converter={StaticResource BoolToVis}}">
+    <controls:VirtualizingTrackList ItemsSource="{Binding Tracks}" Header="{Binding}" ContentMargin="34,0,30,34" Visibility="{Binding ShowContent, Converter={StaticResource BoolToVis}}"
+                                    AutoScrollToCurrentTrack="{Binding DataContext.AutoScrollToCurrentTrack, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
   <controls:VirtualizingTrackList.HeaderTemplate>
     <DataTemplate>
       <StackPanel>

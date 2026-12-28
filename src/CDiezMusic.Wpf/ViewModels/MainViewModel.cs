@@ -69,6 +69,8 @@ public sealed class MainViewModel : ObservableObject, IShell, IDisposable
     public string AvatarInitial { get => _avatarInitial; private set => SetProperty(ref _avatarInitial, value); }
     public bool IsSignedIn { get => _isSignedIn; private set => SetProperty(ref _isSignedIn, value); }
     public string PrivacySummaryText => Services.AnyOptionalFeatureActive ? "Opt-in features ON" : "Strict privacy";
+    /// <summary>Playback option: follow the current track in open virtualized track lists. Bound by views.</summary>
+    public bool AutoScrollToCurrentTrack => Services.Settings.AutoScrollToCurrentTrack;
     public string WindowTitle { get => _windowTitle; private set => SetProperty(ref _windowTitle, value); }
     public string ToastText { get => _toastText; private set => SetProperty(ref _toastText, value); }
     public bool IsToastVisible { get => _isToastVisible; private set => SetProperty(ref _isToastVisible, value); }
@@ -90,6 +92,7 @@ public sealed class MainViewModel : ObservableObject, IShell, IDisposable
         Player.PropertyChanged += OnPlayerPropertyChanged;
         Services.AccountChanged += OnAccountChanged;
         Services.ServerFeaturesChanged += OnServerFeaturesChanged;
+        Services.SettingsChanged += OnSettingsChanged;
         BackCommand = new RelayCommand(GoBack);
         SearchCommand = new AsyncRelayCommand(SearchFromSearchBoxAsync);
         ClearSearchCommand = new AsyncRelayCommand(ClearSearchAsync);
@@ -513,6 +516,16 @@ public sealed class MainViewModel : ObservableObject, IShell, IDisposable
         OnPropertyChanged(nameof(PrivacySummaryText));
     }
 
+    private void OnSettingsChanged()
+    {
+        if (Application.Current?.Dispatcher is { } d && !d.CheckAccess())
+        {
+            d.BeginInvoke(() => OnSettingsChanged());
+            return;
+        }
+        OnPropertyChanged(nameof(AutoScrollToCurrentTrack));
+    }
+
     private void UpdateAccountUi()
     {
         if (Application.Current?.Dispatcher is { } d && !d.CheckAccess())
@@ -583,5 +596,6 @@ public sealed class MainViewModel : ObservableObject, IShell, IDisposable
         try { _toastCts?.Cancel(); } catch { }
         Player.PropertyChanged -= OnPlayerPropertyChanged;
         Services.AccountChanged -= OnAccountChanged;
+        Services.SettingsChanged -= OnSettingsChanged;
     }
 }

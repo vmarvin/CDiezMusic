@@ -364,6 +364,51 @@ layout/первый рендер; не включает UI Automation). UIA-вр
 **37 passed, 0 failed, 0 skipped** (28 offline + 9 live). Временные копии удалены; реальные
 `library.json`/`state.json`/кэш не изменялись.
 
+### Автопрокрутка к текущему треку (v3.2.3)
+
+**Что добавлено.** В `AppSettings` — `AutoScrollToCurrentTrack` (по умолчанию `true`; старые
+`settings.json` без поля получают ON), в **Settings → Playback** — переключатель **Auto-scroll to the
+current track** с сохранением в `settings.json`. `PlaybackStateBus` получил событие `CurrentTrackChanged`
+(срабатывает только при смене ID трека, не при pause/resume), `VirtualizingTrackList` —
+`AutoScrollToCurrentTrack` (DP, привязан к `MainViewModel.AutoScrollToCurrentTrack`) и логику:
+на Loaded/IsVisibleChanged/изменение ItemsSource/смену текущего трека найти `TrackItemViewModel` с
+`Id == CurrentId` в **своём** `ItemsSource` и вызвать `ItemsHost.ScrollIntoView(target)`. Список не
+двигается, если трека нет в нём, если контрол не загружен/не виден или если опция OFF. Сценарии:
+Playlist, Album, My Tracks, Downloads, Queue (все на `VirtualizingTrackList`; Home/Search/Artist/My files
+используют другие контейнеры и не менялись). Команды плеера, очередь, `state.json` не менялись; сетевых
+запросов и эндпоинтов не добавлено.
+
+**Проверка.** Сборка — 0 warnings / 0 errors; тесты — **37 passed, 0 failed, 0 skipped** (28 offline + 9 live).
+В `settings: defaults, roundtrip, normalization, corrupt file` добавлены проверки: значение по умолчанию
+ON, сохранение/чтение `false` и возврат ON после `Reset`. UI-прогон: изолированная анонимная копия `CDiez`
+(`YM_DATA_DIR`, `session.dat` удалён, sync/recs/listening OFF), обычное окно 1420×800, плейлист
+«Публичный» (306 треков загружены через API):
+
+- В `settings.json` до запуска поля `AutoScrollToCurrentTrack` не было — открытый Settings → Playback
+  показал **ON**. Shuffle в плейлисте → заиграл `Can't Help Falling in Love` (Elvis Presley), список из
+  положения «шапка + строки 1–4» перескочил к строкам 183–192; строка 192 (текущий трек) видна и
+  подсвечена. **Next** → заиграл `Enter Sandman` (Metallica), список перешёл к строкам 20–29 со строкой
+  20 (текущей) вверху. То есть автопрокрутка работает и при смене трека, и при открытии списка.
+- Переключатель в Settings → Playback: клик → `OFF`, статус `Off · track lists keep your current scroll
+  position`, тост `Auto-scroll to current track is OFF`; в `settings.json` записалось
+  `"AutoScrollToCurrentTrack": false`.
+- С выключенной опцией: повторно открытый плейлист остался наверху (шапка + строки 1–4), хотя играл
+  `Rebel Yell`; **Next** → `Time, forward March!`, список **не** сдвинулся.
+- После включения ON обратно и повторного открытия плейлиста список сам прокрутился к строкам 267–276 —
+  текущий `Time, forward March!` (строка 276) виден и подсвечен.
+- Сценарий «трека нет в списке»: при играющем `Living on My Own` (Freddie Mercury) открыт альбом
+  «ФОП» (5 треков, текущего трека в нём нет) — AlbumView остался наверху (шапка и строки 1–4),
+  автопрокрутки не произошло. На финальной сборке 3.2.3 повторно проверено открытие плейлиста с
+  сохранённым на паузе `Как молоды мы были` → список открылся на строках 66–75 с текущей строкой 75;
+  **Next** → `Heart Of Glass` (Blondie), список перешёл к строкам 200–209. В Settings отображается
+  `Version 3.2.3`.
+- `error.log` отсутствует; реальные каталоги данных не изменялись. Скриншоты:
+  [settings-autoscroll.webp](screenshots/settings-autoscroll.webp) (карточка Playback, ON) и
+  [autoscroll-current.webp](screenshots/autoscroll-current.webp) (список после Next).
+
+Ограничение проверки: прямой клик по строке списка не использовался (CUA window-click не работает в
+WPF); трек переключался через Shuffle/Next, которые проходят тот же `PlaybackStateBus`.
+
 ### Иконки групповых действий и подсветка Shuffle (v3.2.2)
 
 **Что добавлено.** Групповые кнопки экспорта/загрузки получили иконки: **Export** / **Export all** —
@@ -699,11 +744,21 @@ Restricted execution policy). Профиль: `SelfContained=true`, `RuntimeIden
 
 | Что | Значение |
 |---|---|
-| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 637 066 байт (~63.6 МБ), **единственный файл** в папке |
-| `dist\CDiezMusic-singlefile-3.2.2-win-x64.zip` | 61 059 831 байт (~58.2 МБ), содержит только `CDiezMusic.exe` |
-| SHA-256 single-file zip | `7c6bbf46314f63c87b5acd054485fa1b6df230f59716a6ba6b7c7e12bfda2e23` |
-| `dist\CDiezMusic-3.2.2-win-x64.zip` | 855 843 байт (~836 КБ), 7 файлов внутри `CDiezMusic\` |
-| SHA-256 framework-dependent zip | `66212269653bbaf068a013fa88e5aa955c158a11277b69f9b18f3020911fd55e` |
+| `dist\CDiezMusic-singlefile\CDiezMusic.exe` | 66 639 493 байта (~63.6 МБ), **единственный файл** в папке |
+| `dist\CDiezMusic-singlefile-3.2.3-win-x64.zip` | 61 062 148 байт (~58.2 МБ), содержит только `CDiezMusic.exe` |
+| SHA-256 single-file zip | `5d8118d138ce43798dd7afab48648b18b3bff38e45f807af8c2e6dcd62ff8bc9` |
+| `dist\CDiezMusic-3.2.3-win-x64.zip` | 859 079 байт (~839 КБ), 7 файлов внутри `CDiezMusic\` |
+| SHA-256 framework-dependent zip | `434b078c96603fc4a2ebc708232bb76375502d1d5617aa31fcaeafff0acaf69a` |
+
+**Пересборка v3.2.3 (автопрокрутка).** Framework-dependent пакет пересобран и проверен через CUA: см.
+раздел v3.2.3 выше (Settings → Playback, `Version 3.2.3` в Settings, Playlist после Shuffle/Next и
+повторного открытия, альбом без текущего трека). Single-file собран из того же исходника и запущен
+напрямую с `DOTNET_ROOT=C:\nonexistent-dotnet` и `DOTNET_MULTILEVEL_LOOKUP=0` на отдельной копии
+изолированных данных: процесс `CDiezMusic` ответил, окно
+`Living on My Own (Single Edit) — C-Diez Music` появилось, `error.log` не создан, `CloseMainWindow`
+завершил процесс штатно. CUA-доступ к single-file не запрашивался (внешний вид проверен на
+framework-сборке). `dist\SHA256SUMS.txt` содержит актуальные хеши всех восьми архивов в `dist`
+(3.2.0, 3.2.1, 3.2.2 и 3.2.3).
 
 **Пересборка v3.2.2 (иконки и подсветка Shuffle).** Framework-dependent пакет пересобран и проверен
 через CUA: см. раздел v3.2.2 выше (My Tracks, Playlist, Home, `Version 3.2.2` в Settings). Single-file
@@ -711,7 +766,7 @@ Restricted execution policy). Профиль: `SelfContained=true`, `RuntimeIden
 `DOTNET_MULTILEVEL_LOOKUP=0` на отдельной копии изолированных данных: процесс `CDiezMusic` ответил,
 окно `Нас укроет ночь — C-Diez Music` появилось, `error.log` не создан, `CloseMainWindow` завершил
 процесс штатно. CUA-доступ к single-file не запрашивался (внешний вид проверен на framework-сборке).
-`dist\SHA256SUMS.txt` содержит актуальные хеши всех шести архивов в `dist` (3.2.0, 3.2.1 и 3.2.2).
+`dist\SHA256SUMS.txt` содержал актуальные хеши шести архивов в `dist` (3.2.0–3.2.2).
 
 **Пересборка v3.2.1 (значок дискеты).** Framework-dependent пакет пересобран и проверен через CUA:
 окно с двумя треками (анонимная изолированная копия), в строках — дискета, нажатие на неё экспортирует

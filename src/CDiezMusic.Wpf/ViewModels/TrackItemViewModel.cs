@@ -260,6 +260,11 @@ public static class PlaybackStateBus
     private static readonly List<WeakReference<TrackItemViewModel>> Items = new();
     public static string? CurrentId { get; private set; }
     public static bool IsPlaying { get; private set; }
+    /// <summary>
+    /// Raised after <see cref="CurrentId"/> changes to a different track (or to null). Listeners
+    /// can use it to follow the playing track without reacting to pause/resume updates.
+    /// </summary>
+    public static event Action<string?>? CurrentTrackChanged;
 
     public static void Register(TrackItemViewModel vm)
     {
@@ -273,6 +278,7 @@ public static class PlaybackStateBus
 
     public static void Notify(string? currentId, bool isPlaying)
     {
+        var previousId = CurrentId;
         CurrentId = currentId;
         IsPlaying = isPlaying;
         List<TrackItemViewModel> snapshot;
@@ -282,5 +288,7 @@ public static class PlaybackStateBus
             snapshot = Items.Select(w => w.TryGetTarget(out var t) ? t : null).Where(t => t is not null).Cast<TrackItemViewModel>().ToList();
         }
         foreach (var vm in snapshot) vm.RefreshPlayback();
+        if (!string.Equals(previousId, currentId, StringComparison.Ordinal))
+            CurrentTrackChanged?.Invoke(currentId);
     }
 }

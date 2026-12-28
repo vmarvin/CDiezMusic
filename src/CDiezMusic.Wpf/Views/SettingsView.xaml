@@ -14,7 +14,7 @@
     <StackPanel Margin="34,0,30,34">
       <StackPanel Margin="4,26,4,0">
         <TextBlock Text="Settings" Style="{StaticResource PageTitleStyle}" />
-        <TextBlock Text="Connection, privacy, appearance and local data — with the two fixes the original client needed." FontSize="15" Foreground="{DynamicResource SecondaryTextBrush}" Margin="2,3,0,0" />
+        <TextBlock Text="Connection, privacy, playback, appearance and local data — with the two fixes the original client needed." FontSize="15" Foreground="{DynamicResource SecondaryTextBrush}" Margin="2,3,0,0" />
       </StackPanel>
 
       <!-- Optional server features: every switch is OFF by default -->
@@ -255,6 +255,40 @@
                 <Button Style="{StaticResource ChipButtonStyle}" Content="Dark" Tag="{Binding IsThemeDark}" Command="{Binding SetThemeCommand}" CommandParameter="Dark" />
               </StackPanel>
               <TextBlock Text="The original app asks you to restart after changing the theme. We simply swap the WPF resource dictionary live." Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,12,0,0" />
+            </StackPanel>
+          </Border>
+
+          <!-- playback -->
+          <Border Style="{StaticResource PanelCardStyle}" Padding="22,20" Margin="0,14,0,0">
+            <StackPanel>
+              <StackPanel Orientation="Horizontal">
+                <Border Width="34" Height="34" CornerRadius="17" Background="{DynamicResource AccentSoftBrush}">
+                  <Path Data="{StaticResource IconTracks}" Fill="{DynamicResource AccentBrush}" Stretch="Uniform" Width="18" Height="18" />
+                </Border>
+                <StackPanel Margin="11,0,0,0" VerticalAlignment="Center">
+                  <TextBlock Text="Playback" Style="{StaticResource SettingsHeadingStyle}" FontSize="18" />
+                  <TextBlock Text="Follow the playing track in open track lists" FontSize="11.5" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}" />
+                </StackPanel>
+              </StackPanel>
+              <Border Background="{DynamicResource ElevatedBrush}" BorderBrush="{DynamicResource DividerBrush}" BorderThickness="1" CornerRadius="12" Padding="14,12" Margin="0,14,0,0">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                  </Grid.ColumnDefinitions>
+                  <StackPanel>
+                    <TextBlock Text="Auto-scroll to the current track" FontSize="14.5" FontWeight="SemiBold" />
+                    <TextBlock Style="{StaticResource CaptionTextStyle}" FontSize="11.5" Margin="0,3,0,0" TextWrapping="Wrap"
+                               Text="When the playing track changes, scroll Playlist, Album, My Tracks, Downloads or the queue to its highlighted row — but only if that track is present in the open list. Turn this off to keep your current scroll position." />
+                    <TextBlock Text="{Binding AutoScrollStatus}" FontSize="11.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,7,0,0" TextWrapping="Wrap" />
+                  </StackPanel>
+                  <StackPanel Grid.Column="1" VerticalAlignment="Top" Margin="14,0,0,0">
+                    <Button Style="{StaticResource SwitchButtonStyle}" Tag="{Binding AutoScrollToCurrentTrack}" Command="{Binding ToggleAutoScrollCommand}"
+                            AutomationProperties.Name="Auto-scroll to current track" ToolTip="Enable or disable automatic scrolling to the current track" />
+                    <TextBlock Text="{Binding AutoScrollSwitchLabel}" FontSize="9" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" HorizontalAlignment="Center" Margin="0,4,0,0" />
+                  </StackPanel>
+                </Grid>
+              </Border>
             </StackPanel>
           </Border>
 

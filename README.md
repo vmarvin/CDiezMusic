@@ -14,6 +14,8 @@
 обращаться к телеметрии, рекламе и отчётности оригинала. C-Diez Music — неофициальный клиент, не связанный
 с Yandex и не одобренный Yandex.
 
+**Версия 3.2.3 — автопрокрутка к текущему треку.** В **Settings → Playback** появился переключатель **Auto-scroll to the current track** (по умолчанию **ON**, хранится в `settings.json` → `AutoScrollToCurrentTrack`). Когда текущий трек меняется или список открывается заново, виртуализированный список (Playlist, Album, My Tracks, Downloads, Queue) прокручивается к подсвеченной строке — но только если этот трек есть в открытом списке. Выключенный переключатель сохраняет текущую позицию прокрутки; для старых `settings.json` без поля действует ON. Автопрокрутка не меняет очередь, `state.json` и не делает сетевых запросов. Скриншоты: `settings-autoscroll.webp` и `autoscroll-current.webp`.
+
 **Версия 3.2.2 — иконки групповых действий и подсветка Shuffle.** Групповые кнопки экспорта и загрузки получили иконки: **Export** / **Export all** — дискета, **Download** / **Download all** — стрелка загрузки; **Play** / **Shuffle** / **Save** и раньше были с иконками. Все групповые Shuffle-кнопки (My Tracks, Playlist, Album, Artist, Downloads, Queue, My files, Home и Search) теперь подсвечиваются, пока у плеера включён флаг shuffle: акцентная рамка, мягкая акцентная заливка, акцентные иконка и текст. Подсветка синхронизирована с флагом `Player.IsShuffleOn` — включается после Shuffle, снимается после Play all / нового контекста и следует за переключателем в нижнем плеере; логика перемешивания и команды не менялись. Скриншоты: `shuffle-active.webp` и обновлённый `export-tracks.webp`.
 
 **Версия 3.2.1 — значок дискеты для экспорта.** Кнопка экспорта в строке трека теперь показывает контурную дискету (`IconSave` в `Styles/Icons.xaml`) вместо стрелки вниз; действие, подсказка «Export track to folder…» и текстовые на тот момент кнопки **Export all** / **Export** в шапках не изменились (иконки на них добавились в v3.2.2). Скриншот `export-tracks.webp` переснят на v3.2.1.
@@ -123,7 +125,8 @@ Storage & cache и список «Good to know» в Settings.
 > новый заголовок «C-Diez Music» — в [my-tracks-migrated.webp](docs/screenshots/my-tracks-migrated.webp)
 > и в собранном приложении. `export-tracks.webp` добавлен в v3.1.0 и переснят в v3.2.1 и v3.2.2
 > (иконки на групповых Export all/Download all и дискета в строках); `shuffle-active.webp` добавлен в
-> v3.2.2 — активная подсветка Shuffle на My Tracks.
+> v3.2.2 — активная подсветка Shuffle на My Tracks; `settings-autoscroll.webp` и
+> `autoscroll-current.webp` добавлены в v3.2.3 (опция Playback и автопрокрутка плейлиста).
 
 | Главная (тёмная тема) | Privacy & network |
 |---|---|
@@ -209,9 +212,9 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 - `DebugType=embedded` в WPF и Core — отдельных PDB рядом нет; в папке публикации остаётся
   **ровно один файл** `CDiezMusic.exe`.
 
-Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 637 066
+Результат публикации на этой машине: `dist\CDiezMusic-singlefile\CDiezMusic.exe` — **66 639 493
 байт (~63.6 МБ)**, в папке больше ничего нет. Архив
-[CDiezMusic-singlefile-3.2.2-win-x64.zip](dist/CDiezMusic-singlefile-3.2.2-win-x64.zip)
+[CDiezMusic-singlefile-3.2.3-win-x64.zip](dist/CDiezMusic-singlefile-3.2.3-win-x64.zip)
 содержит только этот EXE (~58 МБ). Запуск:
 
 ```powershell
@@ -222,7 +225,7 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
 Проверка: single-file EXE запускался с `DOTNET_ROOT`, указывающим на несуществующий каталог, и отдельным
 `YM_DATA_DIR`; окно WPF появилось, Home загрузился (30 кэшированных обложек), нативные WPF DLL
 загрузились из `%TEMP%\.net\CDiezMusic\…`, процесс отвечал и закрылся штатно. Framework-dependent
-пакет и single-file остаются двумя вариантами поставки; оба имеют одну и ту же версию 3.2.2.
+пакет и single-file остаются двумя вариантами поставки; оба имеют одну и ту же версию 3.2.3.
 Для локального запуска используйте `Run-SingleFile.cmd`: он стартует EXE напрямую через `start`
 (CreateProcess, без ShellExecute-пути SmartScreen и без удержания консоли). Обычный двойной клик по EXE
 из локальной папки также должен работать, если на файле нет MOTW. `scripts\run.ps1 -SingleFile` —
@@ -261,7 +264,8 @@ dotnet run --project .\src\CDiezMusic.Wpf\CDiezMusic.Wpf.csproj -c Release
   не доводился). Очередь, следующий/
   предыдущий, shuffle, repeat off/all/one, seek, громкость/mute, автопереход, Now Playing, страница
   очереди. Shuffle-кнопки групповых действий подсвечиваются, пока включён флаг shuffle у плеера
-  (`IsShuffleOn`). Аудио скачивается через тот же proxy/allowlist в локальный кэш и проигрывается с диска;
+  (`IsShuffleOn`). Открытые списки треков могут автоматически следовать за текущим треком
+  (Settings → Playback → Auto-scroll to the current track). Аудио скачивается через тот же proxy/allowlist в локальный кэш и проигрывается с диска;
   подписанные URL не логируются и не сохраняются. Последняя очередь, трек, позиция и shuffle/repeat
   восстанавливаются после перезапуска на паузе (см. раздел ниже).
 - **My Music**: по умолчанию локальные избранные треки, сохранённые альбомы, артисты и плейлисты в
@@ -481,7 +485,7 @@ dashboard, [README](README.md) и [VERIFICATION.md](docs/VERIFICATION.md); из�
 | данные `%LocalAppData%\CDiez` | `%LocalAppData%\CDiezMusic` |
 | title bar/окно «C-Diez» | «C-Diez Music» |
 | `User-Agent` / OAuth `device_name`: `CDiez/2.0` / `CDiez` | `CDiezMusic/3.0` / `CDiezMusic` |
-| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.2-win-x64.zip`, `CDiezMusic-singlefile-3.2.2-win-x64.zip` |
+| архивы `CDiez-3.0.0-win-x64.zip`, `CDiez-singlefile-3.0.0-win-x64.zip` | `CDiezMusic-3.2.3-win-x64.zip`, `CDiezMusic-singlefile-3.2.3-win-x64.zip` |
 
 **Данные.** При первом запуске создаётся `%LocalAppData%\CDiezMusic`. Источник — `%LocalAppData%\CDiez`
 (v2.x), а если его нет — `%LocalAppData%\YandexMusicWpf`. Копируются `settings.json`, `library.json`,
@@ -558,6 +562,29 @@ bar — новый логотип, **C-Diez Music** и бейдж **C#**; Settin
   перезапуска она восстанавливается вместе с сохранённым `state.json` (`Playback.Shuffle`). В
   `Controls/ShuffleButton.cs` добавлен `ShuffleButton.IsActive`, а в `Styles/Controls.xaml` —
   `ShufflePillButtonStyle`, `ShuffleIconButtonStyle` и `ShuffleHeroButtonStyle`.
+
+## Автопрокрутка к текущему треку (v3.2.3)
+
+| Settings → Playback | Playlist следует за текущим треком |
+|---|---|
+| ![Auto-scroll option](docs/screenshots/settings-autoscroll.webp) | ![Playlist auto-scrolled to current track](docs/screenshots/autoscroll-current.webp) |
+
+- **Опция:** **Settings → Playback → Auto-scroll to the current track**, по умолчанию **ON**; значение
+  сохраняется в `settings.json` → `AutoScrollToCurrentTrack`. Отключение мгновенно перестаёт двигать
+  открытые списки; включение снова разрешает следование (и прокручивает список при следующем
+  открытии/смене трека).
+- **Что делает:** когда текущий трек меняется или список открывается с уже играющим треком,
+  `VirtualizingTrackList` (Playlist, Album, My Tracks, Downloads, Queue) прокручивается к подсвеченной
+  строке текущего трека. Список двигается, **только если этот трек есть в его `ItemsSource`** — текущий
+  трек из другого плейлиста/альбома/поиска не заставит открытый список прыгнуть. Цель может быть
+  виртуализирована (вне текущего viewport/cache): `ScrollIntoView` реализует строку и прокручивает к ней.
+- **Когда не двигает:** при выключенном переключателе; если текущего трека нет в открытом списке; если
+  сам контрол не загружен/не видим; при паузе/продолжении того же трека (событие только при смене ID).
+  Ручная прокрутка не блокирует автопрокрутку: при следующей смене трека список снова подстроится, если
+  трек в нём есть.
+- **Реализация:** `PlaybackStateBus.CurrentTrackChanged` (событие только при смене ID),
+  `VirtualizingTrackList.AutoScrollToCurrentTrack` (DP, привязан к `MainViewModel.AutoScrollToCurrentTrack`)
+  и `ScrollIntoView(target)`. Сетевых запросов, новых эндпоинтов и изменений `state.json` нет.
 
 ## Офлайн-загрузки (v3.2.0)
 
@@ -874,6 +901,13 @@ dist/CDiezMusic/        готовый Release-пакет
 ## Проверка
 
 - `dotnet build CDiezMusic.sln -c Release` → **0 warnings, 0 errors**.
+- v3.2.3 (UI, изолированная анонимная копия `CDiez`, 431 трек и плейлист «Публичный» на 306 треков,
+  sync OFF, окно 1420×800): Settings → Playback показывает **Auto-scroll to the current track** = ON.
+  Shuffle плейлиста → список прокрутился к текущему треку; Next → список перешёл к следующему треку
+  (Enter Sandman); повторное открытие плейлиста с играющим треком → прокрутка к нему (Time, forward March!).
+  После выключения переключателя (OFF, сохранилось в `settings.json`) те же действия оставляют список на
+  верху; после включения ON автопрокрутка снова работает. `error.log` отсутствует. Подробности — в
+  [VERIFICATION.md](docs/VERIFICATION.md).
 - v3.2.2 (UI, изолированная анонимная копия `CDiez`, 431 трек + свой плейлист, sync OFF, окно 1420×800):
   в My Tracks у групповых Export all/Download all появились дискета и стрелка загрузки; Shuffle →
   `Shuffle on` + акцентная подсветка, Play all → `Shuffle off` и подсветка снята; в Playlist и Home

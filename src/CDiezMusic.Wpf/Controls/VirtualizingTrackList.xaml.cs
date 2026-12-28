@@ -5,6 +5,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Threading;
+using CDiezMusic.Wpf.ViewModels;
 
 namespace CDiezMusic.Wpf.Controls;
 
@@ -34,6 +35,10 @@ public partial class VirtualizingTrackList : UserControl
         nameof(HeaderTemplate), typeof(DataTemplate), typeof(VirtualizingTrackList),
         new PropertyMetadata(null, OnHeaderChanged));
 
+    public static readonly DependencyProperty AutoScrollToCurrentTrackProperty = DependencyProperty.Register(
+        nameof(AutoScrollToCurrentTrack), typeof(bool), typeof(VirtualizingTrackList),
+        new PropertyMetadata(true, OnAutoScrollToCurrentTrackChanged));
+
     public static readonly DependencyProperty ContentMarginProperty = DependencyProperty.Register(
         nameof(ContentMargin), typeof(Thickness), typeof(VirtualizingTrackList),
         new PropertyMetadata(new Thickness(0), OnContentMarginChanged));
@@ -43,12 +48,18 @@ public partial class VirtualizingTrackList : UserControl
     private ObservableCollection<object>? _rows;
     private bool _syncScheduled;
     private int _syncGeneration;
+    private bool _autoScrollScheduled;
+    private int _autoScrollGeneration;
+    private bool _playbackTracking;
 
     public VirtualizingTrackList()
     {
         InitializeComponent();
         ItemsHost.ItemTemplateSelector = _selector;
         UpdateContentMargin();
+        Loaded += OnLoaded;
+        Unloaded += OnUnloaded;
+        IsVisibleChanged += OnIsVisibleChanged;
     }
 
     public IEnumerable? ItemsSource
@@ -69,6 +80,16 @@ public partial class VirtualizingTrackList : UserControl
         set => SetValue(HeaderTemplateProperty, value);
     }
 
+    /// <summary>
+    /// Follow the playing track in this list (on by default; bound to the persisted Playback option).
+    /// Scrolling only happens when the current track is present in this list and the list is on screen.
+    /// </summary>
+    public bool AutoScrollToCurrentTrack
+    {
+        get => (bool)GetValue(AutoScrollToCurrentTrackProperty);
+        set => SetValue(AutoScrollToCurrentTrackProperty, value);
+    }
+
     public Thickness ContentMargin
     {
         get => (Thickness)GetValue(ContentMarginProperty);
@@ -80,6 +101,13 @@ public partial class VirtualizingTrackList : UserControl
 
     private static void OnHeaderChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
         => ((VirtualizingTrackList)d).RebuildSource();
+
+    private static void OnAutoScrollToCurrentTrackChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+    {
+        var list = (VirtualizingTrackList)d;
+        if ((bool)e.NewValue) list.ScheduleAutoScroll();
+        else list.CancelAutoScroll();
+    }
 
     private static void OnContentMarginChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
         => ((VirtualizingTrackList)d).UpdateContentMargin();
@@ -100,6 +128,7 @@ public partial class VirtualizingTrackList : UserControl
             // No header: the ListView can bind the source directly (normal ObservableCollection path).
             _rows = null;
             ItemsHost.ItemsSource = ItemsSource;
+            ScheduleAutoScroll();
             return;
         }
 
@@ -136,6 +165,7 @@ public partial class VirtualizingTrackList : UserControl
     {
         _rows = new ObservableCollection<object>(rows);
         ItemsHost.ItemsSource = _rows;
+        ScheduleAutoScroll();
     }
 
     private void OnSourceCollectionChanged(object? sender, NotifyCollectionChangedEventArgs e)
@@ -201,6 +231,7 @@ public partial class VirtualizingTrackList : UserControl
             // Any unexpected change shape falls back to a full, coalesced rebuild.
             ScheduleFullSync();
         }
+        ScheduleAutoScroll();
     }
 
     private void ScheduleFullSync()
@@ -214,6 +245,78 @@ public partial class VirtualizingTrackList : UserControl
             _syncScheduled = false;
             SetRows(BuildRows());
         }));
+    }
+
+    private void OnLoaded(object sender, RoutedEventArgs e)
+    {
+        if (!_playbackTracking)
+        {
+            PlaybackStateBus.CurrentTrackChanged += OnCurrentTrackChanged;
+            _playbackTracking = true;
+        }
+        ScheduleAutoScroll();
+    }
+
+    private void OnUnloaded(object sender, RoutedEventArgs e)
+    {
+        if (_playbackTracking)
+        {
+            PlaybackStateBus.CurrentTrackChanged -= OnCurrentTrackChanged;
+            _playbackTracking = false;
+        }
+        CancelAutoScroll();
+    }
+
+    private void OnIsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
+    {
+        if (IsVisible) ScheduleAutoScroll();
+        else CancelAutoScroll();
+    }
+
+    private void OnCurrentTrackChanged(string? trackId) => ScheduleAutoScroll();
+
+    private void ScheduleAutoScroll()
+    {
+        if (!AutoScrollToCurrentTrack || !IsLoaded || !IsVisible) return;
+        if (_autoScrollScheduled) return;
+        _autoScrollScheduled = true;
+        var generation = ++_autoScrollGeneration;
+        _ = Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() =>
+        {
+            if (!_autoScrollScheduled || generation != _autoScrollGeneration) return;
+            _autoScrollScheduled = false;
+            if (!AutoScrollToCurrentTrack || !IsLoaded || !IsVisible) return;
+            ScrollToCurrentTrack();
+        }));
+    }
+
+    private void CancelAutoScroll()
+    {
+        _autoScrollGeneration++;
+        _autoScrollScheduled = false;
+    }
+
+    private void ScrollToCurrentTrack()
+    {
+        var currentId = PlaybackStateBus.CurrentId;
+        if (string.IsNullOrWhiteSpace(currentId) || ItemsSource is null) return;
+
+        object? target = null;
+        foreach (var item in ItemsSource)
+        {
+            if (item is TrackItemViewModel track && string.Equals(track.Id, currentId, StringComparison.Ordinal))
+            {
+                target = item;
+                break;
+            }
+        }
+        // Only follow a track that belongs to this open list: a track from another playlist,
+        // album, queue or search result must not move this list.
+        if (target is null) return;
+
+        // ScrollIntoView works with the virtualizing panel: it realizes the target row and brings it
+        // into the viewport even when it was outside the currently materialized/cached range.
+        ItemsHost.ScrollIntoView(target);
     }
 
     private sealed class TrackListTemplateSelector : DataTemplateSelector

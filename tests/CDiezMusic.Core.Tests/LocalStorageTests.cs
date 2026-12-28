@@ -122,6 +122,7 @@ internal static class LocalStorageTests
         T.Assert(s.CustomProxy == null, "default custom proxy null");
         T.Assert(Math.Abs(s.Volume - 0.8) < 0.0001, "default volume 0.8");
         T.Equal(512, s.CacheLimitMb, "default cache limit");
+        T.Assert(s.AutoScrollToCurrentTrack, "auto-scroll to current track is on by default");
 
         var changed = 0;
         store.Changed += (_, _) => changed++;
@@ -130,6 +131,7 @@ internal static class LocalStorageTests
         s.CustomProxy = "http://127.0.0.1:10808";
         s.Volume = 0.42;
         s.CacheLimitMb = 256;
+        s.AutoScrollToCurrentTrack = false;
         store.Save();
         T.Assert(changed >= 1, "Changed raised on Save");
         T.Assert(File.Exists(path), "settings.json written");
@@ -145,6 +147,7 @@ internal static class LocalStorageTests
         T.Equal("http://127.0.0.1:10808", loaded.CustomProxy, "custom proxy roundtrip");
         T.Assert(Math.Abs(loaded.Volume - 0.42) < 0.0001, "volume roundtrip");
         T.Equal(256, loaded.CacheLimitMb, "cache limit roundtrip");
+        T.Assert(!loaded.AutoScrollToCurrentTrack, "auto-scroll setting roundtrip");
 
         // Normalization clamps invalid values.
         store.Save(new AppSettings { Theme = "", Volume = 5.0, CacheLimitMb = -3, ProxyMode = (ProxyMode)999 });
@@ -164,6 +167,7 @@ internal static class LocalStorageTests
         store.Reset();
         T.Equal("Dark", store.Load().Theme, "Reset restores defaults");
         T.Equal(ProxyMode.System, store.Load().ProxyMode, "Reset proxy mode");
+        T.Assert(store.Load().AutoScrollToCurrentTrack, "Reset restores auto-scroll ON");
         T.Assert(!File.Exists(Path.Combine(dir, "missing.json")), "loading defaults does not create a file");
         return Task.CompletedTask;
     }

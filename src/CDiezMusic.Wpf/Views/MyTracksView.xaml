@@ -9,7 +9,8 @@
     <conv:BoolToVisibilityConverter x:Key="InverseBoolToVis" Invert="True" />
   </UserControl.Resources>
 
-  <controls:VirtualizingTrackList ItemsSource="{Binding Tracks}" Header="{Binding}" ContentMargin="34,0,30,34">
+  <controls:VirtualizingTrackList ItemsSource="{Binding Tracks}" Header="{Binding}" ContentMargin="34,0,30,34"
+                                  AutoScrollToCurrentTrack="{Binding DataContext.AutoScrollToCurrentTrack, RelativeSource={RelativeSource AncestorType=Window}, Mode=OneWay}">
     <controls:VirtualizingTrackList.HeaderTemplate>
       <DataTemplate>
         <StackPanel>

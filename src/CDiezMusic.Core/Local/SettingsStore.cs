@@ -17,6 +17,12 @@ public sealed class AppSettings
     public int CacheLimitMb { get; set; } = 512;
     /// <summary>Last folder chosen for exporting music to disk (remembered for convenience).</summary>
     public string? ExportDirectory { get; set; }
+    /// <summary>
+    /// Follow the playing track in open track lists: scroll its highlighted row into view when the
+    /// current track changes, but only when that track is present in the open list. On by default;
+    /// can be turned off in Settings to keep the user's scroll position.
+    /// </summary>
+    public bool AutoScrollToCurrentTrack { get; set; } = true;
 
     // ------------------------------------------------------------------
     // Optional server features. Every switch is OFF by default and is an

@@ -114,6 +114,12 @@ public sealed class SettingsViewModel : ObservableObject, IDisposable
     public bool IsThemeDark => _shell.Services.Settings.Theme != "Light" && _shell.Services.Settings.Theme != "System";
     public string EffectiveThemeText => _shell.Services.Theme.EffectiveTheme == "Light" ? "Light theme active" : "Dark theme active";
 
+    public bool AutoScrollToCurrentTrack => _shell.Services.Settings.AutoScrollToCurrentTrack;
+    public string AutoScrollSwitchLabel => AutoScrollToCurrentTrack ? "ON" : "OFF";
+    public string AutoScrollStatus => AutoScrollToCurrentTrack
+        ? "On · open track lists follow the highlighted track when it changes, if that track is present in the list"
+        : "Off · track lists keep your current scroll position";
+
     public bool IsProxySystem => _shell.Services.Settings.ProxyMode == ProxyMode.System;
     public bool IsProxyDirect => _shell.Services.Settings.ProxyMode == ProxyMode.Direct;
     public bool IsProxyCustom => _shell.Services.Settings.ProxyMode == ProxyMode.Custom;
@@ -133,7 +139,7 @@ public sealed class SettingsViewModel : ObservableObject, IDisposable
     public string CacheSizeText { get => _cacheSizeText; private set => SetProperty(ref _cacheSizeText, value); }
     public string CacheDetailsText { get => _cacheDetailsText; private set => SetProperty(ref _cacheDetailsText, value); }
     public string DataDirectory => UiPaths.DataDirectory;
-    public string VersionText => "Version 3.2.2";
+    public string VersionText => "Version 3.2.3";
     public string BuildText => "Independent C# client for Yandex Music — rebuilt from the 4.54.8517.0 package";
     public string PrivacyRequestsText
     {
@@ -149,6 +155,7 @@ public sealed class SettingsViewModel : ObservableObject, IDisposable
     public int PrivacyBlockedCount => _shell.Services.Audit.Entries.Count(e => e.Blocked || !e.Allowed);
 
     public ICommand SetThemeCommand { get; }
+    public ICommand ToggleAutoScrollCommand { get; }
     public ICommand SetSystemProxyCommand { get; }
     public ICommand SetDirectProxyCommand { get; }
     public ICommand ApplyCustomProxyCommand { get; }
@@ -168,6 +175,7 @@ public sealed class SettingsViewModel : ObservableObject, IDisposable
         _shell = shell;
         _customProxyText = shell.Services.Settings.CustomProxy ?? "";
         SetThemeCommand = new RelayCommand(p => SetTheme(p as string ?? "Dark"));
+        ToggleAutoScrollCommand = new RelayCommand(ToggleAutoScroll);
         SetSystemProxyCommand = new AsyncRelayCommand(() => SetProxyModeAsync(ProxyMode.System), () => IsNotApplyingProxy);
         SetDirectProxyCommand = new AsyncRelayCommand(() => SetProxyModeAsync(ProxyMode.Direct), () => IsNotApplyingProxy);
         ApplyCustomProxyCommand = new AsyncRelayCommand(ApplyCustomProxyAsync, () => IsNotApplyingProxy);
@@ -193,6 +201,17 @@ public sealed class SettingsViewModel : ObservableObject, IDisposable
         _shell.Services.ApplyTheme(theme);
         OnPropertiesChanged(nameof(IsThemeSystem), nameof(IsThemeLight), nameof(IsThemeDark), nameof(EffectiveThemeText));
         _shell.ShowToast(theme == "System" ? "Theme follows Windows" : $"{theme} theme applied");
+    }
+
+    private void ToggleAutoScroll()
+    {
+        var settings = _shell.Services.Settings;
+        settings.AutoScrollToCurrentTrack = !settings.AutoScrollToCurrentTrack;
+        _shell.Services.SaveSettings();
+        OnPropertiesChanged(nameof(AutoScrollToCurrentTrack), nameof(AutoScrollSwitchLabel), nameof(AutoScrollStatus));
+        _shell.ShowToast(settings.AutoScrollToCurrentTrack
+            ? "Auto-scroll to current track is ON"
+            : "Auto-scroll to current track is OFF");
     }
 
     private async Task SetProxyModeAsync(ProxyMode mode)
